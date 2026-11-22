@@ -49,7 +49,7 @@
     <title data-t="meta.userGuide.title"></title>
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="fonts/outlined.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=099">
     <style>
         .guide-page { padding: var(--spacing-xl) 0; background: var(--color-bg); min-height: 70vh; }
         .guide-header { text-align: center; margin-bottom: var(--spacing-lg); }
@@ -205,6 +205,10 @@
                         </button>
                         <div class="lang-menu" role="menu"></div>
                     </div>
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            data-attr-t aria-label-t="nav.menuOpen" data-label-close-t="nav.menuClose">
+                        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+                    </button>
                 </div>
             </nav>
         </div>
@@ -1128,5 +1132,7 @@
         highlightCurrentSection();
     })();
     </script>
+    <!-- Menú de la cabecera (spec 099) -->
+    <script src="nav-menu.js"></script>
 </body>
 </html>

@@ -1782,10 +1782,6 @@ a:hover {
         font-size: 1rem;
     }
 
-    .nav-links > a:not(.btn) {
-        display: none;
-    }
-
     .price-large .amount {
         font-size: 2.5rem;
     }
@@ -2171,9 +2167,6 @@ a:hover {
 @media (max-width: 768px) {
     .lang-toggle {
         padding: 0.35rem 0.5rem;
-    }
-    .lang-current {
-        display: none;
     }
 }
 
@@ -2742,4 +2735,162 @@ a.product-item:hover { background: var(--color-bg-lightest); color: var(--color-
     line-height: 1.4;
     color: #525252;
     text-wrap: balance;
+}
+
+/* ==========================================================================
+   Spec 099: cabecera con menú ☰ por debajo de 1150 px
+   Va al final a propósito: el @media de 1149.98 px tiene que ganar a
+   `.nav-links { gap }` del bloque de 900 px y a `.lang-dropdown { margin-left }`,
+   que tienen la misma especificidad.
+   ========================================================================== */
+html {
+    scrollbar-gutter: stable;
+}
+
+.nav-menu-toggle {
+    display: none;
+    align-items: center;
+    padding: 4.5px 6px;
+    color: var(--color-primary);
+    background: transparent;
+    border: 2px solid var(--color-primary);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+/* Solo con ratón: en un móvil el :hover se queda pegado tras el toque y el ✕ saldría relleno. */
+@media (hover: hover) {
+    .nav-menu-toggle:hover {
+        background: var(--color-primary);
+        color: white;
+    }
+}
+
+.nav-menu-toggle:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.nav-menu-toggle .material-symbols-outlined {
+    font-size: 22px;
+}
+
+.nav-menu-panel {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 99;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 18px 24px 24px;
+    background: white;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.nav-menu-panel[hidden] {
+    display: none;
+}
+
+.nav-menu-sections,
+.nav-menu-products {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu-sections a {
+    display: block;
+    padding: 8px 0;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.25;
+    color: var(--color-text);
+    text-decoration: none;
+}
+
+.nav-menu-sections a.active {
+    color: var(--color-primary);
+}
+
+.nav-menu-group {
+    margin: 0 0 4px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-lighter);
+}
+
+.nav-menu-products a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 0;
+    font-size: 17px;
+    color: var(--color-text);
+    text-decoration: none;
+}
+
+.nav-menu-products a[aria-current="true"] {
+    font-weight: 600;
+    color: var(--color-text-lighter);
+}
+
+.nav-menu-products .material-symbols-outlined {
+    font-size: 18px;
+    color: var(--color-primary);
+}
+
+.nav-menu-products .nav-menu-check-gap {
+    visibility: hidden;
+}
+
+html.nav-menu-open {
+    overflow: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .nav-menu-panel {
+        animation: nav-menu-drop 0.18s ease-out;
+    }
+
+    @keyframes nav-menu-drop {
+        from {
+            opacity: 0;
+            transform: translateY(-6px);
+        }
+    }
+}
+
+@media (max-width: 1149.98px) {
+    .nav-links > a:not(.btn),
+    .nav-links > .product-dropdown {
+        display: none;
+    }
+
+    .nav-menu-toggle {
+        display: inline-flex;
+    }
+
+    .nav-links {
+        gap: 8px;
+    }
+
+    .nav-links > .btn {
+        white-space: nowrap;
+    }
+
+    .lang-dropdown {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-links > .btn {
+        display: none;
+    }
 }

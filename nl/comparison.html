@@ -49,7 +49,7 @@
     <title>Odoo Gmail-plugin voor self-hosted Odoo — geen code, geen API-sleutel</title>
     <link rel="icon" type="image/png" href="../favicon.png">
     <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../style.css?v=099">
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -162,6 +162,9 @@
                         </button>
                         <div class="lang-menu" role="menu"></div>
                     </div>
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Menu openen" data-label-close="Menu sluiten">
+                        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+                    </button>
                 </div>
             </nav>
         </div>
@@ -549,5 +552,7 @@
         });
     })();
     </script>
+    <!-- Menú de la cabecera (spec 099) -->
+    <script src="../nav-menu.js"></script>
 </body>
 </html>

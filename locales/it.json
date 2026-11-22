@@ -707,7 +707,9 @@
     "productsLabel": "Prodotti",
     "productGmail": "Integrazione Gmail",
     "productShopify": "Integrazione Shopify",
-    "currentLang": "IT"
+    "currentLang": "IT",
+    "menuOpen": "Apri menu",
+    "menuClose": "Chiudi menu"
   },
   "hero": {
     "title": "Integrazione Odoo per Gmail",
@@ -1227,7 +1229,6 @@
     }
   },
   "changelogPage": {
-    "navChangelog": "Changelog",
     "header": {
       "title": "Cronologia Rilasci",
       "subtitle": "Segui nuove funzionalità, miglioramenti e correzioni in ogni versione"
