@@ -1012,6 +1012,8 @@
     "overview": {
       "title": "Overzicht",
       "intro": "Odoo Integratie voor Gmail (\"de Extensie\") zet zich in voor de bescherming van uw privacy. Dit privacybeleid legt uit hoe de Extensie uw informatie verzamelt, gebruikt en beschermt.",
+      "forms": "Dit beleid geldt ook voor twee formulieren op integrationnode.com, de Outlook-wachtlijst en het contactformulier van de consultancydiensten: zie",
+      "formsLink": "Formulieren op onze websites",
       "developer": "Ontwikkelaar:"
     },
     "infoCollect": {
@@ -1207,6 +1209,25 @@
       "preferences": "Gebruikersvoorkeuren:",
       "preferencesDesc": "Opgeslagen in deze browser totdat u de Extensie verwijdert",
       "uninstall": "Wanneer u de Extensie verwijdert, verwijdert Chrome de gegevens die in deze browser zijn opgeslagen. Als u Chrome-synchronisatie gebruikt, kunnen uw Odoo-adres, uw API-sleutel en uw voorkeuren in uw Google-account blijven staan."
+    },
+    "websiteForms": {
+      "title": "Formulieren op Onze Websites",
+      "intro": "Dit gedeelte geldt voor twee formulieren op integrationnode.com: de wachtlijst voor de Outlook-versie en het contactformulier van onze consultancydiensten.",
+      "waitlist": "Outlook-wachtlijst:",
+      "waitlistDesc": "uw e-mailadres, hoe u Outlook gebruikt, hoeveel mensen in uw bedrijf Outlook met Odoo gebruiken, waar u vandaan kwam (welke link van ons u volgde) en de datum.",
+      "services": "Consultancydiensten:",
+      "servicesDesc": "uw naam, uw e-mailadres, wat u ons over uw project vertelt, waar u vandaan kwam (welke link van ons u volgde) en de datum.",
+      "where": "De formulieren worden verstuurd via Web3Forms, een formulierdienst met servers in de Verenigde Staten, die elke inzending per e-mail doorstuurt naar de mailbox van ons team, een Gmail-account (odoointegrations.team@gmail.com). In die mailbox, gehost door Google, bewaren we ze. Volgens Web3Forms kunnen de logbestanden van zijn servers persoonsgegevens bevatten en verwijdert het die elke twee maanden.",
+      "web3formsPolicy": "Privacybeleid van Web3Forms:",
+      "purpose": "We gebruiken ze alleen om:",
+      "purposeWaitlist": "Wachtlijst: u te mailen wanneer er een Outlook-versie is om te proberen, en te beslissen of we die bouwen. We sturen u niets anders.",
+      "purposeServices": "Consultancydiensten: uw verzoek te beantwoorden.",
+      "retention": "Hoe lang we ze bewaren:",
+      "retentionWaitlist": "Wachtlijst: we verwijderen uw inschrijving als we besluiten de Outlook-versie niet te bouwen, of 12 maanden na uw inschrijving, wat het eerst komt.",
+      "retentionServices": "Consultancydiensten: we verwijderen uw bericht 12 maanden na ons laatste contact, tenzij we uiteindelijk samenwerken; in dat geval bewaren we het zolang we samenwerken.",
+      "retentionTrash": "Verwijderde e-mails blijven tot 30 dagen in de prullenbak van Gmail voordat ze definitief verdwijnen.",
+      "legalBasis": "Rechtsgrond: voor de wachtlijst uw toestemming, die u op elk moment kunt intrekken (zie hieronder); voor het consultancyformulier het beantwoorden van het verzoek dat u ons stuurt vóór enige overeenkomst.",
+      "rights": "U kunt ons op elk moment vragen uw inschrijving in te zien, te corrigeren of te verwijderen, of u van de wachtlijst te halen, door te schrijven naar odoointegrations.team@gmail.com."
     },
     "children": {
       "title": "Privacy van Kinderen",
@@ -2165,5 +2186,9 @@
     "mention": {
       "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&utm_medium=content&utm_campaign=odoo_contacts_nl&utm_content=inline_mention"
     }
+  },
+  "outlookWaitlist": {
+    "text": "Gebruikt u Outlook in plaats van Gmail? We onderzoeken een Outlook-versie.",
+    "cta": "Op de wachtlijst"
   }
 }

@@ -1012,6 +1012,8 @@
     "overview": {
       "title": "Przegląd",
       "intro": "Integracja Odoo dla Gmail (\"Rozszerzenie\") zobowiązuje się do ochrony Twojej prywatności. Ta polityka prywatności wyjaśnia, jak Rozszerzenie zbiera, wykorzystuje i chroni Twoje informacje.",
+      "forms": "Ta polityka obejmuje też dwa formularze w serwisie integrationnode.com, listę oczekujących na wersję dla Outlooka i formularz kontaktowy usług doradczych: zobacz",
+      "formsLink": "Formularze w naszych serwisach",
       "developer": "Deweloper:"
     },
     "infoCollect": {
@@ -1207,6 +1209,25 @@
       "preferences": "Preferencje użytkownika:",
       "preferencesDesc": "Przechowywane w tej przeglądarce do momentu usunięcia Rozszerzenia",
       "uninstall": "Gdy odinstalujesz Rozszerzenie, Chrome usuwa dane przechowywane w tej przeglądarce. Jeśli używasz synchronizacji Chrome, adres Twojego Odoo, Twój klucz API i Twoje preferencje mogą pozostać na Twoim koncie Google."
+    },
+    "websiteForms": {
+      "title": "Formularze w naszych serwisach",
+      "intro": "Ta sekcja obejmuje dwa formularze w serwisie integrationnode.com: listę oczekujących na wersję dla Outlooka i formularz kontaktowy naszych usług doradczych.",
+      "waitlist": "Lista oczekujących na wersję dla Outlooka:",
+      "waitlistDesc": "Twój e-mail, sposób korzystania z Outlooka, liczba osób w Twojej firmie, które używają Outlooka z Odoo, skąd do nas trafiłeś (z którego naszego linku) i data.",
+      "services": "Usługi doradcze:",
+      "servicesDesc": "Twoje imię i nazwisko, Twój e-mail, to, co piszesz nam o swoim projekcie, skąd do nas trafiłeś (z którego naszego linku) i data.",
+      "where": "Formularze są wysyłane przez Web3Forms, usługę formularzy z serwerami w Stanach Zjednoczonych, która przekazuje każde zgłoszenie e-mailem do skrzynki naszego zespołu, konta Gmail (odoointegrations.team@gmail.com). To w tej skrzynce, utrzymywanej przez Google, je przechowujemy. Web3Forms podaje, że logi jego serwerów mogą zawierać dane osobowe i że usuwa je co dwa miesiące.",
+      "web3formsPolicy": "Polityka prywatności Web3Forms:",
+      "purpose": "Używamy ich wyłącznie do:",
+      "purposeWaitlist": "Lista oczekujących: napisania do Ciebie, gdy będzie wersja dla Outlooka do wypróbowania, i podjęcia decyzji, czy ją budujemy. Nie wyślemy Ci nic innego.",
+      "purposeServices": "Usługi doradcze: odpowiedzi na Twoje zapytanie.",
+      "retention": "Jak długo je przechowujemy:",
+      "retentionWaitlist": "Lista oczekujących: usuwamy Twój wpis, jeśli zdecydujemy się nie budować wersji dla Outlooka, albo 12 miesięcy po zapisaniu się, w zależności od tego, co nastąpi wcześniej.",
+      "retentionServices": "Usługi doradcze: usuwamy Twoją wiadomość 12 miesięcy po naszej ostatniej wymianie, chyba że zaczniemy współpracować; wtedy przechowujemy ją przez czas współpracy.",
+      "retentionTrash": "Usunięte e-maile pozostają w koszu Gmaila do 30 dni, zanim znikną na dobre.",
+      "legalBasis": "Podstawa prawna: w przypadku listy oczekujących Twoja zgoda, którą możesz w każdej chwili wycofać (zobacz niżej); w przypadku formularza doradczego udzielenie odpowiedzi na zapytanie, które wysyłasz nam przed zawarciem jakiejkolwiek umowy.",
+      "rights": "W każdej chwili możesz poprosić nas o wgląd, poprawienie lub usunięcie Twojego wpisu albo o skreślenie Cię z listy oczekujących, pisząc na odoointegrations.team@gmail.com."
     },
     "children": {
       "title": "Prywatność dzieci",
@@ -2165,5 +2186,9 @@
     "mention": {
       "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&utm_medium=content&utm_campaign=odoo_contacts_pl&utm_content=inline_mention"
     }
+  },
+  "outlookWaitlist": {
+    "text": "Używasz Outlooka zamiast Gmaila? Rozważamy wersję dla Outlooka.",
+    "cta": "Zapisz się na listę oczekujących"
   }
 }
