@@ -2894,3 +2894,8 @@ html.nav-menu-open {
         display: none;
     }
 }
+
+/* Spec 104: aviso de la lista de espera de Outlook en las comparativas */
+.outlook-callout-section { padding: 0 0 3rem; background: var(--color-bg); }
+.outlook-callout { max-width: 720px; margin: 0 auto; text-align: center; padding: 1rem 1.25rem;
+    border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-bg-light); }
