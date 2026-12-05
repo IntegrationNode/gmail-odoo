@@ -14,18 +14,36 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Fetch user count from shields.io
+      - name: Fetch user count
         run: |
-          RESPONSE=$(curl -sf "https://img.shields.io/chrome-web-store/users/hfnfieecjinfkhbhpoigfnnddpfoeomm.json")
-          USERS=$(echo "$RESPONSE" | jq -r '.value')
+          # Only a plain number is ever saved. On 5-Dec-2026 shields.io answered
+          # "not found" and it went to the site, so we fall back to the store page
+          # and, if both fail, keep the previous value. The store serves two layouts
+          # at random: "243 users" in one element, or the number and "users" apart.
+          PREVIOUS=$(jq -r '.users // empty' assets/data/cws-stats.json)
+          is_number() { echo "$1" | grep -qE '^[1-9][0-9]*$'; }
 
-          if [ -z "$USERS" ] || [ "$USERS" = "null" ]; then
-            echo "Failed to fetch user count"
-            exit 1
+          USERS=$(curl -sf "https://img.shields.io/chrome-web-store/users/hfnfieecjinfkhbhpoigfnnddpfoeomm.json" | jq -r '.value // empty' 2>/dev/null | tr -d ',') || true
+
+          if is_number "$USERS"; then
+            echo "Fetched user count from shields.io: $USERS"
+          else
+            echo "::warning::shields.io gave '$USERS' — trying the store page"
+            USERS=$(curl -sfL -A "Mozilla/5.0" "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm?hl=en" \
+              | grep -oE '>[0-9][0-9,]*( |</span><span[^>]*>)users<' | head -1 | grep -oE '[0-9][0-9,]*' | head -1 | tr -d ',') || true
+
+            if is_number "$USERS"; then
+              echo "Fetched user count from the store page: $USERS"
+            elif is_number "$PREVIOUS"; then
+              echo "::warning::No user count available — keeping previous ($PREVIOUS)"
+              USERS="$PREVIOUS"
+            else
+              echo "No user count available and no valid previous value"
+              exit 1
+            fi
           fi
 
           echo "USERS=$USERS" >> $GITHUB_ENV
-          echo "Fetched user count: $USERS"
 
       - name: Fetch country count from PostHog
         env:

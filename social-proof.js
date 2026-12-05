@@ -31,7 +31,7 @@
   }
 
   function startAnimation(users, countries) {
-    countUp(userEl, users, '+', 1500);
+    if (users > 0) countUp(userEl, users, '+', 1500);
     if (countries > 0 && countryEl && countryStat) {
       countryStat.style.display = '';
       countUp(countryEl, countries, '', 1500);
@@ -41,14 +41,17 @@
   fetch(prefix + 'assets/data/cws-stats.json')
     .then(function (res) { return res.json(); })
     .then(function (data) {
-      if (!data || !data.users) return;
+      if (!data) return;
 
-      var users = parseInt(data.users, 10);
+      // A bad value in one figure must not hide the other (on 5-Dec-2026
+      // users came as "not found" and the countries were hidden too).
+      var users = parseInt(data.users, 10) || 0;
       var countries = parseInt(data.countries, 10) || 0;
-      if (isNaN(users)) return;
+      if (users <= 0 && countries <= 0) return;
 
       // Set initial values before animation
-      userEl.textContent = '0+';
+      if (users > 0) userEl.textContent = '0+';
+      else if (userEl.parentElement) userEl.parentElement.style.display = 'none';
       if (countries > 0 && countryEl) countryEl.textContent = '0';
 
       // Animate when section enters viewport
