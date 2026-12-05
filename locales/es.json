@@ -1412,6 +1412,22 @@
       "install": "Instalar Extensión",
       "viewPricing": "Ver Precios"
     },
+    "v1030": {
+      "taskProject": "Elige el proyecto al crear una tarea",
+      "taskProjectDesc": "El + de la sección Tareas abre «Crear tarea en…»: el último proyecto que usaste, tus favoritos en Odoo, un buscador para cualquier otro o sin proyecto (privada).",
+      "dbInactive": "Cuando caduca tu base de datos de odoo.com",
+      "dbInactiveDesc": "Si tu base de datos de Odoo Online caducó (por ejemplo, al terminar la prueba gratuita) o está suspendida, el panel te lo dice y te da un botón para abrir Odoo, en lugar de un error.",
+      "browserAccess": "Conectar en este navegador",
+      "browserAccessDesc": "Si Chrome trajo tu conexión desde otro ordenador, el panel te avisa de que este navegador aún necesita acceso a tu Odoo y lo pide con un clic.",
+      "plusStatus": "El estado de Plus, más claro",
+      "plusStatusDesc": "Si la licencia de Plus de este Chrome es de otra cuenta de Google, la ventana de Plus te lo dice. Y si tu propio Plus dejó de estar activo, el menú ⋮ dice «Plus no activo».",
+      "expandContact": "El panel sigue al mensaje que despliegas",
+      "expandContactDesc": "Al desplegar un mensaje anterior de un hilo, el panel pasa a su remitente al primer clic.",
+      "slowLoad": "El panel ya no se queda atascado cuando Gmail tarda en cargar",
+      "slowLoadDesc": "Aparece solo un momento después, sin recargar la página.",
+      "logRefresh": "Registrar después de que Gmail refresque el hilo",
+      "logRefreshDesc": "Registrar un correo, o crear un registro desde él, ya no falla cuando Gmail refresca el hilo abierto."
+    },
     "v1020": {
       "dbChanged": "Cuando cambia tu base de datos de Odoo",
       "dbChangedDesc": "Si tu dirección de Odoo abre ahora otra base de datos, por ejemplo tras una actualización, el panel te lo dice y se conecta a la nueva con un clic. Si la base de datos ya no está, te lo dice en vez de mostrar un error.",

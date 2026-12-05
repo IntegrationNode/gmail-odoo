@@ -1412,6 +1412,22 @@
       "install": "Installa Estensione",
       "viewPricing": "Vedi Prezzi"
     },
+    "v1030": {
+      "taskProject": "Scegli il progetto quando crei un’attività",
+      "taskProjectDesc": "Il + della sezione Attività apre «Crea attività in…»: l’ultimo progetto usato, i tuoi preferiti in Odoo, una ricerca per qualsiasi altro o senza progetto (privata).",
+      "dbInactive": "Quando il tuo database odoo.com scade",
+      "dbInactiveDesc": "Se il tuo database Odoo Online è scaduto (per esempio alla fine della prova gratuita) o è stato sospeso, il pannello te lo dice e ti dà un pulsante per aprire Odoo, invece di un errore.",
+      "browserAccess": "Collegati in questo browser",
+      "browserAccessDesc": "Se Chrome ha portato la tua connessione da un altro computer, il pannello ti avvisa che questo browser ha ancora bisogno di accedere al tuo Odoo e lo chiede con un clic.",
+      "plusStatus": "Stato di Plus più chiaro",
+      "plusStatusDesc": "Se la licenza Plus di questo Chrome appartiene a un altro account Google, la finestra di Plus te lo dice. E se il tuo Plus non è più attivo, il menu ⋮ dice «Plus non attivo».",
+      "expandContact": "Il pannello segue il messaggio che espandi",
+      "expandContactDesc": "Espandendo un messaggio precedente di una conversazione, il pannello passa al suo mittente al primo clic.",
+      "slowLoad": "Il pannello non si blocca più quando Gmail è lento a caricare",
+      "slowLoadDesc": "Compare da solo un attimo dopo, senza ricaricare la pagina.",
+      "logRefresh": "Registrare dopo che Gmail aggiorna la conversazione",
+      "logRefreshDesc": "Registrare un’email, o creare un record da essa, non fallisce più quando Gmail aggiorna la conversazione aperta."
+    },
     "v1020": {
       "dbChanged": "Quando il tuo database Odoo cambia",
       "dbChangedDesc": "Se il tuo indirizzo Odoo ora apre un altro database, per esempio dopo un aggiornamento, il pannello te lo dice e si collega al nuovo con un clic. Se il database non c’è più, te lo dice invece di mostrare un errore.",

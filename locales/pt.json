@@ -1412,6 +1412,22 @@
       "install": "Instalar Extensão",
       "viewPricing": "Ver Preços"
     },
+    "v1030": {
+      "taskProject": "Escolha o projeto ao criar uma tarefa",
+      "taskProjectDesc": "O + da seção Tarefas abre “Criar tarefa em…”: o último projeto usado, seus favoritos no Odoo, uma busca por qualquer outro ou sem projeto (privada).",
+      "dbInactive": "Quando o seu banco de dados do odoo.com expira",
+      "dbInactiveDesc": "Se o seu banco de dados do Odoo Online expirou (por exemplo, ao terminar o teste gratuito) ou foi suspenso, o painel avisa e oferece um botão para abrir o Odoo, em vez de um erro.",
+      "browserAccess": "Conectar neste navegador",
+      "browserAccessDesc": "Se o Chrome trouxe sua conexão de outro computador, o painel avisa que este navegador ainda precisa de acesso ao seu Odoo e pede com um clique.",
+      "plusStatus": "Status do Plus mais claro",
+      "plusStatusDesc": "Se a licença Plus deste Chrome pertence a outra conta do Google, a janela do Plus avisa. E se o seu próprio Plus deixou de estar ativo, o menu ⋮ mostra “Plus não ativo”.",
+      "expandContact": "O painel acompanha a mensagem que você expande",
+      "expandContactDesc": "Ao expandir uma mensagem anterior de uma conversa, o painel passa para o remetente dela no primeiro clique.",
+      "slowLoad": "O painel não trava mais quando o Gmail demora a carregar",
+      "slowLoadDesc": "Ele aparece sozinho um instante depois, sem recarregar a página.",
+      "logRefresh": "Registrar depois que o Gmail atualiza a conversa",
+      "logRefreshDesc": "Registrar um e-mail, ou criar um registro a partir dele, não falha mais quando o Gmail atualiza a conversa aberta."
+    },
     "v1020": {
       "dbChanged": "Quando o seu banco de dados do Odoo muda",
       "dbChangedDesc": "Se o seu endereço do Odoo agora abre outro banco de dados, por exemplo depois de uma atualização, o painel avisa e se conecta ao novo com um clique. Se o banco de dados não existe mais, ele diz isso em vez de mostrar um erro.",

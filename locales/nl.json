@@ -1412,6 +1412,22 @@
       "install": "Extensie Installeren",
       "viewPricing": "Prijzen Bekijken"
     },
+    "v1030": {
+      "taskProject": "Kies het project bij het aanmaken van een taak",
+      "taskProjectDesc": "De + in de sectie Taken opent ‘Taak aanmaken in…’: het laatst gebruikte project, uw favorieten in Odoo, zoeken naar elk ander project of zonder project (privé).",
+      "dbInactive": "Als uw odoo.com-database verloopt",
+      "dbInactiveDesc": "Is uw Odoo Online-database verlopen (bijvoorbeeld aan het einde van de gratis proefperiode) of opgeschort, dan meldt het paneel dat en geeft het u een knop om Odoo te openen, in plaats van een fout.",
+      "browserAccess": "Verbinden in deze browser",
+      "browserAccessDesc": "Heeft Chrome uw verbinding van een andere computer meegenomen, dan meldt het paneel dat deze browser nog toegang tot uw Odoo nodig heeft, en vraagt die met één klik aan.",
+      "plusStatus": "Duidelijkere Plus-status",
+      "plusStatusDesc": "Hoort de Plus-licentie in deze Chrome bij een ander Google-account, dan meldt het Plus-venster dat. En is uw eigen Plus niet meer actief, dan toont het menu ⋮ ‘Plus niet actief’.",
+      "expandContact": "Het paneel volgt het bericht dat u openklapt",
+      "expandContactDesc": "Klapt u een eerder bericht in een gesprek open, dan gaat het paneel bij de eerste klik naar de afzender ervan.",
+      "slowLoad": "Het paneel blijft niet meer hangen als Gmail traag laadt",
+      "slowLoadDesc": "Het verschijnt even later vanzelf, zonder de pagina opnieuw te laden.",
+      "logRefresh": "Vastleggen nadat Gmail het gesprek ververst",
+      "logRefreshDesc": "Een e-mail vastleggen, of er een record van maken, mislukt niet meer als Gmail het geopende gesprek ververst."
+    },
     "v1020": {
       "dbChanged": "Als uw Odoo-database verandert",
       "dbChangedDesc": "Opent uw Odoo-adres nu een andere database, bijvoorbeeld na een upgrade, dan meldt het paneel dat en maakt het met één klik verbinding met de nieuwe. Bestaat de database niet meer, dan zegt het dat in plaats van een foutmelding te tonen.",

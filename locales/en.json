@@ -1412,6 +1412,22 @@
       "install": "Install Extension",
       "viewPricing": "View Pricing"
     },
+    "v1030": {
+      "taskProject": "Choose the project when you create a task",
+      "taskProjectDesc": "The + in the Tasks section opens “Create task in…”: the last project you used, your favorites in Odoo, a search for any other, or no project (private).",
+      "dbInactive": "When your odoo.com database expires",
+      "dbInactiveDesc": "If your Odoo Online database expired (for example, when the free trial ended) or was suspended, the panel says so and gives you a button to open Odoo, instead of an error.",
+      "browserAccess": "Connect in this browser",
+      "browserAccessDesc": "If Chrome brought your connection from another computer, the panel tells you this browser still needs access to your Odoo, and asks for it in one click.",
+      "plusStatus": "Clearer Plus status",
+      "plusStatusDesc": "If the Plus license in this Chrome belongs to another Google account, the Plus window tells you. And if your own Plus has lapsed, the ⋮ menu says “Plus not active”.",
+      "expandContact": "The panel follows the message you expand",
+      "expandContactDesc": "Expanding an earlier message in a thread switches the panel to its sender on the first click.",
+      "slowLoad": "The panel no longer gets stuck when Gmail loads slowly",
+      "slowLoadDesc": "It appears on its own a moment later, without reloading the page.",
+      "logRefresh": "Logging after Gmail refreshes the thread",
+      "logRefreshDesc": "Logging an email, or creating a record from it, no longer fails when Gmail refreshes the open thread."
+    },
     "v1020": {
       "dbChanged": "When your Odoo database changes",
       "dbChangedDesc": "If your Odoo address now opens a different database, for example after an upgrade, the panel tells you and connects to the new one in one click. If the database is gone, it says so instead of showing an error.",

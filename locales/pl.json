@@ -1412,6 +1412,22 @@
       "install": "Zainstaluj rozszerzenie",
       "viewPricing": "Zobacz cennik"
     },
+    "v1030": {
+      "taskProject": "Wybierz projekt przy tworzeniu zadania",
+      "taskProjectDesc": "Przycisk + w sekcji Tasks otwiera „Create task in…”: ostatnio używany projekt, Twoje ulubione w Odoo, wyszukiwanie dowolnego innego albo bez projektu (prywatne).",
+      "dbInactive": "Gdy Twoja baza danych odoo.com wygaśnie",
+      "dbInactiveDesc": "Jeśli Twoja baza danych Odoo Online wygasła (na przykład po zakończeniu bezpłatnego okresu próbnego) lub została zawieszona, panel Cię o tym informuje i daje przycisk do otwarcia Odoo zamiast błędu.",
+      "browserAccess": "Połącz w tej przeglądarce",
+      "browserAccessDesc": "Jeśli Chrome przeniósł Twoje połączenie z innego komputera, panel informuje, że ta przeglądarka wciąż potrzebuje dostępu do Twojego Odoo, i prosi o niego jednym kliknięciem.",
+      "plusStatus": "Wyraźniejszy status Plus",
+      "plusStatusDesc": "Jeśli licencja Plus w tym Chrome należy do innego konta Google, okno Plus Cię o tym informuje. A jeśli Twój własny Plus nie jest już aktywny, menu ⋮ pokazuje „Plus not active”.",
+      "expandContact": "Panel podąża za rozwijaną wiadomością",
+      "expandContactDesc": "Po rozwinięciu wcześniejszej wiadomości w wątku panel przechodzi do jej nadawcy już przy pierwszym kliknięciu.",
+      "slowLoad": "Panel nie zawiesza się już, gdy Gmail wolno się ładuje",
+      "slowLoadDesc": "Pojawia się sam chwilę później, bez przeładowania strony.",
+      "logRefresh": "Rejestrowanie po odświeżeniu wątku przez Gmail",
+      "logRefreshDesc": "Rejestrowanie e-maila lub tworzenie z niego rekordu nie kończy się już błędem, gdy Gmail odświeży otwarty wątek."
+    },
     "v1020": {
       "dbChanged": "Gdy zmienia się Twoja baza danych Odoo",
       "dbChangedDesc": "Jeśli Twój adres Odoo otwiera teraz inną bazę danych, na przykład po aktualizacji, panel Cię o tym informuje i łączy się z nową jednym kliknięciem. Jeśli bazy danych już nie ma, mówi o tym zamiast pokazywać błąd.",

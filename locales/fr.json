@@ -1412,6 +1412,22 @@
       "install": "Installer l'extension",
       "viewPricing": "Voir les tarifs"
     },
+    "v1030": {
+      "taskProject": "Choisissez le projet en créant une tâche",
+      "taskProjectDesc": "Le + de la section Tâches ouvre « Créer une tâche dans… » : le dernier projet utilisé, vos favoris dans Odoo, une recherche pour n’importe quel autre, ou sans projet (privée).",
+      "dbInactive": "Quand votre base de données odoo.com expire",
+      "dbInactiveDesc": "Si votre base de données Odoo Online a expiré (par exemple à la fin de l’essai gratuit) ou a été suspendue, le panneau vous le dit et vous propose un bouton pour ouvrir Odoo, au lieu d’une erreur.",
+      "browserAccess": "Se connecter dans ce navigateur",
+      "browserAccessDesc": "Si Chrome a apporté votre connexion depuis un autre ordinateur, le panneau vous indique que ce navigateur a encore besoin d’accéder à votre Odoo, et le demande en un clic.",
+      "plusStatus": "Un statut Plus plus clair",
+      "plusStatusDesc": "Si la licence Plus de ce Chrome appartient à un autre compte Google, la fenêtre Plus vous le dit. Et si votre propre Plus n’est plus actif, le menu ⋮ indique « Plus non actif ».",
+      "expandContact": "Le panneau suit le message que vous dépliez",
+      "expandContactDesc": "Déplier un message plus ancien d’un fil fait passer le panneau à son expéditeur dès le premier clic.",
+      "slowLoad": "Le panneau ne reste plus bloqué quand Gmail est lent à charger",
+      "slowLoadDesc": "Il apparaît de lui-même un instant plus tard, sans recharger la page.",
+      "logRefresh": "Enregistrer après que Gmail actualise le fil",
+      "logRefreshDesc": "Enregistrer un e-mail, ou créer un enregistrement à partir de lui, n’échoue plus quand Gmail actualise le fil ouvert."
+    },
     "v1020": {
       "dbChanged": "Quand votre base de données Odoo change",
       "dbChangedDesc": "Si votre adresse Odoo ouvre désormais une autre base de données, par exemple après une mise à jour, le panneau vous le signale et s’y connecte en un clic. Si la base de données n’existe plus, il vous le dit au lieu d’afficher une erreur.",
