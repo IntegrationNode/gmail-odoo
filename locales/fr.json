@@ -1012,6 +1012,8 @@
     "overview": {
       "title": "Aperçu",
       "intro": "Intégration Odoo pour Gmail (\"l'Extension\") s'engage à protéger votre vie privée. Cette politique de confidentialité explique comment l'Extension collecte, utilise et protège vos informations.",
+      "forms": "Cette politique couvre aussi deux formulaires d'integrationnode.com, la liste d'attente Outlook et le formulaire de contact des services de conseil : voir",
+      "formsLink": "Formulaires de nos sites",
       "developer": "Développeur :"
     },
     "infoCollect": {
@@ -1207,6 +1209,25 @@
       "preferences": "Préférences utilisateur :",
       "preferencesDesc": "Stockées dans ce navigateur jusqu'à ce que vous supprimiez l'Extension",
       "uninstall": "Lorsque vous désinstallez l'Extension, Chrome supprime les données stockées dans ce navigateur. Si vous utilisez la synchronisation Chrome, l'adresse de votre Odoo, votre clé API et vos préférences peuvent rester dans votre compte Google."
+    },
+    "websiteForms": {
+      "title": "Formulaires de nos sites",
+      "intro": "Cette section couvre deux formulaires d'integrationnode.com : la liste d'attente de la version pour Outlook et le formulaire de contact de nos services de conseil.",
+      "waitlist": "Liste d'attente Outlook :",
+      "waitlistDesc": "votre e-mail, votre façon d'utiliser Outlook, le nombre de personnes de votre entreprise qui utilisent Outlook avec Odoo, d'où vous venez (quel lien de notre part vous avez suivi) et la date.",
+      "services": "Services de conseil :",
+      "servicesDesc": "votre nom, votre e-mail, ce que vous nous dites de votre projet, d'où vous venez (quel lien de notre part vous avez suivi) et la date.",
+      "where": "Les formulaires sont envoyés via Web3Forms, un service de formulaires basé en Inde, qui transfère chaque envoi par e-mail à la boîte de notre équipe, un compte Gmail (odoointegrations.team@gmail.com). Web3Forms ajoute à chaque e-mail l'adresse IP de l'appareil depuis lequel le formulaire a été envoyé. C'est dans cette boîte, hébergée par Google, que nous les conservons. Web3Forms conserve aussi une copie de chaque envoi, que nous y supprimons en même temps que l'e-mail. Ses prestataires peuvent traiter les données dans plusieurs régions, dont les États-Unis, et les transferts hors de l'Espace économique européen sont encadrés par des clauses contractuelles types. Web3Forms indique que les journaux de ses serveurs peuvent contenir des données personnelles et qu'il les supprime tous les deux mois.",
+      "web3formsPolicy": "Politique de confidentialité de Web3Forms :",
+      "purpose": "Nous les utilisons uniquement pour :",
+      "purposeWaitlist": "Liste d'attente : vous écrire quand une version pour Outlook sera disponible à l'essai, et décider si nous la développons. Nous ne vous enverrons rien d'autre.",
+      "purposeServices": "Services de conseil : répondre à votre demande.",
+      "retention": "Durée de conservation :",
+      "retentionWaitlist": "Liste d'attente : nous supprimons votre inscription si nous décidons de ne pas développer la version pour Outlook, ou 12 mois après votre inscription, selon ce qui arrive en premier.",
+      "retentionServices": "Services de conseil : nous supprimons votre message 12 mois après notre dernier échange, sauf si nous finissons par travailler ensemble ; dans ce cas, nous le conservons pendant notre collaboration.",
+      "retentionTrash": "Les e-mails supprimés restent jusqu'à 30 jours dans la corbeille de Gmail avant de disparaître définitivement.",
+      "legalBasis": "Base légale : pour la liste d'attente, votre consentement, que vous pouvez retirer à tout moment (voir ci-dessous) ; pour le formulaire de conseil, répondre à la demande que vous nous envoyez avant tout accord.",
+      "rights": "Vous pouvez à tout moment nous demander de consulter, corriger ou supprimer votre inscription, ou de vous retirer de la liste d'attente, en écrivant à odoointegrations.team@gmail.com."
     },
     "children": {
       "title": "Confidentialité des enfants",
@@ -2181,5 +2202,9 @@
     "mention": {
       "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&utm_medium=content&utm_campaign=odoo_contacts_fr&utm_content=inline_mention"
     }
+  },
+  "outlookWaitlist": {
+    "text": "Vous utilisez Outlook plutôt que Gmail ? Nous évaluons une version pour Outlook.",
+    "cta": "Rejoindre la liste d'attente"
   }
 }

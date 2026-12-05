@@ -1012,6 +1012,8 @@
     "overview": {
       "title": "Overview",
       "intro": "Odoo Integration for Gmail (\"the Extension\") is committed to protecting your privacy. This privacy policy explains how the Extension collects, uses, and protects your information.",
+      "forms": "This policy also covers two forms on integrationnode.com, the Outlook waitlist and the consulting services contact form: see",
+      "formsLink": "Forms on Our Websites",
       "developer": "Developer:"
     },
     "infoCollect": {
@@ -1207,6 +1209,25 @@
       "preferences": "User Preferences:",
       "preferencesDesc": "Stored in this browser until you remove the Extension",
       "uninstall": "When you uninstall the Extension, Chrome removes the data stored in this browser. If you use Chrome sync, your Odoo address, your API key and your preferences can stay in your Google account."
+    },
+    "websiteForms": {
+      "title": "Forms on Our Websites",
+      "intro": "This section covers two forms on integrationnode.com: the waitlist for the Outlook version and the contact form for our consulting services.",
+      "waitlist": "Outlook waitlist:",
+      "waitlistDesc": "your email, how you use Outlook, how many people at your company use Outlook with Odoo, where you came from (which of our links you followed), and the date.",
+      "services": "Consulting services:",
+      "servicesDesc": "your name, your email, what you tell us about your project, where you came from (which of our links you followed), and the date.",
+      "where": "The forms are sent through Web3Forms, a form service based in India, which forwards each submission by email to our team mailbox, a Gmail account (odoointegrations.team@gmail.com). Web3Forms adds to each email the IP address of the device the form was sent from. That mailbox, hosted by Google, is where we keep them. Web3Forms also keeps a copy of each submission, which we delete there at the same time as the email. Its providers may process data in several regions, including the United States, and transfers out of the European Economic Area are covered by Standard Contractual Clauses. Web3Forms says its server logs may contain personal information and that it deletes them every two months.",
+      "web3formsPolicy": "Web3Forms privacy policy:",
+      "purpose": "We use them only for:",
+      "purposeWaitlist": "Waitlist: to email you when there is an Outlook version to try, and to decide whether to build it. We won't send you anything else.",
+      "purposeServices": "Consulting services: to answer your request.",
+      "retention": "How long we keep them:",
+      "retentionWaitlist": "Waitlist: we delete your entry if we decide not to build the Outlook version, or 12 months after you sign up, whichever comes first.",
+      "retentionServices": "Consulting services: we delete your message 12 months after our last exchange, unless we end up working together, in which case we keep it while we work together.",
+      "retentionTrash": "Deleted emails stay in Gmail's trash for up to 30 days before they are gone for good.",
+      "legalBasis": "Legal basis: for the waitlist, your consent, which you can withdraw at any time (see below); for the consulting form, answering the request you send us before any agreement.",
+      "rights": "You can ask us at any time to see, correct or delete your entry, or to take you off the waitlist, by writing to odoointegrations.team@gmail.com."
     },
     "children": {
       "title": "Children's Privacy",
@@ -2181,5 +2202,9 @@
     "mention": {
       "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&utm_medium=content&utm_campaign=odoo_contacts_en&utm_content=inline_mention"
     }
+  },
+  "outlookWaitlist": {
+    "text": "Using Outlook instead of Gmail? We are evaluating an Outlook version.",
+    "cta": "Join the waitlist"
   }
 }

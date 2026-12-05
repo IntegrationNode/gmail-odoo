@@ -1012,6 +1012,8 @@
     "overview": {
       "title": "Visão Geral",
       "intro": "Integração Odoo para Gmail (\"a Extensão\") está comprometida em proteger sua privacidade. Esta política de privacidade explica como a Extensão coleta, usa e protege suas informações.",
+      "forms": "Esta política também cobre dois formulários de integrationnode.com, a lista de espera do Outlook e o formulário de contato dos serviços de consultoria: veja",
+      "formsLink": "Formulários dos nossos sites",
       "developer": "Desenvolvedor:"
     },
     "infoCollect": {
@@ -1207,6 +1209,25 @@
       "preferences": "Preferências do Usuário:",
       "preferencesDesc": "Armazenadas neste navegador até você remover a Extensão",
       "uninstall": "Quando você desinstala a Extensão, o Chrome remove os dados armazenados neste navegador. Se você usa a sincronização do Chrome, o endereço do seu Odoo, a sua chave de API e as suas preferências podem permanecer na sua conta do Google."
+    },
+    "websiteForms": {
+      "title": "Formulários dos Nossos Sites",
+      "intro": "Esta seção cobre dois formulários de integrationnode.com: a lista de espera da versão para Outlook e o formulário de contato dos nossos serviços de consultoria.",
+      "waitlist": "Lista de espera do Outlook:",
+      "waitlistDesc": "seu e-mail, como você usa o Outlook, quantas pessoas da sua empresa usam o Outlook com o Odoo, de onde você veio (qual link nosso você seguiu) e a data.",
+      "services": "Serviços de consultoria:",
+      "servicesDesc": "seu nome, seu e-mail, o que você nos conta sobre o seu projeto, de onde você veio (qual link nosso você seguiu) e a data.",
+      "where": "Os formulários são enviados pelo Web3Forms, um serviço de formulários sediado na Índia, que encaminha cada envio por e-mail para a caixa da nossa equipe, uma conta do Gmail (odoointegrations.team@gmail.com). O Web3Forms adiciona a cada e-mail o endereço IP do dispositivo de onde o formulário foi enviado. É nessa caixa, hospedada pelo Google, que os guardamos. O Web3Forms também guarda uma cópia de cada envio, que apagamos lá junto com o e-mail. Seus fornecedores podem tratar os dados em várias regiões, incluindo os Estados Unidos, e as transferências para fora do Espaço Econômico Europeu são feitas com cláusulas contratuais padrão. O Web3Forms diz que os registros dos seus servidores podem conter dados pessoais e que os apaga a cada dois meses.",
+      "web3formsPolicy": "Política de privacidade do Web3Forms:",
+      "purpose": "Nós os usamos apenas para:",
+      "purposeWaitlist": "Lista de espera: escrever para você quando houver uma versão para Outlook para testar e decidir se vamos construí-la. Não enviaremos mais nada.",
+      "purposeServices": "Serviços de consultoria: responder ao seu pedido.",
+      "retention": "Por quanto tempo os guardamos:",
+      "retentionWaitlist": "Lista de espera: apagamos a sua inscrição se decidirmos não construir a versão para Outlook, ou 12 meses depois da sua inscrição, o que acontecer primeiro.",
+      "retentionServices": "Serviços de consultoria: apagamos a sua mensagem 12 meses depois da nossa última troca, a menos que acabemos trabalhando juntos; nesse caso, a guardamos enquanto trabalharmos juntos.",
+      "retentionTrash": "Os e-mails apagados ficam até 30 dias na lixeira do Gmail antes de desaparecerem de vez.",
+      "legalBasis": "Base legal: para a lista de espera, o seu consentimento, que você pode retirar a qualquer momento (veja abaixo); para o formulário de consultoria, responder ao pedido que você nos envia antes de qualquer acordo.",
+      "rights": "Você pode nos pedir a qualquer momento para ver, corrigir ou apagar a sua inscrição, ou para sair da lista de espera, escrevendo para odoointegrations.team@gmail.com."
     },
     "children": {
       "title": "Privacidade de Menores",
@@ -2181,5 +2202,9 @@
     "mention": {
       "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&utm_medium=content&utm_campaign=odoo_contacts_pt&utm_content=inline_mention"
     }
+  },
+  "outlookWaitlist": {
+    "text": "Usa o Outlook em vez do Gmail? Estamos avaliando uma versão para Outlook.",
+    "cta": "Entre na lista de espera"
   }
 }
