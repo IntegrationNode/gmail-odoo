@@ -4,7 +4,7 @@
 // Publicar (research R9): copia a la raíz lo que genera el build (las páginas y el sitemap), borra lo que
 // estaba en el manifiesto anterior (.salida.json) y ya no se genera, y no toca nada que no esté en él
 // (uninstall/, assets/, offers/, los .js y el style.css de la raíz son fuente, no salida).
-import { readFileSync, writeFileSync, existsSync, readdirSync, statSync, mkdirSync, copyFileSync, rmSync, rmdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, readdirSync, statSync, mkdirSync, copyFileSync, rmSync, rmdirSync, renameSync } from 'node:fs';
 import { join, dirname, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { construirSitio, vigilar } from '@integrationnode/ui/build';
@@ -45,15 +45,18 @@ export function publicar(raiz = RAIZ, salida = 'dist') {
     mkdirSync(dirname(join(raiz, f)), { recursive: true });
     copyFileSync(join(dist, f), join(raiz, f));
   }
-  writeFileSync(join(raiz, MANIFIESTO), `${JSON.stringify(nuevos, null, 2)}\n`);
+  // De una vez (fichero temporal y rename): el modo de desarrollo lo lee mientras se escribe.
+  writeFileSync(join(raiz, `${MANIFIESTO}.tmp`), `${JSON.stringify(nuevos, null, 2)}\n`);
+  renameSync(join(raiz, `${MANIFIESTO}.tmp`), join(raiz, MANIFIESTO));
   return { publicados: nuevos.length, borrados };
 }
 
 // Lo que publica el build no relanza el modo de desarrollo (ni sus carpetas).
 export function ignorarPublicado(raiz = RAIZ) {
+  let publicados = [];
   return (f) => {
-    if (f === MANIFIESTO) return true;
-    const publicados = leerManifiesto(raiz);
+    if (f === MANIFIESTO || f === `${MANIFIESTO}.tmp`) return true;
+    try { publicados = leerManifiesto(raiz); } catch { /* a medio escribir: vale la última lista leída */ }
     return publicados.includes(f) || publicados.some((p) => p.startsWith(`${f}/`));
   };
 }
