@@ -1,6 +1,7 @@
 // Capa de rendimiento (spec 125, US4; research R9): LCP y CLS en móvil de la portada y de Precios, la raíz del repo
 // (con o sin commit) frente a la referencia de git que prepara ejecutar.js, en la misma ejecución y con las mismas
-// condiciones que la spec 122: 390 px, CPU ×4, 150 ms por petición, 5 medidas alternadas. Falla si la mediana del LCP
+// condiciones que la spec 122 (390 px, CPU ×4, 150 ms por petición) más 1,6 Mbit/s de bajada, el móvil lento de
+// Lighthouse: sin ancho de banda limitado, una imagen pesada no costaría nada (aceptación, 10-dic). 5 medidas alternadas. Falla si la mediana del LCP
 // sube más de un 10 % o 50 ms (lo mayor) o si el CLS sube. Corre sola, después de las demás capas.
 import { test, expect, servir, ErrorArnes } from './sitio.js';
 import { RAIZ, urlDe } from './paginas.js';
@@ -12,7 +13,8 @@ const solo = process.env.ARNES_SOLO;
 
 async function medir(browser, raiz, url) {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
-  await servir(ctx, { raiz, latencia: 150, videos: true });
+  // Móvil lento de Lighthouse: 150 ms por petición y 1,6 Mbit/s de bajada (200 000 bytes por segundo).
+  await servir(ctx, { raiz, latencia: 150, bajada: 200_000, videos: true });
   const p = await ctx.newPage();
   const cdp = await ctx.newCDPSession(p);
   await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });

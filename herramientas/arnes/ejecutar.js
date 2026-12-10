@@ -171,6 +171,7 @@ function prepararReferencia(raiz = RAIZ) {
   let igual = false;
   const servido = [':(glob)**/*.html', ':(glob)*.css', ':(glob)*.js', ':!construir.js', 'assets', 'fonts', 'offers', 'favicon.png', ':!assets/data/cws-stats.json', ':(glob,exclude)**/.DS_Store'];
   try { git(['diff', '--quiet', r.ref, '--', ...servido], raiz); igual = true; } catch { /* hay cambios */ }
+  if (process.env.ARNES_MEDIR_SIEMPRE) igual = false; // para comprobar el ruido de la medida sin cambios
   return { ...r, dir: destino, igual };
 }
 

@@ -1,6 +1,7 @@
 // Servir la web al navegador del arnés sin servidor ni red (spec 125, research R3 y R4): la raíz del repo (o la
 // referencia de rendimiento) bajo /gmail-odoo/, como en producción, con los datos que cambian solos fijados.
 import { readFile } from 'node:fs/promises';
+import { statSync } from 'node:fs';
 import { join, extname, normalize } from 'node:path';
 import { test as base, expect } from '@playwright/test';
 import { RAIZ, ORIGEN, BASE } from './paginas.js';
@@ -25,11 +26,22 @@ export const PARITYDEALS = { discountPercentage: 0 };
 export const AHORA = new Date('2026-12-01T12:00:00Z');
 
 /**
- * servir(context, { raiz, latencia, videos }): todo lo de http://sitio.test/gmail-odoo/ desde `raiz`; ParityDeals con
- * descuento 0; lo demás (GA4, Ahrefs, la tienda…) cortado. `latencia` en ms por petición (rendimiento); sin
- * `videos`, los vídeos no se sirven y se ve siempre su póster (los del carrusel arrancan solos en móvil).
+ * servir(context, { raiz, latencia, bajada, videos }): todo lo de http://sitio.test/gmail-odoo/ desde `raiz`;
+ * ParityDeals con descuento 0; lo demás (GA4, Ahrefs, la tienda…) cortado. Para el rendimiento, `latencia` en ms por
+ * petición y `bajada` en bytes por segundo, compartida entre las descargas en curso (sin ella, una imagen pesada no
+ * costaría nada). Sin `videos`, los vídeos no se sirven y se ve siempre su póster (los del carrusel arrancan solos en
+ * móvil).
  */
-export async function servir(context, { raiz = RAIZ, latencia = 0, videos = false } = {}) {
+export async function servir(context, { raiz = RAIZ, latencia = 0, bajada = 0, videos = false } = {}) {
+  // Un enlace compartido: cada descarga espera a que acaben las que van por delante (aproximación de un ancho fijo).
+  let libreEn = 0;
+  const transferir = async (bytes) => {
+    if (!bajada) return;
+    const ahora = Date.now();
+    const inicio = Math.max(ahora, libreEn);
+    libreEn = inicio + (bytes / bajada) * 1000;
+    await new Promise((ok) => setTimeout(ok, libreEn - ahora));
+  };
   const fuera = [];
   await context.route('**/*', async (ruta) => {
     const url = new URL(ruta.request().url());
@@ -43,8 +55,13 @@ export async function servir(context, { raiz = RAIZ, latencia = 0, videos = fals
     if (!videos && (ext === '.mp4' || ext === '.webm')) return ruta.abort();
     const fichero = normalize(join(raiz, local));
     if (!fichero.startsWith(raiz)) return ruta.fulfill({ status: 403, body: '' });
+    // El turno en el enlace se reserva al pedir (con el tamaño del fichero), no al terminar de leerlo del disco: si no,
+    // el orden de las descargas cambia de una carga a otra y el LCP con él.
+    let bytes;
+    try { bytes = statSync(fichero).size; } catch { return ruta.fulfill({ status: 404, body: 'no existe' }); }
+    const [cuerpo] = await Promise.all([readFile(fichero), transferir(bytes)]);
     try {
-      return ruta.fulfill({ body: await readFile(fichero), contentType: TIPOS[ext] || 'application/octet-stream' });
+      return ruta.fulfill({ body: cuerpo, contentType: TIPOS[ext] || 'application/octet-stream' });
     } catch {
       return ruta.fulfill({ status: 404, body: 'no existe' });
     }
