@@ -179,7 +179,7 @@ function prepararReferencia(raiz = RAIZ) {
 
 function playwright(tanda, args, entorno = {}) {
   const r = spawnSync(join(RAIZ, 'node_modules', '.bin', 'playwright'),
-    ['test', '-c', join('herramientas', 'arnes', 'playwright.config.js'), ...args],
+    ['test', '-c', join('herramientas', 'arnes', 'playwright.config.js'), '--pass-with-no-tests', ...args],
     { cwd: RAIZ, stdio: 'inherit', env: { ...process.env, ARNES_TANDA: tanda, ...entorno } });
   return r.status;
 }
@@ -338,7 +338,10 @@ async function dentro(a) {
   }
 
   let referencia = null;
-  if (capas.includes('rendimiento')) {
+  // La capa de rendimiento solo mide la portada y Precios: con --solo de otra página no hay nada que medir.
+  const PAGINAS_MEDIDAS = ['index.html', 'pricing.html'];
+  if (capas.includes('rendimiento') && a.solo && !PAGINAS_MEDIDAS.includes(a.solo)) avisos.push(`rendimiento: solo mide ${PAGINAS_MEDIDAS.join(' y ')}; ${a.solo} no se mide`);
+  else if (capas.includes('rendimiento')) {
     referencia = prepararReferencia();
     if (referencia.aviso) avisos.push(referencia.aviso);
     if (!referencia.error) {
