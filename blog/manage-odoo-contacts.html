@@ -99,7 +99,7 @@
             "name": "How do I merge duplicate contacts in Odoo?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Open the Contacts app in list view, tick the contacts you want to merge, then open the Actions menu and choose Merge. Pick the destination contact that will be kept, review the list, and click Merge Contacts. All linked documents (orders, invoices, emails, opportunities) are reassigned to the destination contact. The route is the same in Odoo 14 through 19."
+                "text": "Open the Contacts app in list view, tick the contacts to merge, then open the Actions menu and choose Merge. Pick the destination contact to keep, review the list and click Merge Contacts. All linked documents are reassigned to the kept contact. The steps are the same from v14 to v19."
             }
         },
         {
@@ -107,7 +107,7 @@
             "name": "How do I save an email to a contact's record?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Odoo stores emails in the contact's chatter, but only if they are logged there. Inside Odoo you can use the chatter to send or log a message. To capture emails that live in Gmail, install Odoo Integration for Gmail: it shows the Odoo contact next to your inbox and logs the email to the contact's record in one click, without leaving Gmail."
+                "text": "Odoo keeps emails in the record's chatter, as long as they're logged there. Inside Odoo, the chatter lets you send or log a message. To capture emails that live in Gmail, install Odoo Integration for Gmail: the extension shows the Odoo record next to your inbox and logs the email to the contact in one click, without leaving Gmail."
             }
         },
         {
@@ -115,7 +115,7 @@
             "name": "What is the difference between a contact and a lead/opportunity?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "A contact (res.partner) is a stable record for a person or company you do business with. A lead or opportunity (in CRM) is a potential deal that moves through your sales pipeline and is usually linked to a contact. One contact can have several opportunities over time; the contact is the durable record, the opportunity is the transient sales process."
+                "text": "A contact (res.partner) is a stable record for a person or company you work with. A lead or opportunity (in CRM) is a potential deal moving through your pipeline, usually linked to a contact. One contact can generate several opportunities: the contact is the durable data, the opportunity the transient sales process."
             }
         },
         {
@@ -123,7 +123,7 @@
             "name": "How do I import contacts without creating duplicates?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Download Odoo's import template, map the email field correctly, and use the External ID column when re-importing so existing records are updated instead of duplicated. Odoo has no single deduplication checkbox, so after a large import run the Merge tool from the Contacts list to clean up any duplicates that slipped through."
+                "text": "Download Odoo's import template, map the email column correctly, and use the External ID column on re-import to update existing records instead of duplicating them. Odoo has no single anti-duplicate checkbox: after a large import, run the Merge tool from the contacts list to clean up whatever slipped through."
             }
         }
     ]
@@ -317,6 +317,7 @@
                     <span class="section-number">7</span>
                     <span>Frequently asked questions</span>
                 </h2>
+                
                 <h3>Company or individual: which should I choose in Odoo?</h3>
                 <p>Odoo 19 no longer has an explicit Individual/Company switch on the form (it existed as a radio button in versions 14–18). In practice, model an organization as a top-level contact and a person by linking them to their company: create the company first, then add people as child contacts from the company&#39;s Contacts tab, so each person is attached to their organization.</p>
                 <h3>How do I merge duplicate contacts in Odoo?</h3>

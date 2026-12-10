@@ -3,6 +3,7 @@
 import { html, raw } from '@integrationnode/ui/html';
 import { prefijo } from '../sitio/prefijo.js';
 import { idiomaScript } from '../sitio/idioma.js';
+import { resenas, conResenas } from '../sitio/resenas.js';
 
 export const ruta = "index.html";
 export const prioridad = "1.0";
@@ -13,6 +14,8 @@ export const pieConServicios = true;
 export const precios = true;
 export const ogTipo = "website";
 export const scripts = ["carousel.js","testimonials-clamp.js","social-proof.js","regional-pricing.js","offers-web.js","nav-menu.js"];
+export const comunes = ["datos/resenas.json"];
+export const jsonldDatos = conResenas;
 
 export const meta = (t) => ({
   descripcion: t("meta.index.description"),
@@ -84,112 +87,7 @@ export const jsonld = [
         },
         "publisher": {
           "@id": "https://integrationnode.com/gmail-odoo/#organization"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5",
-          "bestRating": "5",
-          "worstRating": "1",
-          "ratingCount": "5",
-          "reviewCount": "5"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5",
-              "worstRating": "1"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Perry Caplan"
-            },
-            "datePublished": "2026-04-24",
-            "reviewBody": "Solves so much in our email-heavy workflow.",
-            "publisher": {
-              "@type": "Organization",
-              "name": "Chrome Web Store"
-            }
-          },
-          {
-            "@type": "Review",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5",
-              "worstRating": "1"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Julian Rodriguez"
-            },
-            "datePublished": "2026-06-30",
-            "reviewBody": "Since I discovered the Odoo - Gmail integration I work in a much more comfortable, agile way and without duplicates, since I can log the emails that don't come directly into Odoo without wasting time. I'm very happy with the extension.",
-            "publisher": {
-              "@type": "Organization",
-              "name": "Chrome Web Store"
-            }
-          },
-          {
-            "@type": "Review",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5",
-              "worstRating": "1"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Yolanda Jareño"
-            },
-            "datePublished": "2026-07-13",
-            "reviewBody": "I decided to update my review because, although at first I was using the free version — which already added value and gave me no trouble — the truth is that I'm delighted with the paid version. It helps enormously not to lose track of the many messages that were hard to file in the right place in Odoo without losing the thread. It's infinitely better than the one Odoo itself has developed. On top of that, every question I've had has been answered almost immediately, and my suggestions have been taken into account and get included in each update. I recommend it 100%",
-            "publisher": {
-              "@type": "Organization",
-              "name": "Chrome Web Store"
-            }
-          },
-          {
-            "@type": "Review",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5",
-              "worstRating": "1"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Herbert Denk"
-            },
-            "datePublished": "2026-07-24",
-            "reviewBody": "So far it works perfectly. Installed a week ago.",
-            "publisher": {
-              "@type": "Organization",
-              "name": "Chrome Web Store"
-            }
-          },
-          {
-            "@type": "Review",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5",
-              "worstRating": "1"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Bharathi V.M"
-            },
-            "datePublished": "2026-08-20",
-            "reviewBody": "Fantastic Plugin. Works like a charm!",
-            "publisher": {
-              "@type": "Organization",
-              "name": "Chrome Web Store"
-            }
-          }
-        ]
+        }
       },
       {
         "@type": "Organization",
@@ -563,126 +461,7 @@ export const cuerpo = (ctx) => {
             <h2 id="testimonials-title">${t("testimonials.title")}</h2>
             <p class="section-subtitle">${t("testimonials.subtitle")}</p>
             <div class="testimonials-grid" role="region" aria-labelledby="testimonials-title" tabindex="0">
-                <figure class="testimonial-card">
-                    <div class="testimonial-rating" aria-label="5 out of 5 stars">
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                    </div>
-                    <blockquote class="testimonial-quote">
-                        <p>${t("testimonials.items.perryCaplan.quote")}</p>
-                    </blockquote>
-                    <button class="testimonial-readmore" type="button" aria-expanded="false" hidden>
-                        <span class="readmore-more">${t("testimonials.readMore")}</span>
-                        <span class="readmore-less">${t("testimonials.readLess")}</span>
-                    </button>
-                    <figcaption class="testimonial-meta">
-                        <span class="testimonial-author">${t("testimonials.items.perryCaplan.author")}</span>
-                        <span class="testimonial-source">
-                            <span class="material-symbols-outlined">verified</span>
-                            <span>${t("testimonials.items.perryCaplan.source")}</span>
-                        </span>
-                        <time class="testimonial-date">${t("testimonials.items.perryCaplan.date")}</time>
-                    </figcaption>
-                </figure>
-                <figure class="testimonial-card">
-                    <div class="testimonial-rating" aria-label="5 out of 5 stars">
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                    </div>
-                    <blockquote class="testimonial-quote">
-                        <p>${t("testimonials.items.julianRodriguez.quote")}</p>
-                    </blockquote>
-                    <button class="testimonial-readmore" type="button" aria-expanded="false" hidden>
-                        <span class="readmore-more">${t("testimonials.readMore")}</span>
-                        <span class="readmore-less">${t("testimonials.readLess")}</span>
-                    </button>
-                    <figcaption class="testimonial-meta">
-                        <span class="testimonial-author">${t("testimonials.items.julianRodriguez.author")}</span>
-                        <span class="testimonial-source">
-                            <span class="material-symbols-outlined">verified</span>
-                            <span>${t("testimonials.items.julianRodriguez.source")}</span>
-                        </span>
-                        <time class="testimonial-date">${t("testimonials.items.julianRodriguez.date")}</time>
-                    </figcaption>
-                </figure>
-                <figure class="testimonial-card">
-                    <div class="testimonial-rating" aria-label="5 out of 5 stars">
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                    </div>
-                    <blockquote class="testimonial-quote">
-                        <p>${t("testimonials.items.yolandaJareno.quote")}</p>
-                    </blockquote>
-                    <button class="testimonial-readmore" type="button" aria-expanded="false" hidden>
-                        <span class="readmore-more">${t("testimonials.readMore")}</span>
-                        <span class="readmore-less">${t("testimonials.readLess")}</span>
-                    </button>
-                    <figcaption class="testimonial-meta">
-                        <span class="testimonial-author">${t("testimonials.items.yolandaJareno.author")}</span>
-                        <span class="testimonial-source">
-                            <span class="material-symbols-outlined">verified</span>
-                            <span>${t("testimonials.items.yolandaJareno.source")}</span>
-                        </span>
-                        <time class="testimonial-date">${t("testimonials.items.yolandaJareno.date")}</time>
-                    </figcaption>
-                </figure>
-                <figure class="testimonial-card">
-                    <div class="testimonial-rating" aria-label="5 out of 5 stars">
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                    </div>
-                    <blockquote class="testimonial-quote">
-                        <p>${t("testimonials.items.herbertDenk.quote")}</p>
-                    </blockquote>
-                    <button class="testimonial-readmore" type="button" aria-expanded="false" hidden>
-                        <span class="readmore-more">${t("testimonials.readMore")}</span>
-                        <span class="readmore-less">${t("testimonials.readLess")}</span>
-                    </button>
-                    <figcaption class="testimonial-meta">
-                        <span class="testimonial-author">${t("testimonials.items.herbertDenk.author")}</span>
-                        <span class="testimonial-source">
-                            <span class="material-symbols-outlined">verified</span>
-                            <span>${t("testimonials.items.herbertDenk.source")}</span>
-                        </span>
-                        <time class="testimonial-date">${t("testimonials.items.herbertDenk.date")}</time>
-                    </figcaption>
-                </figure>
-                <figure class="testimonial-card">
-                    <div class="testimonial-rating" aria-label="5 out of 5 stars">
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                        <span class="material-symbols-outlined">star</span>
-                    </div>
-                    <blockquote class="testimonial-quote">
-                        <p>${t("testimonials.items.bharathiVm.quote")}</p>
-                    </blockquote>
-                    <button class="testimonial-readmore" type="button" aria-expanded="false" hidden>
-                        <span class="readmore-more">${t("testimonials.readMore")}</span>
-                        <span class="readmore-less">${t("testimonials.readLess")}</span>
-                    </button>
-                    <figcaption class="testimonial-meta">
-                        <span class="testimonial-author">${t("testimonials.items.bharathiVm.author")}</span>
-                        <span class="testimonial-source">
-                            <span class="material-symbols-outlined">verified</span>
-                            <span>${t("testimonials.items.bharathiVm.source")}</span>
-                        </span>
-                        <time class="testimonial-date">${t("testimonials.items.bharathiVm.date")}</time>
-                    </figcaption>
-                </figure>
+                ${resenas(ctx)}
             </div>
         </div>
     </section>

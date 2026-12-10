@@ -1,0 +1,26 @@
+{
+  "_": "Preguntas del artículo de contactos (spec 122): tarjetas visibles y FAQPage, en todos los idiomas.",
+  "faqPage": true,
+  "preguntas": [
+    {
+      "q": "blogManageContacts.faq.q1",
+      "a": "blogManageContacts.faq.a1"
+    },
+    {
+      "q": "blogManageContacts.faq.q2",
+      "a": "blogManageContacts.faq.a2"
+    },
+    {
+      "q": "blogManageContacts.faq.q3",
+      "a": "blogManageContacts.faq.a3"
+    },
+    {
+      "q": "blogManageContacts.faq.q4",
+      "a": "blogManageContacts.faq.a4"
+    },
+    {
+      "q": "blogManageContacts.faq.q5",
+      "a": "blogManageContacts.faq.a5"
+    }
+  ]
+}

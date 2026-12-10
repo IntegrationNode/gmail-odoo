@@ -21,3 +21,14 @@ export function bloquesJsonLd(ctx, mod) {
   const traducidos = bloques.map((b) => (b['@graph'] && grafo ? copia(grafo) : porTipo[b['@type']] ? copia(porTipo[b['@type']]) : b));
   return mod.jsonldDatos ? mod.jsonldDatos(ctx, traducidos) : traducidos;
 }
+
+// Texto de locales/ para el JSON-LD: tal cual (sin la tipografía de lo que se ve) y con el mismo error del build
+// si falta la clave.
+const diccionarios = new Map();
+export function texto(ctx, clave, idioma = ctx.idioma) {
+  const f = join(ctx.config.raiz, 'locales', `${idioma}.json`);
+  if (!diccionarios.has(f)) diccionarios.set(f, JSON.parse(readFileSync(f, 'utf8')));
+  const v = clave.split('.').reduce((o, k) => (o == null ? o : o[k]), diccionarios.get(f));
+  if (typeof v !== 'string') throw new Error(`${ctx.ruta} [${idioma}]: falta la clave «${clave}» (JSON-LD)`);
+  return v;
+}

@@ -57,6 +57,10 @@ export function convertir(ruta, html = readFileSync(join(RAIZ, 'src', ruta), 'ut
   const llamada = (js) => { llamadas.push(js); return `${M.X}${llamadas.length - 1}${M.FIN}`; };
   const fallo = (msg) => { throw new Error(`[convertir] ${ruta}: ${msg}`); };
 
+  // 0. Reseñas y preguntas: sus tarjetas pasan a una llamada a su pieza de sitio/, con los datos de datos/
+  //    (extraer.js comprueba que la fuente coincide con ellos y se detiene si no).
+  const extraido = extraer({ ruta, $, raiz: RAIZ, llamada, fallo });
+
   // 1. Traducciones, en el orden de static-i18n: primero los atributos, después los contenidos.
   $('[data-attr-t]').each((_, el) => {
     for (const [k, v] of Object.entries(el.attribs)) {
@@ -174,9 +178,8 @@ export function convertir(ruta, html = readFileSync(join(RAIZ, 'src', ruta), 'ut
   const conMain = /<main[\s>]/.test(cuerpo);
   if (!conMain) cuerpo = `\n    <main>${cuerpo.replace(/\s+$/, '')}\n    </main>\n`;
 
-  // 6. Reseñas y preguntas: desde datos/ (US2; extraer.js decide si la página las tiene).
-  const extraido = extraer({ ruta, $, cuerpo, jsonld, marcas: { M, claves, llamada }, fallo });
-  cuerpo = extraido.cuerpo;
+  // 6. Lo que ahora sale de datos/ se quita de los bloques en inglés (sin copias muertas, research R15).
+  const jsonldFinal = extraido.jsonld(jsonld);
 
   // 7. Escribir el módulo.
   const comoPlantilla = (s) => escaparPlantilla(s)
@@ -213,7 +216,7 @@ ${Object.entries(meta).map(([k, v]) => `  ${k}: t(${JSON.stringify(v)}),`).join(
 });
 
 ${fijo('extrasMeta', extrasMeta.map((s) => `\n    ${s}`).join(''))}${extrasRecursos.length ? funcion('extrasRecursos', extrasRecursos.map((s) => `\n    ${s}`).join('')) : ''}${fijo('estilo', estilos.map((s) => `\n    ${s}`).join(''))}
-export const jsonld = ${JSON.stringify(extraido.jsonld, null, 2)};
+export const jsonld = ${JSON.stringify(jsonldFinal, null, 2)};
 
 ${funcion('cuerpo', cuerpo)}
 ${funcion('final', final.join(''))}`;

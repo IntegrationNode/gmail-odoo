@@ -1,0 +1,21 @@
+{
+  "_": "Preguntas visibles de Team (spec 122). Sin FAQPage.",
+  "preguntas": [
+    {
+      "q": "teamPage.faq.q1",
+      "a": "teamPage.faq.a1"
+    },
+    {
+      "q": "teamPage.faq.q2",
+      "a": "teamPage.faq.a2"
+    },
+    {
+      "q": "teamPage.faq.q3",
+      "a": "teamPage.faq.a3"
+    },
+    {
+      "q": "teamPage.faq.q4",
+      "a": "teamPage.faq.a4"
+    }
+  ]
+}

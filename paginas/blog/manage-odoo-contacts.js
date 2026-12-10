@@ -3,6 +3,7 @@
 import { html, raw } from '@integrationnode/ui/html';
 import { prefijo } from '../../sitio/prefijo.js';
 import { idiomaScript } from '../../sitio/idioma.js';
+import { preguntasArticulo, conFaqPage } from '../../sitio/preguntas.js';
 
 export const ruta = "blog/manage-odoo-contacts.html";
 export const prioridad = "0.8";
@@ -17,6 +18,8 @@ export const article = {
   "author": "OdooIntegrations Team"
 };
 export const scripts = ["nav-menu.js"];
+export const comunes = ["datos/preguntas-contactos.json"];
+export const jsonldDatos = (ctx, bloques) => conFaqPage(ctx, bloques, 'contactos');
 
 export const meta = (t) => ({
   descripcion: t("meta.blogManageContacts.description"),
@@ -53,53 +56,6 @@ export const jsonld = [
       "@type": "WebPage",
       "@id": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
     }
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "@id": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html#faq",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Company or individual: which should I choose in Odoo?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Odoo 19 no longer has an explicit Individual/Company switch on the form (it existed as a radio button in versions 14–18). In practice, model an organization as a top-level contact and a person by linking them to their company: create the company first, then add people as child contacts from the company's Contacts tab, so each person is attached to their organization."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I merge duplicate contacts in Odoo?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Open the Contacts app in list view, tick the contacts you want to merge, then open the Actions menu and choose Merge. Pick the destination contact that will be kept, review the list, and click Merge Contacts. All linked documents (orders, invoices, emails, opportunities) are reassigned to the destination contact. The route is the same in Odoo 14 through 19."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I save an email to a contact's record?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Odoo stores emails in the contact's chatter, but only if they are logged there. Inside Odoo you can use the chatter to send or log a message. To capture emails that live in Gmail, install Odoo Integration for Gmail: it shows the Odoo contact next to your inbox and logs the email to the contact's record in one click, without leaving Gmail."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What is the difference between a contact and a lead/opportunity?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A contact (res.partner) is a stable record for a person or company you do business with. A lead or opportunity (in CRM) is a potential deal that moves through your sales pipeline and is usually linked to a contact. One contact can have several opportunities over time; the contact is the durable record, the opportunity is the transient sales process."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I import contacts without creating duplicates?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Download Odoo's import template, map the email field correctly, and use the External ID column when re-importing so existing records are updated instead of duplicated. Odoo has no single deduplication checkbox, so after a large import run the Merge tool from the Contacts list to clean up any duplicates that slipped through."
-        }
-      }
-    ]
   }
 ];
 
@@ -244,16 +200,7 @@ export const cuerpo = (ctx) => {
                     <span class="section-number">7</span>
                     <span>${t("blogManageContacts.faq.title")}</span>
                 </h2>
-                <h3>${t("blogManageContacts.faq.q1")}</h3>
-                <p>${t("blogManageContacts.faq.a1")}</p>
-                <h3>${t("blogManageContacts.faq.q2")}</h3>
-                <p>${t("blogManageContacts.faq.a2")}</p>
-                <h3>${t("blogManageContacts.faq.q3")}</h3>
-                <p>${t("blogManageContacts.faq.a3")}</p>
-                <h3>${t("blogManageContacts.faq.q4")}</h3>
-                <p>${t("blogManageContacts.faq.a4")}</p>
-                <h3>${t("blogManageContacts.faq.q5")}</h3>
-                <p>${t("blogManageContacts.faq.a5")}</p>
+                ${preguntasArticulo(ctx, 'contactos')}
 
                 <!-- CTA -->
                 <div class="article-cta">

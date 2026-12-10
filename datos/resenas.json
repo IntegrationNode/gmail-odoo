@@ -1,0 +1,39 @@
+{
+  "_": "Reseñas de la portada (spec 122). Textos en locales/<idioma>.json, testimonials.items.<clave>. La skill cws-reviews añade aquí cada reseña nueva. tienda: total y media de la ficha del Chrome Web Store (cuenta también las valoraciones sin texto).",
+  "tienda": {
+    "ratingValue": "5",
+    "ratingCount": "5"
+  },
+  "resenas": [
+    {
+      "clave": "perryCaplan",
+      "autor": "Perry Caplan",
+      "valoracion": 5,
+      "fecha": "2026-04-24"
+    },
+    {
+      "clave": "julianRodriguez",
+      "autor": "Julian Rodriguez",
+      "valoracion": 5,
+      "fecha": "2026-06-30"
+    },
+    {
+      "clave": "yolandaJareno",
+      "autor": "Yolanda Jareño",
+      "valoracion": 5,
+      "fecha": "2026-07-13"
+    },
+    {
+      "clave": "herbertDenk",
+      "autor": "Herbert Denk",
+      "valoracion": 5,
+      "fecha": "2026-07-24"
+    },
+    {
+      "clave": "bharathiVm",
+      "autor": "Bharathi V.M",
+      "valoracion": 5,
+      "fecha": "2026-08-20"
+    }
+  ]
+}

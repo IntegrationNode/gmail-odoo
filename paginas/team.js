@@ -3,6 +3,7 @@
 import { html, raw } from '@integrationnode/ui/html';
 import { prefijo } from '../sitio/prefijo.js';
 import { idiomaScript } from '../sitio/idioma.js';
+import { preguntasTeam } from '../sitio/preguntas.js';
 
 export const ruta = "team.html";
 export const prioridad = "0.8";
@@ -13,6 +14,7 @@ export const pieConServicios = true;
 export const precios = true;
 export const ogTipo = "website";
 export const scripts = ["regional-pricing.js","nav-menu.js"];
+export const comunes = ["datos/preguntas-team.json"];
 
 export const meta = (t) => ({
   descripcion: t("meta.team.description"),
@@ -190,10 +192,7 @@ export const cuerpo = (ctx) => {
                 <h2>${t("teamPage.faq.title")}</h2>
             </div>
             <div class="team-faq">
-                <div class="team-faq__item"><h3>${t("teamPage.faq.q1")}</h3><p>${t("teamPage.faq.a1")}</p></div>
-                <div class="team-faq__item"><h3>${t("teamPage.faq.q2")}</h3><p>${t("teamPage.faq.a2")}</p></div>
-                <div class="team-faq__item"><h3>${t("teamPage.faq.q3")}</h3><p>${t("teamPage.faq.a3")}</p></div>
-                <div class="team-faq__item"><h3>${t("teamPage.faq.q4")}</h3><p>${t("teamPage.faq.a4")}</p></div>
+                ${preguntasTeam(ctx)}
             </div>
         </div>
     </section>
