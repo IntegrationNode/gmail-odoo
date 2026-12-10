@@ -49,7 +49,9 @@
     <title>Privacybeleid - Odoo Integratie voor Gmail</title>
     <link rel="icon" type="image/png" href="../favicon.png">
     <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css?v=099">
+    <link rel="stylesheet" href="../style.css?v=5874035b">
+
+    <script defer src="../nav-menu.js"></script>
 </head>
 <body>
     <!-- Header with Navigation -->
@@ -80,15 +82,27 @@
                             <span class="lang-current">NL</span>
                             <span class="material-symbols-outlined arrow">expand_more</span>
                         </button>
-                        <div class="lang-menu" role="menu"></div>
+                        <div class="lang-menu" role="menu">
+                            <a href="../privacy.html" role="menuitem" data-lang="en">English</a>
+                            <a href="../es/privacy.html" role="menuitem" data-lang="es">Español</a>
+                            <a href="../fr/privacy.html" role="menuitem" data-lang="fr">Français</a>
+                            <a href="../de/privacy.html" role="menuitem" data-lang="de">Deutsch</a>
+                            <a href="../it/privacy.html" role="menuitem" data-lang="it">Italiano</a>
+                            <a href="../pt/privacy.html" role="menuitem" data-lang="pt">Português</a>
+                            <a href="../pl/privacy.html" role="menuitem" data-lang="pl">Polski</a>
+                        </div>
                     </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Menu openen" data-label-close="Menu sluiten">
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            aria-label="Menu openen" data-label-close="Menu sluiten">
                         <span class="material-symbols-outlined" aria-hidden="true">menu</span>
                     </button>
                 </div>
             </nav>
         </div>
     </header>
+
+    
+    <main>
 
     <div class="privacy-page">
         <div class="container">
@@ -97,7 +111,7 @@
 
             <section class="policy-section">
                 <h2>Overzicht</h2>
-                <p>Odoo Integratie voor Gmail ("de Extensie") zet zich in voor de bescherming van uw privacy. Dit privacybeleid legt uit hoe de Extensie uw informatie verzamelt, gebruikt en beschermt.</p>
+                <p>Odoo Integratie voor Gmail (&quot;de Extensie&quot;) zet zich in voor de bescherming van uw privacy. Dit privacybeleid legt uit hoe de Extensie uw informatie verzamelt, gebruikt en beschermt.</p>
                 <p><span>Dit beleid geldt ook voor twee formulieren op integrationnode.com, de Outlook-wachtlijst en het contactformulier van de consultancydiensten: zie</span> <a href="#website-forms">Formulieren op onze websites</a>.</p>
                 <p><strong>Ontwikkelaar:</strong> OdooIntegrations Team</p>
             </section>
@@ -127,9 +141,9 @@
                 </ul>
 
                 <h3>Gegevens Geraadpleegd voor Automatisch Vastleggen (Optioneel)</h3>
-                <p>Automatisch vastleggen is een opt-in-functie. De Extensie heeft pas toegang tot deze gegevens nadat u Gmail-toegang hebt verleend in Instellingen > E-mails vastleggen ("Gmail verbinden") en expliciet een conversatie aan een Odoo-record hebt gekoppeld. Zodra een conversatie is gekoppeld, gebruikt de Extensie de Gmail API van Google om:</p>
+                <p>Automatisch vastleggen is een opt-in-functie. De Extensie heeft pas toegang tot deze gegevens nadat u Gmail-toegang hebt verleend in Instellingen &gt; E-mails vastleggen (&quot;Gmail verbinden&quot;) en expliciet een conversatie aan een Odoo-record hebt gekoppeld. Zodra een conversatie is gekoppeld, gebruikt de Extensie de Gmail API van Google om:</p>
                 <ul>
-                    <li>Periodiek de ID's van de nieuwe berichten in uw account te controleren om de berichten te vinden in de conversaties die u hebt gekoppeld (alleen zolang ten minste één conversatie gekoppeld is)</li>
+                    <li>Periodiek de ID&#39;s van de nieuwe berichten in uw account te controleren om de berichten te vinden in de conversaties die u hebt gekoppeld (alleen zolang ten minste één conversatie gekoppeld is)</li>
                     <li>Het onderwerp, de afzender, de ontvangers, de datum en de inhoud van de nieuwe berichten in die conversaties te lezen</li>
                     <li>Ze als interne notities te plaatsen in de Odoo-records die u hebt gekoppeld</li>
                 </ul>
@@ -143,12 +157,12 @@
                     <li>Authenticatiegegevens</li>
                     <li>Gebruikersvoorkeuren (instellingen zichtbare secties)</li>
                     <li>Gmail OAuth-tokens (alleen als u Gmail verbindt voor automatisch vastleggen) — vereist om namens u toegang te krijgen tot de Gmail API; ze blijven bewaard totdat u de Extensie verwijdert of de toegang intrekt via uw Google-account</li>
-                    <li>Koppelingen voor automatisch vastleggen (koppelingen tussen conversatie en record en ID's van al vastgelegde berichten) — opgeslagen in uw browser zolang elke koppeling bestaat</li>
+                    <li>Koppelingen voor automatisch vastleggen (koppelingen tussen conversatie en record en ID&#39;s van al vastgelegde berichten) — opgeslagen in uw browser zolang elke koppeling bestaat</li>
                     <li>Actieve bedrijfsselectie en de lijst van bedrijven waartoe u toegang hebt (instanties met meerdere bedrijven) — lokaal gecachet om te onthouden in welk bedrijf u werkt</li>
                 </ul>
 
                 <h3>Geopende Odoo-tabbladen</h3>
-                <p>Wanneer u op "Odoo automatisch detecteren" klikt, leest de extensie de adressen van de odoo.com-tabbladen die in deze browser geopend zijn, alleen om u uw instantie aan te bieden. Ze leest hun inhoud niet, en de adressen worden niet opgeslagen of verzonden.</p>
+                <p>Wanneer u op &quot;Odoo automatisch detecteren&quot; klikt, leest de extensie de adressen van de odoo.com-tabbladen die in deze browser geopend zijn, alleen om u uw instantie aan te bieden. Ze leest hun inhoud niet, en de adressen worden niet opgeslagen of verzonden.</p>
             </section>
 
             <section class="policy-section">
@@ -156,15 +170,15 @@
                 <p>De Extensie gebruikt uw informatie uitsluitend voor de volgende doeleinden:</p>
                 <ul>
                     <li><strong>Contactinformatie Weergeven:</strong> <span>Relevante Odoo contactgegevens tonen in de zijbalk van Gmail</span></li>
-                    <li><strong>Odoo Records Aanmaken:</strong> <span>Wanneer u op "Aanmaken" knoppen klikt, wordt de e-mailinhoud naar uw Odoo-instantie gestuurd om kansen, taken of tickets aan te maken</span></li>
-                    <li><strong>E-mails Loggen:</strong> <span>Wanneer u op "E-mail Loggen" knoppen klikt, wordt de e-mailinhoud opgeslagen in de chatter van uw Odoo-instantie</span></li>
+                    <li><strong>Odoo Records Aanmaken:</strong> <span>Wanneer u op &quot;Aanmaken&quot; knoppen klikt, wordt de e-mailinhoud naar uw Odoo-instantie gestuurd om kansen, taken of tickets aan te maken</span></li>
+                    <li><strong>E-mails Loggen:</strong> <span>Wanneer u op &quot;E-mail Loggen&quot; knoppen klikt, wordt de e-mailinhoud opgeslagen in de chatter van uw Odoo-instantie</span></li>
                     <li><strong>Zoeken en Filteren:</strong> <span>Zoeken door kansen, taken en tickets gekoppeld aan contacten</span></li>
                     <li><strong>Caching:</strong> <span>Tijdelijk lokaal opslaan van Odoo API-antwoorden om prestaties te verbeteren</span></li>
                     <li><strong>Automatisch Vastleggen:</strong> <span>Wanneer u automatisch vastleggen inschakelt voor een record, controleert de Extensie op de achtergrond uw Gmail-account op nieuwe e-mails in de gekoppelde conversatie en plaatst ze als interne notities in uw Odoo-instantie</span></li>
                     <li><strong>Odoo-meldingen (PLUS):</strong> <span>De e-mails die uw Odoo u stuurt per module labelen en tonen waar u bent vermeld</span></li>
                     <li><strong>Gebruiksstatistieken en Foutrapporten:</strong> <span>Begrijpen hoe de Extensie wordt gebruikt en storingen verhelpen (zie Analytics)</span></li>
                     <li><strong>Abonnement en Prijs:</strong> <span>Uw PLUS-abonnement beheren, controleren of de licentie bij uw Gmail-account hoort en u de prijs voor uw land tonen (zie Diensten van Derden)</span></li>
-                    <li><strong>Automatische Detectie van Odoo:</strong> <span>Wanneer u op "Odoo automatisch detecteren" klikt, u uw instantie aanbieden op basis van uw geopende odoo.com-tabbladen</span></li>
+                    <li><strong>Automatische Detectie van Odoo:</strong> <span>Wanneer u op &quot;Odoo automatisch detecteren&quot; klikt, u uw instantie aanbieden op basis van uw geopende odoo.com-tabbladen</span></li>
                 </ul>
             </section>
 
@@ -198,12 +212,12 @@
                 <p>De Extensie gebruikt PostHog (https://posthog.com/) voor gebruiksanalyses. PostHog helpt ons te begrijpen hoe de extensie wordt gebruikt en problemen te identificeren. Verzamelde gegevens omvatten:</p>
                 <ul>
                     <li>Installatie-ID (een willekeurige code). Als u PLUS activeert, wordt deze aan uw licentie gekoppeld.</li>
-                    <li>Functiegebruiksgebeurtenissen (bijv. "e-mail gelogd", "record aangemaakt")</li>
+                    <li>Functiegebruiksgebeurtenissen (bijv. &quot;e-mail gelogd&quot;, &quot;record aangemaakt&quot;)</li>
                     <li>Foutrapporten voor debugging, zonder e-mailinhoud (zie Foutrapporten hieronder)</li>
                     <li>Een booleaanse vlag die aangeeft of uw Odoo-gebruiker toegang heeft tot meer dan één bedrijf (gebruikt om te weten of functies voor meerdere bedrijven relevant zijn). De lijst van bedrijven en hun namen worden NIET verzonden.</li>
                 </ul>
                 <p><strong>PostHog Privacybeleid:</strong> <a href="https://posthog.com/privacy" target="_blank">https://posthog.com/privacy</a></p>
-                <p><strong>Uitschakelen:</strong> <span>U kunt gebruiksanalyses op elk moment uitschakelen via Instellingen > Algemeen ("Anonieme gebruiksgegevens delen"). Die instelling betreft de meeste gebruiksstatistieken; foutrapporten (hieronder beschreven) en enkele servicegebeurtenissen, zoals een planwijziging, worden hoe dan ook verzonden.</span></p>
+                <p><strong>Uitschakelen:</strong> <span>U kunt gebruiksanalyses op elk moment uitschakelen via Instellingen &gt; Algemeen (&quot;Anonieme gebruiksgegevens delen&quot;). Die instelling betreft de meeste gebruiksstatistieken; foutrapporten (hieronder beschreven) en enkele servicegebeurtenissen, zoals een planwijziging, worden hoe dan ook verzonden.</span></p>
                 <p><strong>Foutrapporten:</strong> <span>Foutrapporten worden verzonden ongeacht de analyse-instelling, omdat ze de toestand van de applicatie beschrijven en niet uw activiteit. Elk rapport bevat de foutmelding en de technische details ervan, de versies van de Extensie en van Odoo, en de willekeurige installatie-ID — nooit e-mailinhoud of inloggegevens. Als de fout van uw Odoo komt, bevat het rapport de foutmelding van Odoo, die het adres van uw instantie kan bevatten. De rechtsgrond is ons gerechtvaardigd belang om storingen op te sporen en te verhelpen. Als u PLUS hebt of hebt gehad, kunt u op elk moment bezwaar maken door vanaf het e-mailadres van uw licentie te schrijven naar</span> <a href="mailto:odoointegrations.team@gmail.com">odoointegrations.team@gmail.com</a>.</p>
             </section>
 
@@ -214,7 +228,7 @@
                 <ul>
                     <li><strong>Uw Odoo Instantie:</strong> <span>De Extensie stuurt API-verzoeken naar de Odoo-instantie URL die u configureert om records op te halen en aan te maken</span></li>
                     <li><strong>Polar:</strong> <span>Alleen voor abonnementsbeheer (e-mail, installatie-ID, abonnementsstatus, betalingsverwerking)</span></li>
-                    <li><strong>PostHog:</strong> <span>Gebruiksstatistieken en foutrapporten, zonder e-mailinhoud. De meeste gebruiksstatistieken kunnen worden uitgeschakeld via Instellingen > Algemeen ("Anonieme gebruiksgegevens delen"); zie Uitschakelen.</span></li>
+                    <li><strong>PostHog:</strong> <span>Gebruiksstatistieken en foutrapporten, zonder e-mailinhoud. De meeste gebruiksstatistieken kunnen worden uitgeschakeld via Instellingen &gt; Algemeen (&quot;Anonieme gebruiksgegevens delen&quot;); zie Uitschakelen.</span></li>
                     <li><strong>ParityDeals:</strong> <span>Alleen om u de prijs voor uw land te tonen</span></li>
                     <li><strong>Gmail API (Google):</strong> <span>Alleen als u automatisch vastleggen inschakelt</span></li>
                     <li><strong>Google Forms:</strong> <span>De verwijderingsenquête, alleen als u die verstuurt</span></li>
@@ -231,7 +245,7 @@
 
             <section class="policy-section">
                 <h2>Google API Services Gebruikersgegevensbeleid</h2>
-                <p><span>Het gebruik en de overdracht van informatie ontvangen van Google API's door Odoo Integratie voor Gmail voldoet aan</span> <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">Google API Services User Data Policy</a>, <span>inclusief de vereisten voor Beperkt Gebruik.</span></p>
+                <p><span>Het gebruik en de overdracht van informatie ontvangen van Google API&#39;s door Odoo Integratie voor Gmail voldoet aan</span> <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">Google API Services User Data Policy</a>, <span>inclusief de vereisten voor Beperkt Gebruik.</span></p>
                 <p><strong>Naleving Beperkt Gebruik:</strong></p>
                 <ul>
                     <li>De Extensie leest uw e-mails alleen wanneer (a) u een e-mail opent, (b) u Odoo-meldingen (PLUS) hebt ingesteld, om de e-mails te lezen die uw Odoo u stuurt, of (c) u automatisch vastleggen hebt ingeschakeld en een conversatie aan een Odoo-record hebt gekoppeld (een opt-in per conversatie)</li>
@@ -252,7 +266,7 @@
                     <li><strong>scripting:</strong> <span>Vereist om de zijbalkinterface in Gmail te injecteren</span></li>
                     <li><strong>storage:</strong> <span>Vereist om uw Odoo-configuratie op te slaan en API-antwoorden te cachen in de opslag van Chrome</span></li>
                     <li><strong>host_permissions (mail.google.com):</strong> <span>Vereist om toegang te krijgen tot de Gmail-interface en de zijbalk weer te geven</span></li>
-                    <li><strong>host_permissions (*.odoo.com):</strong> <span>Vereist om te communiceren met Odoo Online cloud-instanties (bijv. uwbedrijf.odoo.com) en, wanneer u op "Odoo automatisch detecteren" klikt, om de adressen van uw geopende odoo.com-tabbladen te lezen</span></li>
+                    <li><strong>host_permissions (*.odoo.com):</strong> <span>Vereist om te communiceren met Odoo Online cloud-instanties (bijv. uwbedrijf.odoo.com) en, wanneer u op &quot;Odoo automatisch detecteren&quot; klikt, om de adressen van uw geopende odoo.com-tabbladen te lezen</span></li>
                     <li><strong>host_permissions (api.polar.sh):</strong> <span>Vereist voor abonnementsbeheer en betalingsverwerking</span></li>
                     <li><strong>host_permissions (api.paritydeals.com):</strong> <span>Vereist om koopkrachtpariteit (KKP) kortingen aan te bieden op basis van het land van de gebruiker</span></li>
                 </ul>
@@ -261,8 +275,8 @@
                 <p>De Extensie vraagt optionele machtigingen aan voor zelf-gehoste Odoo-instanties en voor automatisch vastleggen:</p>
                 <ul>
                     <li><strong>optional_host_permissions (https://*/*):</strong> <span>ALLEEN gebruikt als u verbinding maakt met een zelf-gehoste Odoo-instantie op een aangepast domein (bijv. odoo.uwbedrijf.com of erp.voorbeeld.com), of voor het API-domein van Google (www.googleapis.com) wanneer u Gmail verbindt voor automatisch vastleggen. Elk adres wordt alleen aangevraagd wanneer u het nodig hebt.</span></li>
-                    <li><strong>identity:</strong> <span>ALLEEN gebruikt wanneer u kiest voor automatisch vastleggen. Hiermee kan de Extensie de Google-aanmelding voltooien die toegang geeft tot de Gmail API (scope gmail.readonly). Aangevraagd wanneer u automatisch vastleggen inschakelt of op "Gmail verbinden" klikt in Instellingen > E-mails vastleggen.</span></li>
-                    <li><strong>alarms:</strong> <span>ALLEEN gebruikt wanneer automatisch vastleggen actief is. Hiermee kan de Extensie periodiek op de achtergrond actief worden om te controleren op nieuwe e-mails in de conversaties die u hebt gekoppeld. Aangevraagd wanneer u automatisch vastleggen inschakelt of op "Gmail verbinden" klikt.</span></li>
+                    <li><strong>identity:</strong> <span>ALLEEN gebruikt wanneer u kiest voor automatisch vastleggen. Hiermee kan de Extensie de Google-aanmelding voltooien die toegang geeft tot de Gmail API (scope gmail.readonly). Aangevraagd wanneer u automatisch vastleggen inschakelt of op &quot;Gmail verbinden&quot; klikt in Instellingen &gt; E-mails vastleggen.</span></li>
+                    <li><strong>alarms:</strong> <span>ALLEEN gebruikt wanneer automatisch vastleggen actief is. Hiermee kan de Extensie periodiek op de achtergrond actief worden om te controleren op nieuwe e-mails in de conversaties die u hebt gekoppeld. Aangevraagd wanneer u automatisch vastleggen inschakelt of op &quot;Gmail verbinden&quot; klikt.</span></li>
                 </ul>
                 <p><strong>Opmerking:</strong> <span>De Extensie ondersteunt alleen HTTPS-verbindingen voor beveiliging. HTTP-verbindingen zijn niet toegestaan.</span></p>
 
@@ -320,7 +334,7 @@
                     <li><strong>Outlook-wachtlijst:</strong> <span>uw e-mailadres, hoe u Outlook gebruikt, hoeveel mensen in uw bedrijf Outlook met Odoo gebruiken, waar u vandaan kwam (welke link van ons u volgde) en de datum.</span></li>
                     <li><strong>Consultancydiensten:</strong> <span>uw naam, uw e-mailadres, wat u ons over uw project vertelt, waar u vandaan kwam (welke link van ons u volgde) en de datum.</span></li>
                 </ul>
-                <p>De formulieren worden verstuurd via Web3Forms, een formulierdienst gevestigd in India, die elke inzending per e-mail doorstuurt naar de mailbox van ons team, een Gmail-account (odoointegrations.team@gmail.com). Web3Forms voegt aan elke e-mail het IP-adres toe van het apparaat waarmee het formulier is verstuurd. In die mailbox, gehost door Google, bewaren we ze. Web3Forms bewaart ook een kopie van elke inzending, die we daar tegelijk met de e-mail verwijderen. Zijn leveranciers kunnen gegevens in meerdere regio's verwerken, waaronder de Verenigde Staten, en doorgiften buiten de Europese Economische Ruimte vallen onder modelcontractbepalingen. Volgens Web3Forms kunnen de logbestanden van zijn servers persoonsgegevens bevatten en verwijdert het die elke twee maanden.</p>
+                <p>De formulieren worden verstuurd via Web3Forms, een formulierdienst gevestigd in India, die elke inzending per e-mail doorstuurt naar de mailbox van ons team, een Gmail-account (odoointegrations.team@gmail.com). Web3Forms voegt aan elke e-mail het IP-adres toe van het apparaat waarmee het formulier is verstuurd. In die mailbox, gehost door Google, bewaren we ze. Web3Forms bewaart ook een kopie van elke inzending, die we daar tegelijk met de e-mail verwijderen. Zijn leveranciers kunnen gegevens in meerdere regio&#39;s verwerken, waaronder de Verenigde Staten, en doorgiften buiten de Europese Economische Ruimte vallen onder modelcontractbepalingen. Volgens Web3Forms kunnen de logbestanden van zijn servers persoonsgegevens bevatten en verwijdert het die elke twee maanden.</p>
                 <p><strong>Privacybeleid van Web3Forms:</strong> <a href="https://web3forms.com/privacy" target="_blank">https://web3forms.com/privacy</a></p>
                 <p>We gebruiken ze alleen om:</p>
                 <ul>
@@ -344,7 +358,7 @@
 
             <section class="policy-section">
                 <h2>Wijzigingen in Dit Privacybeleid</h2>
-                <p>Wij kunnen dit privacybeleid van tijd tot tijd bijwerken. Wij informeren gebruikers over materiële wijzigingen door de "Laatst bijgewerkt" datum bovenaan dit beleid bij te werken en, indien vereist, via de updatemeldingen van de Extensie.</p>
+                <p>Wij kunnen dit privacybeleid van tijd tot tijd bijwerken. Wij informeren gebruikers over materiële wijzigingen door de &quot;Laatst bijgewerkt&quot; datum bovenaan dit beleid bij te werken en, indien vereist, via de updatemeldingen van de Extensie.</p>
                 <p>Voortgezet gebruik van de Extensie na wijzigingen betekent acceptatie van het bijgewerkte privacybeleid.</p>
             </section>
 
@@ -367,7 +381,10 @@
             </div>
         </div>
     </div>
+    </main>
 
+
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -409,49 +426,14 @@
         </div>
     </footer>
 
-    <!-- Language Switcher Script -->
+
+    
     <script>
     (function() {
-        // Configuration: Add new languages here
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
         var dropdown = document.getElementById('lang-dropdown');
         if (!dropdown) return;
 
         var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
-        var page = path.split('/').pop() || 'index.html';
-        if (page === '') page = 'index.html';
-
-        // Detect current language
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        // Build menu
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            link.href = currentLang.path ? '../' + lang.path + page : lang.path + page;
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
 
         // Toggle dropdown
         toggle.addEventListener('click', function(e) {
@@ -470,7 +452,8 @@
         });
     })();
     </script>
-    <!-- Menú de la cabecera (spec 099) -->
-    <script src="../nav-menu.js"></script>
+    
+    
+
 </body>
 </html>

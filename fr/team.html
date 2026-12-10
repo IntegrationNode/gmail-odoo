@@ -49,36 +49,73 @@
     <title>Offre équipe - Intégration Odoo pour Gmail</title>
     <link rel="icon" type="image/png" href="../favicon.png">
     <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css?v=099">
+    <link rel="stylesheet" href="../style.css?v=5874035b">
     <!-- Hide prices until regional pricing JS processes them -->
     <style id="regional-pricing-hide">[data-plan][data-price], [data-plan][data-anchor] { opacity: 0; }</style>
 
-    <!-- Schema.org JSON-LD (en inglés, como Precios: static-i18n no traduce los <script>) -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "Product",
-                "name": "Odoo Integration for Gmail · Team",
-                "description": "Plus for the whole team on a single invoice, with per-seat volume pricing. Minimum 3 seats; 20% less from 5 seats and 28% less from 10.",
-                "brand": { "@type": "Brand", "name": "IntegrationNode" },
-                "offers": [
-                    { "@type": "Offer", "name": "Team Monthly", "price": "19", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "description": "Per seat per month, 3-4 seats. 15.20 USD from 5 seats and 13.68 USD from 10.", "url": "https://integrationnode.com/gmail-odoo/team.html", "availability": "https://schema.org/InStock" },
-                    { "@type": "Offer", "name": "Team Yearly", "price": "182.40", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "description": "Per seat per year, 3-4 seats. 145.92 USD from 5 seats and 131.33 USD from 10.", "url": "https://integrationnode.com/gmail-odoo/team.html", "availability": "https://schema.org/InStock" }
-                ]
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Product",
+            "name": "Odoo Integration for Gmail · Team",
+            "description": "Plus for the whole team on a single invoice, with per-seat volume pricing. Minimum 3 seats; 20% less from 5 seats and 28% less from 10.",
+            "brand": {
+                "@type": "Brand",
+                "name": "IntegrationNode"
             },
-            {
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://integrationnode.com/gmail-odoo/" },
-                    { "@type": "ListItem", "position": 2, "name": "Pricing", "item": "https://integrationnode.com/gmail-odoo/pricing.html" },
-                    { "@type": "ListItem", "position": 3, "name": "Team", "item": "https://integrationnode.com/gmail-odoo/team.html" }
-                ]
-            }
-        ]
-    }
+            "offers": [
+                {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per month, 3-4 seats. 15.20 USD from 5 seats and 13.68 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                },
+                {
+                    "@type": "Offer",
+                    "name": "Team Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per year, 3-4 seats. 145.92 USD from 5 seats and 131.33 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                }
+            ]
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Team",
+                    "item": "https://integrationnode.com/gmail-odoo/team.html"
+                }
+            ]
+        }
+    ]
+}
     </script>
+    <script defer src="../regional-pricing.js"></script>
+    <script defer src="../nav-menu.js"></script>
 </head>
 <body>
     <!-- Header with Navigation -->
@@ -109,9 +146,18 @@
                             <span class="lang-current">FR</span>
                             <span class="material-symbols-outlined arrow">expand_more</span>
                         </button>
-                        <div class="lang-menu" role="menu"></div>
+                        <div class="lang-menu" role="menu">
+                            <a href="../team.html" role="menuitem" data-lang="en">English</a>
+                            <a href="../es/team.html" role="menuitem" data-lang="es">Español</a>
+                            <a href="../de/team.html" role="menuitem" data-lang="de">Deutsch</a>
+                            <a href="../it/team.html" role="menuitem" data-lang="it">Italiano</a>
+                            <a href="../pt/team.html" role="menuitem" data-lang="pt">Português</a>
+                            <a href="../nl/team.html" role="menuitem" data-lang="nl">Nederlands</a>
+                            <a href="../pl/team.html" role="menuitem" data-lang="pl">Polski</a>
+                        </div>
                     </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Ouvrir le menu" data-label-close="Fermer le menu">
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            aria-label="Ouvrir le menu" data-label-close="Fermer le menu">
                         <span class="material-symbols-outlined" aria-hidden="true">menu</span>
                     </button>
                 </div>
@@ -119,12 +165,14 @@
         </div>
     </header>
 
+    
+
     <main class="team-page">
     <!-- Hero: lo que da Team a quien paga (tablero Spec080-team-pagina) -->
     <section class="team-hero">
         <div class="container team-hero__grid">
             <div class="team-hero__text">
-                <span class="team-eyebrow-pill">Offre équipe · dès 3 personnes</span>
+                <span class="team-eyebrow-pill">Offre équipe · dès 3 personnes</span>
                 <h1><span>Plus pour votre équipe,</span><br><span>sur une seule facture</span></h1>
                 <p class="team-lead">Vous payez un seul abonnement pour toute l’équipe et vous décidez qui a accès : vous attribuez ou retirez un siège en un instant, sans rien racheter.</p>
                 <div class="team-actions">
@@ -149,8 +197,8 @@
                     <li class="team-person"><span class="team-person__avatar" aria-hidden="true">J</span><span class="team-person__who"><b>Jorge Ruiz</b><span>jorge@<span>votreentreprise.com</span></span></span><span class="team-person__state is-invited">Invité</span><span class="team-person__remove">Retirer</span></li>
                 </ul>
                 <div class="team-illus__invite"><span class="team-illus__input">email@votreentreprise.com</span><span class="team-illus__btn">Inviter</span></div>
-                <div class="team-illus__invoice"><span>Une facture par mois · 5 sièges</span><b>$<span data-plan="team" data-price="illus">76</span></b></div>
-                <figcaption>Illustration · se gère dans le portail Polar</figcaption>
+                <div class="team-illus__invoice"><span>Une facture par mois · 5 sièges</span><b>$<span data-plan="team" data-price="illus">76</span></b></div>
+                <figcaption>Illustration · se gère dans le portail Polar</figcaption>
             </figure>
         </div>
     </section>
@@ -188,7 +236,7 @@
                 <div class="team-tier" role="row"><span class="team-tier__size" role="rowheader"><span>3 – 4 sièges</span></span><span class="team-tier__cell" role="cell"><span class="team-price"><s class="price-anchor" hidden><span class="sr-only">Prix précédent</span><span class="anchor-currency">$</span><span data-plan="team" data-anchor="t1m">19</span></s> <b class="team-price__value">$<span data-plan="team" data-price="t1m">19</span></b><span class="team-price__unit">/mois</span></span></span><span class="team-tier__cell" role="cell"><span class="team-price"><s class="price-anchor" hidden><span class="sr-only">Prix précédent</span><span class="anchor-currency">$</span><span data-plan="team" data-anchor="t1a">182.40</span></s> <b class="team-price__value">$<span data-plan="team" data-price="t1a">182.40</span></b><span class="team-price__unit">/an</span></span></span></div>
                 <div class="team-tier" role="row"><span class="team-tier__size" role="rowheader"><span>5 – 9 sièges</span> <span class="team-badge">20 % de moins</span></span><span class="team-tier__cell" role="cell"><span class="team-price"><s class="price-anchor" hidden><span class="sr-only">Prix précédent</span><span class="anchor-currency">$</span><span data-plan="team" data-anchor="t2m">15.20</span></s> <b class="team-price__value">$<span data-plan="team" data-price="t2m">15.20</span></b><span class="team-price__unit">/mois</span></span></span><span class="team-tier__cell" role="cell"><span class="team-price"><s class="price-anchor" hidden><span class="sr-only">Prix précédent</span><span class="anchor-currency">$</span><span data-plan="team" data-anchor="t2a">145.92</span></s> <b class="team-price__value">$<span data-plan="team" data-price="t2a">145.92</span></b><span class="team-price__unit">/an</span></span></span></div>
                 <div class="team-tier" role="row"><span class="team-tier__size" role="rowheader"><span>10 ou plus</span> <span class="team-badge">28 % de moins</span></span><span class="team-tier__cell" role="cell"><span class="team-price"><s class="price-anchor" hidden><span class="sr-only">Prix précédent</span><span class="anchor-currency">$</span><span data-plan="team" data-anchor="t3m">13.68</span></s> <b class="team-price__value">$<span data-plan="team" data-price="t3m">13.68</span></b><span class="team-price__unit">/mois</span></span></span><span class="team-tier__cell" role="cell"><span class="team-price"><s class="price-anchor" hidden><span class="sr-only">Prix précédent</span><span class="anchor-currency">$</span><span data-plan="team" data-anchor="t3a">131.33</span></s> <b class="team-price__value">$<span data-plan="team" data-price="t3a">131.33</span></b><span class="team-price__unit">/an</span></span></span></div>
-                <p class="team-table__foot">Taxes non incluses · Minimum 3 sièges · Vous payez les sièges achetés, même si l’un d’eux reste libre · 5 sièges coûtent autant que 4</p>
+                <p class="team-table__foot">Taxes non incluses · Minimum 3 sièges · Vous payez les sièges achetés, même si l’un d’eux reste libre · 5 sièges coûtent autant que 4</p>
             </div>
         </div>
     </section>
@@ -230,12 +278,15 @@
     <section class="team-final">
         <div class="container">
             <h2>Essayez Team 14 jours avec votre équipe</h2>
-            <p>Dès 3 sièges · Si vous l’annulez avant la fin, rien n’est facturé</p>
+            <p>Dès 3 sièges · Si vous l’annulez avant la fin, rien n’est facturé</p>
             <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=team_page" target="_blank" rel="noopener" class="btn btn-lg team-final__btn" data-team-checkout>Essai gratuit de 14 jours</a>
             <a href="user-guide.html#team" class="team-final__guide">Guide : offre équipe →</a>
         </div>
     </section>
     </main>
+
+    <!-- Footer -->
+    
 
     <!-- Footer -->
     <footer class="footer">
@@ -259,7 +310,7 @@
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Plus d'intégrations</h4>
+                    <h4>Plus d&#39;intégrations</h4>
                     <ul>
                         <li><a href="https://integrationnode.com/gmail-odoo/">Intégration Gmail</a></li>
                         <li><a href="https://integrationnode.com/shopify-odoo/">Intégration Shopify</a></li>
@@ -270,7 +321,7 @@
                 <div class="footer-section">
                     <h4>Mentions légales</h4>
                     <p class="small-text">Non affilié à Odoo S.A. ou Google LLC.</p>
-                    <p class="small-text">Odoo est une marque déposée d'Odoo S.A.</p>
+                    <p class="small-text">Odoo est une marque déposée d&#39;Odoo S.A.</p>
                 </div>
             </div>
             <div class="footer-bottom">
@@ -279,49 +330,14 @@
         </div>
     </footer>
 
-    <!-- Language Switcher Script -->
+
+    
     <script>
     (function() {
-        // Configuration: Add new languages here
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
         var dropdown = document.getElementById('lang-dropdown');
         if (!dropdown) return;
 
         var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
-        var page = path.split('/').pop() || 'index.html';
-        if (page === '') page = 'index.html';
-
-        // Detect current language
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        // Build menu
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            link.href = currentLang.path ? '../' + lang.path + page : lang.path + page;
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
 
         // Toggle dropdown
         toggle.addEventListener('click', function(e) {
@@ -340,9 +356,10 @@
         });
     })();
     </script>
-    <!-- Regional Pricing Detection -->
-    <script src="../regional-pricing.js"></script>
-    <!-- Menú de la cabecera (spec 099) -->
-    <script src="../nav-menu.js"></script>
+    
+    
+    
+    
+
 </body>
 </html>

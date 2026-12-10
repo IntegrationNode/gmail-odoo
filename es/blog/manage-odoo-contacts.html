@@ -49,89 +49,87 @@
     <meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
 
     <title>Gestionar contactos en Odoo: la guía práctica</title>
-    <link rel="icon" type="image/png" href="https://integrationnode.com/gmail-odoo/favicon.png">
-    <link rel="stylesheet" href="https://integrationnode.com/gmail-odoo/fonts/outlined.css">
-    <link rel="stylesheet" href="https://integrationnode.com/gmail-odoo/style.css?v=099">
+    <link rel="icon" type="image/png" href="../../favicon.png">
+    <link rel="stylesheet" href="../../fonts/outlined.css">
+    <link rel="stylesheet" href="../../style.css?v=5874035b">
 
-    <!-- Schema.org Article -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": "Gestionar contactos en Odoo: la guía práctica",
-        "description": "Crea, organiza y depura tus contactos en Odoo: empresas vs. individuos, fusionar duplicados, etiquetas y buenas prácticas. Funciona de Odoo 14 a 19.",
-        "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
-        "author": {
-            "@type": "Organization",
-            "name": "OdooIntegrations Team"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "OdooIntegrations",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
-            }
-        },
-        "datePublished": "2026-06-16T00:00:00+00:00",
-        "dateModified": "2026-06-16T00:00:00+00:00",
-        "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html"
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Gestionar contactos en Odoo: la guía práctica",
+    "description": "Crea, organiza y depura tus contactos en Odoo: empresas vs. individuos, fusionar duplicados, etiquetas y buenas prácticas. Funciona de Odoo 14 a 19.",
+    "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+    "author": {
+        "@type": "Organization",
+        "name": "OdooIntegrations Team"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "OdooIntegrations",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://integrationnode.com/gmail-odoo/favicon.png"
         }
+    },
+    "datePublished": "2026-06-16T00:00:00+00:00",
+    "dateModified": "2026-06-16T00:00:00+00:00",
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html"
     }
+}
     </script>
-
-    <!-- Schema.org FAQPage -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "@id": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html#faq",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Empresa o individuo: ¿qué debo elegir en Odoo?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Odoo 19 ya no tiene un selector explícito Individuo/Empresa en la ficha (existía como botón de opción en las versiones 14–18). En la práctica, modela una organización como un contacto de primer nivel y una persona vinculándola a su empresa: crea primero la empresa y luego añade a las personas como contactos hijos desde la pestaña Contactos de la empresa, para que cada persona quede asociada a su organización."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Cómo fusiono contactos duplicados en Odoo?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Abre la app Contactos en vista de lista, marca los contactos que quieres fusionar, luego abre el menú Acciones y elige Fusionar. Elige el contacto de destino que se conservará, revisa la lista y haz clic en Fusionar contactos. Todos los documentos vinculados se reasignan al contacto conservado. Los pasos son los mismos de la v14 a la v19."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Cómo guardo un correo en la ficha de un contacto?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Odoo conserva los correos en el chatter de la ficha, siempre que estén registrados ahí. Dentro de Odoo, el chatter te permite enviar o registrar un mensaje. Para capturar los correos que viven en Gmail, instala Odoo Integration for Gmail: la extensión muestra la ficha de Odoo junto a tu bandeja de entrada y registra el correo en el contacto en un clic, sin salir de Gmail."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Cuál es la diferencia entre un contacto y una iniciativa/oportunidad?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Un contacto (res.partner) es una ficha estable para una persona o empresa con la que trabajas. Una iniciativa u oportunidad (en CRM) es un negocio potencial que avanza por tu pipeline, normalmente vinculado a un contacto. Un mismo contacto puede generar varias oportunidades: el contacto es el dato duradero, la oportunidad el proceso comercial pasajero."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Cómo importo contactos sin crear duplicados?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Descarga la plantilla de importación de Odoo, mapea correctamente la columna del correo y usa la columna del ID externo al reimportar para actualizar las fichas existentes en vez de duplicarlas. Odoo no tiene una única casilla antiduplicados: tras una importación grande, ejecuta la herramienta Fusionar desde la lista de contactos para limpiar lo que se haya colado."
-                }
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html#faq",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Empresa o individuo: ¿qué debo elegir en Odoo?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Odoo 19 ya no tiene un selector explícito Individuo/Empresa en la ficha (existía como botón de opción en las versiones 14–18). En la práctica, modela una organización como un contacto de primer nivel y una persona vinculándola a su empresa: crea primero la empresa y luego añade a las personas como contactos hijos desde la pestaña Contactos de la empresa, para que cada persona quede asociada a su organización."
             }
-        ]
-    }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Cómo fusiono contactos duplicados en Odoo?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Abre la app Contactos en vista de lista, marca los contactos que quieres fusionar, luego abre el menú Acciones y elige Fusionar. Elige el contacto de destino que se conservará, revisa la lista y haz clic en Fusionar contactos. Todos los documentos vinculados se reasignan al contacto conservado. Los pasos son los mismos de la v14 a la v19."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Cómo guardo un correo en la ficha de un contacto?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Odoo conserva los correos en el chatter de la ficha, siempre que estén registrados ahí. Dentro de Odoo, el chatter te permite enviar o registrar un mensaje. Para capturar los correos que viven en Gmail, instala Odoo Integration for Gmail: la extensión muestra la ficha de Odoo junto a tu bandeja de entrada y registra el correo en el contacto en un clic, sin salir de Gmail."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Cuál es la diferencia entre un contacto y una iniciativa/oportunidad?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Un contacto (res.partner) es una ficha estable para una persona o empresa con la que trabajas. Una iniciativa u oportunidad (en CRM) es un negocio potencial que avanza por tu pipeline, normalmente vinculado a un contacto. Un mismo contacto puede generar varias oportunidades: el contacto es el dato duradero, la oportunidad el proceso comercial pasajero."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Cómo importo contactos sin crear duplicados?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Descarga la plantilla de importación de Odoo, mapea correctamente la columna del correo y usa la columna del ID externo al reimportar para actualizar las fichas existentes en vez de duplicarlas. Odoo no tiene una única casilla antiduplicados: tras una importación grande, ejecuta la herramienta Fusionar desde la lista de contactos para limpiar lo que se haya colado."
+            }
+        }
+    ]
+}
     </script>
+    <script defer src="../../nav-menu.js"></script>
 </head>
 <body>
     <!-- Header with Navigation -->
@@ -162,15 +160,27 @@
                             <span class="lang-current">ES</span>
                             <span class="material-symbols-outlined arrow">expand_more</span>
                         </button>
-                        <div class="lang-menu" role="menu"></div>
+                        <div class="lang-menu" role="menu">
+                            <a href="../../blog/manage-odoo-contacts.html" role="menuitem" data-lang="en">English</a>
+                            <a href="../../fr/blog/manage-odoo-contacts.html" role="menuitem" data-lang="fr">Français</a>
+                            <a href="../../de/blog/manage-odoo-contacts.html" role="menuitem" data-lang="de">Deutsch</a>
+                            <a href="../../it/blog/manage-odoo-contacts.html" role="menuitem" data-lang="it">Italiano</a>
+                            <a href="../../pt/blog/manage-odoo-contacts.html" role="menuitem" data-lang="pt">Português</a>
+                            <a href="../../nl/blog/manage-odoo-contacts.html" role="menuitem" data-lang="nl">Nederlands</a>
+                            <a href="../../pl/blog/manage-odoo-contacts.html" role="menuitem" data-lang="pl">Polski</a>
+                        </div>
                     </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Abrir menú" data-label-close="Cerrar menú">
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            aria-label="Abrir menú" data-label-close="Cerrar menú">
                         <span class="material-symbols-outlined" aria-hidden="true">menu</span>
                     </button>
                 </div>
             </nav>
         </div>
     </header>
+
+    
+    <main>
 
     <!-- Article Hero -->
     <section class="article-hero">
@@ -195,7 +205,7 @@
                 <p class="article-intro">Fichas duplicadas, personas sin empresa asociada, direcciones de factura que no encuentras: gestionar tus contactos de Odoo (“odoo contacts”) suele quedar en segundo plano… hasta que ralentiza tus ventas y distorsiona tu CRM. Una base de contactos limpia, en cambio, ahorra tiempo a toda la empresa.</p>
                 <p>Esta guía no trata de “qué es un contacto”: muestra, paso a paso, cómo estructurar, depurar y aprovechar tus contactos en Odoo. Las capturas están tomadas en Odoo 19, pero la app Contactos es estable: todo funciona desde la versión 14 hasta la 19, con algunas notas donde la interfaz difiere.</p>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/18-contacts-liste.png" alt="La lista de contactos en la app Contactos de Odoo" class="lightbox-img">
+                    <img src="../../assets/blog/18-contacts-liste.png" alt="La lista de contactos en la app Contactos de Odoo" class="lightbox-img">
                     <figcaption>La lista de contactos en la app Contactos de Odoo</figcaption>
                 </figure>
 
@@ -207,7 +217,7 @@
                 <p>Primero, un dato propio de Odoo 19: la ficha de contacto ya no muestra un selector explícito «Individuo / Empresa». Es un cambio respecto a las versiones 14–18, donde definías el tipo con un botón de opción en la parte superior de la ficha. En Odoo 19, un contacto creado desde la app Contactos se trata como una empresa por defecto: verás un pequeño icono de edificio junto al nombre.</p>
                 <p>Así que es la jerarquía —no un interruptor— lo que separa las empresas de las personas. La forma fiable de añadir a una persona parte de su organización: abre la empresa, ve a la pestaña Contactos y usa Añadir contactos relacionados. Cada persona queda entonces asociada a su empresa, y puedes encontrarlas a todas desde la ficha de la empresa. También puedes vincular a una persona existente con su empleador a través del campo Empresa de su ficha.</p>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/19-entreprise-particulier.png" alt="Una ficha de empresa en Odoo, con sus contactos asociados y sus etiquetas" class="lightbox-img">
+                    <img src="../../assets/blog/19-entreprise-particulier.png" alt="Una ficha de empresa en Odoo, con sus contactos asociados y sus etiquetas" class="lightbox-img">
                     <figcaption>Una ficha de empresa en Odoo, con sus contactos asociados y sus etiquetas</figcaption>
                 </figure>
                 <p>Una misma empresa puede tener varias direcciones. Cuando añades un contacto hijo, Odoo ofrece cuatro tipos de dirección: elige el correcto, porque es el que se usa automáticamente en presupuestos, facturas y órdenes de entrega:</p>
@@ -218,7 +228,7 @@
                     <li>Otra: cualquier dirección adicional (un almacén secundario, etc.).</li>
                 </ul>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/20-contacts-enfants-adresses.png" alt="Diálogo de Odoo para crear un contacto relacionado, con los tipos Dirección de contacto, factura, entrega y Otra" class="lightbox-img">
+                    <img src="../../assets/blog/20-contacts-enfants-adresses.png" alt="Diálogo de Odoo para crear un contacto relacionado, con los tipos Dirección de contacto, factura, entrega y Otra" class="lightbox-img">
                     <figcaption>Diálogo de Odoo para crear un contacto relacionado, con los tipos Dirección de contacto, factura, entrega y Otra</figcaption>
                 </figure>
 
@@ -243,7 +253,7 @@
                     <li>Elige el contacto de destino (el que se conservará), revisa la lista y haz clic en Fusionar contactos.</li>
                 </ol>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/21-fusion-doublons.png" alt="El asistente de fusión de contactos de Odoo, con la selección del contacto de destino" class="lightbox-img">
+                    <img src="../../assets/blog/21-fusion-doublons.png" alt="El asistente de fusión de contactos de Odoo, con la selección del contacto de destino" class="lightbox-img">
                     <figcaption>El asistente de fusión de contactos de Odoo, con la selección del contacto de destino</figcaption>
                 </figure>
                 <p class="tip-box">De la versión 14 a la 18 la herramienta está en el mismo sitio: selecciona las fichas en vista de lista y luego el menú Acción(es). La pantalla se modernizó en la v17-19, pero el principio es idéntico. Todos los documentos vinculados (pedidos, facturas, correos, oportunidades) se reasignan automáticamente al contacto conservado.</p>
@@ -256,7 +266,7 @@
                 <p>La jerarquía empresa/persona describe la estructura; las etiquetas describen todo lo demás. Un mismo contacto puede llevar varias etiquetas —“VIP”, “Revendedor”, “Newsletter”— sin tocar la jerarquía.</p>
                 <p>La lista de etiquetas se gestiona en Contactos ▸ Configuración ▸ Etiquetas de contacto, con un color para identificarlas de un vistazo.</p>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/22-etiquettes.png" alt="La lista de etiquetas de contacto en Odoo, con nombre, categoría y color" class="lightbox-img">
+                    <img src="../../assets/blog/22-etiquettes.png" alt="La lista de etiquetas de contacto en Odoo, con nombre, categoría y color" class="lightbox-img">
                     <figcaption>La lista de etiquetas de contacto en Odoo, con nombre, categoría y color</figcaption>
                 </figure>
                 <p>La clave está en filtrar y segmentar: en vista de lista, usa Filtros y Agrupar por para aislar una etiqueta y luego guarda el filtro como favorito. En dos clics obtienes la lista de todos tus revendedores, o de todos los clientes de una región, lista para reutilizar en una campaña de email o una exportación.</p>
@@ -268,12 +278,12 @@
                 </h2>
                 <p>Cada ficha tiene un chatter: el hilo en la parte inferior (o derecha) de la ficha. Ahí registras una nota interna, programas una actividad (devolver una llamada, dar seguimiento) y sigues el historial completo, incluidos los correos intercambiados. Es el “expediente” vivo del contacto: todo lo que pasó, en un solo lugar.</p>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/23-chatter.png" alt="El chatter de una ficha de contacto de Odoo: mensajes, notas y actividades" class="lightbox-img">
+                    <img src="../../assets/blog/23-chatter.png" alt="El chatter de una ficha de contacto de Odoo: mensajes, notas y actividades" class="lightbox-img">
                     <figcaption>El chatter de una ficha de contacto de Odoo: mensajes, notas y actividades</figcaption>
                 </figure>
                 <p>
                     <span>El detalle: esos correos viven en Gmail y nunca llegan a la ficha del contacto a menos que los registres a mano. También puedes</span>
-                    <a target="_blank" href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&utm_medium=content&utm_campaign=odoo_contacts_es&utm_content=inline_mention">guardar el correo en la ficha del contacto de Odoo en un clic, sin salir de Gmail, con nuestra extensión.</a>
+                    <a target="_blank" href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo_contacts_es&amp;utm_content=inline_mention">guardar el correo en la ficha del contacto de Odoo en un clic, sin salir de Gmail, con nuestra extensión.</a>
                 </p>
 
                 <!-- Section 5: Backbone of Odoo -->
@@ -298,7 +308,7 @@
                     <li>Ejecuta la herramienta de fusión con regularidad para eliminar los duplicados que se hayan colado.</li>
                 </ul>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/24-import.png" alt="Pantalla de importación de contactos de Odoo, con la plantilla de archivo para descargar" class="lightbox-img">
+                    <img src="../../assets/blog/24-import.png" alt="Pantalla de importación de contactos de Odoo, con la plantilla de archivo para descargar" class="lightbox-img">
                     <figcaption>Pantalla de importación de contactos de Odoo, con la plantilla de archivo para descargar</figcaption>
                 </figure>
 
@@ -322,11 +332,15 @@
                 <div class="article-cta">
                     <h3>¿Gestionas tus contactos de Odoo pero vives en Gmail?</h3>
                     <p>Ve la ficha del contacto y guarda tus correos en Odoo en un clic, sin cambiar de pestaña.</p>
-                    <a target="_blank" class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&utm_medium=content&utm_campaign=odoo_contacts_es&utm_content=footer_cta">Instalar la extensión</a>
+                    <a target="_blank" class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo_contacts_es&amp;utm_content=footer_cta">Instalar la extensión</a>
                 </div>
             </div>
         </div>
     </article>
+
+    <!-- Footer -->
+    </main>
+
 
     <!-- Footer -->
     <footer class="footer">
@@ -368,6 +382,7 @@
             </div>
         </div>
     </footer>
+
 
     <!-- Figures & Lightbox -->
     <style>
@@ -415,80 +430,15 @@
     });
     </script>
 
-    <!-- Language Switcher Script -->
+    
     <script>
     (function() {
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
         var dropdown = document.getElementById('lang-dropdown');
         if (!dropdown) return;
 
         var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
 
-        // Get page path relative to language root (e.g., "blog/article.html")
-        var pathParts = path.split('/');
-        var page = '';
-        var isSubLang = false;
-
-        for (var i = 0; i < LANGUAGES.length; i++) {
-            var langPath = LANGUAGES[i].path;
-            if (langPath && path.includes('/' + langPath)) {
-                isSubLang = true;
-                // Get everything after the language folder
-                var langIndex = path.indexOf('/' + langPath);
-                page = path.substring(langIndex + langPath.length + 1);
-                break;
-            }
-        }
-
-        if (!isSubLang) {
-            // English (root) - get path after docs folder
-            var docsIndex = path.indexOf('odoo-integration-gmail-docs/');
-            if (docsIndex !== -1) {
-                page = path.substring(docsIndex + 'odoo-integration-gmail-docs/'.length);
-            } else {
-                page = pathParts.slice(-2).join('/');
-            }
-        }
-
-        if (!page || page === '') page = 'index.html';
-
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            // For nested pages, we need to go up two levels from /blog/article.html
-            if (currentLang.path) {
-                // From /es/blog/article.html to other langs
-                link.href = '../../' + lang.path + page;
-            } else {
-                // From /blog/article.html to other langs
-                link.href = '../' + lang.path + page;
-            }
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
-
+        // Toggle dropdown
         toggle.addEventListener('click', function(e) {
             e.preventDefault();
             var expanded = toggle.getAttribute('aria-expanded') === 'true';
@@ -496,6 +446,7 @@
             dropdown.classList.toggle('open');
         });
 
+        // Close on click outside
         document.addEventListener('click', function(e) {
             if (!dropdown.contains(e.target)) {
                 toggle.setAttribute('aria-expanded', 'false');
@@ -504,7 +455,8 @@
         });
     })();
     </script>
-    <!-- Menú de la cabecera (spec 099) -->
-    <script src="https://integrationnode.com/gmail-odoo/nav-menu.js"></script>
+    
+    
+
 </body>
 </html>

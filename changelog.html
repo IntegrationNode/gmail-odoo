@@ -49,7 +49,7 @@
     <title>Changelog - Odoo Integration for Gmail</title>
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="fonts/outlined.css">
-    <link rel="stylesheet" href="style.css?v=099">
+    <link rel="stylesheet" href="style.css?v=5874035b">
     <style>
         .changelog-page {
             padding: var(--spacing-xl) 0;
@@ -225,6 +225,8 @@
             }
         }
     </style>
+
+    <script defer src="nav-menu.js"></script>
 </head>
 <body>
     <!-- Header with Navigation -->
@@ -255,15 +257,27 @@
                             <span class="lang-current">EN</span>
                             <span class="material-symbols-outlined arrow">expand_more</span>
                         </button>
-                        <div class="lang-menu" role="menu"></div>
+                        <div class="lang-menu" role="menu">
+                            <a href="es/changelog.html" role="menuitem" data-lang="es">Español</a>
+                            <a href="fr/changelog.html" role="menuitem" data-lang="fr">Français</a>
+                            <a href="de/changelog.html" role="menuitem" data-lang="de">Deutsch</a>
+                            <a href="it/changelog.html" role="menuitem" data-lang="it">Italiano</a>
+                            <a href="pt/changelog.html" role="menuitem" data-lang="pt">Português</a>
+                            <a href="nl/changelog.html" role="menuitem" data-lang="nl">Nederlands</a>
+                            <a href="pl/changelog.html" role="menuitem" data-lang="pl">Polski</a>
+                        </div>
                     </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Open menu" data-label-close="Close menu">
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            aria-label="Open menu" data-label-close="Close menu">
                         <span class="material-symbols-outlined" aria-hidden="true">menu</span>
                     </button>
                 </div>
             </nav>
         </div>
     </header>
+
+    
+    <main>
 
     <!-- Changelog Content -->
     <section class="changelog-page">
@@ -317,7 +331,7 @@
                         <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Improvements</span></h3>
                         <ul>
                             <li><strong>When your Odoo database changes</strong> - <span>If your Odoo address now opens a different database, for example after an upgrade, the panel tells you and connects to the new one in one click. If the database is gone, it says so instead of showing an error.</span></li>
-                            <li><strong>When Plus stops being active</strong> - <span>If a payment doesn't go through or your subscription ends, the panel tells you once, with a link to review your subscription. Already paid? “I've paid, check again” in Settings › Plan brings Plus back without reloading Gmail.</span></li>
+                            <li><strong>When Plus stops being active</strong> - <span>If a payment doesn&#39;t go through or your subscription ends, the panel tells you once, with a link to review your subscription. Already paid? “I&#39;ve paid, check again” in Settings › Plan brings Plus back without reloading Gmail.</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">build</span> <span>Bug Fixes</span></h3>
                         <ul>
@@ -370,7 +384,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>New Features</span></h3>
                         <ul>
-                            <li><strong>A refreshed panel</strong> - <span>A cleaner design, with colors, type and buttons similar to Gmail's, and Settings in six sections. Your Odoo data is the same, just easier to read.</span></li>
+                            <li><strong>A refreshed panel</strong> - <span>A cleaner design, with colors, type and buttons similar to Gmail&#39;s, and Settings in six sections. Your Odoo data is the same, just easier to read.</span></li>
                             <li><strong>Undo after logging</strong> - <span>Logged the email in the wrong place? Click “Undo” in the notice.</span></li>
                             <li><strong>Odoo in your language</strong> - <span>Stages, statuses and payment follow-up show with the same names you see in your Odoo.</span></li>
                             <li><strong>First steps</strong> - <span>With no email open, the panel shows a short list to get started. Each step ticks itself off as you go.</span></li>
@@ -378,7 +392,7 @@
                         <h3><span class="material-symbols-outlined">workspace_premium</span> <span>PLUS Features</span></h3>
                         <ul>
                             <li><strong>Sections with pages</strong> - <span>Every record in each section, page by page, instead of stopping at 50.</span></li>
-                            <li><strong>New name: “Messages in Odoo”</strong> - <span>It's the “Recent Activities” section, with a clearer name: the Odoo emails and notes the contact appears in.</span></li>
+                            <li><strong>New name: “Messages in Odoo”</strong> - <span>It&#39;s the “Recent Activities” section, with a clearer name: the Odoo emails and notes the contact appears in.</span></li>
                             <li><strong>Payment follow-up at a glance</strong> - <span>How many overdue invoices the contact has, and when their next reminder is due.</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Improvements</span></h3>
@@ -390,8 +404,8 @@
                         <h3><span class="material-symbols-outlined">build</span> <span>Bug Fixes</span></h3>
                         <ul>
                             <li><strong>Odoo notifications in every Gmail account</strong> - <span>Notifications are now labeled in every Gmail account in the browser, not only the first one.</span></li>
-                            <li><strong>Connecting when the permission was already granted</strong> - <span>Connecting no longer fails when Chrome can't ask again for a permission you had already granted, on Odoo Online or on your own server.</span></li>
-                            <li><strong>Overdue invoices that are really overdue</strong> - <span>The overdue count includes only invoices past their due date, using today's date for your Odoo user.</span></li>
+                            <li><strong>Connecting when the permission was already granted</strong> - <span>Connecting no longer fails when Chrome can&#39;t ask again for a permission you had already granted, on Odoo Online or on your own server.</span></li>
+                            <li><strong>Overdue invoices that are really overdue</strong> - <span>The overdue count includes only invoices past their due date, using today&#39;s date for your Odoo user.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -408,7 +422,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>New Features</span></h3>
                         <ul>
-                            <li><strong>Gmail opens after installing</strong> - <span>If Gmail isn't open when you install the extension, it opens for you with the Odoo panel ready to connect.</span></li>
+                            <li><strong>Gmail opens after installing</strong> - <span>If Gmail isn&#39;t open when you install the extension, it opens for you with the Odoo panel ready to connect.</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">build</span> <span>Bug Fixes</span></h3>
                         <ul>
@@ -434,7 +448,7 @@
                         <h3><span class="material-symbols-outlined">build</span> <span>Bug Fixes</span></h3>
                         <ul>
                             <li><strong>Odoo 20 support</strong> - <span>Contact avatars and company logos show correctly on Odoo 20, and the Tickets section no longer disappears when your helpdesk has no ticket reference.</span></li>
-                            <li><strong>More reliable Plus license</strong> - <span>Plus no longer drops to free at every session when your license stops being valid, and a notice tells you when this device's activation was removed.</span></li>
+                            <li><strong>More reliable Plus license</strong> - <span>Plus no longer drops to free at every session when your license stops being valid, and a notice tells you when this device&#39;s activation was removed.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -505,7 +519,7 @@
                             <li><strong>Settings changes stick when you click Save</strong> - <span>Switches like opening the sidebar automatically or auto-logging, changed before clicking Save in Personalization, went back to their previous value. They now stay as you set them.</span></li>
                             <li><strong>A connection hiccup no longer hides your sections</strong> - <span>A brief network or Odoo hiccup hid your opportunities, tasks and tickets as if you lacked permission. They now come back on the next email.</span></li>
                             <li><strong>Connection errors say what happened</strong> - <span>Network, proxy and firewall errors showed up as an internal Odoo error or an unexpected response. They now say what happened and what to check.</span></li>
-                            <li><strong>Your API key is kept on unrelated errors</strong> - <span>The saved API key could be removed when a proxy or an unrelated error got in the way. Now it's only removed when Odoo actually rejects it.</span></li>
+                            <li><strong>Your API key is kept on unrelated errors</strong> - <span>The saved API key could be removed when a proxy or an unrelated error got in the way. Now it&#39;s only removed when Odoo actually rejects it.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -526,7 +540,7 @@
                         </ul>
                         <h3><span class="material-symbols-outlined">build</span> <span>Bug Fixes</span></h3>
                         <ul>
-                            <li><strong>The sidebar opens even when a message detail can't be read</strong> - <span>If a secondary detail of the message, such as its date, couldn't be read from the page, the sidebar stayed blank. It now opens with everything else, and logging an email no longer depends on that detail.</span></li>
+                            <li><strong>The sidebar opens even when a message detail can&#39;t be read</strong> - <span>If a secondary detail of the message, such as its date, couldn&#39;t be read from the page, the sidebar stayed blank. It now opens with everything else, and logging an email no longer depends on that detail.</span></li>
                             <li><strong>Settings open on the first click</strong> - <span>After using the settings menu, the Settings and Account panels needed a second click to respond. They now open right away.</span></li>
                         </ul>
                     </div>
@@ -544,8 +558,8 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">build</span> <span>Bug Fixes</span></h3>
                         <ul>
-                            <li><strong>The panel opens on slow-loading emails</strong> - <span>When Gmail hadn't finished rendering a message, the sidebar stayed dead on that email with no explanation. It now opens normally.</span></li>
-                            <li><strong>Attachments that don't make it are reported</strong> - <span>If a file can't be attached to the record, a notice names it instead of failing silently.</span></li>
+                            <li><strong>The panel opens on slow-loading emails</strong> - <span>When Gmail hadn&#39;t finished rendering a message, the sidebar stayed dead on that email with no explanation. It now opens normally.</span></li>
+                            <li><strong>Attachments that don&#39;t make it are reported</strong> - <span>If a file can&#39;t be attached to the record, a notice names it instead of failing silently.</span></li>
                             <li><strong>One failed file no longer blocks the rest</strong> - <span>When an attachment failed, the remaining files were never uploaded. Now they are.</span></li>
                         </ul>
                     </div>
@@ -602,7 +616,7 @@
                         <h3><span class="material-symbols-outlined">star</span> <span>New Features</span></h3>
                         <ul>
                             <li><strong>Actions menu on every record</strong> - <span>Hover an opportunity, task or ticket to open a menu with the actions available for it: copy a direct link to the record, and switch auto-log on or off, which used to take up space in the row.</span></li>
-                            <li><strong>Quotations waiting on a decision</strong><span class="badge-new">PLUS</span> - <span>A new section lists the contact's draft and sent quotations, split by whose move is next: not sent yet, or waiting on the customer. Every row shows the amount and how long it has been waiting or how soon it expires, and you can log the email to a quotation or start a new one and finish it in Odoo.</span></li>
+                            <li><strong>Quotations waiting on a decision</strong><span class="badge-new">PLUS</span> - <span>A new section lists the contact&#39;s draft and sent quotations, split by whose move is next: not sent yet, or waiting on the customer. Every row shows the amount and how long it has been waiting or how soon it expires, and you can log the email to a quotation or start a new one and finish it in Odoo.</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">build</span> <span>Bug Fixes</span></h3>
                         <ul>
@@ -676,12 +690,12 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>New Features</span></h3>
                         <ul>
-                            <li><strong>Connect without an API key</strong> - <span>Set up the extension using your active Odoo session — there's no need to generate and paste an API key anymore. An API key stays optional and is only required to enable background auto-logging.</span></li>
+                            <li><strong>Connect without an API key</strong> - <span>Set up the extension using your active Odoo session — there&#39;s no need to generate and paste an API key anymore. An API key stays optional and is only required to enable background auto-logging.</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">thumb_up</span> <span>Improvements</span></h3>
                         <ul>
                             <li><strong>Add your API key anytime</strong> - <span>You can now add or update the API key after setup, from the Connection group in Settings, to enable background auto-logging.</span></li>
-                            <li><strong>Smarter default contact</strong> - <span>On threads with both a colleague and an external contact, the sidebar now picks the external one and shows who you're about to save in Odoo before you create the contact.</span></li>
+                            <li><strong>Smarter default contact</strong> - <span>On threads with both a colleague and an external contact, the sidebar now picks the external one and shows who you&#39;re about to save in Odoo before you create the contact.</span></li>
                             <li><strong>Hide more sidebar sections</strong> - <span>Company and Related contacts can now be turned off from the Personalization tab in Settings, just like the other sections.</span></li>
                         </ul>
                     </div>
@@ -720,7 +734,7 @@
                         </ul>
                         <h3><span class="material-symbols-outlined">thumb_up</span> <span>Improvements</span></h3>
                         <ul>
-                            <li><strong>Clearer financial labels</strong> - <span>Renamed "Credit" to "Outstanding receivables" and "Debit" to "Outstanding payables" to match standard accounting terminology.</span></li>
+                            <li><strong>Clearer financial labels</strong> - <span>Renamed &quot;Credit&quot; to &quot;Outstanding receivables&quot; and &quot;Debit&quot; to &quot;Outstanding payables&quot; to match standard accounting terminology.</span></li>
                             <li><strong>Setup on multi-tenant Odoo hosts</strong> - <span>Configuration now works on multi-tenant Odoo hosts by propagating the database identifier in the authentication request.</span></li>
                         </ul>
                     </div>
@@ -800,7 +814,7 @@
                                     <li><span>One email can leave a trace on several records at once (a lead AND a ticket, for example)</span></li>
                                     <li><span>See at a glance which emails you logged yourself and which came in automatically</span></li>
                                     <li><span>Know at any time how many threads are being tracked</span></li>
-                                    <li><span>If something goes wrong, you'll see it in Settings before it becomes a problem</span></li>
+                                    <li><span>If something goes wrong, you&#39;ll see it in Settings before it becomes a problem</span></li>
                                 </ul>
                             </li>
                             <li><strong>Multi-company support</strong><span class="badge-new">PLUS</span> - <span>Work across all your Odoo companies without leaving Gmail:</span>
@@ -808,7 +822,7 @@
                                     <li><span>Switch between your Odoo companies right from the sidebar header</span></li>
                                     <li><span>Create leads, tasks, and tickets without picking the wrong company — they always go to the active one</span></li>
                                     <li><span>Avoid duplicate contacts: if a customer already lives in another of your companies, the extension warns you before creating a new one</span></li>
-                                    <li><span>Decide what to do when a customer's company is in another Odoo: share, replicate it here, or create a standalone contact</span></li>
+                                    <li><span>Decide what to do when a customer&#39;s company is in another Odoo: share, replicate it here, or create a standalone contact</span></li>
                                 </ul>
                             </li>
                         </ul>
@@ -827,7 +841,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">thumb_up</span> <span>Improvements</span></h3>
                         <ul>
-                            <li><strong>Error Details</strong> — <span>Error messages now include a 'Show details' option that reveals the technical server response, making it easier to report issues without opening browser developer tools.</span></li>
+                            <li><strong>Error Details</strong> — <span>Error messages now include a &#39;Show details&#39; option that reveals the technical server response, making it easier to report issues without opening browser developer tools.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -844,7 +858,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">build</span> <span>Bug Fixes</span></h3>
                         <ul>
-                            <li><span>Fixed 'Unexpected error' when saving contacts from emails with a blank sender name</span></li>
+                            <li><span>Fixed &#39;Unexpected error&#39; when saving contacts from emails with a blank sender name</span></li>
                         </ul>
                     </div>
                 </div>
@@ -966,7 +980,7 @@
                             <li><strong>Notification Organization</strong><span class="badge-new">PLUS</span> - <span>A new set of tools to manage Odoo notifications in Gmail:</span>
                                 <ul>
                                     <li><span>Module badges (Task, Ticket, Opportunity...) appear on notification emails so you can identify them at a glance</span></li>
-                                    <li><span>"Mentioned" badge highlights emails where someone tagged you — red when unread, gray when read (requires Conversation View)</span></li>
+                                    <li><span>&quot;Mentioned&quot; badge highlights emails where someone tagged you — red when unread, gray when read (requires Conversation View)</span></li>
                                     <li><span>Quick-access shortcut in the Gmail sidebar to filter all Odoo notifications</span></li>
                                     <li><span>Fully configurable — enable or disable each notification feature independently in Settings</span></li>
                                 </ul>
@@ -1053,7 +1067,7 @@
                         <h3><span class="material-symbols-outlined">bug_report</span> <span>Bug Fixes</span></h3>
                         <ul>
                             <li><strong>Currency Symbol</strong> - <span>Fixed currency display when grouping opportunities by stage</span></li>
-                            <li><strong>Odoo 19.1 API</strong> - <span>Fixed compatibility issues with Odoo 19.1's JSON API</span></li>
+                            <li><strong>Odoo 19.1 API</strong> - <span>Fixed compatibility issues with Odoo 19.1&#39;s JSON API</span></li>
                         </ul>
                     </div>
                 </div>
@@ -1073,7 +1087,7 @@
                             <li><strong>Global Sidebar</strong> - <span>Persistent sidebar icon that stays visible across Gmail, updating automatically when you switch emails</span></li>
                             <li><strong>Record Grouping</strong><span class="badge-new">PLUS</span> - <span>Group opportunities, tasks, and tickets by project, stage, or team</span></li>
                             <li><strong>Email Participants</strong><span class="badge-new">PLUS</span> - <span>See and switch between all contacts in a conversation</span></li>
-                            <li><strong>Recent Activities</strong><span class="badge-new">PLUS</span> - <span>View the full interaction history with a contact from Odoo's conversations</span></li>
+                            <li><strong>Recent Activities</strong><span class="badge-new">PLUS</span> - <span>View the full interaction history with a contact from Odoo&#39;s conversations</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Improvements</span></h3>
                         <ul>
@@ -1150,7 +1164,7 @@
                         <ul>
                             <li><strong>14-Day Free Trial</strong><span class="badge-new">PLUS</span> - <span>Try PLUS free for 14 days before being charged. Cancel anytime during the trial.</span></li>
                             <li><strong>Regional Pricing</strong> - <span>Automatic price adjustment based on your location through Parity Deals</span></li>
-                            <li><strong>Italian & Portuguese</strong> - <span>Interface now available in Italian and Portuguese</span></li>
+                            <li><strong>Italian &amp; Portuguese</strong> - <span>Interface now available in Italian and Portuguese</span></li>
                         </ul>
                     </div>
                 </div>
@@ -1239,7 +1253,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">build</span> <span>Bug Fixes</span></h3>
                         <ul>
-                            <li><strong>Gmail Compatibility Fix</strong> - <span>Resolved "threadID element not found" error caused by Gmail UI changes</span></li>
+                            <li><strong>Gmail Compatibility Fix</strong> - <span>Resolved &quot;threadID element not found&quot; error caused by Gmail UI changes</span></li>
                         </ul>
 
                         <h3><span class="material-symbols-outlined">update</span> <span>Dependencies</span></h3>
@@ -1328,7 +1342,7 @@
 
                         <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Improvements</span></h3>
                         <ul>
-                            <li><strong>Visual & Design Enhancements</strong> - <span>Improved interface design and user experience</span></li>
+                            <li><strong>Visual &amp; Design Enhancements</strong> - <span>Improved interface design and user experience</span></li>
                         </ul>
                     </div>
                 </div>
@@ -1345,7 +1359,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">celebration</span> <span>Initial Release</span></h3>
                         <ul>
-                            <li><strong>Contact & Company Information</strong> - <span>View Odoo contact and company details directly in Gmail</span></li>
+                            <li><strong>Contact &amp; Company Information</strong> - <span>View Odoo contact and company details directly in Gmail</span></li>
                             <li><strong>CRM Opportunities</strong> - <span>View and create sales opportunities from your inbox</span></li>
                             <li><strong>Project Tasks</strong> - <span>View and create tasks associated with contacts</span></li>
                             <li><strong>Helpdesk Tickets</strong> - <span>View and create support tickets from emails</span></li>
@@ -1379,6 +1393,10 @@
             </div>
         </div>
     </section>
+
+    <!-- Footer -->
+    </main>
+
 
     <!-- Footer -->
     <footer class="footer">
@@ -1422,49 +1440,14 @@
         </div>
     </footer>
 
-    <!-- Language Switcher Script -->
+
+    
     <script>
     (function() {
-        // Configuration: Add new languages here
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
         var dropdown = document.getElementById('lang-dropdown');
         if (!dropdown) return;
 
         var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
-        var page = path.split('/').pop() || 'index.html';
-        if (page === '') page = 'index.html';
-
-        // Detect current language
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        // Build menu
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            link.href = currentLang.path ? '../' + lang.path + page : lang.path + page;
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
 
         // Toggle dropdown
         toggle.addEventListener('click', function(e) {
@@ -1483,7 +1466,8 @@
         });
     })();
     </script>
-    <!-- Menú de la cabecera (spec 099) -->
-    <script src="nav-menu.js"></script>
+    
+    
+
 </body>
 </html>

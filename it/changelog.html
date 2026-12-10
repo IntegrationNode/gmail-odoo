@@ -15,7 +15,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Cronologia rilasci e aggiornamenti per l'estensione Integrazione Odoo per Gmail. Segui nuove funzionalità, miglioramenti e correzioni bug.">
+    <meta name="description" content="Cronologia rilasci e aggiornamenti per l&#39;estensione Integrazione Odoo per Gmail. Segui nuove funzionalità, miglioramenti e correzioni bug.">
     <meta name="robots" content="index, follow">
 
     <!-- Canonical URL -->
@@ -49,7 +49,7 @@
     <title>Changelog - Integrazione Odoo per Gmail</title>
     <link rel="icon" type="image/png" href="../favicon.png">
     <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css?v=099">
+    <link rel="stylesheet" href="../style.css?v=5874035b">
     <style>
         .changelog-page {
             padding: var(--spacing-xl) 0;
@@ -225,6 +225,8 @@
             }
         }
     </style>
+
+    <script defer src="../nav-menu.js"></script>
 </head>
 <body>
     <!-- Header with Navigation -->
@@ -255,15 +257,27 @@
                             <span class="lang-current">IT</span>
                             <span class="material-symbols-outlined arrow">expand_more</span>
                         </button>
-                        <div class="lang-menu" role="menu"></div>
+                        <div class="lang-menu" role="menu">
+                            <a href="../changelog.html" role="menuitem" data-lang="en">English</a>
+                            <a href="../es/changelog.html" role="menuitem" data-lang="es">Español</a>
+                            <a href="../fr/changelog.html" role="menuitem" data-lang="fr">Français</a>
+                            <a href="../de/changelog.html" role="menuitem" data-lang="de">Deutsch</a>
+                            <a href="../pt/changelog.html" role="menuitem" data-lang="pt">Português</a>
+                            <a href="../nl/changelog.html" role="menuitem" data-lang="nl">Nederlands</a>
+                            <a href="../pl/changelog.html" role="menuitem" data-lang="pl">Polski</a>
+                        </div>
                     </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Apri menu" data-label-close="Chiudi menu">
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            aria-label="Apri menu" data-label-close="Chiudi menu">
                         <span class="material-symbols-outlined" aria-hidden="true">menu</span>
                     </button>
                 </div>
             </nav>
         </div>
     </header>
+
+    
+    <main>
 
     <!-- Changelog Content -->
     <section class="changelog-page">
@@ -371,7 +385,7 @@
                         <h3><span class="material-symbols-outlined">star</span> <span>Nuove Funzionalità</span></h3>
                         <ul>
                             <li><strong>Un pannello rinnovato</strong> - <span>Un design più pulito, con colori, caratteri e pulsanti simili a quelli di Gmail, e Impostazioni in sei sezioni. I tuoi dati di Odoo sono gli stessi, più facili da leggere.</span></li>
-                            <li><strong>Annulla dopo la registrazione</strong> - <span>Hai registrato l'email nel posto sbagliato? Fai clic su «Annulla» nell'avviso.</span></li>
+                            <li><strong>Annulla dopo la registrazione</strong> - <span>Hai registrato l&#39;email nel posto sbagliato? Fai clic su «Annulla» nell&#39;avviso.</span></li>
                             <li><strong>Odoo nella tua lingua</strong> - <span>Fasi, stati e solleciti appaiono con gli stessi nomi che vedi nel tuo Odoo.</span></li>
                             <li><strong>Primi passi</strong> - <span>Senza email aperta, il pannello mostra un breve elenco per iniziare. Ogni passo si spunta da solo man mano.</span></li>
                         </ul>
@@ -379,17 +393,17 @@
                         <ul>
                             <li><strong>Sezioni a pagine</strong> - <span>Tutti i record di ogni sezione, pagina per pagina, invece di fermarsi a 50.</span></li>
                             <li><strong>Nuovo nome: «Messaggi in Odoo»</strong> - <span>È la sezione «Attività recenti», con un nome più chiaro: le email e le note di Odoo in cui compare il contatto.</span></li>
-                            <li><strong>I solleciti a colpo d'occhio</strong> - <span>Quante fatture scadute ha il contatto e quando arriva il prossimo sollecito.</span></li>
+                            <li><strong>I solleciti a colpo d&#39;occhio</strong> - <span>Quante fatture scadute ha il contatto e quando arriva il prossimo sollecito.</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Miglioramenti</span></h3>
                         <ul>
                             <li><strong>Apri in Odoo in tutti i menu</strong> - <span>Il menu ⋮ di ogni record ora inizia con Apri in Odoo.</span></li>
                             <li><strong>Messaggi che dicono cosa fare</strong> - <span>Quando qualcosa non va, il pannello spiega cosa è successo e offre il pulsante che lo risolve.</span></li>
-                            <li><strong>Chi altro c'è nell'email</strong> - <span>Nel piano Gratis, la riga Altri contatti ora nomina le persone dell'email.</span></li>
+                            <li><strong>Chi altro c&#39;è nell&#39;email</strong> - <span>Nel piano Gratis, la riga Altri contatti ora nomina le persone dell&#39;email.</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">build</span> <span>Correzioni Bug</span></h3>
                         <ul>
-                            <li><strong>Notifiche di Odoo in tutti gli account Gmail</strong> - <span>Le notifiche ora ricevono l'etichetta in tutti gli account Gmail del browser, non solo nel primo.</span></li>
+                            <li><strong>Notifiche di Odoo in tutti gli account Gmail</strong> - <span>Le notifiche ora ricevono l&#39;etichetta in tutti gli account Gmail del browser, non solo nel primo.</span></li>
                             <li><strong>Connettersi quando il permesso era già concesso</strong> - <span>La connessione non fallisce più quando Chrome non può richiedere di nuovo un permesso già concesso, su Odoo Online o sul tuo server.</span></li>
                             <li><strong>Fatture scadute davvero scadute</strong> - <span>Il numero di scadute conta solo le fatture oltre la scadenza, con la data di oggi del tuo utente Odoo.</span></li>
                         </ul>
@@ -408,11 +422,11 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Nuove Funzionalità</span></h3>
                         <ul>
-                            <li><strong>Gmail si apre dopo l'installazione</strong> - <span>Se Gmail non è aperto quando installi l'estensione, si apre da solo con il pannello di Odoo pronto per la connessione.</span></li>
+                            <li><strong>Gmail si apre dopo l&#39;installazione</strong> - <span>Se Gmail non è aperto quando installi l&#39;estensione, si apre da solo con il pannello di Odoo pronto per la connessione.</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">build</span> <span>Correzioni Bug</span></h3>
                         <ul>
-                            <li><strong>I contatti creati in Odoo compaiono subito</strong> - <span>Se crei un contatto in Odoo dopo che il pannello ha mostrato «Contatto non trovato», riaprendo l'email ora compare, e crearlo dal pannello non duplica più un contatto già esistente.</span></li>
+                            <li><strong>I contatti creati in Odoo compaiono subito</strong> - <span>Se crei un contatto in Odoo dopo che il pannello ha mostrato «Contatto non trovato», riaprendo l&#39;email ora compare, e crearlo dal pannello non duplica più un contatto già esistente.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -429,12 +443,12 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Nuove Funzionalità</span></h3>
                         <ul>
-                            <li><strong>Rileva Odoo automaticamente</strong> - <span>Per connetterti basta un clic: il modulo di connessione trova l'istanza Odoo Online che hai aperto in un'altra scheda. Il campo della chiave API ora si trova in Opzioni avanzate.</span></li>
+                            <li><strong>Rileva Odoo automaticamente</strong> - <span>Per connetterti basta un clic: il modulo di connessione trova l&#39;istanza Odoo Online che hai aperto in un&#39;altra scheda. Il campo della chiave API ora si trova in Opzioni avanzate.</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">build</span> <span>Correzioni Bug</span></h3>
                         <ul>
                             <li><strong>Supporto per Odoo 20</strong> - <span>Gli avatar dei contatti e i loghi delle aziende si vedono correttamente su Odoo 20, e la sezione Ticket non scompare più quando il tuo helpdesk non ha un riferimento del ticket.</span></li>
-                            <li><strong>Licenza Plus più affidabile</strong> - <span>Plus non torna più a free a ogni sessione quando la tua licenza smette di essere valida, e un avviso ti indica quando l'attivazione di questo dispositivo è stata rimossa.</span></li>
+                            <li><strong>Licenza Plus più affidabile</strong> - <span>Plus non torna più a free a ogni sessione quando la tua licenza smette di essere valida, e un avviso ti indica quando l&#39;attivazione di questo dispositivo è stata rimossa.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -468,7 +482,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">thumb_up</span> <span>Miglioramenti</span></h3>
                         <ul>
-                            <li><strong>Le schede di Gmail aperte ti chiedono di ricaricare dopo un aggiornamento</strong> - <span>Quando l'estensione si aggiornava con Gmail aperto, la barra laterale smetteva di funzionare senza spiegazioni finché non ricaricavi la pagina. Ora mostra un avviso con un pulsante per ricaricare Gmail.</span></li>
+                            <li><strong>Le schede di Gmail aperte ti chiedono di ricaricare dopo un aggiornamento</strong> - <span>Quando l&#39;estensione si aggiornava con Gmail aperto, la barra laterale smetteva di funzionare senza spiegazioni finché non ricaricavi la pagina. Ora mostra un avviso con un pulsante per ricaricare Gmail.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -485,7 +499,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">thumb_up</span> <span>Miglioramenti</span></h3>
                         <ul>
-                            <li><strong>Funziona nelle schede di Gmail già aperte</strong> - <span>Se installi l'estensione con Gmail aperto, la barra laterale ora compare subito. Prima appariva solo dopo aver ricaricato la pagina.</span></li>
+                            <li><strong>Funziona nelle schede di Gmail già aperte</strong> - <span>Se installi l&#39;estensione con Gmail aperto, la barra laterale ora compare subito. Prima appariva solo dopo aver ricaricato la pagina.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -502,8 +516,8 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">build</span> <span>Correzioni Bug</span></h3>
                         <ul>
-                            <li><strong>Le impostazioni modificate restano salvate quando fai clic su Salva</strong> - <span>Interruttori come l'apertura automatica della barra laterale o l'auto-logging, cambiati prima di fare clic su Salva in Personalizzazione, tornavano al valore precedente. Ora restano come li hai impostati.</span></li>
-                            <li><strong>Un breve problema di connessione non nasconde più le tue sezioni</strong> - <span>Una breve interruzione della rete o di Odoo nascondeva opportunità, attività e ticket come se non avessi i permessi. Ora ricompaiono con l'email successiva.</span></li>
+                            <li><strong>Le impostazioni modificate restano salvate quando fai clic su Salva</strong> - <span>Interruttori come l&#39;apertura automatica della barra laterale o l&#39;auto-logging, cambiati prima di fare clic su Salva in Personalizzazione, tornavano al valore precedente. Ora restano come li hai impostati.</span></li>
+                            <li><strong>Un breve problema di connessione non nasconde più le tue sezioni</strong> - <span>Una breve interruzione della rete o di Odoo nascondeva opportunità, attività e ticket come se non avessi i permessi. Ora ricompaiono con l&#39;email successiva.</span></li>
                             <li><strong>Gli errori di connessione dicono cosa è successo</strong> - <span>Gli errori di rete, proxy o firewall comparivano come errore interno di Odoo o come risposta inattesa. Ora dicono cosa è successo e cosa controllare.</span></li>
                             <li><strong>La tua chiave API resta salvata in caso di errori estranei</strong> - <span>La chiave API salvata poteva essere eliminata quando si metteva in mezzo un proxy o un altro errore. Ora viene eliminata solo se Odoo la rifiuta davvero.</span></li>
                         </ul>
@@ -526,7 +540,7 @@
                         </ul>
                         <h3><span class="material-symbols-outlined">build</span> <span>Correzioni Bug</span></h3>
                         <ul>
-                            <li><strong>Il pannello si apre anche se un dato del messaggio non è leggibile</strong> - <span>Se un dato secondario del messaggio, come la data, non poteva essere letto dalla pagina, il pannello restava vuoto. Ora si apre con tutto il resto e registrare un'email non dipende più da quel dato.</span></li>
+                            <li><strong>Il pannello si apre anche se un dato del messaggio non è leggibile</strong> - <span>Se un dato secondario del messaggio, come la data, non poteva essere letto dalla pagina, il pannello restava vuoto. Ora si apre con tutto il resto e registrare un&#39;email non dipende più da quel dato.</span></li>
                             <li><strong>Le impostazioni si aprono al primo clic</strong> - <span>Dopo aver usato il menu delle impostazioni, i pannelli Impostazioni e Account richiedevano un secondo clic per rispondere. Ora si aprono subito.</span></li>
                         </ul>
                     </div>
@@ -544,7 +558,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">build</span> <span>Correzioni Bug</span></h3>
                         <ul>
-                            <li><strong>Il pannello si apre nelle email lente a caricare</strong> - <span>Quando Gmail non aveva finito di mostrare il messaggio, il pannello restava bloccato su quell'email senza spiegazioni. Ora si apre normalmente.</span></li>
+                            <li><strong>Il pannello si apre nelle email lente a caricare</strong> - <span>Quando Gmail non aveva finito di mostrare il messaggio, il pannello restava bloccato su quell&#39;email senza spiegazioni. Ora si apre normalmente.</span></li>
                             <li><strong>Gli allegati che non arrivano vengono segnalati</strong> - <span>Se un file non può essere allegato al record, un avviso lo indica invece di fallire in silenzio.</span></li>
                             <li><strong>Un file fallito non blocca più gli altri</strong> - <span>Quando un allegato falliva, i file rimanenti non venivano mai caricati. Ora sì.</span></li>
                         </ul>
@@ -563,7 +577,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Nuove Funzionalità</span></h3>
                         <ul>
-                            <li><strong>Gli ordini confermati del contatto</strong><span class="badge-new">PLUS</span> - <span>Una nuova sezione elenca gli ordini di vendita già confermati del contatto. Finora un ordine usciva dalla sezione Preventivi nel momento della conferma e non compariva in nessun'altra, così le email su consegna, fatturazione o problemi potevano essere registrate solo sul contatto. Ogni riga mostra il riferimento dell'ordine, l'importo totale e la data, e puoi registrare l'email sull'ordine.</span></li>
+                            <li><strong>Gli ordini confermati del contatto</strong><span class="badge-new">PLUS</span> - <span>Una nuova sezione elenca gli ordini di vendita già confermati del contatto. Finora un ordine usciva dalla sezione Preventivi nel momento della conferma e non compariva in nessun&#39;altra, così le email su consegna, fatturazione o problemi potevano essere registrate solo sul contatto. Ogni riga mostra il riferimento dell&#39;ordine, l&#39;importo totale e la data, e puoi registrare l&#39;email sull&#39;ordine.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -601,12 +615,12 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Nuove Funzionalità</span></h3>
                         <ul>
-                            <li><strong>Menu di azioni su ogni record</strong> - <span>Passa il mouse su un'opportunità, un'attività o un ticket per aprire un menu con le azioni disponibili per quel record: copiare un link diretto e attivare o disattivare la registrazione automatica, che prima occupava spazio nella riga.</span></li>
-                            <li><strong>Preventivi in attesa di una decisione</strong><span class="badge-new">PLUS</span> - <span>Una nuova sezione elenca i preventivi del contatto in bozza e inviati, divisi in base a chi deve agire: non ancora inviati o in attesa del cliente. Ogni riga mostra l'importo e da quanto tempo è in attesa o quando scade, e puoi registrare l'email su un preventivo o crearne uno nuovo e completarlo in Odoo.</span></li>
+                            <li><strong>Menu di azioni su ogni record</strong> - <span>Passa il mouse su un&#39;opportunità, un&#39;attività o un ticket per aprire un menu con le azioni disponibili per quel record: copiare un link diretto e attivare o disattivare la registrazione automatica, che prima occupava spazio nella riga.</span></li>
+                            <li><strong>Preventivi in attesa di una decisione</strong><span class="badge-new">PLUS</span> - <span>Una nuova sezione elenca i preventivi del contatto in bozza e inviati, divisi in base a chi deve agire: non ancora inviati o in attesa del cliente. Ogni riga mostra l&#39;importo e da quanto tempo è in attesa o quando scade, e puoi registrare l&#39;email su un preventivo o crearne uno nuovo e completarlo in Odoo.</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">build</span> <span>Correzioni Bug</span></h3>
                         <ul>
-                            <li><strong>I contatti si trovano indipendentemente dalle maiuscole</strong> - <span>Un'email salvata in Odoo con le maiuscole ora corrisponde al mittente e mostra la sua scheda.</span></li>
+                            <li><strong>I contatti si trovano indipendentemente dalle maiuscole</strong> - <span>Un&#39;email salvata in Odoo con le maiuscole ora corrisponde al mittente e mostra la sua scheda.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -623,7 +637,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Miglioramenti</span></h3>
                         <ul>
-                            <li><strong>Le azioni di creazione ora mostrano l'avanzamento</strong> - <span>La creazione di un'opportunità, attività o ticket ora mostra uno stato di elaborazione e i clic ripetuti rapidi non creano più record duplicati in Odoo.</span></li>
+                            <li><strong>Le azioni di creazione ora mostrano l&#39;avanzamento</strong> - <span>La creazione di un&#39;opportunità, attività o ticket ora mostra uno stato di elaborazione e i clic ripetuti rapidi non creano più record duplicati in Odoo.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -658,7 +672,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">build</span> <span>Correzioni Bug</span></h3>
                         <ul>
-                            <li><strong>Attività su Odoo 17</strong> - <span>Risolto l'errore che impediva il caricamento della sezione Attività su Odoo 17.</span></li>
+                            <li><strong>Attività su Odoo 17</strong> - <span>Risolto l&#39;errore che impediva il caricamento della sezione Attività su Odoo 17.</span></li>
                             <li><strong>Attività e dati di contatto coerenti</strong> - <span>Le attività chiuse restano nascoste e i campi di contatto si caricano correttamente, indipendentemente dal piano o dalla versione di Odoo.</span></li>
                         </ul>
                     </div>
@@ -676,7 +690,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Nuove Funzionalità</span></h3>
                         <ul>
-                            <li><strong>Connettiti senza chiave API</strong> - <span>Configura l'estensione usando la tua sessione Odoo attiva: non serve più generare e incollare una chiave API. La chiave API resta facoltativa ed è necessaria solo per abilitare la registrazione automatica in background.</span></li>
+                            <li><strong>Connettiti senza chiave API</strong> - <span>Configura l&#39;estensione usando la tua sessione Odoo attiva: non serve più generare e incollare una chiave API. La chiave API resta facoltativa ed è necessaria solo per abilitare la registrazione automatica in background.</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">thumb_up</span> <span>Miglioramenti</span></h3>
                         <ul>
@@ -716,12 +730,12 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Nuove Funzionalità</span></h3>
                         <ul>
-                            <li><strong>Fatture scadute a colpo d'occhio</strong> - <span>Financial Insights ora evidenzia l'importo scaduto e il numero di fatture per ogni contatto. Su Enterprise con il Sollecito pagamenti attivo, mostra anche la data del prossimo promemoria e il livello di sollecito.</span></li>
+                            <li><strong>Fatture scadute a colpo d&#39;occhio</strong> - <span>Financial Insights ora evidenzia l&#39;importo scaduto e il numero di fatture per ogni contatto. Su Enterprise con il Sollecito pagamenti attivo, mostra anche la data del prossimo promemoria e il livello di sollecito.</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">thumb_up</span> <span>Miglioramenti</span></h3>
                         <ul>
-                            <li><strong>Etichette finanziarie più chiare</strong> - <span>"Credito" è stato rinominato in "Da incassare" e "Debito" in "Da pagare" per allinearsi alla terminologia contabile standard.</span></li>
-                            <li><strong>Configurazione su host Odoo multi-tenant</strong> - <span>La configurazione ora funziona sugli host Odoo multi-tenant propagando l'identificatore del database nella richiesta di autenticazione.</span></li>
+                            <li><strong>Etichette finanziarie più chiare</strong> - <span>&quot;Credito&quot; è stato rinominato in &quot;Da incassare&quot; e &quot;Debito&quot; in &quot;Da pagare&quot; per allinearsi alla terminologia contabile standard.</span></li>
+                            <li><strong>Configurazione su host Odoo multi-tenant</strong> - <span>La configurazione ora funziona sugli host Odoo multi-tenant propagando l&#39;identificatore del database nella richiesta di autenticazione.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -738,12 +752,12 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Nuove Funzionalità</span></h3>
                         <ul>
-                            <li><strong>Azioni rapide sui contatti</strong> - <span>Copia l'email o il telefono, o componi un nuovo messaggio, con un clic da qualsiasi contatto in Contatti correlati.</span></li>
-                            <li><strong>Marche temporali e collegamenti diretti nelle attività</strong> - <span>Passa il mouse su una data in Attività recenti per vedere l'ora esatta, e clicca per aprire il record correlato. Su Odoo 18 e successivi, il clic salta direttamente a quel messaggio specifico all'interno del record.</span></li>
+                            <li><strong>Azioni rapide sui contatti</strong> - <span>Copia l&#39;email o il telefono, o componi un nuovo messaggio, con un clic da qualsiasi contatto in Contatti correlati.</span></li>
+                            <li><strong>Marche temporali e collegamenti diretti nelle attività</strong> - <span>Passa il mouse su una data in Attività recenti per vedere l&#39;ora esatta, e clicca per aprire il record correlato. Su Odoo 18 e successivi, il clic salta direttamente a quel messaggio specifico all&#39;interno del record.</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">thumb_up</span> <span>Miglioramenti</span></h3>
                         <ul>
-                            <li><strong>Messaggi di errore più chiari durante la configurazione</strong> - <span>Quando l'URL Odoo non è valido o si trova dietro un proxy che restituisce una pagina HTML di errore, la barra laterale ora mostra un suggerimento utile invece della risposta HTML grezza.</span></li>
+                            <li><strong>Messaggi di errore più chiari durante la configurazione</strong> - <span>Quando l&#39;URL Odoo non è valido o si trova dietro un proxy che restituisce una pagina HTML di errore, la barra laterale ora mostra un suggerimento utile invece della risposta HTML grezza.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -777,7 +791,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">thumb_up</span> <span>Miglioramenti</span></h3>
                         <ul>
-                            <li><span>Rilevamento dei duplicati più affidabile tra il log manuale e l'auto-logging</span></li>
+                            <li><span>Rilevamento dei duplicati più affidabile tra il log manuale e l&#39;auto-logging</span></li>
                         </ul>
                     </div>
                 </div>
@@ -794,21 +808,21 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Nuove Funzionalità</span></h3>
                         <ul>
-                            <li><strong>Auto-logging (beta privata)</strong><span class="badge-new">PLUS</span> - <span>Smetti di cliccare "log" ad ogni risposta:</span>
+                            <li><strong>Auto-logging (beta privata)</strong><span class="badge-new">PLUS</span> - <span>Smetti di cliccare &quot;log&quot; ad ogni risposta:</span>
                                 <ul>
                                     <li><span>Collega un thread una volta e i messaggi successivi vengono registrati automaticamente nel tuo lead, attività, ticket o contatto</span></li>
                                     <li><span>Una stessa email può lasciare traccia su più record contemporaneamente (un lead E un ticket, ad esempio)</span></li>
-                                    <li><span>Distingui a colpo d'occhio quali email hai registrato tu e quali sono entrate automaticamente</span></li>
+                                    <li><span>Distingui a colpo d&#39;occhio quali email hai registrato tu e quali sono entrate automaticamente</span></li>
                                     <li><span>Sai in qualsiasi momento quanti thread vengono seguiti</span></li>
                                     <li><span>Se qualcosa va storto, lo vedi in Settings prima che diventi un problema</span></li>
                                 </ul>
                             </li>
                             <li><strong>Supporto multi-azienda</strong><span class="badge-new">PLUS</span> - <span>Lavora in tutte le tue aziende Odoo senza uscire da Gmail:</span>
                                 <ul>
-                                    <li><span>Cambia tra le tue aziende Odoo direttamente dall'header del sidebar</span></li>
+                                    <li><span>Cambia tra le tue aziende Odoo direttamente dall&#39;header del sidebar</span></li>
                                     <li><span>Crea lead, attività e ticket senza sbagliare azienda — vanno sempre in quella attiva</span></li>
-                                    <li><span>Evita contatti duplicati: se quel cliente esiste già in un'altra delle tue aziende, l'estensione ti avvisa prima di crearne uno</span></li>
-                                    <li><span>Decidi cosa fare quando l'azienda di un cliente è in un'altra Odoo: condividere, replicarla qui o creare un contatto indipendente</span></li>
+                                    <li><span>Evita contatti duplicati: se quel cliente esiste già in un&#39;altra delle tue aziende, l&#39;estensione ti avvisa prima di crearne uno</span></li>
+                                    <li><span>Decidi cosa fare quando l&#39;azienda di un cliente è in un&#39;altra Odoo: condividere, replicarla qui o creare un contatto indipendente</span></li>
                                 </ul>
                             </li>
                         </ul>
@@ -827,7 +841,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">thumb_up</span> <span>Miglioramenti</span></h3>
                         <ul>
-                            <li><strong>Dettagli errore</strong> — <span>I messaggi di errore ora includono un'opzione "Mostra dettagli" che rivela la risposta tecnica del server, rendendo più semplice segnalare problemi senza aprire gli strumenti di sviluppo del browser.</span></li>
+                            <li><strong>Dettagli errore</strong> — <span>I messaggi di errore ora includono un&#39;opzione &quot;Mostra dettagli&quot; che rivela la risposta tecnica del server, rendendo più semplice segnalare problemi senza aprire gli strumenti di sviluppo del browser.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -844,7 +858,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">build</span> <span>Correzioni Bug</span></h3>
                         <ul>
-                            <li><span>Risolto l'errore "Errore imprevisto" durante il salvataggio di contatti da email con nome del mittente vuoto</span></li>
+                            <li><span>Risolto l&#39;errore &quot;Errore imprevisto&quot; durante il salvataggio di contatti da email con nome del mittente vuoto</span></li>
                         </ul>
                     </div>
                 </div>
@@ -965,8 +979,8 @@
                         <ul>
                             <li><strong>Organizzazione Notifiche</strong><span class="badge-new">PLUS</span> - <span>Un nuovo set di strumenti per gestire le notifiche Odoo in Gmail:</span>
                                 <ul>
-                                    <li><span>Badge modulo (Attività, Ticket, Opportunità...) appaiono sulle email di notifica per identificarle a colpo d'occhio</span></li>
-                                    <li><span>Badge "Menzionato" evidenzia le email in cui qualcuno ti ha taggato — rosso se non letto, grigio se letto (richiede Vista Conversazione)</span></li>
+                                    <li><span>Badge modulo (Attività, Ticket, Opportunità...) appaiono sulle email di notifica per identificarle a colpo d&#39;occhio</span></li>
+                                    <li><span>Badge &quot;Menzionato&quot; evidenzia le email in cui qualcuno ti ha taggato — rosso se non letto, grigio se letto (richiede Vista Conversazione)</span></li>
                                     <li><span>Scorciatoia di accesso rapido nella barra laterale di Gmail per filtrare tutte le notifiche Odoo</span></li>
                                     <li><span>Completamente configurabile — attiva o disattiva ogni funzione di notifica indipendentemente nelle Impostazioni</span></li>
                                 </ul>
@@ -1012,7 +1026,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Miglioramenti</span></h3>
                         <ul>
-                            <li><strong>Allegati alla creazione record</strong> - <span>Gli allegati dell'email vengono caricati automaticamente durante la creazione di attività, opportunità e ticket</span></li>
+                            <li><strong>Allegati alla creazione record</strong> - <span>Gli allegati dell&#39;email vengono caricati automaticamente durante la creazione di attività, opportunità e ticket</span></li>
                         </ul>
                     </div>
                 </div>
@@ -1029,7 +1043,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">bug_report</span> <span>Correzioni Bug</span></h3>
                         <ul>
-                            <li><strong>Data email</strong> - <span>La data originale dell'email viene ora preservata durante la registrazione nel chatter Odoo</span></li>
+                            <li><strong>Data email</strong> - <span>La data originale dell&#39;email viene ora preservata durante la registrazione nel chatter Odoo</span></li>
                             <li><strong>Rilevamento contatto</strong> - <span>Corretto il rilevamento del contatto dopo modifiche al DOM di Gmail (es. eliminazione di un messaggio da una conversazione)</span></li>
                         </ul>
                     </div>
@@ -1047,13 +1061,13 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Miglioramenti</span></h3>
                         <ul>
-                            <li><strong>Rilevamento duplicati</strong> - <span>Rilevamento intelligente dei duplicati durante la registrazione delle email, mostrando chi l'ha già registrata</span></li>
+                            <li><strong>Rilevamento duplicati</strong> - <span>Rilevamento intelligente dei duplicati durante la registrazione delle email, mostrando chi l&#39;ha già registrata</span></li>
                             <li><strong>Registrazione email</strong> - <span>Le email registrate ora appaiono correttamente nelle Attività Recenti</span></li>
                         </ul>
                         <h3><span class="material-symbols-outlined">bug_report</span> <span>Correzioni Bug</span></h3>
                         <ul>
                             <li><strong>Simbolo valuta</strong> - <span>Corretta la visualizzazione della valuta nel raggruppamento delle opportunità per fase</span></li>
-                            <li><strong>API Odoo 19.1</strong> - <span>Corretti problemi di compatibilità con l'API JSON di Odoo 19.1</span></li>
+                            <li><strong>API Odoo 19.1</strong> - <span>Corretti problemi di compatibilità con l&#39;API JSON di Odoo 19.1</span></li>
                         </ul>
                     </div>
                 </div>
@@ -1077,7 +1091,7 @@
                         </ul>
                         <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Miglioramenti</span></h3>
                         <ul>
-                            <li><strong>Aggiornamento Interfaccia</strong> - <span>Pulsanti e tooltip ridisegnati per un'interfaccia più pulita e coerente</span></li>
+                            <li><strong>Aggiornamento Interfaccia</strong> - <span>Pulsanti e tooltip ridisegnati per un&#39;interfaccia più pulita e coerente</span></li>
                         </ul>
                     </div>
                 </div>
@@ -1129,9 +1143,9 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Nuove Funzionalità</span></h3>
                         <ul>
-                            <li><strong>Compatibilità Odoo 19.1</strong> - <span>Funziona perfettamente con l'ultima versione di Odoo</span></li>
+                            <li><strong>Compatibilità Odoo 19.1</strong> - <span>Funziona perfettamente con l&#39;ultima versione di Odoo</span></li>
                             <li><strong>Lingua Olandese</strong> - <span>Interfaccia ora disponibile in olandese (Nederlands)</span></li>
-                            <li><strong>Analisi Anonime</strong> - <span>Ora raccogliamo dati di utilizzo anonimi per migliorare l'estensione. Non vengono raccolte informazioni personali. Puoi disattivare in qualsiasi momento nelle Impostazioni.</span></li>
+                            <li><strong>Analisi Anonime</strong> - <span>Ora raccogliamo dati di utilizzo anonimi per migliorare l&#39;estensione. Non vengono raccolte informazioni personali. Puoi disattivare in qualsiasi momento nelle Impostazioni.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -1167,8 +1181,8 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Nuove Funzionalità</span></h3>
                         <ul>
-                            <li><strong>Visualizzazione Versione</strong> - <span>Vedi la versione dell'estensione direttamente nell'interfaccia</span></li>
-                            <li><strong>Guida Utente Localizzata</strong> - <span>La guida utente si apre nella lingua dell'utente</span></li>
+                            <li><strong>Visualizzazione Versione</strong> - <span>Vedi la versione dell&#39;estensione direttamente nell&#39;interfaccia</span></li>
+                            <li><strong>Guida Utente Localizzata</strong> - <span>La guida utente si apre nella lingua dell&#39;utente</span></li>
                             <li><strong>Pulsante Feedback</strong> - <span>Invia facilmente feedback dal menu impostazioni per aiutarci a migliorare</span></li>
                         </ul>
 
@@ -1191,7 +1205,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Nuove Funzionalità</span></h3>
                         <ul>
-                            <li><strong>Indicatore Visivo per Email Registrate</strong> - <span>Vedi a colpo d'occhio quali email sono già state registrate in un record</span></li>
+                            <li><strong>Indicatore Visivo per Email Registrate</strong> - <span>Vedi a colpo d&#39;occhio quali email sono già state registrate in un record</span></li>
                             <li><strong>Configurazione Livelli di Citazione</strong><span class="badge-new">PLUS</span> - <span>Controlla quanta cronologia della conversazione includere quando registri le email</span></li>
                         </ul>
                     </div>
@@ -1209,7 +1223,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Nuove Funzionalità</span></h3>
                         <ul>
-                            <li><strong>Supporto Multilingua</strong> - <span>Traduzione completa dell'interfaccia (Inglese, Spagnolo, Francese, Tedesco)</span></li>
+                            <li><strong>Supporto Multilingua</strong> - <span>Traduzione completa dell&#39;interfaccia (Inglese, Spagnolo, Francese, Tedesco)</span></li>
                         </ul>
 
                         <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Miglioramenti</span></h3>
@@ -1239,7 +1253,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">build</span> <span>Correzioni Bug</span></h3>
                         <ul>
-                            <li><strong>Correzione Compatibilità Gmail</strong> - <span>Risolto errore "threadID element not found" causato da modifiche all'interfaccia Gmail</span></li>
+                            <li><strong>Correzione Compatibilità Gmail</strong> - <span>Risolto errore &quot;threadID element not found&quot; causato da modifiche all&#39;interfaccia Gmail</span></li>
                         </ul>
 
                         <h3><span class="material-symbols-outlined">update</span> <span>Dipendenze</span></h3>
@@ -1264,7 +1278,7 @@
                             <li><strong>Intestazioni Email Stile Gmail</strong> - <span>I log email ora mostrano intestazioni strutturate (da/a/data/oggetto) per una migliore leggibilità</span></li>
                             <li><strong>Rilevamento Email Duplicate</strong> - <span>Previene la registrazione accidentale della stessa email più volte in un record</span></li>
                             <li><strong>Contatti Correlati Migliorati</strong><span class="badge-new">PLUS</span> - <span>Ora mostra titoli di lavoro e layout migliorato con icone per email e telefono</span></li>
-                            <li><strong>Tooltip Condizionali</strong> - <span>I tooltip appaiono solo quando il testo è troncato, riducendo il disordine dell'interfaccia</span></li>
+                            <li><strong>Tooltip Condizionali</strong> - <span>I tooltip appaiono solo quando il testo è troncato, riducendo il disordine dell&#39;interfaccia</span></li>
                         </ul>
 
                         <h3><span class="material-symbols-outlined">build</span> <span>Correzioni Bug</span></h3>
@@ -1286,7 +1300,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Miglioramenti</span></h3>
                         <ul>
-                            <li><strong>Supporto Odoo v19</strong> - <span>Piena compatibilità con l'ultima versione di Odoo</span></li>
+                            <li><strong>Supporto Odoo v19</strong> - <span>Piena compatibilità con l&#39;ultima versione di Odoo</span></li>
                             <li><strong>Migliore Esperienza Impostazioni</strong> - <span>Impostazioni ridisegnate con navigazione più facile</span></li>
                             <li><strong>Comportamento Ricerca Migliorato</strong><span class="badge-new">PLUS</span> - <span>La cancellazione della ricerca ora reimposta correttamente la vista iniziale</span></li>
                             <li><strong>Istruzioni Setup più Chiare</strong> - <span>Guida migliorata per la configurazione della chiave API</span></li>
@@ -1328,7 +1342,7 @@
 
                         <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Miglioramenti</span></h3>
                         <ul>
-                            <li><strong>Miglioramenti Visivi e Design</strong> - <span>Design dell'interfaccia e esperienza utente migliorati</span></li>
+                            <li><strong>Miglioramenti Visivi e Design</strong> - <span>Design dell&#39;interfaccia e esperienza utente migliorati</span></li>
                         </ul>
                     </div>
                 </div>
@@ -1369,7 +1383,7 @@
             <!-- CTA Section -->
             <div class="pricing-cta" style="margin-top: var(--spacing-xl); border-radius: var(--radius-lg);">
                 <div class="container">
-                    <h2>Pronto a provare l'ultima versione?</h2>
+                    <h2>Pronto a provare l&#39;ultima versione?</h2>
                     <p>Inizia con il nostro piano Gratis o passa a PLUS per funzionalità avanzate.</p>
                     <div class="cta-buttons">
                         <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=changelog_cta" target="_blank" class="btn btn-primary btn-lg">Installa Estensione</a>
@@ -1379,6 +1393,10 @@
             </div>
         </div>
     </section>
+
+    <!-- Footer -->
+    </main>
+
 
     <!-- Footer -->
     <footer class="footer">
@@ -1422,49 +1440,14 @@
         </div>
     </footer>
 
-    <!-- Language Switcher Script -->
+
+    
     <script>
     (function() {
-        // Configuration: Add new languages here
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
         var dropdown = document.getElementById('lang-dropdown');
         if (!dropdown) return;
 
         var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
-        var page = path.split('/').pop() || 'index.html';
-        if (page === '') page = 'index.html';
-
-        // Detect current language
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        // Build menu
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            link.href = currentLang.path ? '../' + lang.path + page : lang.path + page;
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
 
         // Toggle dropdown
         toggle.addEventListener('click', function(e) {
@@ -1483,7 +1466,8 @@
         });
     })();
     </script>
-    <!-- Menú de la cabecera (spec 099) -->
-    <script src="../nav-menu.js"></script>
+    
+    
+
 </body>
 </html>

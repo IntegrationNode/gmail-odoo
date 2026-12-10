@@ -7,7 +7,7 @@
     "build": "node construir.js",
     "dev": "node construir.js --dev",
     "comparar": "node herramientas/comparar/comparar.js",
-    "test": "node --test test/",
+    "test": "node --test test/*.test.js",
     "optimize:assets": "bash scripts/optimize-assets.sh"
   },
   "devDependencies": {

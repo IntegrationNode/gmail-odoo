@@ -49,7 +49,9 @@
     <title>Política de Privacidade - Integração Odoo para Gmail</title>
     <link rel="icon" type="image/png" href="../favicon.png">
     <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css?v=099">
+    <link rel="stylesheet" href="../style.css?v=5874035b">
+
+    <script defer src="../nav-menu.js"></script>
 </head>
 <body>
     <!-- Header with Navigation -->
@@ -80,15 +82,27 @@
                             <span class="lang-current">PT</span>
                             <span class="material-symbols-outlined arrow">expand_more</span>
                         </button>
-                        <div class="lang-menu" role="menu"></div>
+                        <div class="lang-menu" role="menu">
+                            <a href="../privacy.html" role="menuitem" data-lang="en">English</a>
+                            <a href="../es/privacy.html" role="menuitem" data-lang="es">Español</a>
+                            <a href="../fr/privacy.html" role="menuitem" data-lang="fr">Français</a>
+                            <a href="../de/privacy.html" role="menuitem" data-lang="de">Deutsch</a>
+                            <a href="../it/privacy.html" role="menuitem" data-lang="it">Italiano</a>
+                            <a href="../nl/privacy.html" role="menuitem" data-lang="nl">Nederlands</a>
+                            <a href="../pl/privacy.html" role="menuitem" data-lang="pl">Polski</a>
+                        </div>
                     </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Abrir menu" data-label-close="Fechar menu">
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            aria-label="Abrir menu" data-label-close="Fechar menu">
                         <span class="material-symbols-outlined" aria-hidden="true">menu</span>
                     </button>
                 </div>
             </nav>
         </div>
     </header>
+
+    
+    <main>
 
     <div class="privacy-page">
         <div class="container">
@@ -97,7 +111,7 @@
 
             <section class="policy-section">
                 <h2>Visão Geral</h2>
-                <p>Integração Odoo para Gmail ("a Extensão") está comprometida em proteger sua privacidade. Esta política de privacidade explica como a Extensão coleta, usa e protege suas informações.</p>
+                <p>Integração Odoo para Gmail (&quot;a Extensão&quot;) está comprometida em proteger sua privacidade. Esta política de privacidade explica como a Extensão coleta, usa e protege suas informações.</p>
                 <p><span>Esta política também cobre dois formulários de integrationnode.com, a lista de espera do Outlook e o formulário de contato dos serviços de consultoria: veja</span> <a href="#website-forms">Formulários dos nossos sites</a>.</p>
                 <p><strong>Desenvolvedor:</strong> OdooIntegrations Team</p>
             </section>
@@ -127,7 +141,7 @@
                 </ul>
 
                 <h3>Dados Acessados para o Registro Automático (Opcional)</h3>
-                <p>O registro automático é um recurso opcional. A Extensão só acessa esses dados depois que você concede acesso ao Gmail em Configurações > Registro de e-mails («Conectar o Gmail») e vincula explicitamente uma conversa a um registro do Odoo. Depois que uma conversa é vinculada, a Extensão usa a API do Gmail do Google para:</p>
+                <p>O registro automático é um recurso opcional. A Extensão só acessa esses dados depois que você concede acesso ao Gmail em Configurações &gt; Registro de e-mails («Conectar o Gmail») e vincula explicitamente uma conversa a um registro do Odoo. Depois que uma conversa é vinculada, a Extensão usa a API do Gmail do Google para:</p>
                 <ul>
                     <li>Verificar periodicamente os identificadores das novas mensagens da sua conta para encontrar as das conversas que você vinculou (apenas enquanto houver pelo menos uma conversa vinculada)</li>
                     <li>Ler o assunto, o remetente, os destinatários, a data e o corpo das novas mensagens dessas conversas</li>
@@ -148,7 +162,7 @@
                 </ul>
 
                 <h3>Abas do Odoo abertas</h3>
-                <p>Ao clicar em "Detectar Odoo automaticamente", a extensão lê os endereços das abas do odoo.com abertas neste navegador, apenas para lhe oferecer a sua instância. Não lê o seu conteúdo, e os endereços não são guardados nem enviados.</p>
+                <p>Ao clicar em &quot;Detectar Odoo automaticamente&quot;, a extensão lê os endereços das abas do odoo.com abertas neste navegador, apenas para lhe oferecer a sua instância. Não lê o seu conteúdo, e os endereços não são guardados nem enviados.</p>
             </section>
 
             <section class="policy-section">
@@ -156,8 +170,8 @@
                 <p>A Extensão usa suas informações exclusivamente para os seguintes propósitos:</p>
                 <ul>
                     <li><strong>Exibir Informações de Contato:</strong> <span>Mostrar detalhes relevantes de contatos Odoo na barra lateral do Gmail</span></li>
-                    <li><strong>Criar Registros Odoo:</strong> <span>Quando você clica nos botões "Criar", o conteúdo do e-mail é enviado para sua instância Odoo para criar oportunidades, tarefas ou tickets</span></li>
-                    <li><strong>Registrar E-mails:</strong> <span>Quando você clica nos botões "Registrar E-mail", o conteúdo do e-mail é salvo no chatter da sua instância Odoo</span></li>
+                    <li><strong>Criar Registros Odoo:</strong> <span>Quando você clica nos botões &quot;Criar&quot;, o conteúdo do e-mail é enviado para sua instância Odoo para criar oportunidades, tarefas ou tickets</span></li>
+                    <li><strong>Registrar E-mails:</strong> <span>Quando você clica nos botões &quot;Registrar E-mail&quot;, o conteúdo do e-mail é salvo no chatter da sua instância Odoo</span></li>
                     <li><strong>Pesquisar e Filtrar:</strong> <span>Pesquisar em oportunidades, tarefas e tickets associados a contatos</span></li>
                     <li><strong>Cache:</strong> <span>Armazenar temporariamente respostas da API Odoo localmente para melhorar o desempenho</span></li>
                     <li><strong>Registro Automático:</strong> <span>Quando você ativa o registro automático em um registro, a Extensão verifica a sua conta do Gmail em segundo plano em busca de novos e-mails na conversa vinculada e os publica como notas internas na sua instância Odoo</span></li>
@@ -198,12 +212,12 @@
                 <p>A Extensão usa PostHog (https://posthog.com/) para análises de uso. O PostHog nos ajuda a entender como a extensão é usada e identificar problemas. Os dados coletados incluem:</p>
                 <ul>
                     <li>Identificador de instalação (um código aleatório). Se você ativar o PLUS, ele é associado à sua licença.</li>
-                    <li>Eventos de uso de funcionalidades (ex: "e-mail registrado", "registro criado")</li>
+                    <li>Eventos de uso de funcionalidades (ex: &quot;e-mail registrado&quot;, &quot;registro criado&quot;)</li>
                     <li>Relatórios de erros para depuração, sem conteúdo de e-mails (veja Relatórios de falhas, mais abaixo)</li>
                     <li>Um indicador booleano que informa se o seu usuário do Odoo tem acesso a mais de uma empresa (usado para saber se os recursos multiempresa são relevantes). A lista de empresas e os seus nomes NÃO são enviados.</li>
                 </ul>
                 <p><strong>Política de Privacidade do PostHog:</strong> <a href="https://posthog.com/privacy" target="_blank">https://posthog.com/privacy</a></p>
-                <p><strong>Desativar:</strong> <span>Você pode desativar as análises de uso a qualquer momento em Configurações > Geral («Compartilhar dados de uso anônimos»). Essa configuração abrange a maioria das estatísticas de uso; os relatórios de falhas (descritos abaixo) e alguns eventos de serviço, como uma mudança de plano, são enviados de qualquer forma.</span></p>
+                <p><strong>Desativar:</strong> <span>Você pode desativar as análises de uso a qualquer momento em Configurações &gt; Geral («Compartilhar dados de uso anônimos»). Essa configuração abrange a maioria das estatísticas de uso; os relatórios de falhas (descritos abaixo) e alguns eventos de serviço, como uma mudança de plano, são enviados de qualquer forma.</span></p>
                 <p><strong>Relatórios de falhas:</strong> <span>Os relatórios de falhas são enviados independentemente da configuração de análises, porque descrevem o estado do aplicativo e não a sua atividade. Cada relatório contém a mensagem de erro e os seus detalhes técnicos, as versões da Extensão e do Odoo e o identificador aleatório de instalação — nunca conteúdo de e-mails ou credenciais. Se o erro vier do seu Odoo, o relatório inclui a mensagem de erro do Odoo, que pode conter o endereço da sua instância. A base legal é o nosso interesse legítimo em detectar e corrigir falhas. Se você tem ou teve o PLUS, pode se opor a qualquer momento escrevendo, a partir do e-mail da sua licença, para</span> <a href="mailto:odoointegrations.team@gmail.com">odoointegrations.team@gmail.com</a>.</p>
             </section>
 
@@ -214,7 +228,7 @@
                 <ul>
                     <li><strong>Sua Instância Odoo:</strong> <span>A Extensão envia solicitações de API para a URL da instância Odoo que você configura para recuperar e criar registros</span></li>
                     <li><strong>Polar:</strong> <span>Apenas para gerenciamento de assinaturas (e-mail, identificador de instalação, status da assinatura, processamento de pagamentos)</span></li>
-                    <li><strong>PostHog:</strong> <span>Estatísticas de uso e relatórios de erros, sem conteúdo de e-mails. A maioria das estatísticas de uso pode ser desativada em Configurações > Geral («Compartilhar dados de uso anônimos»); veja Desativar.</span></li>
+                    <li><strong>PostHog:</strong> <span>Estatísticas de uso e relatórios de erros, sem conteúdo de e-mails. A maioria das estatísticas de uso pode ser desativada em Configurações &gt; Geral («Compartilhar dados de uso anônimos»); veja Desativar.</span></li>
                     <li><strong>ParityDeals:</strong> <span>Apenas para mostrar a você o preço para o seu país</span></li>
                     <li><strong>API do Gmail (Google):</strong> <span>Apenas se você ativar o registro automático</span></li>
                     <li><strong>Google Forms:</strong> <span>A pesquisa de desinstalação, apenas se você a enviar</span></li>
@@ -252,7 +266,7 @@
                     <li><strong>scripting:</strong> <span>Necessário para injetar a interface da barra lateral no Gmail</span></li>
                     <li><strong>storage:</strong> <span>Necessário para salvar a sua configuração do Odoo e armazenar em cache as respostas da API no armazenamento do Chrome</span></li>
                     <li><strong>host_permissions (mail.google.com):</strong> <span>Necessário para acessar a interface do Gmail e exibir a barra lateral</span></li>
-                    <li><strong>host_permissions (*.odoo.com):</strong> <span>Necessário para comunicar com instâncias cloud Odoo Online (ex: suaempresa.odoo.com) e, ao clicar em "Detectar Odoo automaticamente", para ler os endereços das suas abas do odoo.com abertas</span></li>
+                    <li><strong>host_permissions (*.odoo.com):</strong> <span>Necessário para comunicar com instâncias cloud Odoo Online (ex: suaempresa.odoo.com) e, ao clicar em &quot;Detectar Odoo automaticamente&quot;, para ler os endereços das suas abas do odoo.com abertas</span></li>
                     <li><strong>host_permissions (api.polar.sh):</strong> <span>Necessário para gerenciamento de assinaturas e processamento de pagamentos</span></li>
                     <li><strong>host_permissions (api.paritydeals.com):</strong> <span>Necessário para oferecer descontos de Paridade do Poder de Compra (PPC) com base no país do utilizador</span></li>
                 </ul>
@@ -261,7 +275,7 @@
                 <p>A Extensão solicita permissões opcionais para instâncias Odoo auto-hospedadas e para o registro automático:</p>
                 <ul>
                     <li><strong>optional_host_permissions (https://*/*):</strong> <span>Usado APENAS se você se conectar a uma instância Odoo auto-hospedada em um domínio personalizado (ex: odoo.suaempresa.com ou erp.exemplo.com), ou para o domínio da API do Google (www.googleapis.com) quando você conecta o Gmail para o registro automático. Cada endereço é solicitado apenas quando você precisa dele.</span></li>
-                    <li><strong>identity:</strong> <span>Usado APENAS quando você opta pelo registro automático. Permite que a Extensão conclua o fluxo de login do Google que concede acesso à API do Gmail (escopo gmail.readonly). Solicitado quando você ativa o registro automático ou clica em «Conectar o Gmail» em Configurações > Registro de e-mails.</span></li>
+                    <li><strong>identity:</strong> <span>Usado APENAS quando você opta pelo registro automático. Permite que a Extensão conclua o fluxo de login do Google que concede acesso à API do Gmail (escopo gmail.readonly). Solicitado quando você ativa o registro automático ou clica em «Conectar o Gmail» em Configurações &gt; Registro de e-mails.</span></li>
                     <li><strong>alarms:</strong> <span>Usado APENAS quando o registro automático está ativo. Permite que a Extensão desperte periodicamente em segundo plano para verificar se há novos e-mails nas conversas que você vinculou. Solicitado quando você ativa o registro automático ou clica em «Conectar o Gmail».</span></li>
                 </ul>
                 <p><strong>Nota:</strong> <span>A Extensão só suporta conexões HTTPS para segurança. Conexões HTTP não são permitidas.</span></p>
@@ -344,7 +358,7 @@
 
             <section class="policy-section">
                 <h2>Alterações nesta Política de Privacidade</h2>
-                <p>Podemos atualizar esta política de privacidade periodicamente. Notificaremos os usuários sobre quaisquer alterações materiais atualizando a data "Última atualização" no topo desta política e, se necessário, através das notificações de atualização da Extensão.</p>
+                <p>Podemos atualizar esta política de privacidade periodicamente. Notificaremos os usuários sobre quaisquer alterações materiais atualizando a data &quot;Última atualização&quot; no topo desta política e, se necessário, através das notificações de atualização da Extensão.</p>
                 <p>O uso continuado da Extensão após as alterações constitui aceitação da política de privacidade atualizada.</p>
             </section>
 
@@ -367,7 +381,10 @@
             </div>
         </div>
     </div>
+    </main>
 
+
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -409,49 +426,14 @@
         </div>
     </footer>
 
-    <!-- Language Switcher Script -->
+
+    
     <script>
     (function() {
-        // Configuration: Add new languages here
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
         var dropdown = document.getElementById('lang-dropdown');
         if (!dropdown) return;
 
         var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
-        var page = path.split('/').pop() || 'index.html';
-        if (page === '') page = 'index.html';
-
-        // Detect current language
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        // Build menu
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            link.href = currentLang.path ? '../' + lang.path + page : lang.path + page;
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
 
         // Toggle dropdown
         toggle.addEventListener('click', function(e) {
@@ -470,7 +452,8 @@
         });
     })();
     </script>
-    <!-- Menú de la cabecera (spec 099) -->
-    <script src="../nav-menu.js"></script>
+    
+    
+
 </body>
 </html>

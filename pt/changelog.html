@@ -49,7 +49,7 @@
     <title>Changelog - Integração Odoo para Gmail</title>
     <link rel="icon" type="image/png" href="../favicon.png">
     <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css?v=099">
+    <link rel="stylesheet" href="../style.css?v=5874035b">
     <style>
         .changelog-page {
             padding: var(--spacing-xl) 0;
@@ -225,6 +225,8 @@
             }
         }
     </style>
+
+    <script defer src="../nav-menu.js"></script>
 </head>
 <body>
     <!-- Header with Navigation -->
@@ -255,15 +257,27 @@
                             <span class="lang-current">PT</span>
                             <span class="material-symbols-outlined arrow">expand_more</span>
                         </button>
-                        <div class="lang-menu" role="menu"></div>
+                        <div class="lang-menu" role="menu">
+                            <a href="../changelog.html" role="menuitem" data-lang="en">English</a>
+                            <a href="../es/changelog.html" role="menuitem" data-lang="es">Español</a>
+                            <a href="../fr/changelog.html" role="menuitem" data-lang="fr">Français</a>
+                            <a href="../de/changelog.html" role="menuitem" data-lang="de">Deutsch</a>
+                            <a href="../it/changelog.html" role="menuitem" data-lang="it">Italiano</a>
+                            <a href="../nl/changelog.html" role="menuitem" data-lang="nl">Nederlands</a>
+                            <a href="../pl/changelog.html" role="menuitem" data-lang="pl">Polski</a>
+                        </div>
                     </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Abrir menu" data-label-close="Fechar menu">
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            aria-label="Abrir menu" data-label-close="Fechar menu">
                         <span class="material-symbols-outlined" aria-hidden="true">menu</span>
                     </button>
                 </div>
             </nav>
         </div>
     </header>
+
+    
+    <main>
 
     <!-- Changelog Content -->
     <section class="changelog-page">
@@ -720,7 +734,7 @@
                         </ul>
                         <h3><span class="material-symbols-outlined">thumb_up</span> <span>Melhorias</span></h3>
                         <ul>
-                            <li><strong>Etiquetas financeiras mais claras</strong> - <span>"Crédito" foi renomeado para "A receber" e "Débito" para "A pagar" para alinhar com a terminologia contabilística padrão.</span></li>
+                            <li><strong>Etiquetas financeiras mais claras</strong> - <span>&quot;Crédito&quot; foi renomeado para &quot;A receber&quot; e &quot;Débito&quot; para &quot;A pagar&quot; para alinhar com a terminologia contabilística padrão.</span></li>
                             <li><strong>Configuração em hosts Odoo multi-tenant</strong> - <span>A configuração agora funciona em hosts Odoo multi-tenant ao propagar o identificador da base de dados no pedido de autenticação.</span></li>
                         </ul>
                     </div>
@@ -794,7 +808,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">star</span> <span>Novos Recursos</span></h3>
                         <ul>
-                            <li><strong>Auto-logging (beta privada)</strong><span class="badge-new">PLUS</span> - <span>Pare de clicar em "log" a cada resposta:</span>
+                            <li><strong>Auto-logging (beta privada)</strong><span class="badge-new">PLUS</span> - <span>Pare de clicar em &quot;log&quot; a cada resposta:</span>
                                 <ul>
                                     <li><span>Vincule uma conversa uma vez e as próximas mensagens são registradas automaticamente em seu lead, tarefa, ticket ou contato</span></li>
                                     <li><span>Um mesmo e-mail pode deixar rastro em vários registros ao mesmo tempo (um lead E um ticket, por exemplo)</span></li>
@@ -827,7 +841,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">thumb_up</span> <span>Melhorias</span></h3>
                         <ul>
-                            <li><strong>Detalhes do erro</strong> — <span>As mensagens de erro agora incluem uma opção "Mostrar detalhes" que revela a resposta técnica do servidor, facilitando o reporte de problemas sem abrir as ferramentas de desenvolvimento do navegador.</span></li>
+                            <li><strong>Detalhes do erro</strong> — <span>As mensagens de erro agora incluem uma opção &quot;Mostrar detalhes&quot; que revela a resposta técnica do servidor, facilitando o reporte de problemas sem abrir as ferramentas de desenvolvimento do navegador.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -844,7 +858,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">build</span> <span>Correções de Bugs</span></h3>
                         <ul>
-                            <li><span>Corrigido o erro "Erro inesperado" ao guardar contactos a partir de emails com nome de remetente em branco</span></li>
+                            <li><span>Corrigido o erro &quot;Erro inesperado&quot; ao guardar contactos a partir de emails com nome de remetente em branco</span></li>
                         </ul>
                     </div>
                 </div>
@@ -966,7 +980,7 @@
                             <li><strong>Organização de Notificações</strong><span class="badge-new">PLUS</span> - <span>Um novo conjunto de ferramentas para gerir as notificações do Odoo no Gmail:</span>
                                 <ul>
                                     <li><span>Badges de módulo (Tarefa, Ticket, Oportunidade...) aparecem nos emails de notificação para identificá-los rapidamente</span></li>
-                                    <li><span>Badge "Mencionado" destaca emails onde alguém o marcou — vermelho quando não lido, cinza quando lido (requer Vista de Conversa)</span></li>
+                                    <li><span>Badge &quot;Mencionado&quot; destaca emails onde alguém o marcou — vermelho quando não lido, cinza quando lido (requer Vista de Conversa)</span></li>
                                     <li><span>Atalho de acesso rápido na barra lateral do Gmail para filtrar todas as notificações do Odoo</span></li>
                                     <li><span>Totalmente configurável — ative ou desative cada função de notificação independentemente nas Definições</span></li>
                                 </ul>
@@ -1239,7 +1253,7 @@
                     <div class="release-content">
                         <h3><span class="material-symbols-outlined">build</span> <span>Correções de Bugs</span></h3>
                         <ul>
-                            <li><strong>Correção de Compatibilidade Gmail</strong> - <span>Resolvido erro "threadID element not found" causado por mudanças na interface do Gmail</span></li>
+                            <li><strong>Correção de Compatibilidade Gmail</strong> - <span>Resolvido erro &quot;threadID element not found&quot; causado por mudanças na interface do Gmail</span></li>
                         </ul>
 
                         <h3><span class="material-symbols-outlined">update</span> <span>Dependências</span></h3>
@@ -1381,6 +1395,10 @@
     </section>
 
     <!-- Footer -->
+    </main>
+
+
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -1422,49 +1440,14 @@
         </div>
     </footer>
 
-    <!-- Language Switcher Script -->
+
+    
     <script>
     (function() {
-        // Configuration: Add new languages here
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
         var dropdown = document.getElementById('lang-dropdown');
         if (!dropdown) return;
 
         var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
-        var page = path.split('/').pop() || 'index.html';
-        if (page === '') page = 'index.html';
-
-        // Detect current language
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        // Build menu
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            link.href = currentLang.path ? '../' + lang.path + page : lang.path + page;
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
 
         // Toggle dropdown
         toggle.addEventListener('click', function(e) {
@@ -1483,7 +1466,8 @@
         });
     })();
     </script>
-    <!-- Menú de la cabecera (spec 099) -->
-    <script src="../nav-menu.js"></script>
+    
+    
+
 </body>
 </html>

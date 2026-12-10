@@ -49,7 +49,9 @@
     <title>Datenschutzrichtlinie - Odoo Integration für Gmail</title>
     <link rel="icon" type="image/png" href="../favicon.png">
     <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css?v=099">
+    <link rel="stylesheet" href="../style.css?v=5874035b">
+
+    <script defer src="../nav-menu.js"></script>
 </head>
 <body>
     <!-- Header with Navigation -->
@@ -80,15 +82,27 @@
                             <span class="lang-current">DE</span>
                             <span class="material-symbols-outlined arrow">expand_more</span>
                         </button>
-                        <div class="lang-menu" role="menu"></div>
+                        <div class="lang-menu" role="menu">
+                            <a href="../privacy.html" role="menuitem" data-lang="en">English</a>
+                            <a href="../es/privacy.html" role="menuitem" data-lang="es">Español</a>
+                            <a href="../fr/privacy.html" role="menuitem" data-lang="fr">Français</a>
+                            <a href="../it/privacy.html" role="menuitem" data-lang="it">Italiano</a>
+                            <a href="../pt/privacy.html" role="menuitem" data-lang="pt">Português</a>
+                            <a href="../nl/privacy.html" role="menuitem" data-lang="nl">Nederlands</a>
+                            <a href="../pl/privacy.html" role="menuitem" data-lang="pl">Polski</a>
+                        </div>
                     </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Menü öffnen" data-label-close="Menü schließen">
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            aria-label="Menü öffnen" data-label-close="Menü schließen">
                         <span class="material-symbols-outlined" aria-hidden="true">menu</span>
                     </button>
                 </div>
             </nav>
         </div>
     </header>
+
+    
+    <main>
 
     <div class="privacy-page">
         <div class="container">
@@ -97,7 +111,7 @@
 
             <section class="policy-section">
                 <h2>Überblick</h2>
-                <p>Odoo Integration für Gmail ("die Erweiterung") ist dem Schutz Ihrer Privatsphäre verpflichtet. Diese Datenschutzrichtlinie erklärt, wie die Erweiterung Ihre Informationen sammelt, verwendet und schützt.</p>
+                <p>Odoo Integration für Gmail (&quot;die Erweiterung&quot;) ist dem Schutz Ihrer Privatsphäre verpflichtet. Diese Datenschutzrichtlinie erklärt, wie die Erweiterung Ihre Informationen sammelt, verwendet und schützt.</p>
                 <p><span>Diese Datenschutzerklärung gilt auch für zwei Formulare auf integrationnode.com, die Outlook-Warteliste und das Kontaktformular der Beratungsleistungen: siehe</span> <a href="#website-forms">Formulare auf unseren Websites</a>.</p>
                 <p><strong>Entwickler:</strong> OdooIntegrations Team</p>
             </section>
@@ -127,7 +141,7 @@
                 </ul>
 
                 <h3>Für die automatische Protokollierung abgerufene Daten (optional)</h3>
-                <p>Die automatische Protokollierung ist eine Funktion, die Sie selbst aktivieren müssen (Opt-in). Die Erweiterung greift erst auf diese Daten zu, nachdem Sie unter Einstellungen > E-Mail-Protokollierung („Gmail verbinden“) den Zugriff auf Gmail gewährt und einen Thread ausdrücklich mit einem Odoo-Datensatz verknüpft haben. Sobald ein Thread verknüpft ist, verwendet die Erweiterung die Gmail-API von Google, um:</p>
+                <p>Die automatische Protokollierung ist eine Funktion, die Sie selbst aktivieren müssen (Opt-in). Die Erweiterung greift erst auf diese Daten zu, nachdem Sie unter Einstellungen &gt; E-Mail-Protokollierung („Gmail verbinden“) den Zugriff auf Gmail gewährt und einen Thread ausdrücklich mit einem Odoo-Datensatz verknüpft haben. Sobald ein Thread verknüpft ist, verwendet die Erweiterung die Gmail-API von Google, um:</p>
                 <ul>
                     <li>Regelmäßig die Kennungen der neuen Nachrichten in Ihrem Konto zu prüfen, um diejenigen in den von Ihnen verknüpften Threads zu finden (nur solange mindestens ein Thread verknüpft ist)</li>
                     <li>Betreff, Absender, Empfänger, Datum und Text der neuen Nachrichten in diesen Threads zu lesen</li>
@@ -156,8 +170,8 @@
                 <p>Die Erweiterung verwendet Ihre Informationen ausschließlich für folgende Zwecke:</p>
                 <ul>
                     <li><strong>Kontaktinformationen anzeigen:</strong> <span>Relevante Odoo-Kontaktdetails in der Gmail-Seitenleiste anzeigen</span></li>
-                    <li><strong>Odoo-Datensätze erstellen:</strong> <span>Wenn Sie auf "Erstellen"-Schaltflächen klicken, wird der E-Mail-Inhalt an Ihre Odoo-Instanz gesendet, um Chancen, Aufgaben oder Tickets zu erstellen</span></li>
-                    <li><strong>E-Mails protokollieren:</strong> <span>Wenn Sie auf "E-Mail protokollieren"-Schaltflächen klicken, wird der E-Mail-Inhalt im Chatter Ihrer Odoo-Instanz gespeichert</span></li>
+                    <li><strong>Odoo-Datensätze erstellen:</strong> <span>Wenn Sie auf &quot;Erstellen&quot;-Schaltflächen klicken, wird der E-Mail-Inhalt an Ihre Odoo-Instanz gesendet, um Chancen, Aufgaben oder Tickets zu erstellen</span></li>
+                    <li><strong>E-Mails protokollieren:</strong> <span>Wenn Sie auf &quot;E-Mail protokollieren&quot;-Schaltflächen klicken, wird der E-Mail-Inhalt im Chatter Ihrer Odoo-Instanz gespeichert</span></li>
                     <li><strong>Suchen und filtern:</strong> <span>Durch Chancen, Aufgaben und Tickets suchen, die mit Kontakten verknüpft sind</span></li>
                     <li><strong>Zwischenspeicherung:</strong> <span>Odoo-API-Antworten vorübergehend lokal zwischenspeichern, um die Leistung zu verbessern</span></li>
                     <li><strong>Automatische Protokollierung:</strong> <span>Wenn Sie die automatische Protokollierung für einen Datensatz aktivieren, prüft die Erweiterung Ihr Gmail-Konto im Hintergrund auf neue E-Mails im verknüpften Thread und veröffentlicht sie als interne Notizen in Ihrer Odoo-Instanz</span></li>
@@ -198,12 +212,12 @@
                 <p>Die Erweiterung verwendet PostHog (https://posthog.com/) für Nutzungsanalysen. PostHog hilft uns zu verstehen, wie die Erweiterung verwendet wird, und Probleme zu identifizieren. Gesammelte Daten umfassen:</p>
                 <ul>
                     <li>Installations-ID (ein zufälliger Code). Wenn Sie PLUS aktivieren, wird sie mit Ihrer Lizenz verknüpft.</li>
-                    <li>Funktionsnutzungsereignisse (z.B. "E-Mail protokolliert", "Datensatz erstellt")</li>
+                    <li>Funktionsnutzungsereignisse (z.B. &quot;E-Mail protokolliert&quot;, &quot;Datensatz erstellt&quot;)</li>
                     <li>Fehlerberichte zur Fehlerbehebung, ohne E-Mail-Inhalte (siehe Fehlerberichte weiter unten)</li>
                     <li>Ein boolesches Flag, das angibt, ob Ihr Odoo-Benutzer Zugriff auf mehr als ein Unternehmen hat (wird verwendet, um zu wissen, ob Funktionen für mehrere Unternehmen relevant sind). Die Liste der Unternehmen und ihre Namen werden NICHT gesendet.</li>
                 </ul>
                 <p><strong>PostHog Datenschutzrichtlinie:</strong> <a href="https://posthog.com/privacy" target="_blank">https://posthog.com/privacy</a></p>
-                <p><strong>Deaktivieren:</strong> <span>Sie können die Nutzungsanalyse jederzeit unter Einstellungen > Allgemein („Anonyme Nutzungsdaten teilen“) deaktivieren. Diese Einstellung betrifft die meisten Nutzungsstatistiken; Fehlerberichte (unten beschrieben) und einige Dienstereignisse, etwa ein Planwechsel, werden trotzdem gesendet.</span></p>
+                <p><strong>Deaktivieren:</strong> <span>Sie können die Nutzungsanalyse jederzeit unter Einstellungen &gt; Allgemein („Anonyme Nutzungsdaten teilen“) deaktivieren. Diese Einstellung betrifft die meisten Nutzungsstatistiken; Fehlerberichte (unten beschrieben) und einige Dienstereignisse, etwa ein Planwechsel, werden trotzdem gesendet.</span></p>
                 <p><strong>Fehlerberichte:</strong> <span>Fehlerberichte werden unabhängig von der Analyse-Einstellung gesendet, da sie den Zustand der Anwendung und nicht Ihre Aktivität beschreiben. Jeder Bericht enthält die Fehlermeldung und ihre technischen Details, die Versionen der Erweiterung und von Odoo sowie die zufällige Installations-ID – niemals E-Mail-Inhalte oder Zugangsdaten. Wenn der Fehler von Ihrem Odoo kommt, enthält der Bericht die Fehlermeldung von Odoo, die die Adresse Ihrer Instanz enthalten kann. Rechtsgrundlage ist unser berechtigtes Interesse daran, Fehler zu erkennen und zu beheben. Wenn Sie PLUS haben oder hatten, können Sie jederzeit Widerspruch einlegen, indem Sie von der E-Mail-Adresse Ihrer Lizenz aus schreiben an</span> <a href="mailto:odoointegrations.team@gmail.com">odoointegrations.team@gmail.com</a>.</p>
             </section>
 
@@ -214,7 +228,7 @@
                 <ul>
                     <li><strong>Ihrer Odoo-Instanz:</strong> <span>Die Erweiterung sendet API-Anfragen an die von Ihnen konfigurierte Odoo-URL, um Datensätze abzurufen und zu erstellen</span></li>
                     <li><strong>Polar:</strong> <span>Nur für die Abonnementverwaltung (E-Mail, Installations-ID, Abonnementstatus, Zahlungsabwicklung)</span></li>
-                    <li><strong>PostHog:</strong> <span>Nutzungsstatistiken und Fehlerberichte, ohne E-Mail-Inhalte. Die meisten Nutzungsstatistiken können unter Einstellungen > Allgemein („Anonyme Nutzungsdaten teilen“) deaktiviert werden; siehe Deaktivieren.</span></li>
+                    <li><strong>PostHog:</strong> <span>Nutzungsstatistiken und Fehlerberichte, ohne E-Mail-Inhalte. Die meisten Nutzungsstatistiken können unter Einstellungen &gt; Allgemein („Anonyme Nutzungsdaten teilen“) deaktiviert werden; siehe Deaktivieren.</span></li>
                     <li><strong>ParityDeals:</strong> <span>Nur um Ihnen den Preis für Ihr Land anzuzeigen</span></li>
                     <li><strong>Gmail-API (Google):</strong> <span>Nur wenn Sie die automatische Protokollierung aktivieren</span></li>
                     <li><strong>Google Forms:</strong> <span>Die Deinstallationsumfrage, nur wenn Sie sie absenden</span></li>
@@ -261,7 +275,7 @@
                 <p>Die Erweiterung fordert optionale Berechtigungen für selbst gehostete Odoo-Instanzen und für die automatische Protokollierung an:</p>
                 <ul>
                     <li><strong>optional_host_permissions (https://*/*):</strong> <span>Wird NUR verwendet, wenn Sie sich mit einer selbst gehosteten Odoo-Instanz auf einer benutzerdefinierten Domain verbinden (z. B. odoo.ihrefirma.com oder erp.beispiel.com), oder für die API-Domain von Google (www.googleapis.com), wenn Sie Gmail für die automatische Protokollierung verbinden. Jede Adresse wird nur angefordert, wenn Sie sie benötigen.</span></li>
-                    <li><strong>identity:</strong> <span>Wird NUR verwendet, wenn Sie sich für die automatische Protokollierung entscheiden. Ermöglicht der Erweiterung, die Google-Anmeldung abzuschließen, die den Zugriff auf die Gmail-API gewährt (Scope gmail.readonly). Wird angefordert, wenn Sie die automatische Protokollierung aktivieren oder unter Einstellungen > E-Mail-Protokollierung auf „Gmail verbinden“ klicken.</span></li>
+                    <li><strong>identity:</strong> <span>Wird NUR verwendet, wenn Sie sich für die automatische Protokollierung entscheiden. Ermöglicht der Erweiterung, die Google-Anmeldung abzuschließen, die den Zugriff auf die Gmail-API gewährt (Scope gmail.readonly). Wird angefordert, wenn Sie die automatische Protokollierung aktivieren oder unter Einstellungen &gt; E-Mail-Protokollierung auf „Gmail verbinden“ klicken.</span></li>
                     <li><strong>alarms:</strong> <span>Wird NUR verwendet, wenn die automatische Protokollierung aktiv ist. Ermöglicht der Erweiterung, regelmäßig im Hintergrund aufzuwachen, um in den von Ihnen verknüpften Threads nach neuen E-Mails zu suchen. Wird angefordert, wenn Sie die automatische Protokollierung aktivieren oder auf „Gmail verbinden“ klicken.</span></li>
                 </ul>
                 <p><strong>Hinweis:</strong> <span>Die Erweiterung unterstützt nur HTTPS-Verbindungen aus Sicherheitsgründen. HTTP-Verbindungen sind nicht erlaubt.</span></p>
@@ -344,7 +358,7 @@
 
             <section class="policy-section">
                 <h2>Änderungen dieser Datenschutzrichtlinie</h2>
-                <p>Wir können diese Datenschutzrichtlinie von Zeit zu Zeit aktualisieren. Wir werden Benutzer über wesentliche Änderungen informieren, indem wir das Datum "Zuletzt aktualisiert" oben auf dieser Richtlinie aktualisieren und, falls erforderlich, durch die Update-Benachrichtigungen der Erweiterung.</p>
+                <p>Wir können diese Datenschutzrichtlinie von Zeit zu Zeit aktualisieren. Wir werden Benutzer über wesentliche Änderungen informieren, indem wir das Datum &quot;Zuletzt aktualisiert&quot; oben auf dieser Richtlinie aktualisieren und, falls erforderlich, durch die Update-Benachrichtigungen der Erweiterung.</p>
                 <p>Die weitere Nutzung der Erweiterung nach Änderungen gilt als Akzeptanz der aktualisierten Datenschutzrichtlinie.</p>
             </section>
 
@@ -367,7 +381,10 @@
             </div>
         </div>
     </div>
+    </main>
 
+
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -409,49 +426,14 @@
         </div>
     </footer>
 
-    <!-- Language Switcher Script -->
+
+    
     <script>
     (function() {
-        // Configuration: Add new languages here
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
         var dropdown = document.getElementById('lang-dropdown');
         if (!dropdown) return;
 
         var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
-        var page = path.split('/').pop() || 'index.html';
-        if (page === '') page = 'index.html';
-
-        // Detect current language
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        // Build menu
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            link.href = currentLang.path ? '../' + lang.path + page : lang.path + page;
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
 
         // Toggle dropdown
         toggle.addEventListener('click', function(e) {
@@ -470,7 +452,8 @@
         });
     })();
     </script>
-    <!-- Menú de la cabecera (spec 099) -->
-    <script src="../nav-menu.js"></script>
+    
+    
+
 </body>
 </html>

@@ -49,7 +49,9 @@
     <title>Informativa sulla Privacy - Integrazione Odoo per Gmail</title>
     <link rel="icon" type="image/png" href="../favicon.png">
     <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css?v=099">
+    <link rel="stylesheet" href="../style.css?v=5874035b">
+
+    <script defer src="../nav-menu.js"></script>
 </head>
 <body>
     <!-- Header with Navigation -->
@@ -80,15 +82,27 @@
                             <span class="lang-current">IT</span>
                             <span class="material-symbols-outlined arrow">expand_more</span>
                         </button>
-                        <div class="lang-menu" role="menu"></div>
+                        <div class="lang-menu" role="menu">
+                            <a href="../privacy.html" role="menuitem" data-lang="en">English</a>
+                            <a href="../es/privacy.html" role="menuitem" data-lang="es">Español</a>
+                            <a href="../fr/privacy.html" role="menuitem" data-lang="fr">Français</a>
+                            <a href="../de/privacy.html" role="menuitem" data-lang="de">Deutsch</a>
+                            <a href="../pt/privacy.html" role="menuitem" data-lang="pt">Português</a>
+                            <a href="../nl/privacy.html" role="menuitem" data-lang="nl">Nederlands</a>
+                            <a href="../pl/privacy.html" role="menuitem" data-lang="pl">Polski</a>
+                        </div>
                     </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Apri menu" data-label-close="Chiudi menu">
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            aria-label="Apri menu" data-label-close="Chiudi menu">
                         <span class="material-symbols-outlined" aria-hidden="true">menu</span>
                     </button>
                 </div>
             </nav>
         </div>
     </header>
+
+    
+    <main>
 
     <div class="privacy-page">
         <div class="container">
@@ -97,26 +111,26 @@
 
             <section class="policy-section">
                 <h2>Panoramica</h2>
-                <p>Integrazione Odoo per Gmail ("l'Estensione") si impegna a proteggere la tua privacy. Questa informativa sulla privacy spiega come l'Estensione raccoglie, utilizza e protegge le tue informazioni.</p>
-                <p><span>Questa informativa copre anche due moduli di integrationnode.com, la lista d'attesa di Outlook e il modulo di contatto dei servizi di consulenza: vedi</span> <a href="#website-forms">Moduli dei nostri siti</a>.</p>
+                <p>Integrazione Odoo per Gmail (&quot;l&#39;Estensione&quot;) si impegna a proteggere la tua privacy. Questa informativa sulla privacy spiega come l&#39;Estensione raccoglie, utilizza e protegge le tue informazioni.</p>
+                <p><span>Questa informativa copre anche due moduli di integrationnode.com, la lista d&#39;attesa di Outlook e il modulo di contatto dei servizi di consulenza: vedi</span> <a href="#website-forms">Moduli dei nostri siti</a>.</p>
                 <p><strong>Sviluppatore:</strong> OdooIntegrations Team</p>
             </section>
 
             <section class="policy-section">
                 <h2>Informazioni che Raccogliamo</h2>
                 <h3>Dati Acceduti da Gmail</h3>
-                <p>L'Estensione accede alle seguenti informazioni da Gmail. Salvo dove indicato, solo dall'email che apri:</p>
+                <p>L&#39;Estensione accede alle seguenti informazioni da Gmail. Salvo dove indicato, solo dall&#39;email che apri:</p>
                 <ul>
                     <li><strong>Indirizzi email mittente e destinatario:</strong> <span>Usati per cercare contatti corrispondenti nella tua istanza Odoo</span></li>
                     <li><strong>Oggetto e corpo email:</strong> <span>Usati quando scegli di creare opportunità, attività o ticket in Odoo</span></li>
                     <li><strong>Data e metadati email:</strong> <span>Usati per registrare email nei record Odoo</span></li>
                     <li><strong>Il tuo indirizzo Gmail:</strong> <span>Letto quando Gmail si carica, per verificare che una licenza PLUS appartenga a questo account e per compilarlo quando ti abboni</span></li>
-                    <li><strong>Notifiche di Odoo (PLUS):</strong> <span>Solo se configuri le notifiche di Odoo: l'Estensione controlla il mittente delle email nei tuoi elenchi di Gmail e legge quelle che il tuo Odoo ti invia, anche se non le apri, per etichettarle per modulo</span></li>
-                    <li><strong>Allegati:</strong> <span>Caricati nel tuo Odoo quando registri un'email o crei un record a partire da essa</span></li>
+                    <li><strong>Notifiche di Odoo (PLUS):</strong> <span>Solo se configuri le notifiche di Odoo: l&#39;Estensione controlla il mittente delle email nei tuoi elenchi di Gmail e legge quelle che il tuo Odoo ti invia, anche se non le apri, per etichettarle per modulo</span></li>
+                    <li><strong>Allegati:</strong> <span>Caricati nel tuo Odoo quando registri un&#39;email o crei un record a partire da essa</span></li>
                 </ul>
 
                 <h3>Dati Acceduti da Odoo</h3>
-                <p>L'Estensione recupera le seguenti informazioni dalla tua istanza Odoo:</p>
+                <p>L&#39;Estensione recupera le seguenti informazioni dalla tua istanza Odoo:</p>
                 <ul>
                     <li>Informazioni contatto (nomi, email, numeri di telefono, aziende)</li>
                     <li>Opportunità CRM associate ai contatti</li>
@@ -127,42 +141,42 @@
                 </ul>
 
                 <h3>Dati Acceduti per la Registrazione Automatica (Facoltativa)</h3>
-                <p>La registrazione automatica è una funzionalità opt-in. L'Estensione accede a questi dati solo dopo che hai concesso l'accesso a Gmail in Impostazioni > Registrazione delle email («Collega Gmail») e hai collegato esplicitamente una conversazione a un record di Odoo. Una volta collegata una conversazione, l'Estensione usa l'API di Gmail di Google per:</p>
+                <p>La registrazione automatica è una funzionalità opt-in. L&#39;Estensione accede a questi dati solo dopo che hai concesso l&#39;accesso a Gmail in Impostazioni &gt; Registrazione delle email («Collega Gmail») e hai collegato esplicitamente una conversazione a un record di Odoo. Una volta collegata una conversazione, l&#39;Estensione usa l&#39;API di Gmail di Google per:</p>
                 <ul>
                     <li>Controllare periodicamente gli identificativi dei nuovi messaggi del tuo account per trovare quelli delle conversazioni che hai collegato (solo finché almeno una conversazione è collegata)</li>
-                    <li>Leggere l'oggetto, il mittente, i destinatari, la data e il corpo dei nuovi messaggi di quelle conversazioni</li>
+                    <li>Leggere l&#39;oggetto, il mittente, i destinatari, la data e il corpo dei nuovi messaggi di quelle conversazioni</li>
                     <li>Pubblicarli come note interne nei record di Odoo che hai collegato</li>
                 </ul>
-                <p><strong>Scope:</strong> <span>L'Estensione richiede solo lo scope OAuth gmail.readonly. Non può inviare, modificare, archiviare né eliminare email. La registrazione automatica si interrompe quando la disattivi per una conversazione o per tutte, oppure quando rimuovi l'Estensione. I token possono anche essere revocati in qualsiasi momento dalle autorizzazioni del tuo Account Google.</span></p>
+                <p><strong>Scope:</strong> <span>L&#39;Estensione richiede solo lo scope OAuth gmail.readonly. Non può inviare, modificare, archiviare né eliminare email. La registrazione automatica si interrompe quando la disattivi per una conversazione o per tutte, oppure quando rimuovi l&#39;Estensione. I token possono anche essere revocati in qualsiasi momento dalle autorizzazioni del tuo Account Google.</span></p>
 
                 <h3>Dati di Configurazione</h3>
-                <p>L'Estensione memorizza la tua configurazione nello storage di Chrome, nel tuo browser:</p>
+                <p>L&#39;Estensione memorizza la tua configurazione nello storage di Chrome, nel tuo browser:</p>
                 <ul>
                     <li>URL istanza Odoo</li>
                     <li>Nome database</li>
                     <li>Credenziali di autenticazione</li>
                     <li>Preferenze utente (impostazioni sezioni visibili)</li>
-                    <li>Token OAuth di Gmail (solo se colleghi Gmail per la registrazione automatica) — necessari per accedere all'API di Gmail per tuo conto; restano finché non rimuovi l'Estensione o revochi l'accesso dal tuo Account Google</li>
+                    <li>Token OAuth di Gmail (solo se colleghi Gmail per la registrazione automatica) — necessari per accedere all&#39;API di Gmail per tuo conto; restano finché non rimuovi l&#39;Estensione o revochi l&#39;accesso dal tuo Account Google</li>
                     <li>Collegamenti della registrazione automatica (collegamenti tra conversazione e record e identificativi dei messaggi già registrati) — memorizzati nel tuo browser finché esiste ciascun collegamento</li>
-                    <li>Azienda attiva selezionata e l'elenco delle aziende a cui hai accesso (istanze multi-azienda) — memorizzati localmente in cache per ricordare in quale azienda stai operando</li>
+                    <li>Azienda attiva selezionata e l&#39;elenco delle aziende a cui hai accesso (istanze multi-azienda) — memorizzati localmente in cache per ricordare in quale azienda stai operando</li>
                 </ul>
 
                 <h3>Schede Odoo aperte</h3>
-                <p>Quando fai clic su "Rileva Odoo automaticamente", l'estensione legge gli indirizzi delle schede odoo.com aperte in questo browser, solo per proporti la tua istanza. Non ne legge il contenuto, e gli indirizzi non vengono né salvati né inviati.</p>
+                <p>Quando fai clic su &quot;Rileva Odoo automaticamente&quot;, l&#39;estensione legge gli indirizzi delle schede odoo.com aperte in questo browser, solo per proporti la tua istanza. Non ne legge il contenuto, e gli indirizzi non vengono né salvati né inviati.</p>
             </section>
 
             <section class="policy-section">
                 <h2>Come Utilizziamo le Tue Informazioni</h2>
-                <p>L'Estensione utilizza le tue informazioni esclusivamente per i seguenti scopi:</p>
+                <p>L&#39;Estensione utilizza le tue informazioni esclusivamente per i seguenti scopi:</p>
                 <ul>
                     <li><strong>Visualizzare Informazioni Contatto:</strong> <span>Mostrare dettagli contatto Odoo rilevanti nella barra laterale di Gmail</span></li>
-                    <li><strong>Creare Record Odoo:</strong> <span>Quando clicchi i pulsanti "Crea", il contenuto dell'email viene inviato alla tua istanza Odoo per creare opportunità, attività o ticket</span></li>
-                    <li><strong>Registrare Email:</strong> <span>Quando clicchi i pulsanti "Registra Email", il contenuto dell'email viene salvato nel chatter della tua istanza Odoo</span></li>
+                    <li><strong>Creare Record Odoo:</strong> <span>Quando clicchi i pulsanti &quot;Crea&quot;, il contenuto dell&#39;email viene inviato alla tua istanza Odoo per creare opportunità, attività o ticket</span></li>
+                    <li><strong>Registrare Email:</strong> <span>Quando clicchi i pulsanti &quot;Registra Email&quot;, il contenuto dell&#39;email viene salvato nel chatter della tua istanza Odoo</span></li>
                     <li><strong>Cercare e Filtrare:</strong> <span>Cercare tra opportunità, attività e ticket associati ai contatti</span></li>
                     <li><strong>Caching:</strong> <span>Memorizzare temporaneamente le risposte API Odoo localmente per migliorare le prestazioni</span></li>
-                    <li><strong>Registrazione Automatica:</strong> <span>Quando attivi la registrazione automatica per un record, l'Estensione controlla in background il tuo account Gmail per rilevare nuove email nella conversazione collegata e le pubblica come note interne nella tua istanza Odoo</span></li>
+                    <li><strong>Registrazione Automatica:</strong> <span>Quando attivi la registrazione automatica per un record, l&#39;Estensione controlla in background il tuo account Gmail per rilevare nuove email nella conversazione collegata e le pubblica come note interne nella tua istanza Odoo</span></li>
                     <li><strong>Notifiche di Odoo (PLUS):</strong> <span>Etichettare per modulo le email che il tuo Odoo ti invia e mostrare dove ti hanno menzionato</span></li>
-                    <li><strong>Statistiche di Utilizzo e Segnalazioni di Errore:</strong> <span>Capire come viene utilizzata l'Estensione e correggere i guasti (vedi Analisi)</span></li>
+                    <li><strong>Statistiche di Utilizzo e Segnalazioni di Errore:</strong> <span>Capire come viene utilizzata l&#39;Estensione e correggere i guasti (vedi Analisi)</span></li>
                     <li><strong>Abbonamento e Prezzo:</strong> <span>Gestire il tuo abbonamento PLUS, verificare che la licenza appartenga al tuo account Gmail e mostrarti il prezzo per il tuo paese (vedi Servizi di Terze Parti)</span></li>
                     <li><strong>Rilevamento Automatico di Odoo:</strong> <span>Quando fai clic su «Rileva Odoo automaticamente», proporti la tua istanza a partire dalle tue schede odoo.com aperte</span></li>
                 </ul>
@@ -170,118 +184,118 @@
 
             <section class="policy-section">
                 <h2>Archiviazione e Sicurezza Dati</h2>
-                <p><strong>Archiviazione:</strong> <span>La configurazione e la cache sono memorizzate nello storage di Chrome, nel tuo browser. Se usi la sincronizzazione di Chrome, Chrome copia l'indirizzo del tuo Odoo, la tua chiave API e le tue preferenze nel tuo account Google e sugli altri tuoi dispositivi.</span></p>
-                <p><strong>Trasmissione Dati:</strong> <span>L'Estensione comunica direttamente con la TUA istanza Odoo usando HTTPS. Le tue credenziali Odoo non vengono mai inviate allo sviluppatore dell'estensione.</span></p>
-                <p><strong>Gestione Cache:</strong> <span>I dati in cache smettono di essere usati dopo pochi minuti e vengono cancellati quando fai clic sul pulsante Aggiorna o ti connetti a un altro Odoo. Rimuovendo l'Estensione vengono cancellati da questo browser.</span></p>
+                <p><strong>Archiviazione:</strong> <span>La configurazione e la cache sono memorizzate nello storage di Chrome, nel tuo browser. Se usi la sincronizzazione di Chrome, Chrome copia l&#39;indirizzo del tuo Odoo, la tua chiave API e le tue preferenze nel tuo account Google e sugli altri tuoi dispositivi.</span></p>
+                <p><strong>Trasmissione Dati:</strong> <span>L&#39;Estensione comunica direttamente con la TUA istanza Odoo usando HTTPS. Le tue credenziali Odoo non vengono mai inviate allo sviluppatore dell&#39;estensione.</span></p>
+                <p><strong>Gestione Cache:</strong> <span>I dati in cache smettono di essere usati dopo pochi minuti e vengono cancellati quando fai clic sul pulsante Aggiorna o ti connetti a un altro Odoo. Rimuovendo l&#39;Estensione vengono cancellati da questo browser.</span></p>
             </section>
 
             <section class="policy-section">
                 <h2>Servizi di Terze Parti</h2>
                 <h3>Polar (<span>Elaborazione Pagamenti</span>)</h3>
-                <p>L'Estensione utilizza Polar (https://polar.sh/) per la gestione degli abbonamenti e l'elaborazione dei pagamenti. Quando ti abboni al piano PLUS, Polar raccoglie:</p>
+                <p>L&#39;Estensione utilizza Polar (https://polar.sh/) per la gestione degli abbonamenti e l&#39;elaborazione dei pagamenti. Quando ti abboni al piano PLUS, Polar raccoglie:</p>
                 <ul>
-                    <li>Il tuo indirizzo email per la gestione dell'account e le ricevute</li>
-                    <li>Informazioni di pagamento (elaborate in modo sicuro da Stripe, non memorizzate dall'Estensione)</li>
-                    <li>Stato dell'abbonamento e informazioni di fatturazione</li>
-                    <li>L'identificativo di installazione, quando attivi una licenza, per distinguere i tuoi dispositivi</li>
+                    <li>Il tuo indirizzo email per la gestione dell&#39;account e le ricevute</li>
+                    <li>Informazioni di pagamento (elaborate in modo sicuro da Stripe, non memorizzate dall&#39;Estensione)</li>
+                    <li>Stato dell&#39;abbonamento e informazioni di fatturazione</li>
+                    <li>L&#39;identificativo di installazione, quando attivi una licenza, per distinguere i tuoi dispositivi</li>
                 </ul>
                 <p><strong>Informativa sulla Privacy di Polar:</strong> <a href="https://polar.sh/legal/privacy" target="_blank">https://polar.sh/legal/privacy</a></p>
-                <p><strong>Importante:</strong> <span>I dati di pagamento sono gestiti interamente da Polar e Stripe. L'Estensione non riceve né memorizza mai le informazioni della tua carta di credito.</span></p>
+                <p><strong>Importante:</strong> <span>I dati di pagamento sono gestiti interamente da Polar e Stripe. L&#39;Estensione non riceve né memorizza mai le informazioni della tua carta di credito.</span></p>
 
                 <h3>Prezzo per Paese</h3>
-                <p>Per mostrarti il prezzo per il tuo paese, l'Estensione interroga ParityDeals (https://www.paritydeals.com/), che deduce il paese dalla tua connessione. Non riceve dall'Estensione nient'altro che la richiesta stessa.</p>
+                <p>Per mostrarti il prezzo per il tuo paese, l&#39;Estensione interroga ParityDeals (https://www.paritydeals.com/), che deduce il paese dalla tua connessione. Non riceve dall&#39;Estensione nient&#39;altro che la richiesta stessa.</p>
 
                 <h3>InboxSDK (<span>Integrazione Gmail</span>)</h3>
-                <p>L'Estensione utilizza InboxSDK (https://www.inboxsdk.com/) per integrarsi con l'interfaccia di Gmail: per visualizzare la barra laterale e rilevare i contatti dell'email che apri.</p>
+                <p>L&#39;Estensione utilizza InboxSDK (https://www.inboxsdk.com/) per integrarsi con l&#39;interfaccia di Gmail: per visualizzare la barra laterale e rilevare i contatti dell&#39;email che apri.</p>
 
                 <h3>PostHog (<span>Analisi</span>)</h3>
-                <p>L'Estensione utilizza PostHog (https://posthog.com/) per le analisi di utilizzo. PostHog ci aiuta a capire come viene utilizzata l'estensione e a identificare i problemi. I dati raccolti includono:</p>
+                <p>L&#39;Estensione utilizza PostHog (https://posthog.com/) per le analisi di utilizzo. PostHog ci aiuta a capire come viene utilizzata l&#39;estensione e a identificare i problemi. I dati raccolti includono:</p>
                 <ul>
                     <li>Identificativo di installazione (un codice casuale). Se attivi PLUS, viene associato alla tua licenza.</li>
-                    <li>Eventi di utilizzo delle funzionalità (es: "email registrata", "record creato")</li>
+                    <li>Eventi di utilizzo delle funzionalità (es: &quot;email registrata&quot;, &quot;record creato&quot;)</li>
                     <li>Segnalazioni di errore per il debug, senza contenuto delle email (vedi Segnalazioni di errore più sotto)</li>
-                    <li>Un flag booleano che indica se il tuo utente Odoo ha accesso a più di un'azienda (usato per sapere se le funzionalità multi-azienda sono rilevanti). L'elenco delle aziende e i loro nomi NON vengono inviati.</li>
+                    <li>Un flag booleano che indica se il tuo utente Odoo ha accesso a più di un&#39;azienda (usato per sapere se le funzionalità multi-azienda sono rilevanti). L&#39;elenco delle aziende e i loro nomi NON vengono inviati.</li>
                 </ul>
                 <p><strong>Informativa sulla Privacy di PostHog:</strong> <a href="https://posthog.com/privacy" target="_blank">https://posthog.com/privacy</a></p>
-                <p><strong>Disattivare:</strong> <span>Puoi disattivare le analisi di utilizzo in qualsiasi momento in Impostazioni > Generale («Condividi dati di utilizzo anonimi»). Questa impostazione riguarda la maggior parte delle statistiche di utilizzo; le segnalazioni di errore (descritte di seguito) e alcuni eventi di servizio, come un cambio di piano, vengono inviati comunque.</span></p>
-                <p><strong>Segnalazioni di errore:</strong> <span>Le segnalazioni di errore vengono inviate indipendentemente dall'impostazione delle analisi, perché descrivono lo stato dell'applicazione e non la tua attività. Ogni segnalazione contiene il messaggio di errore e i suoi dettagli tecnici, le versioni dell'Estensione e di Odoo e l'identificativo casuale di installazione; mai il contenuto delle email né le credenziali. Se l'errore proviene dal tuo Odoo, la segnalazione include il messaggio di errore di Odoo, che può contenere l'indirizzo della tua istanza. La base giuridica è il nostro legittimo interesse a rilevare e correggere i guasti. Se hai o hai avuto PLUS, puoi opporti in qualsiasi momento scrivendo dall'email della tua licenza a</span> <a href="mailto:odoointegrations.team@gmail.com">odoointegrations.team@gmail.com</a>.</p>
+                <p><strong>Disattivare:</strong> <span>Puoi disattivare le analisi di utilizzo in qualsiasi momento in Impostazioni &gt; Generale («Condividi dati di utilizzo anonimi»). Questa impostazione riguarda la maggior parte delle statistiche di utilizzo; le segnalazioni di errore (descritte di seguito) e alcuni eventi di servizio, come un cambio di piano, vengono inviati comunque.</span></p>
+                <p><strong>Segnalazioni di errore:</strong> <span>Le segnalazioni di errore vengono inviate indipendentemente dall&#39;impostazione delle analisi, perché descrivono lo stato dell&#39;applicazione e non la tua attività. Ogni segnalazione contiene il messaggio di errore e i suoi dettagli tecnici, le versioni dell&#39;Estensione e di Odoo e l&#39;identificativo casuale di installazione; mai il contenuto delle email né le credenziali. Se l&#39;errore proviene dal tuo Odoo, la segnalazione include il messaggio di errore di Odoo, che può contenere l&#39;indirizzo della tua istanza. La base giuridica è il nostro legittimo interesse a rilevare e correggere i guasti. Se hai o hai avuto PLUS, puoi opporti in qualsiasi momento scrivendo dall&#39;email della tua licenza a</span> <a href="mailto:odoointegrations.team@gmail.com">odoointegrations.team@gmail.com</a>.</p>
             </section>
 
             <section class="policy-section">
                 <h2>Condivisione Dati con Terze Parti</h2>
                 <p><strong>NON vendiamo i tuoi dati né li condividiamo per scopi pubblicitari o di intermediazione di dati.</strong></p>
-                <p>L'Estensione e i suoi servizi comunicano con:</p>
+                <p>L&#39;Estensione e i suoi servizi comunicano con:</p>
                 <ul>
-                    <li><strong>La Tua Istanza Odoo:</strong> <span>L'Estensione invia richieste API all'URL dell'istanza Odoo che configuri per recuperare e creare record</span></li>
-                    <li><strong>Polar:</strong> <span>Solo per la gestione degli abbonamenti (email, identificativo di installazione, stato dell'abbonamento, elaborazione dei pagamenti)</span></li>
-                    <li><strong>PostHog:</strong> <span>Statistiche di utilizzo e segnalazioni di errore, senza contenuto delle email. La maggior parte delle statistiche di utilizzo può essere disattivata in Impostazioni > Generale («Condividi dati di utilizzo anonimi»); vedi Disattivare.</span></li>
+                    <li><strong>La Tua Istanza Odoo:</strong> <span>L&#39;Estensione invia richieste API all&#39;URL dell&#39;istanza Odoo che configuri per recuperare e creare record</span></li>
+                    <li><strong>Polar:</strong> <span>Solo per la gestione degli abbonamenti (email, identificativo di installazione, stato dell&#39;abbonamento, elaborazione dei pagamenti)</span></li>
+                    <li><strong>PostHog:</strong> <span>Statistiche di utilizzo e segnalazioni di errore, senza contenuto delle email. La maggior parte delle statistiche di utilizzo può essere disattivata in Impostazioni &gt; Generale («Condividi dati di utilizzo anonimi»); vedi Disattivare.</span></li>
                     <li><strong>ParityDeals:</strong> <span>Solo per mostrarti il prezzo per il tuo paese</span></li>
                     <li><strong>API di Gmail (Google):</strong> <span>Solo se attivi la registrazione automatica</span></li>
                     <li><strong>Google Forms:</strong> <span>Il sondaggio di disinstallazione, solo se lo invii</span></li>
                     <li><strong>GitHub:</strong> <span>Avvisi interni sugli abbonamenti PLUS con problemi, senza email né nome</span></li>
                 </ul>
-                <p>PostHog conserva i dati di analisi nell'Unione Europea (Francoforte). Altri, come GitHub, possono trattare dati al di fuori di essa.</p>
-                <p>L'Estensione NON:</p>
+                <p>PostHog conserva i dati di analisi nell&#39;Unione Europea (Francoforte). Altri, come GitHub, possono trattare dati al di fuori di essa.</p>
+                <p>L&#39;Estensione NON:</p>
                 <ul>
                     <li>Vende i tuoi dati a broker di dati</li>
                     <li>Condivide dati per scopi pubblicitari</li>
-                    <li>Invia il contenuto delle tue email né i tuoi record di Odoo allo sviluppatore dell'estensione</li>
+                    <li>Invia il contenuto delle tue email né i tuoi record di Odoo allo sviluppatore dell&#39;estensione</li>
                 </ul>
             </section>
 
             <section class="policy-section">
                 <h2>Politica sui Dati Utente dei Servizi API Google</h2>
-                <p><span>L'uso e il trasferimento delle informazioni ricevute dalle API Google da parte di Integrazione Odoo per Gmail aderisce a</span> <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">Google API Services User Data Policy</a>, <span>inclusi i requisiti di Uso Limitato.</span></p>
+                <p><span>L&#39;uso e il trasferimento delle informazioni ricevute dalle API Google da parte di Integrazione Odoo per Gmail aderisce a</span> <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">Google API Services User Data Policy</a>, <span>inclusi i requisiti di Uso Limitato.</span></p>
                 <p><strong>Conformità Uso Limitato:</strong></p>
                 <ul>
-                    <li>L'Estensione legge le tue email solo quando (a) apri un'email, (b) hai configurato le notifiche di Odoo (PLUS), per leggere le email che il tuo Odoo ti invia, oppure (c) hai attivato la registrazione automatica e collegato una conversazione a un record di Odoo (un opt-in per singola conversazione)</li>
-                    <li>I dati letti tramite l'API di Gmail sono utilizzati esclusivamente per lo scopo dichiarato: registrare quelle email nel tuo Odoo</li>
+                    <li>L&#39;Estensione legge le tue email solo quando (a) apri un&#39;email, (b) hai configurato le notifiche di Odoo (PLUS), per leggere le email che il tuo Odoo ti invia, oppure (c) hai attivato la registrazione automatica e collegato una conversazione a un record di Odoo (un opt-in per singola conversazione)</li>
+                    <li>I dati letti tramite l&#39;API di Gmail sono utilizzati esclusivamente per lo scopo dichiarato: registrare quelle email nel tuo Odoo</li>
                     <li>Nessun dato Gmail viene utilizzato per servire pubblicità</li>
-                    <li>I dati di Gmail letti tramite l'API di Gmail vengono inviati solo alla tua istanza Odoo</li>
+                    <li>I dati di Gmail letti tramite l&#39;API di Gmail vengono inviati solo alla tua istanza Odoo</li>
                     <li>I dati Gmail non vengono utilizzati per determinare affidabilità creditizia o scopi di prestito</li>
-                    <li>L'Estensione richiede solo lo scope OAuth gmail.readonly. Non può inviare, modificare, archiviare né eliminare email per tuo conto</li>
+                    <li>L&#39;Estensione richiede solo lo scope OAuth gmail.readonly. Non può inviare, modificare, archiviare né eliminare email per tuo conto</li>
                 </ul>
             </section>
 
             <section class="policy-section">
                 <h2>Permessi Spiegati</h2>
-                <p>L'Estensione richiede i seguenti permessi Chrome:</p>
+                <p>L&#39;Estensione richiede i seguenti permessi Chrome:</p>
 
-                <h3>Permessi Richiesti (Concessi all'Installazione)</h3>
+                <h3>Permessi Richiesti (Concessi all&#39;Installazione)</h3>
                 <ul>
-                    <li><strong>scripting:</strong> <span>Necessario per iniettare l'interfaccia della barra laterale in Gmail</span></li>
+                    <li><strong>scripting:</strong> <span>Necessario per iniettare l&#39;interfaccia della barra laterale in Gmail</span></li>
                     <li><strong>storage:</strong> <span>Necessario per salvare la tua configurazione Odoo e memorizzare in cache le risposte API nello storage di Chrome</span></li>
-                    <li><strong>host_permissions (mail.google.com):</strong> <span>Necessario per accedere all'interfaccia di Gmail e visualizzare la barra laterale</span></li>
-                    <li><strong>host_permissions (*.odoo.com):</strong> <span>Necessario per comunicare con le istanze cloud Odoo Online (es. tuaazienda.odoo.com) e, quando fai clic su "Rileva Odoo automaticamente", per leggere gli indirizzi delle tue schede odoo.com aperte</span></li>
-                    <li><strong>host_permissions (api.polar.sh):</strong> <span>Necessario per la gestione degli abbonamenti e l'elaborazione dei pagamenti</span></li>
-                    <li><strong>host_permissions (api.paritydeals.com):</strong> <span>Necessario per offrire sconti basati sulla Parità del Potere d'Acquisto (PPA) in base al paese dell'utente</span></li>
+                    <li><strong>host_permissions (mail.google.com):</strong> <span>Necessario per accedere all&#39;interfaccia di Gmail e visualizzare la barra laterale</span></li>
+                    <li><strong>host_permissions (*.odoo.com):</strong> <span>Necessario per comunicare con le istanze cloud Odoo Online (es. tuaazienda.odoo.com) e, quando fai clic su &quot;Rileva Odoo automaticamente&quot;, per leggere gli indirizzi delle tue schede odoo.com aperte</span></li>
+                    <li><strong>host_permissions (api.polar.sh):</strong> <span>Necessario per la gestione degli abbonamenti e l&#39;elaborazione dei pagamenti</span></li>
+                    <li><strong>host_permissions (api.paritydeals.com):</strong> <span>Necessario per offrire sconti basati sulla Parità del Potere d&#39;Acquisto (PPA) in base al paese dell&#39;utente</span></li>
                 </ul>
 
                 <h3>Permessi Opzionali (Richiesti Quando Necessario)</h3>
-                <p>L'Estensione richiede permessi opzionali per le istanze Odoo self-hosted e per la registrazione automatica:</p>
+                <p>L&#39;Estensione richiede permessi opzionali per le istanze Odoo self-hosted e per la registrazione automatica:</p>
                 <ul>
-                    <li><strong>optional_host_permissions (https://*/*):</strong> <span>Usato SOLO se ti connetti a un'istanza Odoo self-hosted su un dominio personalizzato (es. odoo.tuaazienda.com o erp.esempio.com), oppure per il dominio delle API di Google (www.googleapis.com) quando colleghi Gmail per la registrazione automatica. Ogni indirizzo viene richiesto solo quando ti serve.</span></li>
-                    <li><strong>identity:</strong> <span>Usato SOLO quando scegli di attivare la registrazione automatica. Consente all'Estensione di completare l'accesso con Google che concede l'accesso all'API di Gmail (scope gmail.readonly). Richiesto quando attivi la registrazione automatica o fai clic su «Collega Gmail» in Impostazioni > Registrazione delle email.</span></li>
-                    <li><strong>alarms:</strong> <span>Usato SOLO quando la registrazione automatica è attiva. Consente all'Estensione di attivarsi periodicamente in background per controllare se ci sono nuove email nelle conversazioni che hai collegato. Richiesto quando attivi la registrazione automatica o fai clic su «Collega Gmail».</span></li>
+                    <li><strong>optional_host_permissions (https://*/*):</strong> <span>Usato SOLO se ti connetti a un&#39;istanza Odoo self-hosted su un dominio personalizzato (es. odoo.tuaazienda.com o erp.esempio.com), oppure per il dominio delle API di Google (www.googleapis.com) quando colleghi Gmail per la registrazione automatica. Ogni indirizzo viene richiesto solo quando ti serve.</span></li>
+                    <li><strong>identity:</strong> <span>Usato SOLO quando scegli di attivare la registrazione automatica. Consente all&#39;Estensione di completare l&#39;accesso con Google che concede l&#39;accesso all&#39;API di Gmail (scope gmail.readonly). Richiesto quando attivi la registrazione automatica o fai clic su «Collega Gmail» in Impostazioni &gt; Registrazione delle email.</span></li>
+                    <li><strong>alarms:</strong> <span>Usato SOLO quando la registrazione automatica è attiva. Consente all&#39;Estensione di attivarsi periodicamente in background per controllare se ci sono nuove email nelle conversazioni che hai collegato. Richiesto quando attivi la registrazione automatica o fai clic su «Collega Gmail».</span></li>
                 </ul>
-                <p><strong>Nota:</strong> <span>L'Estensione supporta solo connessioni HTTPS per sicurezza. Le connessioni HTTP non sono consentite.</span></p>
+                <p><strong>Nota:</strong> <span>L&#39;Estensione supporta solo connessioni HTTPS per sicurezza. Le connessioni HTTP non sono consentite.</span></p>
 
                 <h3>Quando Vengono Richiesti i Permessi Opzionali</h3>
                 <p>Chrome ti chiederà di concedere i permessi opzionali quando:</p>
                 <ul>
                     <li>Configuri un URL Odoo personalizzato che non è un dominio *.odoo.com</li>
-                    <li>Scegli esplicitamente di connetterti a un'istanza Odoo self-hosted</li>
+                    <li>Scegli esplicitamente di connetterti a un&#39;istanza Odoo self-hosted</li>
                     <li>Colleghi Gmail per la registrazione automatica</li>
                 </ul>
-                <p><strong>Puoi negare questi permessi</strong> <span>se usi solo Odoo Online (*.odoo.com). L'Estensione funzionerà normalmente con Odoo Online senza concedere permessi opzionali, tranne la registrazione automatica.</span></p>
+                <p><strong>Puoi negare questi permessi</strong> <span>se usi solo Odoo Online (*.odoo.com). L&#39;Estensione funzionerà normalmente con Odoo Online senza concedere permessi opzionali, tranne la registrazione automatica.</span></p>
 
                 <h3>Perché Questi Permessi Opzionali?</h3>
-                <p>Molte organizzazioni ospitano Odoo sui propri server con domini personalizzati (es. erp.acme.com, odoo.mycompany.net). Per supportare questi utenti, l'Estensione richiede permessi opzionali ampi. Tuttavia:</p>
+                <p>Molte organizzazioni ospitano Odoo sui propri server con domini personalizzati (es. erp.acme.com, odoo.mycompany.net). Per supportare questi utenti, l&#39;Estensione richiede permessi opzionali ampi. Tuttavia:</p>
                 <ul>
-                    <li>Questi permessi sono usati SOLO per comunicare con la TUA istanza Odoo configurata e, con la registrazione automatica, con l'API di Gmail di Google</li>
+                    <li>Questi permessi sono usati SOLO per comunicare con la TUA istanza Odoo configurata e, con la registrazione automatica, con l&#39;API di Gmail di Google</li>
                     <li>Non vengono MAI usati per accedere ad altri siti web</li>
                     <li>Puoi revocarli in qualsiasi momento nelle impostazioni di Chrome</li>
-                    <li>L'Estensione li richiede solo se inserisci un URL Odoo personalizzato o colleghi Gmail per la registrazione automatica</li>
+                    <li>L&#39;Estensione li richiede solo se inserisci un URL Odoo personalizzato o colleghi Gmail per la registrazione automatica</li>
                 </ul>
             </section>
 
@@ -290,74 +304,74 @@
                 <p>Hai i seguenti diritti riguardo ai tuoi dati:</p>
                 <ul>
                     <li><strong>Accesso:</strong> <span>La tua configurazione è memorizzata nel tuo browser e i tuoi record nel tuo Odoo, che controlli tu. Per i tuoi dati di utilizzo, vedi Cancellazione.</span></li>
-                    <li><strong>Cancellazione:</strong> <span>Puoi cancellare i dati dell'Estensione:</span>
+                    <li><strong>Cancellazione:</strong> <span>Puoi cancellare i dati dell&#39;Estensione:</span>
                         <ul>
                             <li>Cliccando il pulsante aggiorna (cancella la cache)</li>
-                            <li>Rimuovendo l'Estensione da Chrome (cancella i dati memorizzati in questo browser)</li>
-                            <li>Chiedendoci di cancellare i tuoi dati di utilizzo: se hai o hai avuto PLUS, scrivi a odoointegrations.team@gmail.com dall'email della tua licenza e cancelleremo i dati di utilizzo delle installazioni collegate alla tua licenza. Se non hai mai avuto PLUS, i tuoi dati di utilizzo non sono collegati al tuo nome né alla tua email; possiamo cercarli solo se ci fornisci l'indirizzo del tuo Odoo e una segnalazione di errore lo contiene.</li>
+                            <li>Rimuovendo l&#39;Estensione da Chrome (cancella i dati memorizzati in questo browser)</li>
+                            <li>Chiedendoci di cancellare i tuoi dati di utilizzo: se hai o hai avuto PLUS, scrivi a odoointegrations.team@gmail.com dall&#39;email della tua licenza e cancelleremo i dati di utilizzo delle installazioni collegate alla tua licenza. Se non hai mai avuto PLUS, i tuoi dati di utilizzo non sono collegati al tuo nome né alla tua email; possiamo cercarli solo se ci fornisci l&#39;indirizzo del tuo Odoo e una segnalazione di errore lo contiene.</li>
                         </ul>
                     </li>
                     <li><strong>Portabilità:</strong> <span>I record che crei e le email che registri restano nel tuo Odoo e puoi esportarli con gli strumenti di Odoo stesso</span></li>
-                    <li><strong>Controllo:</strong> <span>Puoi fermare l'Estensione in qualsiasi momento rimuovendola. Se hai collegato Gmail, puoi anche revocarne l'accesso nelle autorizzazioni del tuo Account Google.</span></li>
+                    <li><strong>Controllo:</strong> <span>Puoi fermare l&#39;Estensione in qualsiasi momento rimuovendola. Se hai collegato Gmail, puoi anche revocarne l&#39;accesso nelle autorizzazioni del tuo Account Google.</span></li>
                 </ul>
             </section>
 
             <section class="policy-section">
                 <h2>Conservazione Dati</h2>
-                <p>L'Estensione conserva i dati come segue:</p>
+                <p>L&#39;Estensione conserva i dati come segue:</p>
                 <ul>
-                    <li><strong>Dati di Configurazione:</strong> <span>Memorizzati in questo browser finché non rimuovi l'Estensione</span></li>
+                    <li><strong>Dati di Configurazione:</strong> <span>Memorizzati in questo browser finché non rimuovi l&#39;Estensione</span></li>
                     <li><strong>Risposte API in Cache:</strong> <span>Smettono di essere usate dopo pochi minuti; vengono cancellate quando fai clic su Aggiorna o ti connetti a un altro Odoo</span></li>
-                    <li><strong>Preferenze Utente:</strong> <span>Memorizzate in questo browser finché non rimuovi l'Estensione</span></li>
+                    <li><strong>Preferenze Utente:</strong> <span>Memorizzate in questo browser finché non rimuovi l&#39;Estensione</span></li>
                 </ul>
-                <p>Quando disinstalli l'Estensione, Chrome rimuove i dati memorizzati in questo browser. Se usi la sincronizzazione di Chrome, l'indirizzo del tuo Odoo, la tua chiave API e le tue preferenze possono restare nel tuo account Google.</p>
+                <p>Quando disinstalli l&#39;Estensione, Chrome rimuove i dati memorizzati in questo browser. Se usi la sincronizzazione di Chrome, l&#39;indirizzo del tuo Odoo, la tua chiave API e le tue preferenze possono restare nel tuo account Google.</p>
             </section>
 
             <section class="policy-section" id="website-forms">
                 <h2>Moduli dei Nostri Siti</h2>
-                <p>Questa sezione copre due moduli di integrationnode.com: la lista d'attesa della versione per Outlook e il modulo di contatto dei nostri servizi di consulenza.</p>
+                <p>Questa sezione copre due moduli di integrationnode.com: la lista d&#39;attesa della versione per Outlook e il modulo di contatto dei nostri servizi di consulenza.</p>
                 <ul>
-                    <li><strong>Lista d'attesa di Outlook:</strong> <span>la tua email, come usi Outlook, quante persone della tua azienda usano Outlook con Odoo, da dove sei arrivato (quale nostro link hai seguito) e la data.</span></li>
+                    <li><strong>Lista d&#39;attesa di Outlook:</strong> <span>la tua email, come usi Outlook, quante persone della tua azienda usano Outlook con Odoo, da dove sei arrivato (quale nostro link hai seguito) e la data.</span></li>
                     <li><strong>Servizi di consulenza:</strong> <span>il tuo nome, la tua email, quello che ci racconti del tuo progetto, da dove sei arrivato (quale nostro link hai seguito) e la data.</span></li>
                 </ul>
-                <p>I moduli vengono inviati tramite Web3Forms, un servizio di moduli con sede in India, che inoltra ogni invio via email alla casella del nostro team, un account Gmail (odoointegrations.team@gmail.com). Web3Forms aggiunge a ogni email l'indirizzo IP del dispositivo da cui è stato inviato il modulo. È in quella casella, ospitata da Google, che li conserviamo. Web3Forms conserva anche una copia di ogni invio, che lì cancelliamo insieme all'email. I suoi fornitori possono trattare i dati in diverse regioni, tra cui gli Stati Uniti, e i trasferimenti fuori dallo Spazio economico europeo sono coperti da clausole contrattuali standard. Web3Forms dichiara che i log dei suoi server possono contenere dati personali e che li cancella ogni due mesi.</p>
+                <p>I moduli vengono inviati tramite Web3Forms, un servizio di moduli con sede in India, che inoltra ogni invio via email alla casella del nostro team, un account Gmail (odoointegrations.team@gmail.com). Web3Forms aggiunge a ogni email l&#39;indirizzo IP del dispositivo da cui è stato inviato il modulo. È in quella casella, ospitata da Google, che li conserviamo. Web3Forms conserva anche una copia di ogni invio, che lì cancelliamo insieme all&#39;email. I suoi fornitori possono trattare i dati in diverse regioni, tra cui gli Stati Uniti, e i trasferimenti fuori dallo Spazio economico europeo sono coperti da clausole contrattuali standard. Web3Forms dichiara che i log dei suoi server possono contenere dati personali e che li cancella ogni due mesi.</p>
                 <p><strong>Informativa sulla privacy di Web3Forms:</strong> <a href="https://web3forms.com/privacy" target="_blank">https://web3forms.com/privacy</a></p>
                 <p>Li usiamo solo per:</p>
                 <ul>
-                    <li>Lista d'attesa: scriverti quando ci sarà una versione per Outlook da provare e decidere se svilupparla. Non ti invieremo nient'altro.</li>
+                    <li>Lista d&#39;attesa: scriverti quando ci sarà una versione per Outlook da provare e decidere se svilupparla. Non ti invieremo nient&#39;altro.</li>
                     <li>Servizi di consulenza: rispondere alla tua richiesta.</li>
                 </ul>
                 <p>Per quanto tempo li conserviamo:</p>
                 <ul>
-                    <li>Lista d'attesa: cancelliamo la tua iscrizione se decidiamo di non sviluppare la versione per Outlook, oppure 12 mesi dopo la tua iscrizione, a seconda di cosa avviene prima.</li>
+                    <li>Lista d&#39;attesa: cancelliamo la tua iscrizione se decidiamo di non sviluppare la versione per Outlook, oppure 12 mesi dopo la tua iscrizione, a seconda di cosa avviene prima.</li>
                     <li>Servizi di consulenza: cancelliamo il tuo messaggio 12 mesi dopo il nostro ultimo scambio, a meno che non finiamo per lavorare insieme; in quel caso lo conserviamo finché lavoriamo insieme.</li>
                 </ul>
                 <p>Le email cancellate restano fino a 30 giorni nel cestino di Gmail prima di sparire definitivamente.</p>
-                <p>Base giuridica: per la lista d'attesa, il tuo consenso, che puoi revocare in qualsiasi momento (vedi sotto); per il modulo di consulenza, rispondere alla richiesta che ci invii prima di qualsiasi accordo.</p>
-                <p>Puoi chiederci in qualsiasi momento di vedere, correggere o cancellare la tua iscrizione, o di toglierti dalla lista d'attesa, scrivendo a odoointegrations.team@gmail.com.</p>
+                <p>Base giuridica: per la lista d&#39;attesa, il tuo consenso, che puoi revocare in qualsiasi momento (vedi sotto); per il modulo di consulenza, rispondere alla richiesta che ci invii prima di qualsiasi accordo.</p>
+                <p>Puoi chiederci in qualsiasi momento di vedere, correggere o cancellare la tua iscrizione, o di toglierti dalla lista d&#39;attesa, scrivendo a odoointegrations.team@gmail.com.</p>
             </section>
 
             <section class="policy-section">
                 <h2>Privacy dei Minori</h2>
-                <p>L'Estensione non è destinata all'uso da parte di minori di 13 anni. Non raccogliamo consapevolmente informazioni personali da minori di 13 anni.</p>
+                <p>L&#39;Estensione non è destinata all&#39;uso da parte di minori di 13 anni. Non raccogliamo consapevolmente informazioni personali da minori di 13 anni.</p>
             </section>
 
             <section class="policy-section">
                 <h2>Modifiche a Questa Informativa sulla Privacy</h2>
-                <p>Potremmo aggiornare questa informativa sulla privacy di tanto in tanto. Informeremo gli utenti di eventuali modifiche sostanziali aggiornando la data "Ultimo aggiornamento" in cima a questa informativa e, se richiesto, tramite le notifiche di aggiornamento dell'Estensione.</p>
-                <p>L'uso continuato dell'Estensione dopo le modifiche costituisce accettazione dell'informativa sulla privacy aggiornata.</p>
+                <p>Potremmo aggiornare questa informativa sulla privacy di tanto in tanto. Informeremo gli utenti di eventuali modifiche sostanziali aggiornando la data &quot;Ultimo aggiornamento&quot; in cima a questa informativa e, se richiesto, tramite le notifiche di aggiornamento dell&#39;Estensione.</p>
+                <p>L&#39;uso continuato dell&#39;Estensione dopo le modifiche costituisce accettazione dell&#39;informativa sulla privacy aggiornata.</p>
             </section>
 
             <section class="policy-section">
                 <h2>Informazioni di Contatto</h2>
-                <p>Se hai domande o dubbi su questa informativa sulla privacy o sulle pratiche relative ai dati dell'Estensione, contatta:</p>
+                <p>Se hai domande o dubbi su questa informativa sulla privacy o sulle pratiche relative ai dati dell&#39;Estensione, contatta:</p>
                 <p><strong>Sviluppatore:</strong> OdooIntegrations Team<br>
                 <strong>Email:</strong> odoointegrations.team@gmail.com</p>
             </section>
 
             <section class="policy-section">
                 <h2>Disclaimer Legale</h2>
-                <p>Integrazione Odoo per Gmail è un'estensione indipendente e non è affiliata, approvata o sponsorizzata da Odoo S.A. o Google LLC.</p>
+                <p>Integrazione Odoo per Gmail è un&#39;estensione indipendente e non è affiliata, approvata o sponsorizzata da Odoo S.A. o Google LLC.</p>
                 <p>Odoo è un marchio di Odoo S.A.</p>
                 <p>Gmail e Chrome sono marchi di Google LLC.</p>
             </section>
@@ -367,7 +381,10 @@
             </div>
         </div>
     </div>
+    </main>
 
+
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -409,49 +426,14 @@
         </div>
     </footer>
 
-    <!-- Language Switcher Script -->
+
+    
     <script>
     (function() {
-        // Configuration: Add new languages here
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
         var dropdown = document.getElementById('lang-dropdown');
         if (!dropdown) return;
 
         var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
-        var page = path.split('/').pop() || 'index.html';
-        if (page === '') page = 'index.html';
-
-        // Detect current language
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        // Build menu
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            link.href = currentLang.path ? '../' + lang.path + page : lang.path + page;
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
 
         // Toggle dropdown
         toggle.addEventListener('click', function(e) {
@@ -470,7 +452,8 @@
         });
     })();
     </script>
-    <!-- Menú de la cabecera (spec 099) -->
-    <script src="../nav-menu.js"></script>
+    
+    
+
 </body>
 </html>

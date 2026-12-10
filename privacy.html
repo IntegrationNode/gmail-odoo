@@ -49,7 +49,9 @@
     <title>Privacy Policy - Odoo Integration for Gmail</title>
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="fonts/outlined.css">
-    <link rel="stylesheet" href="style.css?v=099">
+    <link rel="stylesheet" href="style.css?v=5874035b">
+
+    <script defer src="nav-menu.js"></script>
 </head>
 <body>
     <!-- Header with Navigation -->
@@ -80,15 +82,27 @@
                             <span class="lang-current">EN</span>
                             <span class="material-symbols-outlined arrow">expand_more</span>
                         </button>
-                        <div class="lang-menu" role="menu"></div>
+                        <div class="lang-menu" role="menu">
+                            <a href="es/privacy.html" role="menuitem" data-lang="es">Español</a>
+                            <a href="fr/privacy.html" role="menuitem" data-lang="fr">Français</a>
+                            <a href="de/privacy.html" role="menuitem" data-lang="de">Deutsch</a>
+                            <a href="it/privacy.html" role="menuitem" data-lang="it">Italiano</a>
+                            <a href="pt/privacy.html" role="menuitem" data-lang="pt">Português</a>
+                            <a href="nl/privacy.html" role="menuitem" data-lang="nl">Nederlands</a>
+                            <a href="pl/privacy.html" role="menuitem" data-lang="pl">Polski</a>
+                        </div>
                     </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Open menu" data-label-close="Close menu">
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            aria-label="Open menu" data-label-close="Close menu">
                         <span class="material-symbols-outlined" aria-hidden="true">menu</span>
                     </button>
                 </div>
             </nav>
         </div>
     </header>
+
+    
+    <main>
 
     <div class="privacy-page">
         <div class="container">
@@ -97,7 +111,7 @@
 
             <section class="policy-section">
                 <h2>Overview</h2>
-                <p>Odoo Integration for Gmail ("the Extension") is committed to protecting your privacy. This privacy policy explains how the Extension collects, uses, and protects your information.</p>
+                <p>Odoo Integration for Gmail (&quot;the Extension&quot;) is committed to protecting your privacy. This privacy policy explains how the Extension collects, uses, and protects your information.</p>
                 <p><span>This policy also covers two forms on integrationnode.com, the Outlook waitlist and the consulting services contact form: see</span> <a href="#website-forms">Forms on Our Websites</a>.</p>
                 <p><strong>Developer:</strong> OdooIntegrations Team</p>
             </section>
@@ -111,7 +125,7 @@
                     <li><strong>Email subject and body:</strong> <span>Used when you choose to create opportunities, tasks, or tickets in Odoo</span></li>
                     <li><strong>Email date and metadata:</strong> <span>Used for logging emails to Odoo records</span></li>
                     <li><strong>Your Gmail address:</strong> <span>Read when Gmail loads, to check that a PLUS license belongs to this account, and to fill it in when you subscribe</span></li>
-                    <li><strong>Odoo notifications (PLUS):</strong> <span>Only if you set up Odoo notifications: the Extension checks the sender of the emails in your Gmail lists and reads those your Odoo sends you, even if you don't open them, to label them by module</span></li>
+                    <li><strong>Odoo notifications (PLUS):</strong> <span>Only if you set up Odoo notifications: the Extension checks the sender of the emails in your Gmail lists and reads those your Odoo sends you, even if you don&#39;t open them, to label them by module</span></li>
                     <li><strong>Attachments:</strong> <span>Uploaded to your Odoo when you log an email or create a record from it</span></li>
                 </ul>
 
@@ -127,7 +141,7 @@
                 </ul>
 
                 <h3>Data Accessed for Automatic Logging (Optional)</h3>
-                <p>Automatic logging is an opt-in feature. The Extension only accesses this data after you grant Gmail access in Settings > Email logging ("Connect Gmail") and explicitly link a thread to an Odoo record. Once a thread is linked, the Extension uses Google's Gmail API to:</p>
+                <p>Automatic logging is an opt-in feature. The Extension only accesses this data after you grant Gmail access in Settings &gt; Email logging (&quot;Connect Gmail&quot;) and explicitly link a thread to an Odoo record. Once a thread is linked, the Extension uses Google&#39;s Gmail API to:</p>
                 <ul>
                     <li>Periodically check the identifiers of the new messages in your account to find those in the threads you have linked (only while at least one thread is linked)</li>
                     <li>Read the subject, sender, recipients, date and body of the new messages in those threads</li>
@@ -136,7 +150,7 @@
                 <p><strong>Scope:</strong> <span>The Extension only requests the gmail.readonly OAuth scope. It cannot send, modify, archive or delete emails. Automatic logging stops when you turn it off for a thread or for all of them, or remove the Extension. Tokens can also be revoked from your Google Account permissions at any time.</span></p>
 
                 <h3>Configuration Data</h3>
-                <p>The Extension stores your configuration in Chrome's storage, in your browser:</p>
+                <p>The Extension stores your configuration in Chrome&#39;s storage, in your browser:</p>
                 <ul>
                     <li>Odoo instance URL</li>
                     <li>Database name</li>
@@ -148,29 +162,29 @@
                 </ul>
 
                 <h3>Open Odoo tabs</h3>
-                <p>When you click "Autodetect Odoo", the extension reads the addresses of the odoo.com tabs open in this browser, only to offer you your instance. It does not read their content, and the addresses are neither stored nor sent.</p>
+                <p>When you click &quot;Autodetect Odoo&quot;, the extension reads the addresses of the odoo.com tabs open in this browser, only to offer you your instance. It does not read their content, and the addresses are neither stored nor sent.</p>
             </section>
 
             <section class="policy-section">
                 <h2>How We Use Your Information</h2>
                 <p>The Extension uses your information solely for the following purposes:</p>
                 <ul>
-                    <li><strong>Display Contact Information:</strong> <span>Show relevant Odoo contact details in Gmail's sidebar</span></li>
-                    <li><strong>Create Odoo Records:</strong> <span>When you click "Create" buttons, the email content is sent to your Odoo instance to create opportunities, tasks, or tickets</span></li>
-                    <li><strong>Log Emails:</strong> <span>When you click "Log Email" buttons, the email content is saved to your Odoo instance's chatter</span></li>
+                    <li><strong>Display Contact Information:</strong> <span>Show relevant Odoo contact details in Gmail&#39;s sidebar</span></li>
+                    <li><strong>Create Odoo Records:</strong> <span>When you click &quot;Create&quot; buttons, the email content is sent to your Odoo instance to create opportunities, tasks, or tickets</span></li>
+                    <li><strong>Log Emails:</strong> <span>When you click &quot;Log Email&quot; buttons, the email content is saved to your Odoo instance&#39;s chatter</span></li>
                     <li><strong>Search and Filter:</strong> <span>Search through opportunities, tasks, and tickets associated with contacts</span></li>
                     <li><strong>Caching:</strong> <span>Temporarily cache Odoo API responses locally to improve performance</span></li>
                     <li><strong>Automatic Logging:</strong> <span>When you turn on automatic logging for a record, the Extension checks your Gmail account in the background for new emails on the linked thread and posts them as internal notes in your Odoo instance</span></li>
                     <li><strong>Odoo Notifications (PLUS):</strong> <span>Label the emails your Odoo sends you by module and show where you were mentioned</span></li>
                     <li><strong>Usage Statistics and Error Reports:</strong> <span>Understand how the Extension is used and fix faults (see Analytics)</span></li>
                     <li><strong>Subscription and Price:</strong> <span>Manage your PLUS subscription, check that the license belongs to your Gmail account, and show you the price for your country (see Third-Party Services)</span></li>
-                    <li><strong>Odoo Autodetection:</strong> <span>When you click "Autodetect Odoo", offer you your instance from your open odoo.com tabs</span></li>
+                    <li><strong>Odoo Autodetection:</strong> <span>When you click &quot;Autodetect Odoo&quot;, offer you your instance from your open odoo.com tabs</span></li>
                 </ul>
             </section>
 
             <section class="policy-section">
                 <h2>Data Storage and Security</h2>
-                <p><strong>Storage:</strong> <span>Configuration and cache are stored in Chrome's storage, in your browser. If you use Chrome sync, Chrome copies your Odoo address, your API key and your preferences to your Google account and your other devices.</span></p>
+                <p><strong>Storage:</strong> <span>Configuration and cache are stored in Chrome&#39;s storage, in your browser. If you use Chrome sync, Chrome copies your Odoo address, your API key and your preferences to your Google account and your other devices.</span></p>
                 <p><strong>Data Transmission:</strong> <span>The Extension communicates directly with YOUR Odoo instance using HTTPS. Your Odoo credentials are never sent to the extension developer.</span></p>
                 <p><strong>Cache Management:</strong> <span>Cached data stops being used after a few minutes and is deleted when you click the refresh button or connect to another Odoo. Removing the Extension deletes it from this browser.</span></p>
             </section>
@@ -192,19 +206,19 @@
                 <p>To show you the price for your country, the Extension asks ParityDeals (https://www.paritydeals.com/), which infers the country from your connection. It receives nothing from the Extension other than the request itself.</p>
 
                 <h3>InboxSDK (<span>Gmail Integration</span>)</h3>
-                <p>The Extension uses InboxSDK (https://www.inboxsdk.com/) to integrate with Gmail's interface: to display the sidebar and detect the contacts of the email you open.</p>
+                <p>The Extension uses InboxSDK (https://www.inboxsdk.com/) to integrate with Gmail&#39;s interface: to display the sidebar and detect the contacts of the email you open.</p>
 
                 <h3>PostHog (<span>Analytics</span>)</h3>
                 <p>The Extension uses PostHog (https://posthog.com/) for usage analytics. PostHog helps us understand how the extension is used and identify issues. Data collected includes:</p>
                 <ul>
                     <li>Installation ID (a random code). If you activate PLUS, it is associated with your license.</li>
-                    <li>Feature usage events (e.g., "email logged", "record created")</li>
+                    <li>Feature usage events (e.g., &quot;email logged&quot;, &quot;record created&quot;)</li>
                     <li>Error reports for debugging, without email content (see Crash reports below)</li>
                     <li>A boolean flag indicating whether your Odoo user has access to more than one company (used to know whether multi-company features are relevant). The list of companies and their names are NOT sent.</li>
                 </ul>
                 <p><strong>PostHog Privacy Policy:</strong> <a href="https://posthog.com/privacy" target="_blank">https://posthog.com/privacy</a></p>
-                <p><strong>Opt-out:</strong> <span>You can disable usage analytics at any time in Settings > General ("Share anonymous usage data"). That setting covers most usage statistics; crash reports (described below) and a few service events, such as a change of plan, are sent regardless.</span></p>
-                <p><strong>Crash reports:</strong> <span>Crash reports are sent regardless of the analytics setting, because they describe the state of the application rather than your activity. Each report contains the error message and its technical details, the versions of the Extension and of Odoo, and the random installation ID — never email content or credentials. If the error comes from your Odoo, the report includes Odoo's error message, which may contain the address of your instance. The legal basis is our legitimate interest in detecting and fixing faults. If you have or had PLUS, you can object at any time by writing from your license email to</span> <a href="mailto:odoointegrations.team@gmail.com">odoointegrations.team@gmail.com</a>.</p>
+                <p><strong>Opt-out:</strong> <span>You can disable usage analytics at any time in Settings &gt; General (&quot;Share anonymous usage data&quot;). That setting covers most usage statistics; crash reports (described below) and a few service events, such as a change of plan, are sent regardless.</span></p>
+                <p><strong>Crash reports:</strong> <span>Crash reports are sent regardless of the analytics setting, because they describe the state of the application rather than your activity. Each report contains the error message and its technical details, the versions of the Extension and of Odoo, and the random installation ID — never email content or credentials. If the error comes from your Odoo, the report includes Odoo&#39;s error message, which may contain the address of your instance. The legal basis is our legitimate interest in detecting and fixing faults. If you have or had PLUS, you can object at any time by writing from your license email to</span> <a href="mailto:odoointegrations.team@gmail.com">odoointegrations.team@gmail.com</a>.</p>
             </section>
 
             <section class="policy-section">
@@ -214,7 +228,7 @@
                 <ul>
                     <li><strong>Your Odoo Instance:</strong> <span>The Extension sends API requests to the Odoo instance URL you configure to retrieve and create records</span></li>
                     <li><strong>Polar:</strong> <span>Only for subscription management (email, installation ID, subscription status, payment processing)</span></li>
-                    <li><strong>PostHog:</strong> <span>Usage statistics and error reports, without email content. Most usage statistics can be disabled in Settings > General ("Share anonymous usage data"); see Opt-out.</span></li>
+                    <li><strong>PostHog:</strong> <span>Usage statistics and error reports, without email content. Most usage statistics can be disabled in Settings &gt; General (&quot;Share anonymous usage data&quot;); see Opt-out.</span></li>
                     <li><strong>ParityDeals:</strong> <span>Only to show you the price for your country</span></li>
                     <li><strong>Gmail API (Google):</strong> <span>Only if you turn on automatic logging</span></li>
                     <li><strong>Google Forms:</strong> <span>The uninstall survey, only if you submit it</span></li>
@@ -231,7 +245,7 @@
 
             <section class="policy-section">
                 <h2>Google API Services User Data Policy</h2>
-                <p><span>Odoo Integration for Gmail's use and transfer of information received from Google APIs adheres to</span> <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">Google API Services User Data Policy</a>, <span>including the Limited Use requirements.</span></p>
+                <p><span>Odoo Integration for Gmail&#39;s use and transfer of information received from Google APIs adheres to</span> <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">Google API Services User Data Policy</a>, <span>including the Limited Use requirements.</span></p>
                 <p><strong>Limited Use Compliance:</strong></p>
                 <ul>
                     <li>The Extension only reads your emails when (a) you open an email, (b) you have set up Odoo notifications (PLUS), to read the emails your Odoo sends you, or (c) you have turned on automatic logging and linked a thread to an Odoo record (a per-thread opt-in)</li>
@@ -250,19 +264,19 @@
                 <h3>Required Permissions (Granted at Installation)</h3>
                 <ul>
                     <li><strong>scripting:</strong> <span>Required to inject the sidebar interface into Gmail</span></li>
-                    <li><strong>storage:</strong> <span>Required to save your Odoo configuration and cache API responses in Chrome's storage</span></li>
-                    <li><strong>host_permissions (mail.google.com):</strong> <span>Required to access Gmail's interface and display the sidebar</span></li>
-                    <li><strong>host_permissions (*.odoo.com):</strong> <span>Required to communicate with Odoo Online cloud instances (e.g., yourcompany.odoo.com) and, when you click "Autodetect Odoo", to read the addresses of your open odoo.com tabs</span></li>
+                    <li><strong>storage:</strong> <span>Required to save your Odoo configuration and cache API responses in Chrome&#39;s storage</span></li>
+                    <li><strong>host_permissions (mail.google.com):</strong> <span>Required to access Gmail&#39;s interface and display the sidebar</span></li>
+                    <li><strong>host_permissions (*.odoo.com):</strong> <span>Required to communicate with Odoo Online cloud instances (e.g., yourcompany.odoo.com) and, when you click &quot;Autodetect Odoo&quot;, to read the addresses of your open odoo.com tabs</span></li>
                     <li><strong>host_permissions (api.polar.sh):</strong> <span>Required for subscription management and payment processing</span></li>
-                    <li><strong>host_permissions (api.paritydeals.com):</strong> <span>Required to offer Purchasing Power Parity (PPP) discounts based on the user's country</span></li>
+                    <li><strong>host_permissions (api.paritydeals.com):</strong> <span>Required to offer Purchasing Power Parity (PPP) discounts based on the user&#39;s country</span></li>
                 </ul>
 
                 <h3>Optional Permissions (Requested When Needed)</h3>
                 <p>The Extension requests optional permissions for self-hosted Odoo instances and for automatic logging:</p>
                 <ul>
-                    <li><strong>optional_host_permissions (https://*/*):</strong> <span>Used ONLY if you connect to a self-hosted Odoo instance on a custom domain (e.g., odoo.yourcompany.com or erp.example.com), or for Google's API domain (www.googleapis.com) when you connect Gmail for automatic logging. Each address is requested only when you need it.</span></li>
-                    <li><strong>identity:</strong> <span>Used ONLY when you opt into automatic logging. Lets the Extension complete the Google sign-in flow that grants Gmail API access (gmail.readonly scope). Requested when you turn on automatic logging or click "Connect Gmail" in Settings > Email logging.</span></li>
-                    <li><strong>alarms:</strong> <span>Used ONLY when automatic logging is active. Lets the Extension wake up periodically in the background to check for new emails on the threads you have linked. Requested when you turn on automatic logging or click "Connect Gmail".</span></li>
+                    <li><strong>optional_host_permissions (https://*/*):</strong> <span>Used ONLY if you connect to a self-hosted Odoo instance on a custom domain (e.g., odoo.yourcompany.com or erp.example.com), or for Google&#39;s API domain (www.googleapis.com) when you connect Gmail for automatic logging. Each address is requested only when you need it.</span></li>
+                    <li><strong>identity:</strong> <span>Used ONLY when you opt into automatic logging. Lets the Extension complete the Google sign-in flow that grants Gmail API access (gmail.readonly scope). Requested when you turn on automatic logging or click &quot;Connect Gmail&quot; in Settings &gt; Email logging.</span></li>
+                    <li><strong>alarms:</strong> <span>Used ONLY when automatic logging is active. Lets the Extension wake up periodically in the background to check for new emails on the threads you have linked. Requested when you turn on automatic logging or click &quot;Connect Gmail&quot;.</span></li>
                 </ul>
                 <p><strong>Note:</strong> <span>The Extension only supports HTTPS connections for security. HTTP connections are not allowed.</span></p>
 
@@ -278,7 +292,7 @@
                 <h3>Why These Optional Permissions?</h3>
                 <p>Many organizations host Odoo on their own servers with custom domains (e.g., erp.acme.com, odoo.mycompany.net). To support these users, the Extension requests optional broad permissions. However:</p>
                 <ul>
-                    <li>These permissions are ONLY used to communicate with YOUR configured Odoo instance and, with automatic logging, with Google's Gmail API</li>
+                    <li>These permissions are ONLY used to communicate with YOUR configured Odoo instance and, with automatic logging, with Google&#39;s Gmail API</li>
                     <li>They are NEVER used to access other websites</li>
                     <li>You can revoke them at any time in Chrome settings</li>
                     <li>The Extension only requests them if you enter a custom Odoo URL or connect Gmail for automatic logging</li>
@@ -290,14 +304,14 @@
                 <p>You have the following rights regarding your data:</p>
                 <ul>
                     <li><strong>Access:</strong> <span>Your configuration is stored in your browser and your records in your Odoo, which you control. For your usage data, see Deletion.</span></li>
-                    <li><strong>Deletion:</strong> <span>You can delete the Extension's data by:</span>
+                    <li><strong>Deletion:</strong> <span>You can delete the Extension&#39;s data by:</span>
                         <ul>
                             <li>Clicking the refresh button (clears cache)</li>
                             <li>Removing the Extension from Chrome (clears the data stored in this browser)</li>
                             <li>Asking us to delete your usage data: if you have or had PLUS, write to odoointegrations.team@gmail.com from your license email and we will delete the usage data of the installations linked to your license. If you never had PLUS, your usage data is not linked to your name or your email; we can only look for it if you give us your Odoo address and an error report contains it.</li>
                         </ul>
                     </li>
-                    <li><strong>Portability:</strong> <span>The records you create and the emails you log stay in your Odoo, and you can export them with Odoo's own tools</span></li>
+                    <li><strong>Portability:</strong> <span>The records you create and the emails you log stay in your Odoo, and you can export them with Odoo&#39;s own tools</span></li>
                     <li><strong>Control:</strong> <span>You can stop the Extension at any time by removing it. If you connected Gmail, you can also revoke its access in your Google Account permissions.</span></li>
                 </ul>
             </section>
@@ -324,7 +338,7 @@
                 <p><strong>Web3Forms privacy policy:</strong> <a href="https://web3forms.com/privacy" target="_blank">https://web3forms.com/privacy</a></p>
                 <p>We use them only for:</p>
                 <ul>
-                    <li>Waitlist: to email you when there is an Outlook version to try, and to decide whether to build it. We won't send you anything else.</li>
+                    <li>Waitlist: to email you when there is an Outlook version to try, and to decide whether to build it. We won&#39;t send you anything else.</li>
                     <li>Consulting services: to answer your request.</li>
                 </ul>
                 <p>How long we keep them:</p>
@@ -332,25 +346,25 @@
                     <li>Waitlist: we delete your entry if we decide not to build the Outlook version, or 12 months after you sign up, whichever comes first.</li>
                     <li>Consulting services: we delete your message 12 months after our last exchange, unless we end up working together, in which case we keep it while we work together.</li>
                 </ul>
-                <p>Deleted emails stay in Gmail's trash for up to 30 days before they are gone for good.</p>
+                <p>Deleted emails stay in Gmail&#39;s trash for up to 30 days before they are gone for good.</p>
                 <p>Legal basis: for the waitlist, your consent, which you can withdraw at any time (see below); for the consulting form, answering the request you send us before any agreement.</p>
                 <p>You can ask us at any time to see, correct or delete your entry, or to take you off the waitlist, by writing to odoointegrations.team@gmail.com.</p>
             </section>
 
             <section class="policy-section">
-                <h2>Children's Privacy</h2>
+                <h2>Children&#39;s Privacy</h2>
                 <p>The Extension is not intended for use by children under the age of 13. We do not knowingly collect personal information from children under 13.</p>
             </section>
 
             <section class="policy-section">
                 <h2>Changes to This Privacy Policy</h2>
-                <p>We may update this privacy policy from time to time. We will notify users of any material changes by updating the "Last updated" date at the top of this policy and, if required, through the Extension's update notifications.</p>
+                <p>We may update this privacy policy from time to time. We will notify users of any material changes by updating the &quot;Last updated&quot; date at the top of this policy and, if required, through the Extension&#39;s update notifications.</p>
                 <p>Continued use of the Extension after changes constitutes acceptance of the updated privacy policy.</p>
             </section>
 
             <section class="policy-section">
                 <h2>Contact Information</h2>
-                <p>If you have questions or concerns about this privacy policy or the Extension's data practices, please contact:</p>
+                <p>If you have questions or concerns about this privacy policy or the Extension&#39;s data practices, please contact:</p>
                 <p><strong>Developer:</strong> OdooIntegrations Team<br>
                 <strong>Email:</strong> odoointegrations.team@gmail.com</p>
             </section>
@@ -367,7 +381,10 @@
             </div>
         </div>
     </div>
+    </main>
 
+
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -409,49 +426,14 @@
         </div>
     </footer>
 
-    <!-- Language Switcher Script -->
+
+    
     <script>
     (function() {
-        // Configuration: Add new languages here
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
         var dropdown = document.getElementById('lang-dropdown');
         if (!dropdown) return;
 
         var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
-        var page = path.split('/').pop() || 'index.html';
-        if (page === '') page = 'index.html';
-
-        // Detect current language
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        // Build menu
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            link.href = currentLang.path ? '../' + lang.path + page : lang.path + page;
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
 
         // Toggle dropdown
         toggle.addEventListener('click', function(e) {
@@ -470,7 +452,8 @@
         });
     })();
     </script>
-    <!-- Menú de la cabecera (spec 099) -->
-    <script src="nav-menu.js"></script>
+    
+    
+
 </body>
 </html>

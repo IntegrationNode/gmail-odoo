@@ -49,38 +49,38 @@
     <meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
 
     <title>Integración Odoo y Gmail: Cómo usar tu dominio personal sin crear caos en tu bandeja</title>
-    <link rel="icon" type="image/png" href="https://integrationnode.com/gmail-odoo/favicon.png">
-    <link rel="stylesheet" href="https://integrationnode.com/gmail-odoo/fonts/outlined.css">
-    <link rel="stylesheet" href="https://integrationnode.com/gmail-odoo/style.css?v=099">
+    <link rel="icon" type="image/png" href="../../favicon.png">
+    <link rel="stylesheet" href="../../fonts/outlined.css">
+    <link rel="stylesheet" href="../../style.css?v=5874035b">
 
-    <!-- Schema.org Article -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": "Odoo Gmail Integration: How to Use Your Personal Domain Without Creating Inbox Chaos",
-        "description": "Learn how to configure OAuth for sending emails from Odoo with your domain, and why you shouldn't sync your entire Gmail with Odoo.",
-        "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
-        "author": {
-            "@type": "Organization",
-            "name": "OdooIntegrations Team"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "OdooIntegrations",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
-            }
-        },
-        "datePublished": "2025-01-18T00:00:00+00:00",
-        "dateModified": "2025-01-18T00:00:00+00:00",
-        "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Odoo Gmail Integration: How to Use Your Personal Domain Without Creating Inbox Chaos",
+    "description": "Learn how to configure OAuth for sending emails from Odoo with your domain, and why you shouldn't sync your entire Gmail with Odoo.",
+    "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+    "author": {
+        "@type": "Organization",
+        "name": "OdooIntegrations Team"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "OdooIntegrations",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://integrationnode.com/gmail-odoo/favicon.png"
         }
+    },
+    "datePublished": "2025-01-18T00:00:00+00:00",
+    "dateModified": "2025-01-18T00:00:00+00:00",
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
     }
+}
     </script>
+    <script defer src="../../nav-menu.js"></script>
 </head>
 <body>
     <!-- Header with Navigation -->
@@ -111,15 +111,27 @@
                             <span class="lang-current">ES</span>
                             <span class="material-symbols-outlined arrow">expand_more</span>
                         </button>
-                        <div class="lang-menu" role="menu"></div>
+                        <div class="lang-menu" role="menu">
+                            <a href="../../blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="en">English</a>
+                            <a href="../../fr/blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="fr">Français</a>
+                            <a href="../../de/blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="de">Deutsch</a>
+                            <a href="../../it/blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="it">Italiano</a>
+                            <a href="../../pt/blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="pt">Português</a>
+                            <a href="../../nl/blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="nl">Nederlands</a>
+                            <a href="../../pl/blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="pl">Polski</a>
+                        </div>
                     </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Abrir menú" data-label-close="Cerrar menú">
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            aria-label="Abrir menú" data-label-close="Cerrar menú">
                         <span class="material-symbols-outlined" aria-hidden="true">menu</span>
                     </button>
                 </div>
             </nav>
         </div>
     </header>
+
+    
+    <main>
 
     <!-- Article Hero -->
     <section class="article-hero">
@@ -141,7 +153,7 @@
         <div class="container">
             <div class="article-content">
                 <!-- Intro -->
-                <p class="article-intro">Si eres usuario de Odoo, probablemente te has hecho esta pregunta: "¿Cómo puedo enviar correos desde Odoo y que el cliente vea que soy yo (nombre@miempresa.com) y no un bot genérico?" La respuesta técnica es sencilla, pero la estrategia detrás de ella es donde muchas empresas fallan. Un error en la configuración puede llevar a problemas de privacidad, correos perdidos o una bandeja de entrada en Gmail donde los mensajes aparecen misteriosamente como "leídos".</p>
+                <p class="article-intro">Si eres usuario de Odoo, probablemente te has hecho esta pregunta: &quot;¿Cómo puedo enviar correos desde Odoo y que el cliente vea que soy yo (nombre@miempresa.com) y no un bot genérico?&quot; La respuesta técnica es sencilla, pero la estrategia detrás de ella es donde muchas empresas fallan. Un error en la configuración puede llevar a problemas de privacidad, correos perdidos o una bandeja de entrada en Gmail donde los mensajes aparecen misteriosamente como &quot;leídos&quot;.</p>
 
                 <!-- Section 1: Sending -->
                 <h2>
@@ -152,7 +164,7 @@
                 <p>A diferencia de las configuraciones antiguas con contraseñas SMTP, OAuth permite conectar tu cuenta de Google Workspace de forma segura sin compartir tu contraseña real.</p>
 
                 <h3>¿Cómo funciona técnicamente?</h3>
-                <p>Al configurar un Servidor de Correo Saliente con OAuth, Odoo utiliza un "Filtro DE". Cuando envías un correo, el sistema busca un servidor que coincida con tu dirección de remitente.</p>
+                <p>Al configurar un Servidor de Correo Saliente con OAuth, Odoo utiliza un &quot;Filtro DE&quot;. Cuando envías un correo, el sistema busca un servidor que coincida con tu dirección de remitente.</p>
                 <ul>
                     <li>El resultado: Tu cliente recibe el email directamente de ti@tuempresa.com, aprovechando la reputación de tu dominio y evitando la carpeta de Spam.</li>
                 </ul>
@@ -161,9 +173,9 @@
                 <!-- Section 2: The Trap -->
                 <h2>
                     <span class="section-number">2</span>
-                    <span>La trampa de los "Servidores Entrantes" personales</span>
+                    <span>La trampa de los &quot;Servidores Entrantes&quot; personales</span>
                 </h2>
-                <p>Es muy tentador pensar: "Si conecto mi salida, voy a conectar también mi entrada para tener todos mis emails en Odoo". ¡Cuidado! Este es el error más común.</p>
+                <p>Es muy tentador pensar: &quot;Si conecto mi salida, voy a conectar también mi entrada para tener todos mis emails en Odoo&quot;. ¡Cuidado! Este es el error más común.</p>
 
                 <div class="warning-box">
                     <span class="material-symbols-outlined">warning</span>
@@ -173,8 +185,8 @@
                 <h3>¿Por qué no debes conectar tu entrada personal a lo bruto?</h3>
                 <ol>
                     <li>
-                        <strong>El problema de los "Leídos": </strong>
-                        <span>Odoo no es un cliente de correo tradicional. Si configuras tu cuenta personal para que Odoo "chupe" los correos (vía IMAP o POP), el sistema podría descargar los mensajes y marcarlos como leídos en tu Gmail o incluso archivarlos. Imagina la frustración de entrar a tu Gmail y no saber qué es nuevo y qué no.</span>
+                        <strong>El problema de los &quot;Leídos&quot;: </strong>
+                        <span>Odoo no es un cliente de correo tradicional. Si configuras tu cuenta personal para que Odoo &quot;chupe&quot; los correos (vía IMAP o POP), el sistema podría descargar los mensajes y marcarlos como leídos en tu Gmail o incluso archivarlos. Imagina la frustración de entrar a tu Gmail y no saber qué es nuevo y qué no.</span>
                     </li>
                     <li>
                         <strong>Privacidad expuesta: </strong>
@@ -195,7 +207,7 @@
                 <ul>
                     <li>
                         <strong>Para equipos (ventas@miempresa.com): </strong>
-                        <span>Aquí SÍ usamos la integración nativa total. Queremos que cualquier email que llegue a "Ventas" cree automáticamente una oportunidad en el CRM. No importa si se marca como leído en el buzón original, porque el objetivo es que el equipo lo gestione desde Odoo.</span>
+                        <span>Aquí SÍ usamos la integración nativa total. Queremos que cualquier email que llegue a &quot;Ventas&quot; cree automáticamente una oportunidad en el CRM. No importa si se marca como leído en el buzón original, porque el objetivo es que el equipo lo gestione desde Odoo.</span>
                     </li>
                     <li>
                         <strong>Para personas (tu.nombre@miempresa.com): </strong>
@@ -216,7 +228,7 @@
                 <ul>
                     <li>
                         <strong>Mantener tu Gmail limpio: </strong>
-                        <span>Tus correos siguen siendo tuyos. No alteramos el estado de "no leído" de tu bandeja de entrada.</span>
+                        <span>Tus correos siguen siendo tuyos. No alteramos el estado de &quot;no leído&quot; de tu bandeja de entrada.</span>
                     </li>
                     <li>
                         <strong>Conexión Selectiva: </strong>
@@ -238,6 +250,10 @@
             </div>
         </div>
     </article>
+
+    <!-- Footer -->
+    </main>
+
 
     <!-- Footer -->
     <footer class="footer">
@@ -280,80 +296,16 @@
         </div>
     </footer>
 
-    <!-- Language Switcher Script -->
+
+    
     <script>
     (function() {
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
         var dropdown = document.getElementById('lang-dropdown');
         if (!dropdown) return;
 
         var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
 
-        // Get page path relative to language root (e.g., "blog/article.html")
-        var pathParts = path.split('/');
-        var page = '';
-        var isSubLang = false;
-
-        for (var i = 0; i < LANGUAGES.length; i++) {
-            var langPath = LANGUAGES[i].path;
-            if (langPath && path.includes('/' + langPath)) {
-                isSubLang = true;
-                // Get everything after the language folder
-                var langIndex = path.indexOf('/' + langPath);
-                page = path.substring(langIndex + langPath.length + 1);
-                break;
-            }
-        }
-
-        if (!isSubLang) {
-            // English (root) - get path after docs folder
-            var docsIndex = path.indexOf('odoo-integration-gmail-docs/');
-            if (docsIndex !== -1) {
-                page = path.substring(docsIndex + 'odoo-integration-gmail-docs/'.length);
-            } else {
-                page = pathParts.slice(-2).join('/');
-            }
-        }
-
-        if (!page || page === '') page = 'index.html';
-
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            // For nested pages, we need to go up two levels from /blog/article.html
-            if (currentLang.path) {
-                // From /es/blog/article.html to other langs
-                link.href = '../../' + lang.path + page;
-            } else {
-                // From /blog/article.html to other langs
-                link.href = '../' + lang.path + page;
-            }
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
-
+        // Toggle dropdown
         toggle.addEventListener('click', function(e) {
             e.preventDefault();
             var expanded = toggle.getAttribute('aria-expanded') === 'true';
@@ -361,6 +313,7 @@
             dropdown.classList.toggle('open');
         });
 
+        // Close on click outside
         document.addEventListener('click', function(e) {
             if (!dropdown.contains(e.target)) {
                 toggle.setAttribute('aria-expanded', 'false');
@@ -369,7 +322,8 @@
         });
     })();
     </script>
-    <!-- Menú de la cabecera (spec 099) -->
-    <script src="https://integrationnode.com/gmail-odoo/nav-menu.js"></script>
+    
+    
+
 </body>
 </html>

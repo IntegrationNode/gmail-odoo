@@ -1,0 +1,80 @@
+// Build de la web de Gmail con @integrationnode/ui (spec 122). `npm run build` construye en dist/ y publica en
+// la raíz del repo, que es lo que sirve GitHub Pages; `npm run dev` lo repite al guardar.
+//
+// Publicar (research R9): copia a la raíz lo que genera el build (las páginas y el sitemap), borra lo que
+// estaba en el manifiesto anterior (.salida.json) y ya no se genera, y no toca nada que no esté en él
+// (uninstall/, assets/, offers/, los .js y el style.css de la raíz son fuente, no salida).
+import { readFileSync, writeFileSync, existsSync, readdirSync, statSync, mkdirSync, copyFileSync, rmSync, rmdirSync } from 'node:fs';
+import { join, dirname, relative, resolve, sep } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { construirSitio, vigilar } from '@integrationnode/ui/build';
+import documento from './sitio/documento.js';
+import { IDIOMAS, IDIOMA_POR_DEFECTO, BASE } from './sitio/prefijo.js';
+
+export const RAIZ = dirname(fileURLToPath(import.meta.url));
+const MANIFIESTO = '.salida.json';
+
+export const config = (raiz = RAIZ) => ({
+  raiz, baseUrl: BASE, idiomas: IDIOMAS, idiomaPorDefecto: IDIOMA_POR_DEFECTO, documento, comunes: ['sitio/'],
+});
+
+function listar(dir, base = dir) {
+  return readdirSync(dir).flatMap((f) => {
+    const p = join(dir, f);
+    return statSync(p).isDirectory() ? listar(p, base) : [relative(base, p).split(sep).join('/')];
+  }).sort();
+}
+
+export const leerManifiesto = (raiz = RAIZ) => (existsSync(join(raiz, MANIFIESTO))
+  ? JSON.parse(readFileSync(join(raiz, MANIFIESTO), 'utf8')) : []);
+
+export function publicar(raiz = RAIZ, salida = 'dist') {
+  const dist = resolve(raiz, salida);
+  const nuevos = listar(dist);
+  const antes = leerManifiesto(raiz);
+  const borrados = [];
+  for (const f of antes) {
+    if (nuevos.includes(f)) continue;
+    const p = resolve(raiz, f);
+    if (!p.startsWith(raiz + sep)) throw new Error(`[publicar] ${f} está fuera del repo`);
+    if (existsSync(p)) { rmSync(p); borrados.push(f); }
+    // La carpeta que se queda vacía también sobra (p. ej. la de un idioma quitado).
+    for (let d = dirname(p); d !== raiz && existsSync(d) && !readdirSync(d).length; d = dirname(d)) rmdirSync(d);
+  }
+  for (const f of nuevos) {
+    mkdirSync(dirname(join(raiz, f)), { recursive: true });
+    copyFileSync(join(dist, f), join(raiz, f));
+  }
+  writeFileSync(join(raiz, MANIFIESTO), `${JSON.stringify(nuevos, null, 2)}\n`);
+  return { publicados: nuevos.length, borrados };
+}
+
+// Lo que publica el build no relanza el modo de desarrollo (ni sus carpetas).
+export function ignorarPublicado(raiz = RAIZ) {
+  return (f) => {
+    if (f === MANIFIESTO) return true;
+    const publicados = leerManifiesto(raiz);
+    return publicados.includes(f) || publicados.some((p) => p.startsWith(`${f}/`));
+  };
+}
+
+export async function construir(raiz = RAIZ) {
+  const r = await construirSitio(config(raiz));
+  const p = publicar(raiz);
+  console.log(`[build] ${r.paginas} páginas × ${r.idiomas} idiomas en ${r.ms} ms; ${p.publicados} ficheros publicados`
+    + `${p.borrados.length ? `; borrados: ${p.borrados.join(', ')}` : ''}`);
+  return { ...r, ...p };
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  if (process.argv.includes('--dev')) {
+    vigilar(RAIZ, fileURLToPath(import.meta.url), { ignorar: ignorarPublicado() });
+  } else {
+    try {
+      await construir();
+    } catch (e) {
+      console.error(e.message);
+      process.exit(1);
+    }
+  }
+}

@@ -49,7 +49,9 @@
     <title>Polityka prywatności - Integracja Odoo dla Gmail</title>
     <link rel="icon" type="image/png" href="../favicon.png">
     <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css?v=099">
+    <link rel="stylesheet" href="../style.css?v=5874035b">
+
+    <script defer src="../nav-menu.js"></script>
 </head>
 <body>
     <!-- Header with Navigation -->
@@ -80,15 +82,27 @@
                             <span class="lang-current">PL</span>
                             <span class="material-symbols-outlined arrow">expand_more</span>
                         </button>
-                        <div class="lang-menu" role="menu"></div>
+                        <div class="lang-menu" role="menu">
+                            <a href="../privacy.html" role="menuitem" data-lang="en">English</a>
+                            <a href="../es/privacy.html" role="menuitem" data-lang="es">Español</a>
+                            <a href="../fr/privacy.html" role="menuitem" data-lang="fr">Français</a>
+                            <a href="../de/privacy.html" role="menuitem" data-lang="de">Deutsch</a>
+                            <a href="../it/privacy.html" role="menuitem" data-lang="it">Italiano</a>
+                            <a href="../pt/privacy.html" role="menuitem" data-lang="pt">Português</a>
+                            <a href="../nl/privacy.html" role="menuitem" data-lang="nl">Nederlands</a>
+                        </div>
                     </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Otwórz menu" data-label-close="Zamknij menu">
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            aria-label="Otwórz menu" data-label-close="Zamknij menu">
                         <span class="material-symbols-outlined" aria-hidden="true">menu</span>
                     </button>
                 </div>
             </nav>
         </div>
     </header>
+
+    
+    <main>
 
     <div class="privacy-page">
         <div class="container">
@@ -97,7 +111,7 @@
 
             <section class="policy-section">
                 <h2>Przegląd</h2>
-                <p>Integracja Odoo dla Gmail ("Rozszerzenie") zobowiązuje się do ochrony Twojej prywatności. Ta polityka prywatności wyjaśnia, jak Rozszerzenie zbiera, wykorzystuje i chroni Twoje informacje.</p>
+                <p>Integracja Odoo dla Gmail (&quot;Rozszerzenie&quot;) zobowiązuje się do ochrony Twojej prywatności. Ta polityka prywatności wyjaśnia, jak Rozszerzenie zbiera, wykorzystuje i chroni Twoje informacje.</p>
                 <p><span>Ta polityka obejmuje też dwa formularze w serwisie integrationnode.com, listę oczekujących na wersję dla Outlooka i formularz kontaktowy usług doradczych: zobacz</span> <a href="#website-forms">Formularze w naszych serwisach</a>.</p>
                 <p><strong>Deweloper:</strong> OdooIntegrations Team</p>
             </section>
@@ -127,7 +141,7 @@
                 </ul>
 
                 <h3>Dane dostępne na potrzeby automatycznego rejestrowania (opcjonalne)</h3>
-                <p>Automatyczne rejestrowanie to funkcja opcjonalna, którą trzeba samodzielnie włączyć. Rozszerzenie uzyskuje dostęp do tych danych dopiero wtedy, gdy przyznasz dostęp do Gmaila w „Settings > Email logging” („Connect Gmail”) i jawnie powiążesz wątek z rekordem Odoo. Po powiązaniu wątku Rozszerzenie używa API Gmaila firmy Google, aby:</p>
+                <p>Automatyczne rejestrowanie to funkcja opcjonalna, którą trzeba samodzielnie włączyć. Rozszerzenie uzyskuje dostęp do tych danych dopiero wtedy, gdy przyznasz dostęp do Gmaila w „Settings &gt; Email logging” („Connect Gmail”) i jawnie powiążesz wątek z rekordem Odoo. Po powiązaniu wątku Rozszerzenie używa API Gmaila firmy Google, aby:</p>
                 <ul>
                     <li>Okresowo sprawdzać identyfikatory nowych wiadomości na Twoim koncie, aby znaleźć te z powiązanych przez Ciebie wątków (tylko dopóki powiązany jest co najmniej jeden wątek)</li>
                     <li>Odczytywać temat, nadawcę, odbiorców, datę i treść nowych wiadomości w tych wątkach</li>
@@ -156,8 +170,8 @@
                 <p>Rozszerzenie wykorzystuje Twoje informacje wyłącznie do następujących celów:</p>
                 <ul>
                     <li><strong>Wyświetlanie informacji o kontaktach:</strong> <span>Pokazywanie odpowiednich szczegółów kontaktów Odoo w panelu bocznym Gmail</span></li>
-                    <li><strong>Tworzenie rekordów Odoo:</strong> <span>Gdy klikniesz przyciski "Utwórz", treść e-maila jest wysyłana do Twojej instancji Odoo w celu utworzenia szans, zadań lub zgłoszeń</span></li>
-                    <li><strong>Logowanie e-maili:</strong> <span>Gdy klikniesz przyciski "Zaloguj e-mail", treść e-maila jest zapisywana w chatterze Twojej instancji Odoo</span></li>
+                    <li><strong>Tworzenie rekordów Odoo:</strong> <span>Gdy klikniesz przyciski &quot;Utwórz&quot;, treść e-maila jest wysyłana do Twojej instancji Odoo w celu utworzenia szans, zadań lub zgłoszeń</span></li>
+                    <li><strong>Logowanie e-maili:</strong> <span>Gdy klikniesz przyciski &quot;Zaloguj e-mail&quot;, treść e-maila jest zapisywana w chatterze Twojej instancji Odoo</span></li>
                     <li><strong>Wyszukiwanie i filtrowanie:</strong> <span>Wyszukiwanie w szansach, zadaniach i zgłoszeniach powiązanych z kontaktami</span></li>
                     <li><strong>Buforowanie:</strong> <span>Tymczasowe buforowanie odpowiedzi API Odoo lokalnie w celu poprawy wydajności</span></li>
                     <li><strong>Automatyczne rejestrowanie:</strong> <span>Gdy włączysz automatyczne rejestrowanie dla rekordu, Rozszerzenie sprawdza w tle Twoje konto Gmail w poszukiwaniu nowych e-maili w powiązanym wątku i publikuje je jako notatki wewnętrzne w Twojej instancji Odoo</span></li>
@@ -198,12 +212,12 @@
                 <p>Rozszerzenie używa PostHog (https://posthog.com/) do analityki użytkowania. PostHog pomaga nam zrozumieć, jak rozszerzenie jest używane, i identyfikować problemy. Zbierane dane obejmują:</p>
                 <ul>
                     <li>Identyfikator instalacji (losowy kod). Jeśli aktywujesz PLUS, jest on powiązany z Twoją licencją.</li>
-                    <li>Zdarzenia użycia funkcji (np. "e-mail zalogowany", "rekord utworzony")</li>
+                    <li>Zdarzenia użycia funkcji (np. &quot;e-mail zalogowany&quot;, &quot;rekord utworzony&quot;)</li>
                     <li>Raporty o błędach do debugowania, bez treści e-maili (zob. Raporty o błędach poniżej)</li>
                     <li>Flaga logiczna wskazująca, czy Twój użytkownik Odoo ma dostęp do więcej niż jednej firmy (używana, aby wiedzieć, czy funkcje wielofirmowe są istotne). Lista firm i ich nazwy NIE są wysyłane.</li>
                 </ul>
                 <p><strong>Polityka prywatności PostHog:</strong> <a href="https://posthog.com/privacy" target="_blank">https://posthog.com/privacy</a></p>
-                <p><strong>Rezygnacja:</strong> <span>Analitykę użycia możesz wyłączyć w dowolnym momencie w „Settings > General” („Share anonymous usage data”). To ustawienie obejmuje większość statystyk użycia; raporty o błędach (opisane poniżej) i kilka zdarzeń usługowych, takich jak zmiana planu, są wysyłane mimo to.</span></p>
+                <p><strong>Rezygnacja:</strong> <span>Analitykę użycia możesz wyłączyć w dowolnym momencie w „Settings &gt; General” („Share anonymous usage data”). To ustawienie obejmuje większość statystyk użycia; raporty o błędach (opisane poniżej) i kilka zdarzeń usługowych, takich jak zmiana planu, są wysyłane mimo to.</span></p>
                 <p><strong>Raporty o błędach:</strong> <span>Raporty o błędach są wysyłane niezależnie od ustawienia analityki, ponieważ opisują stan aplikacji, a nie Twoją aktywność. Każdy raport zawiera komunikat błędu i jego szczegóły techniczne, wersje Rozszerzenia i Odoo oraz losowy identyfikator instalacji — nigdy treści e-maili ani danych uwierzytelniających. Jeśli błąd pochodzi z Twojego Odoo, raport zawiera komunikat błędu Odoo, który może zawierać adres Twojej instancji. Podstawą prawną jest nasz uzasadniony interes w wykrywaniu i usuwaniu usterek. Jeśli masz lub miałeś PLUS, możesz w każdej chwili wnieść sprzeciw, pisząc z adresu e-mail przypisanego do licencji na adres</span> <a href="mailto:odoointegrations.team@gmail.com">odoointegrations.team@gmail.com</a>.</p>
             </section>
 
@@ -214,7 +228,7 @@
                 <ul>
                     <li><strong>Twoją instancją Odoo:</strong> <span>Rozszerzenie wysyła żądania API do skonfigurowanego przez Ciebie URL instancji Odoo w celu pobierania i tworzenia rekordów</span></li>
                     <li><strong>Polar:</strong> <span>Tylko do zarządzania subskrypcjami (e-mail, identyfikator instalacji, status subskrypcji, przetwarzanie płatności)</span></li>
-                    <li><strong>PostHog:</strong> <span>Statystyki użycia i raporty o błędach, bez treści e-maili. Większość statystyk użycia można wyłączyć w „Settings > General” („Share anonymous usage data”); zob. Rezygnacja.</span></li>
+                    <li><strong>PostHog:</strong> <span>Statystyki użycia i raporty o błędach, bez treści e-maili. Większość statystyk użycia można wyłączyć w „Settings &gt; General” („Share anonymous usage data”); zob. Rezygnacja.</span></li>
                     <li><strong>ParityDeals:</strong> <span>Tylko po to, aby pokazać Ci cenę dla Twojego kraju</span></li>
                     <li><strong>API Gmaila (Google):</strong> <span>Tylko jeśli włączysz automatyczne rejestrowanie</span></li>
                     <li><strong>Google Forms:</strong> <span>Ankieta przy odinstalowaniu, tylko jeśli ją wyślesz</span></li>
@@ -261,7 +275,7 @@
                 <p>Rozszerzenie żąda opcjonalnych uprawnień dla samodzielnie hostowanych instancji Odoo i dla automatycznego rejestrowania:</p>
                 <ul>
                     <li><strong>optional_host_permissions (https://*/*):</strong> <span>Używane TYLKO, jeśli łączysz się z samodzielnie hostowaną instancją Odoo w niestandardowej domenie (np. odoo.twojafirma.com lub erp.przyklad.com), lub dla domeny API Google (www.googleapis.com), gdy łączysz Gmaila na potrzeby automatycznego rejestrowania. Każdy adres jest żądany tylko wtedy, gdy go potrzebujesz.</span></li>
-                    <li><strong>identity:</strong> <span>Używane TYLKO, gdy zdecydujesz się na automatyczne rejestrowanie. Pozwala Rozszerzeniu przeprowadzić proces logowania Google, który przyznaje dostęp do API Gmaila (zakres gmail.readonly). Żądane, gdy włączysz automatyczne rejestrowanie lub klikniesz „Connect Gmail” w „Settings > Email logging”.</span></li>
+                    <li><strong>identity:</strong> <span>Używane TYLKO, gdy zdecydujesz się na automatyczne rejestrowanie. Pozwala Rozszerzeniu przeprowadzić proces logowania Google, który przyznaje dostęp do API Gmaila (zakres gmail.readonly). Żądane, gdy włączysz automatyczne rejestrowanie lub klikniesz „Connect Gmail” w „Settings &gt; Email logging”.</span></li>
                     <li><strong>alarms:</strong> <span>Używane TYLKO, gdy automatyczne rejestrowanie jest aktywne. Pozwala Rozszerzeniu okresowo wybudzać się w tle, aby sprawdzać, czy w powiązanych przez Ciebie wątkach są nowe e-maile. Żądane, gdy włączysz automatyczne rejestrowanie lub klikniesz „Connect Gmail”.</span></li>
                 </ul>
                 <p><strong>Uwaga:</strong> <span>Rozszerzenie obsługuje tylko połączenia HTTPS ze względów bezpieczeństwa. Połączenia HTTP nie są dozwolone.</span></p>
@@ -344,7 +358,7 @@
 
             <section class="policy-section">
                 <h2>Zmiany w tej polityce prywatności</h2>
-                <p>Możemy od czasu do czasu aktualizować tę politykę prywatności. Powiadomimy użytkowników o wszelkich istotnych zmianach poprzez aktualizację daty "Ostatnia aktualizacja" na górze tej polityki oraz, w razie potrzeby, poprzez powiadomienia o aktualizacji Rozszerzenia.</p>
+                <p>Możemy od czasu do czasu aktualizować tę politykę prywatności. Powiadomimy użytkowników o wszelkich istotnych zmianach poprzez aktualizację daty &quot;Ostatnia aktualizacja&quot; na górze tej polityki oraz, w razie potrzeby, poprzez powiadomienia o aktualizacji Rozszerzenia.</p>
                 <p>Dalsze korzystanie z Rozszerzenia po zmianach stanowi akceptację zaktualizowanej polityki prywatności.</p>
             </section>
 
@@ -367,7 +381,10 @@
             </div>
         </div>
     </div>
+    </main>
 
+
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -409,49 +426,14 @@
         </div>
     </footer>
 
-    <!-- Language Switcher Script -->
+
+    
     <script>
     (function() {
-        // Configuration: Add new languages here
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
         var dropdown = document.getElementById('lang-dropdown');
         if (!dropdown) return;
 
         var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
-        var page = path.split('/').pop() || 'index.html';
-        if (page === '') page = 'index.html';
-
-        // Detect current language
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        // Build menu
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            link.href = currentLang.path ? '../' + lang.path + page : lang.path + page;
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
 
         // Toggle dropdown
         toggle.addEventListener('click', function(e) {
@@ -470,7 +452,8 @@
         });
     })();
     </script>
-    <!-- Menú de la cabecera (spec 099) -->
-    <script src="../nav-menu.js"></script>
+    
+    
+
 </body>
 </html>

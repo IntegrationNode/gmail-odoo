@@ -49,89 +49,87 @@
     <meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
 
     <title>Contacten beheren in Odoo: de praktische gids</title>
-    <link rel="icon" type="image/png" href="https://integrationnode.com/gmail-odoo/favicon.png">
-    <link rel="stylesheet" href="https://integrationnode.com/gmail-odoo/fonts/outlined.css">
-    <link rel="stylesheet" href="https://integrationnode.com/gmail-odoo/style.css?v=099">
+    <link rel="icon" type="image/png" href="../../favicon.png">
+    <link rel="stylesheet" href="../../fonts/outlined.css">
+    <link rel="stylesheet" href="../../style.css?v=5874035b">
 
-    <!-- Schema.org Article -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": "Contacten beheren in Odoo: de praktische gids",
-        "description": "Maak, organiseer en schoon uw contacten op in Odoo: bedrijven vs individuen, dubbele records samenvoegen, labels en best practices. Voor Odoo 14 t/m 19.",
-        "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
-        "author": {
-            "@type": "Organization",
-            "name": "OdooIntegrations Team"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "OdooIntegrations",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
-            }
-        },
-        "datePublished": "2026-06-16T00:00:00+00:00",
-        "dateModified": "2026-06-16T00:00:00+00:00",
-        "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html"
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contacten beheren in Odoo: de praktische gids",
+    "description": "Maak, organiseer en schoon uw contacten op in Odoo: bedrijven vs individuen, dubbele records samenvoegen, labels en best practices. Voor Odoo 14 t/m 19.",
+    "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+    "author": {
+        "@type": "Organization",
+        "name": "OdooIntegrations Team"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "OdooIntegrations",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://integrationnode.com/gmail-odoo/favicon.png"
         }
+    },
+    "datePublished": "2026-06-16T00:00:00+00:00",
+    "dateModified": "2026-06-16T00:00:00+00:00",
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html"
     }
+}
     </script>
-
-    <!-- Schema.org FAQPage -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "@id": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html#faq",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Bedrijf of individu: wat moet ik kiezen in Odoo?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Odoo 19 heeft geen expliciete schakelaar Individu/Bedrijf meer op het record (in versies 14–18 bestond die als keuzerondje). In de praktijk modelleert u een organisatie als een contact op het hoogste niveau en een persoon door deze aan zijn bedrijf te koppelen: maak eerst het bedrijf aan en voeg daarna personen toe als onderliggende contacten via het tabblad Contacten van het bedrijf, zodat elke persoon gekoppeld is aan zijn organisatie."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Hoe voeg ik dubbele contacten samen in Odoo?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Open de Contacten-app in lijstweergave, vink de samen te voegen contacten aan en open vervolgens het Acties-menu en kies Samenvoegen. Kies het te behouden doelcontact, controleer de lijst en klik op Contacten samenvoegen. Alle gekoppelde documenten worden opnieuw toegewezen aan het behouden contact. De stappen zijn hetzelfde van v14 t/m v19."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Hoe sla ik een e-mail op bij het record van een contact?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Odoo bewaart e-mails in de chatter van het record, zolang ze daar zijn vastgelegd. Binnen Odoo laat de chatter u een bericht versturen of vastleggen. Om e-mails vast te leggen die in Gmail leven, installeert u Odoo Integration for Gmail: de extensie toont het Odoo-record naast uw inbox en legt de e-mail in één klik vast bij het contact, zonder Gmail te verlaten."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Wat is het verschil tussen een contact en een lead/kans?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Een contact (res.partner) is een stabiel record voor een persoon of bedrijf waarmee u werkt. Een lead of kans (in CRM) is een potentiële deal die door uw pijplijn beweegt, meestal gekoppeld aan een contact. Eén contact kan meerdere kansen genereren: het contact zijn de duurzame gegevens, de kans is het tijdelijke verkoopproces."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Hoe importeer ik contacten zonder dubbele records aan te maken?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Download het importsjabloon van Odoo, wijs de e-mailkolom correct toe en gebruik de kolom externe ID bij een herimport om bestaande records bij te werken in plaats van ze te dupliceren. Odoo heeft geen enkel anti-dubbel-vinkje: voer na een grote import de tool Samenvoegen uit vanuit de contactenlijst om op te ruimen wat erdoorheen is geglipt."
-                }
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html#faq",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Bedrijf of individu: wat moet ik kiezen in Odoo?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Odoo 19 heeft geen expliciete schakelaar Individu/Bedrijf meer op het record (in versies 14–18 bestond die als keuzerondje). In de praktijk modelleert u een organisatie als een contact op het hoogste niveau en een persoon door deze aan zijn bedrijf te koppelen: maak eerst het bedrijf aan en voeg daarna personen toe als onderliggende contacten via het tabblad Contacten van het bedrijf, zodat elke persoon gekoppeld is aan zijn organisatie."
             }
-        ]
-    }
+        },
+        {
+            "@type": "Question",
+            "name": "Hoe voeg ik dubbele contacten samen in Odoo?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Open de Contacten-app in lijstweergave, vink de samen te voegen contacten aan en open vervolgens het Acties-menu en kies Samenvoegen. Kies het te behouden doelcontact, controleer de lijst en klik op Contacten samenvoegen. Alle gekoppelde documenten worden opnieuw toegewezen aan het behouden contact. De stappen zijn hetzelfde van v14 t/m v19."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Hoe sla ik een e-mail op bij het record van een contact?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Odoo bewaart e-mails in de chatter van het record, zolang ze daar zijn vastgelegd. Binnen Odoo laat de chatter u een bericht versturen of vastleggen. Om e-mails vast te leggen die in Gmail leven, installeert u Odoo Integration for Gmail: de extensie toont het Odoo-record naast uw inbox en legt de e-mail in één klik vast bij het contact, zonder Gmail te verlaten."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Wat is het verschil tussen een contact en een lead/kans?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Een contact (res.partner) is een stabiel record voor een persoon of bedrijf waarmee u werkt. Een lead of kans (in CRM) is een potentiële deal die door uw pijplijn beweegt, meestal gekoppeld aan een contact. Eén contact kan meerdere kansen genereren: het contact zijn de duurzame gegevens, de kans is het tijdelijke verkoopproces."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Hoe importeer ik contacten zonder dubbele records aan te maken?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Download het importsjabloon van Odoo, wijs de e-mailkolom correct toe en gebruik de kolom externe ID bij een herimport om bestaande records bij te werken in plaats van ze te dupliceren. Odoo heeft geen enkel anti-dubbel-vinkje: voer na een grote import de tool Samenvoegen uit vanuit de contactenlijst om op te ruimen wat erdoorheen is geglipt."
+            }
+        }
+    ]
+}
     </script>
+    <script defer src="../../nav-menu.js"></script>
 </head>
 <body>
     <!-- Header with Navigation -->
@@ -162,15 +160,27 @@
                             <span class="lang-current">NL</span>
                             <span class="material-symbols-outlined arrow">expand_more</span>
                         </button>
-                        <div class="lang-menu" role="menu"></div>
+                        <div class="lang-menu" role="menu">
+                            <a href="../../blog/manage-odoo-contacts.html" role="menuitem" data-lang="en">English</a>
+                            <a href="../../es/blog/manage-odoo-contacts.html" role="menuitem" data-lang="es">Español</a>
+                            <a href="../../fr/blog/manage-odoo-contacts.html" role="menuitem" data-lang="fr">Français</a>
+                            <a href="../../de/blog/manage-odoo-contacts.html" role="menuitem" data-lang="de">Deutsch</a>
+                            <a href="../../it/blog/manage-odoo-contacts.html" role="menuitem" data-lang="it">Italiano</a>
+                            <a href="../../pt/blog/manage-odoo-contacts.html" role="menuitem" data-lang="pt">Português</a>
+                            <a href="../../pl/blog/manage-odoo-contacts.html" role="menuitem" data-lang="pl">Polski</a>
+                        </div>
                     </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel" aria-label="Menu openen" data-label-close="Menu sluiten">
+                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
+                            aria-label="Menu openen" data-label-close="Menu sluiten">
                         <span class="material-symbols-outlined" aria-hidden="true">menu</span>
                     </button>
                 </div>
             </nav>
         </div>
     </header>
+
+    
+    <main>
 
     <!-- Article Hero -->
     <section class="article-hero">
@@ -195,7 +205,7 @@
                 <p class="article-intro">Dubbele records, personen zonder bedrijf, factuuradressen die u niet kunt vinden: het beheer van uw Odoo-contacten (“odoo contacts”) komt vaak op de tweede plaats — totdat het uw verkoop vertraagt en uw CRM vertekent. Een schoon contactenbestand bespaart daarentegen het hele bedrijf tijd.</p>
                 <p>Deze gids gaat niet over “wat een contact is”. Hij laat stap voor stap zien hoe u uw contacten in Odoo structureert, opschoont en benut. De schermafbeeldingen zijn gemaakt in Odoo 19, maar de Contacten-app is stabiel: alles werkt van versie 14 tot en met 19, met een paar opmerkingen waar de interface afwijkt.</p>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/18-contacts-liste.png" alt="De contactenlijst in de Odoo Contacten-app" class="lightbox-img">
+                    <img src="../../assets/blog/18-contacts-liste.png" alt="De contactenlijst in de Odoo Contacten-app" class="lightbox-img">
                     <figcaption>De contactenlijst in de Odoo Contacten-app</figcaption>
                 </figure>
 
@@ -207,7 +217,7 @@
                 <p>Eerst een punt dat specifiek is voor Odoo 19: het contactrecord toont geen expliciete schakelaar „Individu / Bedrijf” meer. Dat is een verandering ten opzichte van versies 14–18, waar u het type instelde met een keuzerondje bovenaan het record. In Odoo 19 wordt een contact dat in de Contacten-app wordt aangemaakt standaard als een bedrijf behandeld — u ziet een klein gebouwpictogram naast de naam.</p>
                 <p>Het is dus de hiërarchie — en geen schakelaar — die bedrijven van personen scheidt. De betrouwbare manier om een persoon toe te voegen vertrekt vanuit zijn organisatie: open het bedrijf, ga naar het tabblad Contacten en gebruik Verwante contacten toevoegen. Elke persoon is dan gekoppeld aan zijn bedrijf, en u vindt iedereen terug vanuit het record van het bedrijf. U kunt een bestaande persoon ook aan zijn werkgever koppelen via het veld Bedrijf op zijn record.</p>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/19-entreprise-particulier.png" alt="Een bedrijfsrecord in Odoo, met de gekoppelde contacten en labels" class="lightbox-img">
+                    <img src="../../assets/blog/19-entreprise-particulier.png" alt="Een bedrijfsrecord in Odoo, met de gekoppelde contacten en labels" class="lightbox-img">
                     <figcaption>Een bedrijfsrecord in Odoo, met de gekoppelde contacten en labels</figcaption>
                 </figure>
                 <p>Eén bedrijf kan meerdere adressen hebben. Wanneer u een onderliggend contact toevoegt, biedt Odoo vier adrestypes aan — kies het juiste, want dat is het adres dat automatisch wordt gebruikt op offertes, facturen en leveringsorders:</p>
@@ -218,7 +228,7 @@
                     <li>Ander: elk aanvullend adres (een tweede magazijn, enz.).</li>
                 </ul>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/20-contacts-enfants-adresses.png" alt="Odoo-dialoogvenster om een gekoppeld contact aan te maken, met de types Contactadres, Factuuradres, Afleveradres en Ander" class="lightbox-img">
+                    <img src="../../assets/blog/20-contacts-enfants-adresses.png" alt="Odoo-dialoogvenster om een gekoppeld contact aan te maken, met de types Contactadres, Factuuradres, Afleveradres en Ander" class="lightbox-img">
                     <figcaption>Odoo-dialoogvenster om een gekoppeld contact aan te maken, met de types Contactadres, Factuuradres, Afleveradres en Ander</figcaption>
                 </figure>
 
@@ -243,7 +253,7 @@
                     <li>Kies het doelcontact (degene die behouden blijft), controleer de lijst en klik vervolgens op Contacten samenvoegen.</li>
                 </ol>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/21-fusion-doublons.png" alt="De wizard voor het samenvoegen van contacten in Odoo, met de selectie van het doelcontact" class="lightbox-img">
+                    <img src="../../assets/blog/21-fusion-doublons.png" alt="De wizard voor het samenvoegen van contacten in Odoo, met de selectie van het doelcontact" class="lightbox-img">
                     <figcaption>De wizard voor het samenvoegen van contacten in Odoo, met de selectie van het doelcontact</figcaption>
                 </figure>
                 <p class="tip-box">Van versie 14 tot 18 zit de tool op dezelfde plek: selecteer records in lijstweergave en open dan het Actie(s)-menu. Het scherm is in v17-19 gemoderniseerd, maar het principe is identiek. Alle gekoppelde documenten (orders, facturen, e-mails, kansen) worden automatisch opnieuw toegewezen aan het behouden contact.</p>
@@ -256,7 +266,7 @@
                 <p>De bedrijf/persoon-hiërarchie beschrijft de structuur; labels beschrijven al de rest. Eén enkel contact kan meerdere labels dragen — “VIP”, “Reseller”, “Nieuwsbrief” — zonder de hiërarchie aan te raken.</p>
                 <p>U beheert de labellijst via Contacten ▸ Configuratie ▸ Contactlabels, met een kleur om ze in één oogopslag te herkennen.</p>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/22-etiquettes.png" alt="De lijst met contactlabels in Odoo, met naam, categorie en kleur" class="lightbox-img">
+                    <img src="../../assets/blog/22-etiquettes.png" alt="De lijst met contactlabels in Odoo, met naam, categorie en kleur" class="lightbox-img">
                     <figcaption>De lijst met contactlabels in Odoo, met naam, categorie en kleur</figcaption>
                 </figure>
                 <p>Het doel is filteren en segmenteren: gebruik in lijstweergave Filters en Groeperen op om een label te isoleren en sla het filter daarna op als favoriet. In twee klikken krijgt u de lijst met al uw resellers, of alle klanten in één regio — klaar om opnieuw te gebruiken voor een e-mailcampagne of een export.</p>
@@ -268,12 +278,12 @@
                 </h2>
                 <p>Elk record heeft een chatter: de thread onderaan (of rechts) van het record. Daar legt u een interne notitie vast, plant u een activiteit (terugbellen, opvolgen) en volgt u de volledige historie — inclusief de uitgewisselde e-mails. Het is het levende “dossier” van het contact: alles wat er is gebeurd, op één plek.</p>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/23-chatter.png" alt="De chatter op een Odoo-contactrecord: berichten, notities en activiteiten" class="lightbox-img">
+                    <img src="../../assets/blog/23-chatter.png" alt="De chatter op een Odoo-contactrecord: berichten, notities en activiteiten" class="lightbox-img">
                     <figcaption>De chatter op een Odoo-contactrecord: berichten, notities en activiteiten</figcaption>
                 </figure>
                 <p>
                     <span>Het addertje onder het gras: die e-mails leven in Gmail en bereiken het record van het contact nooit, tenzij u ze handmatig vastlegt. U kunt ook</span>
-                    <a target="_blank" href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&utm_medium=content&utm_campaign=odoo_contacts_nl&utm_content=inline_mention">de e-mail in één klik opslaan op het record van het Odoo-contact, zonder Gmail te verlaten, met onze extensie.</a>
+                    <a target="_blank" href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo_contacts_nl&amp;utm_content=inline_mention">de e-mail in één klik opslaan op het record van het Odoo-contact, zonder Gmail te verlaten, met onze extensie.</a>
                 </p>
 
                 <!-- Section 5: Backbone of Odoo -->
@@ -298,7 +308,7 @@
                     <li>Voer regelmatig de tool om samen te voegen uit om dubbele records die erdoorheen zijn geglipt op te ruimen.</li>
                 </ul>
                 <figure class="article-figure">
-                    <img src="https://integrationnode.com/gmail-odoo/assets/blog/24-import.png" alt="Het scherm voor het importeren van Odoo-contacten, met het te downloaden bestandssjabloon" class="lightbox-img">
+                    <img src="../../assets/blog/24-import.png" alt="Het scherm voor het importeren van Odoo-contacten, met het te downloaden bestandssjabloon" class="lightbox-img">
                     <figcaption>Het scherm voor het importeren van Odoo-contacten, met het te downloaden bestandssjabloon</figcaption>
                 </figure>
 
@@ -322,11 +332,15 @@
                 <div class="article-cta">
                     <h3>Beheert u uw Odoo-contacten maar leeft u in Gmail?</h3>
                     <p>Bekijk het record van het contact en sla uw e-mails in één klik op in Odoo — zonder van tabblad te wisselen.</p>
-                    <a target="_blank" class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&utm_medium=content&utm_campaign=odoo_contacts_nl&utm_content=footer_cta">Installeer de extensie</a>
+                    <a target="_blank" class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo_contacts_nl&amp;utm_content=footer_cta">Installeer de extensie</a>
                 </div>
             </div>
         </div>
     </article>
+
+    <!-- Footer -->
+    </main>
+
 
     <!-- Footer -->
     <footer class="footer">
@@ -368,6 +382,7 @@
             </div>
         </div>
     </footer>
+
 
     <!-- Figures & Lightbox -->
     <style>
@@ -415,80 +430,15 @@
     });
     </script>
 
-    <!-- Language Switcher Script -->
+    
     <script>
     (function() {
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
         var dropdown = document.getElementById('lang-dropdown');
         if (!dropdown) return;
 
         var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
 
-        // Get page path relative to language root (e.g., "blog/article.html")
-        var pathParts = path.split('/');
-        var page = '';
-        var isSubLang = false;
-
-        for (var i = 0; i < LANGUAGES.length; i++) {
-            var langPath = LANGUAGES[i].path;
-            if (langPath && path.includes('/' + langPath)) {
-                isSubLang = true;
-                // Get everything after the language folder
-                var langIndex = path.indexOf('/' + langPath);
-                page = path.substring(langIndex + langPath.length + 1);
-                break;
-            }
-        }
-
-        if (!isSubLang) {
-            // English (root) - get path after docs folder
-            var docsIndex = path.indexOf('odoo-integration-gmail-docs/');
-            if (docsIndex !== -1) {
-                page = path.substring(docsIndex + 'odoo-integration-gmail-docs/'.length);
-            } else {
-                page = pathParts.slice(-2).join('/');
-            }
-        }
-
-        if (!page || page === '') page = 'index.html';
-
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            // For nested pages, we need to go up two levels from /blog/article.html
-            if (currentLang.path) {
-                // From /es/blog/article.html to other langs
-                link.href = '../../' + lang.path + page;
-            } else {
-                // From /blog/article.html to other langs
-                link.href = '../' + lang.path + page;
-            }
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
-
+        // Toggle dropdown
         toggle.addEventListener('click', function(e) {
             e.preventDefault();
             var expanded = toggle.getAttribute('aria-expanded') === 'true';
@@ -496,6 +446,7 @@
             dropdown.classList.toggle('open');
         });
 
+        // Close on click outside
         document.addEventListener('click', function(e) {
             if (!dropdown.contains(e.target)) {
                 toggle.setAttribute('aria-expanded', 'false');
@@ -504,7 +455,8 @@
         });
     })();
     </script>
-    <!-- Menú de la cabecera (spec 099) -->
-    <script src="https://integrationnode.com/gmail-odoo/nav-menu.js"></script>
+    
+    
+
 </body>
 </html>
