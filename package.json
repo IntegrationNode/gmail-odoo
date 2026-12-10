@@ -19,6 +19,6 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@integrationnode/ui": "file:../../integrationnode-ui-122/ui"
+    "@integrationnode/ui": "https://github.com/IntegrationNode/integrationnode.github.io/releases/download/ui-v1.1.0/integrationnode-ui-1.1.0.tgz"
   }
 }
