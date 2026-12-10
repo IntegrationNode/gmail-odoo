@@ -26,7 +26,9 @@ export default defineConfig({
     // Las páginas largas (la guía mide 28 000 px a 1440) tardan en capturarse: 5 s no dan para dos capturas estables.
     timeout: 30_000,
     toHaveScreenshot: {
-      // Tolerancia medida en T013 (research R5): se fija con el ruido observado y el cambio real más pequeño.
+      // Tolerancia (research R5), medida el 10-dic-2026 dentro de la imagen: 10 ejecuciones seguidas de las 144
+      // capturas sin cambios, 0 píxeles distintos (tras fijar los elementos sticky para la captura). Con ruido 0, el
+      // máximo es 0: cualquier cambio real falla. Entre la máquina local y GitHub se mide en la aceptación (T033).
       maxDiffPixels: 0,
       animations: 'disabled',
       caret: 'hide',
