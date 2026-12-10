@@ -7,9 +7,12 @@
     "dev": "node construir.js --dev",
     "comparar": "node herramientas/comparar/comparar.js",
     "test": "node --test test/*.test.js",
-    "optimize:assets": "bash scripts/optimize-assets.sh"
+    "optimize:assets": "bash scripts/optimize-assets.sh",
+    "check:design": "node herramientas/arnes/ejecutar.js"
   },
   "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "axe-core": "4.14.1",
     "parse5": "^7.3.0"
   },
   "type": "module",

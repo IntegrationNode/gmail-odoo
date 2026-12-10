@@ -1,0 +1,48 @@
+// Configuración del arnés (spec 125). Se lanza siempre a través de `npm run check:design` (herramientas/arnes/ejecutar.js),
+// que lo hace dentro de la imagen de Docker de Playwright y en dos tandas: las capas visual, sistema y solidez, y
+// después rendimiento, sola (research R2, R9).
+import { defineConfig } from '@playwright/test';
+import { join } from 'node:path';
+import { REPO } from './paginas.js';
+
+const TANDA = process.env.ARNES_TANDA || 'capas';
+
+export default defineConfig({
+  testDir: '.',
+  outputDir: join(REPO, '.arnes', 'resultados', TANDA),
+  // Una referencia que falta nunca se escribe sola: solo `check:design -- aprobar` la crea (research R10).
+  updateSnapshots: 'none',
+  snapshotPathTemplate: join(REPO, '.arnes', 'referencias', '{arg}{ext}'),
+  fullyParallel: true,
+  workers: TANDA === 'rendimiento' ? 1 : Number(process.env.ARNES_WORKERS || 4),
+  timeout: 120_000,
+  retries: 0,
+  reporter: [
+    ['list'],
+    ['html', { outputFolder: join(REPO, '.arnes', 'informe', `html-${TANDA}`), open: 'never' }],
+    ['json', { outputFile: join(REPO, '.arnes', 'informe', `resultados-${TANDA}.json`) }],
+  ],
+  expect: {
+    // Las páginas largas (la guía mide 28 000 px a 1440) tardan en capturarse: 5 s no dan para dos capturas estables.
+    timeout: 30_000,
+    toHaveScreenshot: {
+      // Tolerancia medida en T013 (research R5): se fija con el ruido observado y el cambio real más pequeño.
+      maxDiffPixels: 0,
+      animations: 'disabled',
+      caret: 'hide',
+      scale: 'css',
+    },
+  },
+  use: {
+    deviceScaleFactor: 1,
+    reducedMotion: 'reduce',
+    locale: 'en-US',
+    timezoneId: 'UTC',
+  },
+  projects: [
+    { name: 'visual', testMatch: 'visual.spec.js' },
+    { name: 'sistema', testMatch: 'sistema.spec.js', use: { reducedMotion: 'no-preference' } },
+    { name: 'solidez', testMatch: 'solidez.spec.js' },
+    { name: 'rendimiento', testMatch: 'rendimiento.spec.js' },
+  ],
+});

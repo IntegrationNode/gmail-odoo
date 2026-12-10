@@ -3,3 +3,9 @@ dist/
 .env
 scripts/
 .cache/
+.arnes/informe/
+.arnes/dist/
+.arnes/referencia/
+.arnes/contenedor/
+.arnes/resultados/
+.arnes/prueba/

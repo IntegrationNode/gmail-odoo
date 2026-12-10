@@ -1,0 +1,732 @@
+[
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "#team p a",
+    "rutas": [
+      "user-guide.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "#troubleshooting p a",
+    "rutas": [
+      "user-guide.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "#website-forms p a",
+    "rutas": [
+      "privacy.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "a.active span",
+    "rutas": [
+      "user-guide.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "a.blog-card-link span",
+    "rutas": [
+      "blog.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "button.lang-toggle span.lang-current",
+    "rutas": [
+      "blog.html",
+      "blog/manage-odoo-contacts.html",
+      "blog/odoo-api-key-setup.html",
+      "blog/odoo-gmail-domain-configuration.html",
+      "changelog.html",
+      "comparison.html",
+      "index.html",
+      "odoo-gmail-plugin-alternative.html",
+      "pricing.html",
+      "privacy.html",
+      "team.html",
+      "user-guide.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "button.product-toggle span",
+    "rutas": [
+      "blog.html",
+      "blog/manage-odoo-contacts.html",
+      "blog/odoo-api-key-setup.html",
+      "blog/odoo-gmail-domain-configuration.html",
+      "changelog.html",
+      "comparison.html",
+      "index.html",
+      "odoo-gmail-plugin-alternative.html",
+      "pricing.html",
+      "privacy.html",
+      "team.html",
+      "user-guide.html"
+    ],
+    "anchos": [
+      1440
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "button.testimonial-readmore span.readmore-more",
+    "rutas": [
+      "index.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.article-content ol li strong",
+    "rutas": [
+      "blog/odoo-gmail-domain-configuration.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.article-content p a",
+    "rutas": [
+      "blog/manage-odoo-contacts.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.article-content ul li strong",
+    "rutas": [
+      "blog/odoo-gmail-domain-configuration.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.article-cta a.btn.btn-primary",
+    "rutas": [
+      "blog/manage-odoo-contacts.html",
+      "blog/odoo-api-key-setup.html",
+      "blog/odoo-gmail-domain-configuration.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.article-cta h3",
+    "rutas": [
+      "blog/manage-odoo-contacts.html",
+      "blog/odoo-api-key-setup.html",
+      "blog/odoo-gmail-domain-configuration.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.back-link a span",
+    "rutas": [
+      "privacy.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.container a.btn.btn-lg",
+    "rutas": [
+      "team.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.container a.btn.btn-primary",
+    "rutas": [
+      "blog.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.container a.team-final__guide",
+    "rutas": [
+      "team.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.container p",
+    "rutas": [
+      "team.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.container p.small-text",
+    "rutas": [
+      "comparison.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.cta-buttons a.btn.btn-primary",
+    "rutas": [
+      "changelog.html",
+      "comparison.html",
+      "index.html",
+      "odoo-gmail-plugin-alternative.html",
+      "pricing.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.demo-info span.demo-badge.plus",
+    "rutas": [
+      "index.html"
+    ],
+    "anchos": [
+      1440
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.faq-item h4",
+    "rutas": [
+      "user-guide.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.info-box strong",
+    "rutas": [
+      "user-guide.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.nav-links a.active",
+    "rutas": [
+      "blog.html",
+      "blog/manage-odoo-contacts.html",
+      "blog/odoo-api-key-setup.html",
+      "blog/odoo-gmail-domain-configuration.html",
+      "pricing.html",
+      "user-guide.html"
+    ],
+    "anchos": [
+      1440
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.nav-links a.btn.btn-sm",
+    "rutas": [
+      "blog.html",
+      "blog/manage-odoo-contacts.html",
+      "blog/odoo-api-key-setup.html",
+      "blog/odoo-gmail-domain-configuration.html",
+      "changelog.html",
+      "comparison.html",
+      "index.html",
+      "odoo-gmail-plugin-alternative.html",
+      "pricing.html",
+      "privacy.html",
+      "team.html",
+      "user-guide.html"
+    ],
+    "anchos": [
+      1440
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.plan-features a.see-full-comparison",
+    "rutas": [
+      "pricing.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.pricing-card-extended.featured a.btn.btn-primary",
+    "rutas": [
+      "comparison.html",
+      "pricing.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.pricing-card.featured a.btn.btn-primary",
+    "rutas": [
+      "index.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.pricing-card.featured a.see-full-comparison",
+    "rutas": [
+      "index.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.pricing-footer p a",
+    "rutas": [
+      "index.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.release-content h3 span",
+    "rutas": [
+      "changelog.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.release-header div.version-badge",
+    "rutas": [
+      "changelog.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.steps-cta a.btn.btn-primary",
+    "rutas": [
+      "index.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.subscription-notice strong",
+    "rutas": [
+      "changelog.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.team-heading span.team-eyebrow",
+    "rutas": [
+      "team.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.team-hero__text span.team-eyebrow-pill",
+    "rutas": [
+      "team.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.team-illus__invite span.team-illus__btn",
+    "rutas": [
+      "team.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.team-illus__invite span.team-illus__input",
+    "rutas": [
+      "team.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.team-plus__text span.team-eyebrow",
+    "rutas": [
+      "team.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.team-tier.team-tier--head span span.team-accent",
+    "rutas": [
+      "team.html"
+    ],
+    "anchos": [
+      1440
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.version-badge span",
+    "rutas": [
+      "changelog.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "div.warning-box span a",
+    "rutas": [
+      "user-guide.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "nav.guide-nav h2",
+    "rutas": [
+      "user-guide.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "ol.steps-list li a",
+    "rutas": [
+      "user-guide.html"
+    ],
+    "idiomas": [
+      "de",
+      "es",
+      "pl"
+    ],
+    "anchos": [
+      390
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "p.outlook-callout a strong",
+    "rutas": [
+      "comparison.html",
+      "odoo-gmail-plugin-alternative.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "section.guide-section ul li a",
+    "rutas": [
+      "user-guide.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "section.policy-section p a",
+    "rutas": [
+      "privacy.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "span.team-tier__size span.team-badge",
+    "rutas": [
+      "team.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "table.comparison-table thead tr th",
+    "rutas": [
+      "comparison.html",
+      "pricing.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:color-contrast",
+    "elemento": "tr.section-header td strong",
+    "rutas": [
+      "comparison.html",
+      "pricing.html"
+    ],
+    "motivo": "contraste de los colores del CSS actual (la spec 122 lo conserva tal cual); se rehace con los colores del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:link-in-text-block",
+    "elemento": "div.warning-box span a",
+    "rutas": [
+      "user-guide.html"
+    ],
+    "motivo": "link-in-text-block: marcado de la página actual; se corrige al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:scrollable-region-focusable",
+    "elemento": "div.article-content div",
+    "rutas": [
+      "blog/odoo-api-key-setup.html"
+    ],
+    "anchos": [
+      390
+    ],
+    "motivo": "scrollable-region-focusable: marcado de la página actual; se corrige al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "axe:scrollable-region-focusable",
+    "elemento": "div.container div.table-wrapper",
+    "rutas": [
+      "comparison.html"
+    ],
+    "idiomas": [
+      "de"
+    ],
+    "anchos": [
+      390
+    ],
+    "motivo": "scrollable-region-focusable: marcado de la página actual; se corrige al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "desborde",
+    "elemento": "div.guide-content div.guide-main",
+    "rutas": [
+      "user-guide.html"
+    ],
+    "motivo": "texto o bloque que no cabe a 320 px con el CSS actual (palabras largas en alemán y español); se corrige al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "desborde",
+    "elemento": "div.release-content ul li span",
+    "rutas": [
+      "changelog.html"
+    ],
+    "idiomas": [
+      "de"
+    ],
+    "motivo": "texto o bloque que no cabe a 320 px con el CSS actual (palabras largas en alemán y español); se corrige al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "desborde",
+    "elemento": "section.policy-section ul li ul li",
+    "rutas": [
+      "privacy.html"
+    ],
+    "motivo": "texto o bloque que no cabe a 320 px con el CSS actual (palabras largas en alemán y español); se corrige al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "#lang-dropdown button.lang-toggle",
+    "rutas": [
+      "blog.html",
+      "blog/manage-odoo-contacts.html",
+      "blog/odoo-api-key-setup.html",
+      "blog/odoo-gmail-domain-configuration.html",
+      "changelog.html",
+      "comparison.html",
+      "index.html",
+      "odoo-gmail-plugin-alternative.html",
+      "pricing.html",
+      "privacy.html",
+      "team.html",
+      "user-guide.html"
+    ],
+    "motivo": "cabecera actual en móvil; la sustituye la barra global del sistema (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.back-link a",
+    "rutas": [
+      "privacy.html"
+    ],
+    "motivo": "objetivo táctil de la plantilla actual por debajo de 44 px; se rehace con las piezas del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.blog-card-content a.blog-card-link",
+    "rutas": [
+      "blog.html"
+    ],
+    "motivo": "objetivo táctil de la plantilla actual por debajo de 44 px; se rehace con las piezas del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.container a.article-back",
+    "rutas": [
+      "blog/manage-odoo-contacts.html",
+      "blog/odoo-api-key-setup.html",
+      "blog/odoo-gmail-domain-configuration.html"
+    ],
+    "motivo": "objetivo táctil de la plantilla actual por debajo de 44 px; se rehace con las piezas del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.container a.team-final__guide",
+    "rutas": [
+      "team.html"
+    ],
+    "motivo": "objetivo táctil de la plantilla actual por debajo de 44 px; se rehace con las piezas del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.demo-carousel button.carousel-btn.carousel-next",
+    "rutas": [
+      "index.html"
+    ],
+    "motivo": "objetivo táctil de la plantilla actual por debajo de 44 px; se rehace con las piezas del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.demo-carousel button.carousel-btn.carousel-prev",
+    "rutas": [
+      "index.html"
+    ],
+    "motivo": "objetivo táctil de la plantilla actual por debajo de 44 px; se rehace con las piezas del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.footer-section ul li a",
+    "rutas": [
+      "blog.html",
+      "blog/manage-odoo-contacts.html",
+      "blog/odoo-api-key-setup.html",
+      "blog/odoo-gmail-domain-configuration.html",
+      "changelog.html",
+      "comparison.html",
+      "index.html",
+      "odoo-gmail-plugin-alternative.html",
+      "pricing.html",
+      "privacy.html",
+      "team.html",
+      "user-guide.html"
+    ],
+    "motivo": "enlaces del pie de 17 px de alto; el pie del sistema (spec 123) los hace de 44"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.hero-content a.cws-featured",
+    "rutas": [
+      "index.html"
+    ],
+    "motivo": "objetivo táctil de la plantilla actual por debajo de 44 px; se rehace con las piezas del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.nav-links button.nav-menu-toggle",
+    "rutas": [
+      "blog.html",
+      "blog/manage-odoo-contacts.html",
+      "blog/odoo-api-key-setup.html",
+      "blog/odoo-gmail-domain-configuration.html",
+      "changelog.html",
+      "comparison.html",
+      "index.html",
+      "odoo-gmail-plugin-alternative.html",
+      "pricing.html",
+      "privacy.html",
+      "team.html",
+      "user-guide.html"
+    ],
+    "motivo": "cabecera actual en móvil; la sustituye la barra global del sistema (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.plan-features a.see-full-comparison",
+    "rutas": [
+      "pricing.html"
+    ],
+    "motivo": "objetivo táctil de la plantilla actual por debajo de 44 px; se rehace con las piezas del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.pricing-card.featured a.see-full-comparison",
+    "rutas": [
+      "index.html"
+    ],
+    "motivo": "objetivo táctil de la plantilla actual por debajo de 44 px; se rehace con las piezas del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "figure.testimonial-card button.testimonial-readmore",
+    "rutas": [
+      "index.html"
+    ],
+    "motivo": "objetivo táctil de la plantilla actual por debajo de 44 px; se rehace con las piezas del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "nav.guide-nav ul li a",
+    "rutas": [
+      "user-guide.html"
+    ],
+    "motivo": "objetivo táctil de la plantilla actual por debajo de 44 px; se rehace con las piezas del sistema al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "nav.nav a.logo",
+    "rutas": [
+      "blog.html",
+      "blog/manage-odoo-contacts.html",
+      "blog/odoo-api-key-setup.html",
+      "blog/odoo-gmail-domain-configuration.html",
+      "changelog.html",
+      "comparison.html",
+      "index.html",
+      "odoo-gmail-plugin-alternative.html",
+      "pricing.html",
+      "privacy.html",
+      "team.html",
+      "user-guide.html"
+    ],
+    "motivo": "cabecera actual en móvil; la sustituye la barra global del sistema (spec 123)"
+  },
+  {
+    "comprobacion": "titulos",
+    "elemento": "div.footer-section h4",
+    "rutas": [
+      "blog.html",
+      "changelog.html",
+      "comparison.html",
+      "odoo-gmail-plugin-alternative.html",
+      "pricing.html",
+      "privacy.html",
+      "team.html"
+    ],
+    "motivo": "orden de títulos de la plantilla actual (pie con h4 tras h2; tarjetas con h3 tras h1); se corrige al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "titulos",
+    "elemento": "div.plan-header h3",
+    "rutas": [
+      "comparison.html",
+      "pricing.html"
+    ],
+    "motivo": "orden de títulos de la plantilla actual (pie con h4 tras h2; tarjetas con h3 tras h1); se corrige al migrar la página (spec 123)"
+  },
+  {
+    "comprobacion": "titulos",
+    "elemento": "div.release-content h3",
+    "rutas": [
+      "changelog.html"
+    ],
+    "motivo": "orden de títulos de la plantilla actual (pie con h4 tras h2; tarjetas con h3 tras h1); se corrige al migrar la página (spec 123)"
+  }
+]

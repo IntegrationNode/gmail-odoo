@@ -74,7 +74,7 @@ test('una clave que falta detiene el build con la página, el idioma y la clave 
 
 test('el modo de desarrollo ignora lo que publica el build', () => {
   const ignorar = ignorarPublicado(RAIZ);
-  for (const f of ['.salida.json', 'es/pricing.html', 'blog/odoo-api-key-setup.html', 'es', 'es/blog', 'sitemap.xml']) assert.ok(ignorar(f), f);
+  for (const f of ['.salida.json', 'es/pricing.html', 'blog/odoo-api-key-setup.html', 'es', 'es/blog', 'sitemap.xml', '.arnes', '.arnes/informe/resumen.txt']) assert.ok(ignorar(f), f);
   for (const f of ['paginas/pricing.js', 'locales/es.json', 'sitio/cabecera.js', 'style.css', 'paginas/blog']) assert.ok(!ignorar(f), f);
 });
 

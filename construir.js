@@ -56,6 +56,8 @@ export function ignorarPublicado(raiz = RAIZ) {
   let publicados = [];
   return (f) => {
     if (f === MANIFIESTO || f === `${MANIFIESTO}.tmp`) return true;
+    // Lo que escribe el arnés de diseño (spec 125) tampoco relanza el build.
+    if (f === '.arnes' || f.startsWith('.arnes/')) return true;
     try { publicados = leerManifiesto(raiz); } catch { /* a medio escribir: vale la última lista leída */ }
     return publicados.includes(f) || publicados.some((p) => p.startsWith(`${f}/`));
   };
