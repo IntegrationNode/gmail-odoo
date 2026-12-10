@@ -1,7 +1,7 @@
 // JSON-LD de una página (research R12, R15): los bloques en inglés de la página; por idioma, sustituidos con
 // schemas/<idioma>/<ruta>.json como hacía patch-schemas.js (por @graph o por @type); y encima, en todos los
 // idiomas, lo que la página genera desde datos/ (reseñas, preguntas).
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 const copia = (o) => JSON.parse(JSON.stringify(o));
@@ -27,8 +27,9 @@ export function bloquesJsonLd(ctx, mod) {
 const diccionarios = new Map();
 export function texto(ctx, clave, idioma = ctx.idioma) {
   const f = join(ctx.config.raiz, 'locales', `${idioma}.json`);
-  if (!diccionarios.has(f)) diccionarios.set(f, JSON.parse(readFileSync(f, 'utf8')));
-  const v = clave.split('.').reduce((o, k) => (o == null ? o : o[k]), diccionarios.get(f));
+  const cuando = statSync(f).mtimeMs;
+  if (diccionarios.get(f)?.cuando !== cuando) diccionarios.set(f, { cuando, d: JSON.parse(readFileSync(f, 'utf8')) });
+  const v = clave.split('.').reduce((o, k) => (o == null ? o : o[k]), diccionarios.get(f).d);
   if (typeof v !== 'string') throw new Error(`${ctx.ruta} [${idioma}]: falta la clave «${clave}» (JSON-LD)`);
   return v;
 }

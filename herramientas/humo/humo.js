@@ -15,10 +15,9 @@ async (page) => {
 
   const hoy = new Date();
   const dia = (d) => new Date(hoy.getTime() + d * 864e5).toISOString().slice(0, 16);
-  const OFERTA = { offers: [{ id: 'humo-122', starts: dia(-1), ends: dia(5), audience: 'free', texts: {
-    en: { label: 'Prueba', title: 'Extra 25% off Plus yearly', body: 'On top of your price, for the first year.', banner: 'Extra 25% off your price on the yearly plan, for the first year' },
-    es: { label: 'Prueba', title: '25 % extra en Plus anual', body: 'Sobre tu precio, el primer año.', banner: '25 % extra sobre tu precio en el plan anual, el primer año' },
-  } }] };
+  // La oferta real de offers/v1.json (todos sus idiomas: offers-web.js descarta una oferta a la que le falte
+  // uno), con las fechas movidas para que esté en curso.
+  const OFERTA = { offers: [{ id: 'humo-122', starts: dia(-1), ends: dia(5), audience: 'free', texts: {"en": {"label": "Black Friday", "title": "Extra 25% off Plus yearly", "body": "On top of your price, for the first year.", "banner": "Extra 25% off your price on the yearly plan, for the first year"}, "es": {"label": "Black Friday", "title": "25 % extra en Plus anual", "body": "Sobre tu precio, el primer año.", "banner": "25 % extra sobre tu precio en el plan anual, el primer año"}, "fr": {"label": "Black Friday", "title": "25 % de remise en plus sur Plus annuel", "body": "Sur votre prix, la première année.", "banner": "25 % de remise en plus sur votre prix avec le plan annuel, la première année"}, "de": {"label": "Black Friday", "title": "Zusätzlich 25 % auf Plus jährlich", "body": "Auf Ihren Preis, im ersten Jahr.", "banner": "Zusätzlich 25 % auf Ihren Preis im Jahresplan, im ersten Jahr"}, "it": {"label": "Black Friday", "title": "25% di sconto in più su Plus annuale", "body": "Sul tuo prezzo, per il primo anno.", "banner": "25% di sconto in più sul tuo prezzo con il piano annuale, per il primo anno"}, "nl": {"label": "Black Friday", "title": "25% extra korting op Plus jaarlijks", "body": "Op uw prijs, het eerste jaar.", "banner": "25% extra korting op uw prijs bij het jaarplan, het eerste jaar"}, "pt_BR": {"label": "Black Friday", "title": "25% a mais de desconto no Plus anual", "body": "Sobre o seu preço, no primeiro ano.", "banner": "25% a mais de desconto sobre o seu preço no plano anual, no primeiro ano"}} }] };
   const PAIS = { discountPercentage: 40, country: 'Prueba', countryCode: 'XX', couponCode: 'PRUEBA40' };
   const TIPOS = { html: 'text/html', js: 'application/javascript', css: 'text/css', json: 'application/json', png: 'image/png', webp: 'image/webp', svg: 'image/svg+xml', woff2: 'font/woff2', mp4: 'video/mp4', webm: 'video/webm', jpg: 'image/jpeg', gif: 'image/gif' };
 
@@ -54,6 +53,11 @@ async (page) => {
   const CASOS = {
     async precios(sitio, ruta) {
       const { ctx, p, errores, fuera, produccion } = await abrir(sitio, ruta);
+      // El contador se anima al entrar en pantalla.
+      if (await p.locator('.social-proof').count()) {
+        await p.locator('.social-proof').scrollIntoViewIfNeeded();
+        await p.waitForTimeout(1800);
+      }
       const r = await p.evaluate(() => {
         const textos = (s) => [...document.querySelectorAll(s)].map((e) => e.textContent.replace(/\s+/g, ' ').trim());
         return {
