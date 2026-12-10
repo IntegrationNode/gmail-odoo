@@ -1,5 +1,5 @@
-// Generado por herramientas/migrar/convertir.js desde src/comparison.html (spec 122). Mientras exista src/, se
-// cambia la fuente y se vuelve a convertir; después, se edita aquí.
+// Página comparison.html de la web (spec 122: convertida una vez desde static-i18n). Se edita aquí: el HTML en las
+// plantillas html``, los textos como ${t('clave')} en locales/<idioma>.json.
 import { html, raw } from '@integrationnode/ui/html';
 import { prefijo } from '../sitio/prefijo.js';
 import { idiomaScript } from '../sitio/idioma.js';

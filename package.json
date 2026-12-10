@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "description": "Documentation website for Odoo Integration for Gmail",
   "scripts": {
-    "build:i18n": "static-i18n -l en -i en -i es -i fr -i de -i it -i pt -i nl -i pl -o dist --localesPath locales src",
     "build": "node construir.js",
     "dev": "node construir.js --dev",
     "comparar": "node herramientas/comparar/comparar.js",
@@ -11,8 +10,7 @@
     "optimize:assets": "bash scripts/optimize-assets.sh"
   },
   "devDependencies": {
-    "parse5": "^7.3.0",
-    "static-i18n": "^0.2.10"
+    "parse5": "^7.3.0"
   },
   "type": "module",
   "engines": {

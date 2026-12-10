@@ -37,7 +37,7 @@ Where things are:
 | `schemas/<lang>/` | translated JSON-LD that replaces a page's English blocks by `@graph` or `@type` |
 | `construir.js` | the build: `construirSitio()` and the publish step |
 | `.salida.json` | the manifest of what the build published; the next build deletes what it no longer generates and never touches anything else |
-| `herramientas/` | the acceptance diff (`comparar/`), smoke tests (`humo/`) and the one-off converter from the old `src/` (`migrar/`) |
+| `herramientas/` | the acceptance diff against the published site (`comparar/`) and the browser smoke tests (`humo/`) |
 
 Everything else in the root (`style.css` and the `.js` files, `assets/`, `fonts/`, `offers/`, `uninstall/`, `robots.txt`) is
 source, not build output: edit it in place.
