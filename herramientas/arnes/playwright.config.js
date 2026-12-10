@@ -3,6 +3,7 @@
 // después rendimiento, sola (research R2, R9).
 import { defineConfig } from '@playwright/test';
 import { join } from 'node:path';
+import { availableParallelism } from 'node:os';
 import { REPO } from './paginas.js';
 
 const TANDA = process.env.ARNES_TANDA || 'capas';
@@ -14,7 +15,9 @@ export default defineConfig({
   updateSnapshots: 'none',
   snapshotPathTemplate: join(REPO, '.arnes', 'referencias', '{arg}{ext}'),
   fullyParallel: true,
-  workers: TANDA === 'rendimiento' ? 1 : Number(process.env.ARNES_WORKERS || 4),
+  // Tantos como núcleos, hasta 8 (en la HP, 8: el comando entero en unos 4,4 min; en GitHub, 4). Medido el 10-dic sin
+  // ruido con 8 a la vez. Rendimiento, uno: mide tiempos.
+  workers: TANDA === 'rendimiento' ? 1 : Number(process.env.ARNES_WORKERS || Math.min(8, availableParallelism())),
   timeout: 120_000,
   retries: 0,
   reporter: [
