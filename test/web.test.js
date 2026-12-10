@@ -8,6 +8,7 @@ import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { construir, publicar, leerManifiesto, ignorarPublicado } from '../construir.js';
 import { IDIOMAS } from '../sitio/prefijo.js';
+import { deRef } from '../herramientas/comparar/comparar.js';
 
 const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const RUTAS = ['index.html', 'pricing.html', 'team.html', 'user-guide.html', 'changelog.html', 'privacy.html', 'comparison.html',
@@ -84,4 +85,48 @@ test('publicar no borra nada fuera del repo aunque el manifiesto lo pida', async
     writeFileSync(join(dir, '.salida.json'), JSON.stringify(['../fuera.html']));
     assert.throws(() => publicar(dir), /fuera del repo/);
   } finally { borrar(); }
+});
+
+// SC-009: el JSON-LD publicado es JSON válido y cada tipo lleva lo que piden sus resultados enriquecidos (las
+// propiedades obligatorias de la documentación de Google para Article, FAQPage, BreadcrumbList, Product,
+// SoftwareApplication, Review y HowTo). Se mira lo publicado en la raíz, que es lo que lee Google.
+test('el JSON-LD de las 96 páginas publicadas es válido para los resultados enriquecidos (SC-009)', () => {
+  const falta = (n, campos) => campos.filter((c) => c.split('.').reduce((o, k) => (o == null ? o : o[k]), n) == null);
+  const REQUISITOS = {
+    Article: ['headline', 'author', 'datePublished'], TechArticle: ['headline', 'author', 'datePublished'],
+    BreadcrumbList: ['itemListElement'], Product: ['name', 'offers'], SoftwareApplication: ['name', 'offers'],
+    FAQPage: ['mainEntity'], HowTo: ['name', 'step'], Organization: ['name', 'url'], WebSite: ['name', 'url'],
+  };
+  const errores = [];
+  let bloques = 0;
+  for (const f of PUBLICADAS) {
+    const html = readFileSync(join(RAIZ, f), 'utf8');
+    for (const [, texto] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      bloques++;
+      let j;
+      try { j = JSON.parse(texto); } catch (e) { errores.push(`${f}: JSON inválido (${e.message})`); continue; }
+      if (j['@context'] !== 'https://schema.org') errores.push(`${f}: @context ${j['@context']}`);
+      for (const n of j['@graph'] || [j]) {
+        const tipo = n['@type'];
+        if (!REQUISITOS[tipo]) { errores.push(`${f}: tipo sin comprobar ${tipo}`); continue; }
+        for (const c of falta(n, REQUISITOS[tipo])) errores.push(`${f}: ${tipo} sin ${c}`);
+        if (tipo === 'FAQPage') {
+          n.mainEntity.forEach((q, i) => falta(q, ['name', 'acceptedAnswer.text']).forEach((c) => errores.push(`${f}: pregunta ${i + 1} sin ${c}`)));
+        }
+        if (tipo === 'BreadcrumbList') {
+          n.itemListElement.forEach((e, i) => falta(e, ['position', 'name']).forEach((c) => errores.push(`${f}: miga ${i + 1} sin ${c}`)));
+        }
+        for (const o of [].concat(n.offers || [])) {
+          falta(o, [o['@type'] === 'AggregateOffer' ? 'lowPrice' : 'price', 'priceCurrency']).forEach((c) => errores.push(`${f}: oferta sin ${c}`));
+        }
+        if (n.aggregateRating) {
+          falta(n.aggregateRating, ['ratingValue', 'ratingCount']).forEach((c) => errores.push(`${f}: aggregateRating sin ${c}`));
+          for (const r of n.review || []) falta(r, ['author.name', 'reviewRating.ratingValue']).forEach((c) => errores.push(`${f}: reseña sin ${c}`));
+        }
+      }
+    }
+  }
+  assert.deepEqual(errores, []);
+  const antes = PUBLICADAS.reduce((n, f) => n + (deRef(RAIZ, 'main', f).match(/<script type="application\/ld\+json">/g) || []).length, 0);
+  assert.equal(bloques, antes, 'los mismos bloques de JSON-LD que lo publicado con static-i18n');
 });
