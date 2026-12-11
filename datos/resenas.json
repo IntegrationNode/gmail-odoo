@@ -35,5 +35,11 @@
       "valoracion": 5,
       "fecha": "2026-08-20"
     }
+  ],
+  "_portada": "Las que salen en la portada (Portada elegida: tres, una fila). Las demás siguen en el JSON-LD.",
+  "portada": [
+    "julianRodriguez",
+    "perryCaplan",
+    "herbertDenk"
   ]
 }

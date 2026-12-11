@@ -141,14 +141,24 @@
 
     /** Las frases con la fecha, por idioma de la web. `$1` es la fecha. */
     var PHRASES = {
-        en: { until: 'Until $1', fromExtension: 'In the extension, until $1.' },
-        es: { until: 'Hasta el $1', fromExtension: 'Desde la extensión, hasta el $1.' },
-        fr: { until: 'Jusqu’au $1', fromExtension: 'Depuis l’extension, jusqu’au $1.' },
-        de: { until: 'Bis zum $1', fromExtension: 'In der Erweiterung, bis zum $1.' },
-        it: { until: 'Fino al $1', fromExtension: 'Dall’estensione, fino al $1.' },
-        nl: { until: 'Tot $1', fromExtension: 'Via de extensie, tot $1.' },
-        pt: { until: 'Até $1', fromExtension: 'Pela extensão, até $1.' },
-        pl: { until: 'Do $1', fromExtension: 'W rozszerzeniu, do $1.' }
+        en: { until: 'Until $1', fromExtension: 'In the extension, until $1.', afterFirstYear: 'Then $1 a year.', seeAnnual: 'See the annual price', seePrices: 'See prices' },
+        es: { until: 'Hasta el $1', fromExtension: 'Desde la extensión, hasta el $1.', afterFirstYear: 'Después, $1 al año.', seeAnnual: 'Ver el precio anual', seePrices: 'Ver los precios' },
+        fr: { until: 'Jusqu’au $1', fromExtension: 'Depuis l’extension, jusqu’au $1.', afterFirstYear: 'Ensuite, $1 par an.', seeAnnual: 'Voir le prix annuel', seePrices: 'Voir les prix' },
+        de: { until: 'Bis zum $1', fromExtension: 'In der Erweiterung, bis zum $1.', afterFirstYear: 'Danach $1 pro Jahr.', seeAnnual: 'Jahrespreis ansehen', seePrices: 'Preise ansehen' },
+        it: { until: 'Fino al $1', fromExtension: 'Dall’estensione, fino al $1.', afterFirstYear: 'Poi $1 all’anno.', seeAnnual: 'Vedi il prezzo annuale', seePrices: 'Vedi i prezzi' },
+        nl: { until: 'Tot $1', fromExtension: 'Via de extensie, tot $1.', afterFirstYear: 'Daarna $1 per jaar.', seeAnnual: 'Bekijk de jaarprijs', seePrices: 'Bekijk de prijzen' },
+        pt: { until: 'Até $1', fromExtension: 'Pela extensão, até $1.', afterFirstYear: 'Depois, $1 por ano.', seeAnnual: 'Ver o preço anual', seePrices: 'Ver os preços' },
+        pl: { until: 'Do $1', fromExtension: 'W rozszerzeniu, do $1.', afterFirstYear: 'Potem $1 rocznie.', seeAnnual: 'Zobacz cenę roczną', seePrices: 'Zobacz ceny' }
+    };
+
+    /**
+     * El descuento de cada oferta sobre el anual de Plus, por su `id` (spec 123, research R4): offers/v1.json no puede
+     * llevarlo (la extensión descarta claves nuevas, y un `coupon` sustituiría al del país al pagar). Con él, la tarjeta
+     * de Precios enseña en grande lo que se paga el primer año; sin él, solo sale la tira. Al publicar una oferta se
+     * añade aquí (docs/producto/ofertas-operativa.md); `npm test` de la web falla si falta el de una oferta vigente.
+     */
+    var OFFER_PCT = {
+        'black-friday-2026': 25
     };
 
     /**
@@ -210,6 +220,15 @@
         return /[.!?…]$/.test(banner) ? banner : banner + '.';
     }
 
+    /**
+     * Lo que se paga el primer año con la oferta, sobre el anual ya rebajado por el país, y su ahorro contra el anual
+     * de lista. firstYear(136.8, 228, 25) → { amount: 102.6, save: 55 }.
+     */
+    function firstYear(annual, list, pct) {
+        var amount = Math.round(annual * (100 - pct)) / 100;
+        return { amount: amount, save: Math.round((1 - amount / list) * 100) };
+    }
+
     var api = {
         parseLocalDateTime: parseLocalDateTime,
         parseOffersText: parseOffersText,
@@ -221,7 +240,9 @@
         phrase: phrase,
         bannerSentence: bannerSentence,
         PHRASES: PHRASES,
-        OWN_TEXTS: OWN_TEXTS
+        OWN_TEXTS: OWN_TEXTS,
+        OFFER_PCT: OFFER_PCT,
+        firstYear: firstYear
     };
 
     if (typeof module !== 'undefined' && module.exports) module.exports = api;
@@ -237,6 +258,8 @@
     var STORE_URL = 'https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/' +
         '?utm_source=landing&utm_medium=web&utm_campaign=site&utm_content=offer_banner';
     var CARD_ANCHOR = '.pricing-card-extended.featured .price-annual-option';
+    // La raíz del sitio (la carpeta del script), para enlazar a Precios en el idioma de la página.
+    var SITE_URL = new URL('.', document.currentScript.src).href;
 
     function el(tag, className, text) {
         var node = document.createElement(tag);
@@ -273,20 +296,112 @@
         inner.appendChild(text);
         inner.appendChild(cta);
         banner.appendChild(inner);
-        document.body.insertBefore(banner, document.body.firstChild);
+        // La tira va bajo la barra de producto (tira gris, «Estados del precio»); en una página sin las barras del
+        // sistema, arriba del todo como antes.
+        var header = document.querySelector('header.cabecera');
+        if (header) header.parentNode.insertBefore(banner, header.nextSibling);
+        else document.body.insertBefore(banner, document.body.firstChild);
     }
 
-    function renderTag(locale, texts, date) {
-        var anchor = document.querySelector(CARD_ANCHOR);
-        if (!anchor) return;
+    function tagFor(locale, texts, date) {
         var tag = el('div', 'offer-tag');
         if (locale.fallback) tag.setAttribute('lang', 'en');
-        var badge = el('div', 'offer-tag__badge');
+        var badge = el('p', 'offer-tag__badge');
         badge.appendChild(el('span', 'offer-tag__label', texts.label));
+        var dot = el('span', '', '\u00a0· ');
+        dot.setAttribute('aria-hidden', 'true');
+        badge.appendChild(dot);
         badge.appendChild(el('span', 'offer-tag__title', texts.title));
         tag.appendChild(badge);
         tag.appendChild(el('p', 'offer-tag__note', texts.body + ' ' + phrase(locale, 'fromExtension', date)));
-        anchor.parentNode.insertBefore(tag, anchor.nextSibling);
+        return tag;
+    }
+
+    /** El número como se lee en el idioma de la página (como regional-pricing.js): «102,60», «19». */
+    function readable(amount) {
+        if (Math.round(amount * 100) % 100 === 0) return String(Math.round(amount));
+        try {
+            return new Intl.NumberFormat((document.documentElement.lang || 'en').toLowerCase(),
+                { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: false }).format(amount);
+        } catch (e) {
+            return amount.toFixed(2);
+        }
+    }
+
+    /** El importe con el símbolo y la posición que tiene el precio anual de la tarjeta («$136,80», «136,80 $»). */
+    function withCurrency(cifra, number) {
+        var price = cifra && cifra.querySelector('[data-price]');
+        if (!price) return number;
+        var pre = price.previousSibling && price.previousSibling.nodeType === 3 ? price.previousSibling.textContent : '';
+        var post = price.nextSibling && price.nextSibling.nodeType === 3 ? price.nextSibling.textContent : '';
+        return pre + number + post;
+    }
+
+    /** Cuando regional-pricing.js ha pintado los precios (la marca de <html>, o en cada `precios:listos`). */
+    function whenPrices(fn) {
+        if (document.documentElement.getAttribute('data-precios') === 'listos') fn();
+        document.addEventListener('precios:listos', fn);
+    }
+
+    function link(text, href) {
+        var a = el('a', 'enlace', text);
+        a.href = href;
+        return a;
+    }
+
+    function renderCard(offer, locale, texts, date) {
+        var card = document.querySelector('.plan--plus');
+        if (!card) {
+            // Una página sin la tarjeta del sistema: la etiqueta bajo el anual, como antes.
+            var anchor = document.querySelector(CARD_ANCHOR);
+            if (anchor) anchor.parentNode.insertBefore(tagFor(locale, texts, date), anchor.nextSibling);
+            return;
+        }
+        var monthly = card.querySelector('.relevo__mensual');
+        var annual = card.querySelector('.relevo__anual');
+        if (!monthly || !annual) {
+            // Portada (sin selector): la etiqueta bajo la línea del anual, con «Ver los precios ›» (PortadaOferta).
+            var block = card.querySelector('h3 + div');
+            if (!block) return;
+            var tag = tagFor(locale, texts, date);
+            var lang = (document.documentElement.lang || 'en').toLowerCase().split('-')[0];
+            tag.appendChild(link(PHRASES[locale.phrases].seePrices, new URL((lang === 'en' ? '' : lang + '/') + 'pricing.html', SITE_URL).href));
+            block.appendChild(tag);
+            return;
+        }
+        // Precios, Mensual: la etiqueta y un enlace que pasa el selector a Anual (MensualOferta).
+        var monthlyTag = tagFor(locale, texts, date);
+        var toAnnual = link(PHRASES[locale.phrases].seeAnnual, '#p-a');
+        toAnnual.addEventListener('click', function (e) {
+            var radio = document.getElementById('p-a');
+            if (!radio) return;
+            e.preventDefault();
+            radio.checked = true;
+            radio.dispatchEvent(new Event('change', { bubbles: true }));
+            radio.focus();
+        });
+        monthlyTag.appendChild(toAnnual);
+        monthly.firstElementChild.appendChild(monthlyTag);
+        // Precios, Anual: la etiqueta y, si sabemos el descuento de la oferta, el primer año en grande (TarjetaB).
+        var annualTag = tagFor(locale, texts, date);
+        annual.firstElementChild.appendChild(annualTag);
+        var pct = OFFER_PCT[offer.id];
+        var amountEl = card.querySelector('[data-oferta="importe"]');
+        var saveEl = card.querySelector('[data-oferta="ahorro"]');
+        if (typeof pct !== 'number' || !amountEl || !saveEl) return;
+        var after = el('span', 'offer-tag__after');
+        annualTag.querySelector('.offer-tag__note').appendChild(after);
+        whenPrices(function () {
+            var root = document.documentElement;
+            var annualPrice = parseFloat(root.getAttribute('data-precio-anual'));
+            var listPrice = parseFloat(root.getAttribute('data-precio-lista'));
+            if (!isFinite(annualPrice) || !isFinite(listPrice) || listPrice <= 0) return;
+            var r = firstYear(annualPrice, listPrice, pct);
+            amountEl.textContent = readable(r.amount);
+            saveEl.textContent = (saveEl.getAttribute('data-plantilla') || '').replace('{pct}', r.save);
+            after.textContent = ' ' + phrase(locale, 'afterFirstYear', withCurrency(annual.querySelector('.cifra:not([data-oferta])'), readable(annualPrice)));
+            card.setAttribute('data-oferta-activa', '');
+        });
     }
 
     function render(text) {
@@ -298,7 +413,7 @@
         var texts = textsFor(offer, locale);
         var date = untilDate(offer, locale);
         renderBanner(offer, locale, texts, date);
-        renderTag(locale, texts, date);
+        renderCard(offer, locale, texts, date);
     }
 
     fetch(FILE_URL)

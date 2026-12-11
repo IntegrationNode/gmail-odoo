@@ -78,8 +78,10 @@ test('4. ninguna página migrada enlaza la hoja de estilos ni los scripts retira
   assert.deepEqual(errores, []);
 });
 
-// Un importe con moneda en el texto visible: «$19», «19 $», «182,40 €», «19 USD».
-const IMPORTE = /(\$|€|£)\s?\d|\d(?:[.,]\d{2})?\s?(\$|€|£|USD|EUR)/;
+// Un importe con moneda en el texto visible: «$19», «19 $», «182,40 €», «19 USD». Los de cero (el plan Gratis) no
+// cuentan: ningún descuento por país los cambia.
+const IMPORTE = /(?:\$|€|£)\s?(\d+(?:[.,]\d{2})?)|(\d+(?:[.,]\d{2})?)\s?(?:\$|€|£|USD|EUR)/g;
+const conImporte = (texto) => [...texto.matchAll(IMPORTE)].some((m) => Number((m[1] || m[2]).replace(',', '.')) !== 0);
 test('5. ningún importe escrito a mano en el texto visible de una página migrada (FR-006)', () => {
   const errores = [];
   for (const ficheros of Object.values(publicadas)) {
@@ -89,7 +91,7 @@ test('5. ningún importe escrito a mano en el texto visible de una página migra
       const cuerpo = [...recorrer(leer(html))].find((n) => n.tagName === 'body');
       const dentro = (n) => { for (let p = n.parentNode; p; p = p.parentNode) { if (esElemento(p) && (['script', 'style', 'template'].includes(p.tagName) || attr(p, 'data-price') != null || attr(p, 'data-anchor') != null || attr(p, 'data-plan') != null)) return true; } return false; };
       for (const n of recorrer(cuerpo)) {
-        if (n.nodeName !== '#text' || !IMPORTE.test(n.value) || dentro(n)) continue;
+        if (n.nodeName !== '#text' || !conImporte(n.value) || dentro(n)) continue;
         // La cifra la escribe el script en un hermano: «$<span data-price>19</span>» no es un importe a mano.
         errores.push(`${f}: «${n.value.trim().slice(0, 60)}»`);
       }

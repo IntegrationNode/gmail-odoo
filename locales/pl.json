@@ -716,7 +716,8 @@
     "langLabel": "Język: {lang}",
     "sections": "Sekcje integracji z Gmailem",
     "outlook": "Outlook",
-    "services": "Usługi"
+    "services": "Usługi",
+    "install": "Zainstaluj za darmo"
   },
   "hero": {
     "title": "Integracja Odoo dla Gmail",
@@ -834,7 +835,8 @@
     "teamQuestion": "Potrzebujesz cen zespołowych?",
     "viewPlans": "Zobacz wszystkie plany",
     "or": "lub",
-    "contactUs": "skontaktuj się z nami"
+    "contactUs": "skontaktuj się z nami",
+    "periodLegend": "Okres rozliczeniowy"
   },
   "pricingPage": {
     "savePercent": "Oszczędź {pct}%",
@@ -2225,5 +2227,143 @@
   "outlookWaitlist": {
     "text": "Używasz Outlooka zamiast Gmaila? Rozważamy wersję dla Outlooka.",
     "cta": "Zapisz się na listę oczekujących"
+  },
+  "portada": {
+    "hero": {
+      "title": "Twoje Odoo obok każdego e-maila.",
+      "subtitle": "Integracja Odoo z Gmailem. Łączy się w 30 sekund przez adres URL Twojego Odoo: bez klucza API, bez kodu.",
+      "how": "Zobacz, jak działa",
+      "compat": [
+        "Odoo od 14 do 20 · Community i Enterprise",
+        "Odoo.sh, własny serwer lub Odoo Online (plan Custom)"
+      ],
+      "price": [
+        "Plan darmowy · Plus, {price} miesięcznie",
+        "Dla Chrome na komputerze"
+      ],
+      "featured": "Wyróżnione w Chrome Web Store",
+      "imgAlt": "Gmail z panelem Odoo po prawej stronie e-maila: kontakt, szanse sprzedaży i zadania"
+    },
+    "features": {
+      "title": "To, co wie Odoo, bez wychodzenia ze skrzynki.",
+      "who": {
+        "title": "Wiesz, z kim rozmawiasz.",
+        "body": "Po otwarciu e-maila panel pokazuje kontakt i jego firmę w Odoo. Zapisujesz go w Odoo jednym kliknięciem, z załącznikami i historią.",
+        "alt": "Kontakt Odoo w panelu z przyciskiem Zapisz e-mail"
+      },
+      "opps": {
+        "title": "Jego szanse sprzedaży, z kwotą i etapem.",
+        "body": "Widzisz, co masz otwarte z tym kontaktem, i tworzysz nową szansę bez wchodzenia do Odoo.",
+        "alt": "Szanse sprzedaży kontaktu w panelu"
+      },
+      "tasks": {
+        "title": "Zadania i zgłoszenia, bez szukania.",
+        "body": "Projekty i wsparcie tego samego kontaktu, w tym samym panelu. Z Plus przeszukujesz wszystkie i widzisz każdy rekord.",
+        "alt": "Zadania kontaktu w panelu"
+      }
+    },
+    "steps": {
+      "title": "Gotowe w dwie minuty.",
+      "items": [
+        [
+          "Zainstaluj",
+          "Dodaj rozszerzenie z Chrome Web Store, w Chrome na komputerze."
+        ],
+        [
+          "Połącz",
+          "Otwórz Gmaila i wpisz adres URL swojego Odoo albo kliknij „Wykryj Odoo automatycznie”. Jeśli jesteś już zalogowany w Odoo, nic więcej nie trzeba."
+        ],
+        [
+          "Pracuj",
+          "Otwórz e-mail: panel pokazuje kontakt i wszystko, co ma w Odoo."
+        ]
+      ],
+      "alt": "Formularz połączenia rozszerzenia: pyta tylko o adres URL Twojego Odoo"
+    },
+    "privacy": {
+      "title": "Twoje e-maile i Twoje Odoo nie przechodzą przez nas.",
+      "body": "Rozszerzenie rozmawia bezpośrednio z Twoim Odoo, z Twoim własnym użytkownikiem: widzisz i zmieniasz tylko to, na co Odoo już Ci pozwala.",
+      "link": "Jak traktujemy Twoje dane"
+    },
+    "reviews": {
+      "title": "Tak mówią ci, którzy z niego korzystają.",
+      "stats": "{users} użytkowników w {countries} krajach.",
+      "stars": "5 na 5 gwiazdek"
+    },
+    "pricing": {
+      "title": "Zacznij za darmo. Przejdź na Plus, gdy będziesz potrzebować.",
+      "per": "/mies.",
+      "perAnual": "/rok",
+      "free": {
+        "name": "Darmowy",
+        "note": "Bez karty i bez limitu czasu.",
+        "items": [
+          "Podgląd kontaktów i danych firmy",
+          "Tworzenie szans sprzedaży, zadań i zgłoszeń",
+          "Zapisywanie e-maili w Odoo",
+          "Podgląd 5 rekordów na sekcję"
+        ],
+        "price": "0 $"
+      },
+      "plus": {
+        "name": "Plus",
+        "note": "Lub {anual} rocznie, 20% mniej.",
+        "taxes": "Bez podatków.",
+        "cta": "Wypróbuj Plus przez 14 dni",
+        "items": [
+          "Wszystko z planu darmowego",
+          "Wyszukiwanie w czasie rzeczywistym w szansach, zadaniach i zgłoszeniach",
+          "Wszystkie rekordy każdej sekcji, strona po stronie",
+          "Obsługa wielu firm",
+          "Powiadomienia Odoo uporządkowane w Gmailu"
+        ],
+        "trial": "Okres próbny włączasz z panelu w Gmailu. Wymagana jest karta: jeśli anulujesz przed upływem 14 dni, nic nie zapłacisz.",
+        "price": "19 $",
+        "annualPrice": "182,40 $"
+      },
+      "compare": "Zobacz pełne porównanie",
+      "teams": "Zobacz plany dla zespołów"
+    },
+    "faq": {
+      "title": "Najczęstsze pytania",
+      "items": [
+        [
+          "Czy działa z Odoo Online?",
+          "Tak, z planem Custom Odoo Online, a także z Odoo.sh i własnymi serwerami, od wersji 14 do 20, Community i Enterprise."
+        ],
+        [
+          "Czym różni się od oficjalnej wtyczki Odoo?",
+          "Oficjalna wtyczka to dodatek do Google Workspace. Do Odoo 19.1 przy własnym Odoo wymaga zmiany jej kodu; od 19.2 akceptuje każdą domenę, jeśli Twoje Odoo jest dostępne z internetu. Rozszerzenie działa w Twojej przeglądarce, także z Odoo w sieci wewnętrznej, i dodaje do panelu oferty, zamówienia i informacje finansowe."
+        ],
+        [
+          "Czy potrzebuję klucza API?",
+          "Nie. Wystarczą adres URL Twojego Odoo i Twoja sesja. Klucz API jest potrzebny tylko do automatycznego zapisywania w Plus, które jest w prywatnej becie."
+        ],
+        [
+          "Dlaczego Chrome ostrzega, że może czytać moje dane?",
+          "Aby pokazać panel w Gmailu i rozmawiać z Twoim Odoo, rozszerzenie potrzebuje dostępu do Gmaila i odoo.com, a Chrome ostrzega zawsze, gdy rozszerzenie prosi o taki dostęp. Jeśli Twoje Odoo ma własną domenę, przy łączeniu prosi o dostęp tylko do niej."
+        ],
+        [
+          "Czy nadaje się dla całego zespołu?",
+          "Tak. Każda osoba instaluje rozszerzenie. W planie Team, od 3 osób, płacicie za Plus jedną fakturą, a cena za osobę spada o 20% od 5 osób i o 28% od 10."
+        ],
+        [
+          "Czy mogę anulować Plus w dowolnym momencie?",
+          "Tak. Plus działa do końca opłaconego okresu, a potem wracasz do planu darmowego."
+        ],
+        [
+          "A jeśli używam Outlooka?",
+          "Rozważamy wersję dla Outlooka. Zapisz się na listę oczekujących, a damy Ci znać."
+        ]
+      ]
+    },
+    "close": {
+      "title": "Twoje Odoo obok każdego e-maila.",
+      "pricing": "Zobacz ceny",
+      "line": [
+        "Plan darmowy",
+        "Dla Chrome na komputerze"
+      ]
+    }
   }
 }

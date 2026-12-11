@@ -716,7 +716,8 @@
     "langLabel": "Lingua: {lang}",
     "sections": "Sezioni dell'integrazione Gmail",
     "outlook": "Outlook",
-    "services": "Servizi"
+    "services": "Servizi",
+    "install": "Installa gratis"
   },
   "hero": {
     "title": "Integrazione Odoo per Gmail",
@@ -834,7 +835,8 @@
     "teamQuestion": "Hai bisogno di prezzi per team?",
     "viewPlans": "Visualizza tutti i piani",
     "or": "o",
-    "contactUs": "contattaci"
+    "contactUs": "contattaci",
+    "periodLegend": "Periodo di fatturazione"
   },
   "pricingPage": {
     "savePercent": "Risparmia {pct}%",
@@ -2225,5 +2227,143 @@
   "outlookWaitlist": {
     "text": "Usi Outlook invece di Gmail? Stiamo valutando una versione per Outlook.",
     "cta": "Iscriviti alla lista d'attesa"
+  },
+  "portada": {
+    "hero": {
+      "title": "Il tuo Odoo, accanto a ogni email.",
+      "subtitle": "Integrazione di Odoo per Gmail. Si collega in 30 secondi con l'URL del tuo Odoo: senza chiave API, senza codice.",
+      "how": "Guarda come funziona",
+      "compat": [
+        "Odoo da 14 a 20 · Community ed Enterprise",
+        "Odoo.sh, server proprio o Odoo Online (piano Custom)"
+      ],
+      "price": [
+        "Piano gratuito · Plus, {price} al mese",
+        "Per Chrome su computer"
+      ],
+      "featured": "In evidenza sul Chrome Web Store",
+      "imgAlt": "Gmail con il pannello di Odoo a destra dell'email: contatto, opportunità e attività"
+    },
+    "features": {
+      "title": "Quello che sa Odoo, senza uscire dalla posta.",
+      "who": {
+        "title": "Sai con chi stai parlando.",
+        "body": "Quando apri un'email, il pannello mostra il contatto e la sua azienda in Odoo. La registri in Odoo con un clic, con allegati e cronologia.",
+        "alt": "Contatto di Odoo nel pannello con il pulsante Registra email"
+      },
+      "opps": {
+        "title": "Le sue opportunità, con importo e fase.",
+        "body": "Vedi cosa hai aperto con quel contatto e crei una nuova opportunità senza andare in Odoo.",
+        "alt": "Opportunità del contatto nel pannello"
+      },
+      "tasks": {
+        "title": "Attività e ticket, senza cercarli.",
+        "body": "Progetti e assistenza dello stesso contatto, nello stesso pannello. Con Plus cerchi in tutti e vedi ogni record.",
+        "alt": "Attività del contatto nel pannello"
+      }
+    },
+    "steps": {
+      "title": "Operativo in due minuti.",
+      "items": [
+        [
+          "Installa",
+          "Aggiungi l'estensione dal Chrome Web Store, in Chrome su computer."
+        ],
+        [
+          "Collega",
+          "Apri Gmail e scrivi l'URL del tuo Odoo, oppure premi «Rileva Odoo automaticamente». Se hai già effettuato l'accesso a Odoo, non serve altro."
+        ],
+        [
+          "Lavora",
+          "Apri un'email: il pannello mostra il contatto e tutto quello che ha in Odoo."
+        ]
+      ],
+      "alt": "Il modulo di connessione dell'estensione: chiede solo l'URL del tuo Odoo"
+    },
+    "privacy": {
+      "title": "Le tue email e il tuo Odoo non passano da noi.",
+      "body": "L'estensione parla direttamente con il tuo Odoo, con il tuo utente: vedi e modifichi solo ciò che Odoo ti consente già.",
+      "link": "Come trattiamo i tuoi dati"
+    },
+    "reviews": {
+      "title": "Lo dicono quelli che la usano.",
+      "stats": "{users} utenti in {countries} paesi.",
+      "stars": "5 stelle su 5"
+    },
+    "pricing": {
+      "title": "Inizia gratis. Passa a Plus quando ti serve.",
+      "per": "/mese",
+      "perAnual": "/anno",
+      "free": {
+        "name": "Gratis",
+        "note": "Senza carta e senza limiti di tempo.",
+        "items": [
+          "Vedi contatti e info aziendali",
+          "Crea opportunità, attività e ticket",
+          "Registra email in Odoo",
+          "Vedi 5 record per sezione"
+        ],
+        "price": "0 $"
+      },
+      "plus": {
+        "name": "Plus",
+        "note": "Oppure {anual} all'anno, il 20% in meno.",
+        "taxes": "Imposte escluse.",
+        "cta": "Prova Plus per 14 giorni",
+        "items": [
+          "Tutto il piano Gratis",
+          "Ricerca in tempo reale in opportunità, attività e ticket",
+          "Tutti i record di ogni sezione, pagina per pagina",
+          "Supporto multiazienda",
+          "Notifiche di Odoo organizzate in Gmail"
+        ],
+        "trial": "Attivi la prova dal pannello in Gmail. Serve una carta: se annulli prima dei 14 giorni, non paghi nulla.",
+        "price": "19 $",
+        "annualPrice": "182,40 $"
+      },
+      "compare": "Vedi il confronto completo",
+      "teams": "Vedi i piani per i team"
+    },
+    "faq": {
+      "title": "Domande frequenti",
+      "items": [
+        [
+          "Funziona con Odoo Online?",
+          "Sì, con il piano Custom di Odoo Online, e anche con Odoo.sh e con server propri, dalla versione 14 alla 20, Community ed Enterprise."
+        ],
+        [
+          "In cosa si differenzia dal plugin ufficiale di Odoo?",
+          "Il plugin ufficiale è un componente aggiuntivo di Google Workspace. Fino a Odoo 19.1, su un Odoo proprio richiede di modificarne il codice; dalla 19.2 accetta qualsiasi dominio se il tuo Odoo è raggiungibile da internet. L'estensione lavora dal tuo browser, anche con un Odoo della tua rete interna, e aggiunge al pannello preventivi, ordini e informazioni finanziarie."
+        ],
+        [
+          "Mi serve una chiave API?",
+          "No. Bastano l'URL del tuo Odoo e la tua sessione. La chiave API serve solo per la registrazione automatica di Plus, in beta privata."
+        ],
+        [
+          "Perché Chrome avvisa che può leggere i miei dati?",
+          "Per mostrare il pannello in Gmail e parlare con il tuo Odoo, l'estensione ha bisogno di accedere a Gmail e a odoo.com, e Chrome lo segnala ogni volta che un'estensione chiede quell'accesso. Se il tuo Odoo ha un dominio proprio, al collegamento chiede l'accesso solo a quel dominio."
+        ],
+        [
+          "Va bene per tutto il team?",
+          "Sì. Ogni persona installa l'estensione. Con il piano Team, da 3 persone, pagate Plus con un'unica fattura, e il prezzo per persona scende del 20% da 5 e del 28% da 10."
+        ],
+        [
+          "Posso annullare Plus quando voglio?",
+          "Sì. Mantieni Plus fino alla fine del periodo pagato e poi torni al piano gratuito."
+        ],
+        [
+          "E se uso Outlook?",
+          "Stiamo valutando una versione per Outlook. Iscriviti alla lista d'attesa e ti avviseremo."
+        ]
+      ]
+    },
+    "close": {
+      "title": "Il tuo Odoo, accanto a ogni email.",
+      "pricing": "Vedi i prezzi",
+      "line": [
+        "Piano gratuito",
+        "Per Chrome su computer"
+      ]
+    }
   }
 }

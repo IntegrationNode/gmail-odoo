@@ -32,8 +32,9 @@ export function cabeceraGmail(ctx, { activa = null, utm = UTM_SITIO, boton, flot
   const global = barraGlobal({
     marca: { texto: t('nav.brandHome'), href: urlDe('hub', '', idioma) },
     productos: [
-      { texto: t('nav.productGmail'), href: ctx.enlace('index.html'), actual: true },
-      { texto: t('nav.productShopify'), href: urlDe('shopify', '', idioma) },
+      // En la barra global, el nombre de cada producto a secas (Portada elegida): son marcas, iguales en los 8 idiomas.
+      { texto: 'Gmail', href: ctx.enlace('index.html'), actual: true },
+      { texto: 'Shopify', href: urlDe('shopify', '', idioma) },
       { texto: t('nav.outlook'), href: urlDe('outlook', '', idioma, { src: 'menu' }) },
     ],
     servicios: { texto: t('nav.services'), href: urlDe('hub', 'services/', idioma, { src: 'gmail' }) },
@@ -44,7 +45,7 @@ export function cabeceraGmail(ctx, { activa = null, utm = UTM_SITIO, boton, flot
     menu: { abrir: t('nav.menuOpen'), cerrar: t('nav.menuClose'), volver: t('nav.menuBack'), etiqueta: t('nav.menu') },
   });
   if (!producto) return cabecera({ global });
-  const accion = { texto: t('nav.getExtension'), href: tienda(utm, boton) };
+  const accion = { texto: t('nav.install'), href: tienda(utm, boton) };
   const barra = barraProducto({
     nombre: t('nav.productGmail'), href: ctx.enlace('index.html'), etiquetaSecciones: t('nav.sections'),
     secciones: [
@@ -58,7 +59,7 @@ export function cabeceraGmail(ctx, { activa = null, utm = UTM_SITIO, boton, flot
   const arriba = flotante ? barraFlotante({
     nombre: t('nav.productGmail'), href: ctx.enlace('index.html'),
     secundario: { texto: t('nav.pricing'), href: ctx.enlace('pricing.html') },
-    accion: { texto: t('nav.getExtension'), href: tienda(utm, flotante.boton) },
+    accion: { texto: t('nav.install'), href: tienda(utm, flotante.boton) },
   }) : '';
   return cabecera({ global, producto: barra, flotante: arriba });
 }

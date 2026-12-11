@@ -200,29 +200,35 @@
     // ===========================================
 
     /**
-     * Format price with cents in superscript (for large price displays)
+     * Price for machines (JSON-LD, the data-precio-* mark): "182" or "182.40", always with a dot.
      * @param {number} integer - Integer part
      * @param {string} cents - Cents part (2 digits)
-     * @returns {string} HTML string
      */
-    function formatPriceWithCents(integer, cents) {
+    function machinePrice(integer, cents) {
         if (cents === '00') {
             return integer.toString();
         }
-        return integer + '<span class="cents">' + cents + '</span>';
+        return integer + '.' + cents;
     }
 
     /**
-     * Format price as plain number (no $ symbol — $ is in HTML)
+     * Price as people read it in the page language (spec 123): no currency (the symbol and its position are in the
+     * HTML, from each language's text), two decimals with that language's separator, none if it is a whole amount.
+     * "182,40" in es, "182.40" in en, "19" in all of them. Used for large and text formats alike.
      * @param {number} integer - Integer part
      * @param {string} cents - Cents part (2 digits)
-     * @returns {string} Plain text like "182" or "109.20"
      */
     function formatPriceText(integer, cents) {
         if (cents === '00') {
             return integer.toString();
         }
-        return integer + '.' + cents;
+        try {
+            var lang = (document.documentElement.lang || 'en').toLowerCase();
+            return new Intl.NumberFormat(lang, { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: false })
+                .format(Number(integer + '.' + cents));
+        } catch (e) {
+            return machinePrice(integer, cents);
+        }
     }
 
     // ===========================================
@@ -235,8 +241,7 @@
      * Elements must have:
      *   data-plan="planId"         — which plan (e.g. "plus", "team")
      *   data-price="priceKey"      — which price (e.g. "monthly", "annual")
-     *   data-price-format="large"  — formatPriceWithCents (HTML, for .price-large .amount)
-     *   data-price-format="text"   — formatPriceText (plain number, default)
+     *   data-price-format="large" | "text" — the same number (formatPriceText); the size is the HTML's
      *
      * @param {string} planId - Plan identifier matching data-plan attribute
      * @param {Object} prices - Object keyed by data-price values, each { integer, cents }
@@ -248,11 +253,7 @@
             var priceData = prices[priceKey];
             if (!priceData) return;
 
-            if (format === 'large') {
-                el.innerHTML = formatPriceWithCents(priceData.integer, priceData.cents);
-            } else {
-                el.textContent = formatPriceText(priceData.integer, priceData.cents);
-            }
+            el.textContent = formatPriceText(priceData.integer, priceData.cents);
         });
     }
 
@@ -347,20 +348,20 @@
                     // Match PLUS offers
                     if (allPrices.plus) {
                         if (offer.name === 'PLUS Monthly') {
-                            offer.price = formatPriceText(allPrices.plus.monthly.integer, allPrices.plus.monthly.cents);
+                            offer.price = machinePrice(allPrices.plus.monthly.integer, allPrices.plus.monthly.cents);
                             modified = true;
                         } else if (offer.name === 'PLUS Yearly') {
-                            offer.price = formatPriceText(allPrices.plus.annual.integer, allPrices.plus.annual.cents);
+                            offer.price = machinePrice(allPrices.plus.annual.integer, allPrices.plus.annual.cents);
                             modified = true;
                         }
                     }
 
                     // Match Team offers (por asiento, tramo de 3-4)
                     if (allPrices.team && offer.name === 'Team Monthly') {
-                        offer.price = formatPriceText(allPrices.team.perUser.integer, allPrices.team.perUser.cents);
+                        offer.price = machinePrice(allPrices.team.perUser.integer, allPrices.team.perUser.cents);
                         modified = true;
                     } else if (allPrices.team && offer.name === 'Team Yearly') {
-                        offer.price = formatPriceText(allPrices.team.t1a.integer, allPrices.team.t1a.cents);
+                        offer.price = machinePrice(allPrices.team.t1a.integer, allPrices.team.t1a.cents);
                         modified = true;
                     }
                 });
@@ -521,6 +522,25 @@
     // MAIN INITIALIZATION
     // ===========================================
 
+    /**
+     * The mark offers-web.js reads (spec 123, research R4): `data-precios="listos"` on <html> with the Plus annual
+     * price after the regional discount and the annual list price, in machine format, and the `precios:listos` event.
+     * A mark and not only an event: with the discount cached, init() ends before offers-web.js loads.
+     * @param {{ integer: number, cents: string }} annual - Plus annual price shown
+     */
+    function markReady(annual) {
+        try {
+            var list = calculateListPrices().plus.annualList;
+            var root = document.documentElement;
+            root.setAttribute('data-precio-anual', machinePrice(annual.integer, annual.cents));
+            root.setAttribute('data-precio-lista', machinePrice(list.integer, list.cents));
+            root.setAttribute('data-precios', 'listos');
+            document.dispatchEvent(new CustomEvent('precios:listos'));
+        } catch (e) {
+            console.warn('[RegionalPricing] Could not mark prices as ready:', e);
+        }
+    }
+
     async function init() {
         // Only run on pages with pricing content
         var hasPricingContent = document.querySelector('[data-plan]');
@@ -546,6 +566,7 @@
             trackPricingView(null, 0);
             updateTeamCheckout(null);
             showPrices();
+            markReady(calculatePlusPrices(0).annual);
             return;
         }
 
@@ -586,11 +607,12 @@
 
         // Prices start at opacity 0 and only showPrices() reveals them, so any
         // failure below must not leave the card blank — hence the finally.
+        var plusPrices = null;
         try {
             // Calculate and update all plan prices
             var allPrices = {};
 
-            var plusPrices = calculatePlusPrices(discountPercent);
+            plusPrices = calculatePlusPrices(discountPercent);
             allPrices.plus = plusPrices;
             updatePlanPrices('plus', plusPrices);
 
@@ -612,6 +634,8 @@
         } finally {
             updateTeamCheckout(data);
             showPrices();
+            // After the DOM is written, and even if painting failed: offers-web.js must not wait forever.
+            markReady((plusPrices || calculatePlusPrices(0)).annual);
         }
     }
 

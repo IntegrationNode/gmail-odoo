@@ -2194,6 +2194,9 @@
       ]
     }
   },
-  "instalarNuevos": [],
+  "instalarNuevos": [
+    "landing/web/site/home_floating",
+    "landing/web/site/home_close"
+  ],
   "cambiosBuscados": {}
 }

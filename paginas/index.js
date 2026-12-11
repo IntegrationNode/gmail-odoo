@@ -1,40 +1,29 @@
-// Página index.html de la web (spec 122: convertida una vez desde static-i18n). Se edita aquí: el HTML en las
-// plantillas html``, los textos como ${t('clave')} en locales/<idioma>.json.
+// La portada (index.html) con el sistema de diseño (spec 123): «Portada elegida» de la spec 121, con sus textos
+// (decisión de Laciel del 11-dic) en locales/<idioma>.json, `portada.*`. El JSON-LD es el de antes.
 import { html, raw } from '@integrationnode/ui/html';
-import { prefijo } from '../sitio/prefijo.js';
-import { idiomaScript } from '../sitio/idioma.js';
-import { resenas, conResenas } from '../sitio/resenas.js';
+import { hero, escenarioGmail, tarjetas, pasos, bloqueNegro, resenas, precios as bloquePrecios, preguntas, cierre, cls, dinero } from '@integrationnode/ui/piezas';
+import { cabeceraGmail, pieGmail, tienda, UTM_SITIO } from '../sitio/marco.js';
+import { metaDe } from '../sitio/cabecera-head.js';
+import { conResenas, citas } from '../sitio/resenas.js';
 
-export const ruta = "index.html";
-export const prioridad = "1.0";
-export const frecuencia = "weekly";
-export const activa = null;
-export const urlBoton = "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&utm_medium=web&utm_campaign=site&utm_content=home_navbar";
-export const pieConServicios = true;
+export const ruta = 'index.html';
+export const sistema = true;
+export const prioridad = '1.0';
+export const frecuencia = 'weekly';
 export const precios = true;
-export const ogTipo = "website";
-export const scripts = ["carousel.js","testimonials-clamp.js","social-proof.js","regional-pricing.js","offers-web.js","nav-menu.js"];
-export const comunes = ["datos/resenas.json"];
+export const ogTipo = 'website';
+export const scripts = ['social-proof.js', 'regional-pricing.js', 'offers-web.js'];
+export const comunes = ['datos/resenas.json'];
 export const jsonldDatos = conResenas;
+export const cabecera = raw('<meta name="google-site-verification" content="D44F84_WthulfEm9Q9ilxC4VHzi_VbcGm8bE_ablnKg">');
 
-export const meta = (t) => ({
-  descripcion: t("meta.index.description"),
-  ogTitulo: t("meta.index.ogTitle"),
-  ogDescripcion: t("meta.index.ogDescription"),
-  twitterTitulo: t("meta.index.twitterTitle"),
-  twitterDescripcion: t("meta.index.twitterDescription"),
-  titulo: t("meta.index.title"),
-});
-
-export const extrasMeta = raw(`
-    <meta name="google-site-verification" content="D44F84_WthulfEm9Q9ilxC4VHzi_VbcGm8bE_ablnKg">`);
-export const extrasRecursos = (ctx) => {
-  const { t } = ctx;
-  const p = prefijo(ctx);
-  return html`
-    <link rel="preload" as="image" href="${p}assets/hero-screenshot.webp" fetchpriority="high">
-    <link rel="preload" as="font" type="font/woff2" href="${p}fonts/material-symbols-outlined.woff2" crossorigin>`;
-};
+export function meta(t, ctx) {
+  return metaDe(ctx, { ogTipo, jsonld, jsonldDatos }, {
+    titulo: t('meta.index.title'), descripcion: t('meta.index.description'),
+    ogTitulo: t('meta.index.ogTitle'), ogDescripcion: t('meta.index.ogDescription'),
+    twitterTitulo: t('meta.index.twitterTitle'), twitterDescripcion: t('meta.index.twitterDescription'),
+  });
+}
 
 export const jsonld = [
   {
@@ -161,400 +150,61 @@ export const jsonld = [
   }
 ];
 
-export const cuerpo = (ctx) => {
-  const { t } = ctx;
-  const p = prefijo(ctx);
-  return html`
-    <main>
+const instalar = (content) => tienda(UTM_SITIO, content);
 
-    <!-- Hero Section -->
-    <header class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>${t("hero.title")}</h1>
-                <p class="subtitle">${t("hero.subtitle")}</p>
-                <p class="hero-badge">${t("hero.badge")}</p>
-                <div class="cta-buttons">
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_hero" target="_blank" class="btn btn-primary">${t("hero.getExtension")}</a>
-                    <a href="#features" class="btn btn-secondary">${t("hero.learnMore")}</a>
-                </div>
-                <a class="cws-featured" href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_hero_badge" target="_blank" rel="noopener" title="${t("hero.featured.tooltip")}">
-                    <span class="material-symbols-outlined" aria-hidden="true">workspace_premium</span>
-                    <span>${t("hero.featured.label")}</span>
-                </a>
-            </div>
-            <div class="hero-image">
-                <div class="browser-frame">
-                    <div class="browser-toolbar">
-                        <span class="browser-dot" style="background:#FF5F57"></span>
-                        <span class="browser-dot" style="background:#FEBC2E"></span>
-                        <span class="browser-dot" style="background:#28C840"></span>
-                        <span class="browser-address">mail.google.com</span>
-                    </div>
-                    <img src="${p}assets/hero-screenshot.webp" alt="Odoo Integration for Gmail — sidebar showing contact info, CRM opportunities, and tasks inside Gmail" loading="eager" fetchpriority="high" width="1418" height="952">
-                </div>
-            </div>
-        </div>
-    </header>
+/** El importe de Plus para regional-pricing.js dentro de un texto con {price} (FR-006: nada escrito a mano). */
+function conPrecio(texto, importe) {
+  const d = dinero(importe);
+  const [antes, despues = ''] = texto.split('{price}');
+  return html`${antes}${d.pre}<span data-plan="plus" data-price="monthly" data-price-format="text">${d.num}</span>${d.post}${despues}`;
+}
 
-    <!-- Compatibility Bar -->
-    <section class="compatibility">
-        <div class="container">
-            <p class="compatibility-title">${t("compatibility.title")}</p>
-            <div class="compatibility-badges">
-                <span class="compat-badge">
-                    <span class="material-symbols-outlined">verified</span>
-                    <span>${t("compatibility.odooVersions")}</span>
-                </span>
-                <span class="compat-divider"></span>
-                <span class="compat-badge">
-                    <span class="material-symbols-outlined">groups</span>
-                    <span>${t("compatibility.community")}</span>
-                </span>
-                <span class="compat-badge">
-                    <span class="material-symbols-outlined">workspace_premium</span>
-                    <span>${t("compatibility.enterprise")}</span>
-                </span>
-                <span class="compat-divider"></span>
-                <span class="compat-badge">
-                    <span class="material-symbols-outlined">language</span>
-                    <span><span>${t("compatibility.online")}</span> <span class="compat-note">${t("compatibility.onlineNote")}</span></span>
-                </span>
-                <span class="compat-badge">
-                    <span class="material-symbols-outlined">cloud</span>
-                    <span>${t("compatibility.odooSh")}</span>
-                </span>
-                <span class="compat-badge">
-                    <span class="material-symbols-outlined">dns</span>
-                    <span>${t("compatibility.selfHosted")}</span>
-                </span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features Section -->
-    <section id="features" class="features">
-        <div class="container">
-            <h2>${t("features.title")}</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">person</span>
-                    </div>
-                    <h3>${t("features.instant.title")}</h3>
-                    <p>${t("features.instant.description")}</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">dashboard</span>
-                    </div>
-                    <h3>${t("features.records.title")}</h3>
-                    <p>${t("features.records.description")}</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">mail</span>
-                    </div>
-                    <h3>${t("features.emailLogging.title")}</h3>
-                    <p>${t("features.emailLogging.description")}</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">sync</span>
-                    </div>
-                    <h3>${t("features.autoLogging.title")}</h3>
-                    <p>${t("features.autoLogging.description")}</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">business</span>
-                    </div>
-                    <h3>${t("features.multiCompany.title")}</h3>
-                    <p>${t("features.multiCompany.description")}</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Interactive Demos Section -->
-    <section class="demos" id="demo">
-        <div class="container">
-            <h2>${t("demos.title")}</h2>
-            <p class="section-subtitle">${t("demos.subtitle")}</p>
-
-            <!-- Carousel Container -->
-            <div class="demo-carousel">
-                <!-- Previous Button -->
-                <button class="carousel-btn carousel-prev" aria-label="Previous demos">
-                    <span class="material-symbols-outlined">chevron_left</span>
-                </button>
-
-                <!-- Carousel Track Container -->
-                <div class="carousel-track-container">
-                    <div class="carousel-track">
-
-                        <!-- Demo 1: Initial Setup -->
-                        <div class="demo-card">
-                            <div class="demo-media">
-                                <img class="demo-still" src="${p}assets/demos/setup-initial-thumb.webp" alt="Initial setup demo" loading="eager">
-                                <video class="demo-gif" muted loop playsinline preload="none" aria-label="Initial setup animation">
-                                    <source src="${p}assets/demos/setup-initial.mp4" type="video/mp4">
-                                </video>
-                            </div>
-                            <div class="demo-info">
-                                <h3><span class="material-symbols-outlined">settings</span> <span>${t("demos.setup.title")}</span></h3>
-                                <p>${t("demos.setup.description")}</p>
-                                <span class="demo-badge">${t("demos.setup.badge")}</span>
-                            </div>
-                        </div>
-
-                        <!-- Demo 2: Recent Activities -->
-                        <div class="demo-card">
-                            <div class="demo-media">
-                                <img class="demo-still" src="${p}assets/demos/recent-activities-thumb.webp" alt="Messages in Odoo demo" loading="lazy">
-                                <video class="demo-gif" muted loop playsinline preload="none" aria-label="Messages in Odoo animation">
-                                    <source src="${p}assets/demos/recent-activities.mp4" type="video/mp4">
-                                </video>
-                            </div>
-                            <div class="demo-info">
-                                <h3><span class="material-symbols-outlined">history</span> <span>${t("demos.recentActivities.title")}</span></h3>
-                                <p>${t("demos.recentActivities.description")}</p>
-                                <span class="demo-badge plus">${t("demos.recentActivities.badge")}</span>
-                            </div>
-                        </div>
-
-                        <!-- Demo 3: Real-time Search -->
-                        <div class="demo-card">
-                            <div class="demo-media">
-                                <img class="demo-still" src="${p}assets/demos/search-and-log-thumb.webp" alt="Real-time search demo" loading="lazy">
-                                <video class="demo-gif" muted loop playsinline preload="none" aria-label="Real-time search animation">
-                                    <source src="${p}assets/demos/search-and-log.mp4" type="video/mp4">
-                                </video>
-                            </div>
-                            <div class="demo-info">
-                                <h3><span class="material-symbols-outlined">search</span> <span>${t("demos.search.title")}</span></h3>
-                                <p>${t("demos.search.description")}</p>
-                                <span class="demo-badge plus">${t("demos.search.badge")}</span>
-                            </div>
-                        </div>
-
-                        <!-- Demo 4: Contact & Company Tabs -->
-                        <div class="demo-card">
-                            <div class="demo-media">
-                                <img class="demo-still" src="${p}assets/demos/contact-company-tabs-thumb.webp" alt="Contact and company tabs demo" loading="lazy">
-                                <video class="demo-gif" muted loop playsinline preload="none" aria-label="Contact and company tabs animation">
-                                    <source src="${p}assets/demos/contact-company-tabs.mp4" type="video/mp4">
-                                </video>
-                            </div>
-                            <div class="demo-info">
-                                <h3><span class="material-symbols-outlined">tab</span> <span>${t("demos.companyTabs.title")}</span></h3>
-                                <p>${t("demos.companyTabs.description")}</p>
-                                <span class="demo-badge plus">${t("demos.companyTabs.badge")}</span>
-                            </div>
-                        </div>
-
-                        <!-- Demo 5: Switch Between Contacts -->
-                        <div class="demo-card">
-                            <div class="demo-media">
-                                <img class="demo-still" src="${p}assets/demos/switch-between-contacts-in-email-thumb.webp" alt="Switch between contacts demo" loading="lazy">
-                                <video class="demo-gif" muted loop playsinline preload="none" aria-label="Switch between contacts animation">
-                                    <source src="${p}assets/demos/switch-between-contacts-in-email.mp4" type="video/mp4">
-                                </video>
-                            </div>
-                            <div class="demo-info">
-                                <h3><span class="material-symbols-outlined">swap_horiz</span> <span>${t("demos.switchContacts.title")}</span></h3>
-                                <p>${t("demos.switchContacts.description")}</p>
-                                <span class="demo-badge plus">${t("demos.switchContacts.badge")}</span>
-                            </div>
-                        </div>
-
-                        <!-- Demo 6: Create Contact -->
-                        <div class="demo-card">
-                            <div class="demo-media">
-                                <img class="demo-still" src="${p}assets/demos/create-contact-thumb.webp" alt="Create contact demo" loading="lazy">
-                                <video class="demo-gif" muted loop playsinline preload="none" aria-label="Create contact animation">
-                                    <source src="${p}assets/demos/create-contact.mp4" type="video/mp4">
-                                </video>
-                            </div>
-                            <div class="demo-info">
-                                <h3><span class="material-symbols-outlined">person_add</span> <span>${t("demos.createContact.title")}</span></h3>
-                                <p>${t("demos.createContact.description")}</p>
-                                <span class="demo-badge">${t("demos.createContact.badge")}</span>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-                <!-- Next Button -->
-                <button class="carousel-btn carousel-next" aria-label="Next demos">
-                    <span class="material-symbols-outlined">chevron_right</span>
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- How It Works -->
-    <section class="how-it-works">
-        <div class="container">
-            <h2>${t("howItWorks.title")}</h2>
-            <p class="section-subtitle">${t("howItWorks.subtitle")}</p>
-            <div class="steps">
-                <div class="step">
-                    <div class="step-number">1</div>
-                    <div class="step-icon">
-                        <span class="material-symbols-outlined">download</span>
-                    </div>
-                    <h3>${t("howItWorks.step1.title")}</h3>
-                    <p>${t("howItWorks.step1.description")}</p>
-                </div>
-                <div class="step-connector">
-                    <span class="material-symbols-outlined">arrow_forward</span>
-                </div>
-                <div class="step">
-                    <div class="step-number">2</div>
-                    <div class="step-icon">
-                        <span class="material-symbols-outlined">link</span>
-                    </div>
-                    <h3>${t("howItWorks.step2.title")}</h3>
-                    <p>${t("howItWorks.step2.description")}</p>
-                </div>
-                <div class="step-connector">
-                    <span class="material-symbols-outlined">arrow_forward</span>
-                </div>
-                <div class="step">
-                    <div class="step-number">3</div>
-                    <div class="step-icon">
-                        <span class="material-symbols-outlined">inbox</span>
-                    </div>
-                    <h3>${t("howItWorks.step3.title")}</h3>
-                    <p>${t("howItWorks.step3.description")}</p>
-                </div>
-            </div>
-            <div class="steps-cta">
-                <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_howitworks" target="_blank" class="btn btn-primary">${t("howItWorks.cta")}</a>
-            </div>
-            <p class="how-it-works-note">${t("howItWorks.sessionNote")}</p>
-        </div>
-    </section>
-
-    <!-- Social Proof -->
-    <section class="social-proof">
-        <div class="container">
-            <p class="social-proof-headline">${t("socialProof.headline")}</p>
-            <div class="social-proof-stats">
-                <div class="social-proof-stat">
-                    <span class="social-proof-number" id="cws-user-count">&mdash;</span>
-                    <span class="social-proof-label">${t("socialProof.usersLabel")}</span>
-                </div>
-                <div class="social-proof-stat" id="cws-countries-stat" style="display:none">
-                    <span class="social-proof-number" id="cws-country-count">&mdash;</span>
-                    <span class="social-proof-label">${t("socialProof.countriesLabel")}</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials -->
-    <section class="testimonials" id="testimonials">
-        <div class="container">
-            <h2 id="testimonials-title">${t("testimonials.title")}</h2>
-            <p class="section-subtitle">${t("testimonials.subtitle")}</p>
-            <div class="testimonials-grid" role="region" aria-labelledby="testimonials-title" tabindex="0">
-                ${resenas(ctx)}
-            </div>
-        </div>
-    </section>
-
-    <!-- Pricing Section -->
-    <section class="pricing">
-        <div class="container">
-            <h2>${t("pricing.title")}</h2>
-            <p class="section-subtitle">${t("pricing.subtitle")}</p>
-            <div class="pricing-grid">
-                <div class="pricing-card">
-                    <h3>${t("pricing.free.name")}</h3>
-                    <div class="price">$0<span>${t("pricing.perMonth")}</span></div>
-                    <ul class="features-list">
-                        <li>${t("pricing.free.feature1")}</li>
-                        <li>${t("pricing.free.feature2")}</li>
-                        <li>${t("pricing.free.feature3")}</li>
-                        <li>${t("pricing.free.feature4")}</li>
-                        <li>${t("pricing.free.feature5")}</li>
-                        <li>${t("pricing.free.feature6")}</li>
-                    </ul>
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_pricing_free" target="_blank" class="btn btn-outline">${t("pricing.free.cta")}</a>
-                </div>
-                <div class="pricing-card featured">
-                    <div class="badge">${t("pricing.plus.badge")}</div>
-                    <h3>${t("pricing.plus.name")}</h3>
-                    <div class="price"><s class="price-anchor" hidden><span class="sr-only">${t("pricing.previousPrice")}</span><span class="anchor-currency">$</span><span data-plan="plus" data-anchor="monthly">19</span></s><span class="currency">$</span><span class="amount" data-plan="plus" data-price="monthly" data-price-format="large">19</span><span>${t("pricing.perMonth")}</span></div>
-                    <span class="save-badge regional-badge" data-plan="plus" data-save="monthly" hidden>${t("pricing.savePercent")}</span>
-                    <p class="tax-note">${t("pricing.taxNote")}</p>
-                    <div class="price-annual"><span>${t("pricing.plus.or")}</span> <s class="price-anchor" hidden><span class="sr-only">${t("pricing.previousPrice")}</span><span class="anchor-currency">$</span><span data-plan="plus" data-anchor="annualList">228</span></s>$<span data-plan="plus" data-price="annual" data-price-format="text">182.40</span><span>${t("pricing.plus.perYear")}</span> <span class="save-badge" data-save-fallback>${t("pricing.plus.save")}</span> <span class="save-badge" data-plan="plus" data-save="annual" hidden>${t("pricing.savePercent")}</span></div>
-                    <ul class="features-list">
-                        <li>${t("pricing.plus.feature1")}</li>
-                        <li>${t("pricing.plus.feature2")}</li>
-                        <li>${t("pricing.plus.feature3")}</li>
-                        <li>${t("pricing.plus.feature4")}</li>
-                        <li>${t("pricing.plus.feature5")}</li>
-                        <li>${t("pricing.plus.feature6")}</li>
-                        <li>${t("pricing.plus.feature7")}</li>
-                        <li>${t("pricing.plus.feature8")}</li>
-                        <li>${t("pricing.plus.feature9")}</li>
-                    </ul>
-                    <a href="pricing.html#full-comparison" class="see-full-comparison">${t("pricing.plus.seeFullComparison")}</a>
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_pricing_plus" target="_blank" class="btn btn-primary">${t("pricing.plus.cta")}</a>
-                </div>
-            </div>
-            <div class="pricing-footer">
-                <p><span>${t("pricing.teamQuestion")}</span> <a href="pricing.html">${t("pricing.viewPlans")}</a> <span>${t("pricing.or")}</span> <a href="mailto:odoointegrations.team@gmail.com">${t("pricing.contactUs")}</a></p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    </main>
-`;
-};
-
-export const final = (ctx) => {
-  const { t } = ctx;
-  const p = prefijo(ctx);
-  return html`
-
-    <!-- Demo Lightbox -->
-    <div id="demo-lightbox" class="demo-lightbox" aria-hidden="true" role="dialog" aria-modal="true">
-        <div class="demo-lightbox-backdrop"></div>
-        <div class="demo-lightbox-content">
-            <video class="demo-lightbox-image" controls loop muted playsinline></video>
-        </div>
-    </div>
-
-    
-    
-
-    
-    ${idiomaScript()}
-    
-    
-    
-    
-    
-    
-    <!-- Scroll Animations -->
-    <script>
-    (function() {
-        var steps = document.querySelector('.steps');
-        if (!steps) return;
-        new IntersectionObserver(function(entries) {
-            entries.forEach(function(e) {
-                if (e.isIntersecting) { e.target.classList.add('in-view'); }
-            });
-        }, { threshold: 0.3 }).observe(steps);
-    })();
-    </script>
-    
-    
-`;
-};
+export function cuerpo(ctx) {
+  const { t, imagen } = ctx;
+  const P = (k) => t(`portada.${k}`);
+  const captura = (src, alt, sangra) => imagen({ src, ancho: 360, anchos: [321], alt, claseImg: cls('captura', sangra && 'captura--sangra', 'mv-c mv-d2') });
+  const plusPrecio = P('pricing.plus.price');
+  const [, usuariosYUnion, paisesYFin] = t('portada.reviews.stats', { users: '\u0000', countries: '\u0001' }).match(/^\u0000 (.*)\u0001(.*)$/) || [];
+  const partes = (usuariosYUnion || '').trim().split(' ');
+  const [, paises, fin] = (paisesYFin || '').match(/^ ?(.*?)([.!]?)$/) || [];
+  return html`${cabeceraGmail(ctx, { activa: null, boton: 'home_navbar', flotante: { boton: 'home_floating' } })}
+<main>
+${hero({
+    titulo: P('hero.title'), subtitulo: P('hero.subtitle'),
+    accion: { texto: t('nav.install'), href: instalar('home_hero') },
+    secundario: { texto: P('hero.how'), href: '#pasos' },
+    lineas: [t.lista('portada.hero.compat'), [conPrecio(t.lista('portada.hero.price')[0], plusPrecio), t.lista('portada.hero.price')[1]]],
+    insignia: { texto: P('hero.featured'), href: instalar('home_hero_badge') },
+    escenario: escenarioGmail({ imagen, src: 'hero-screenshot.png', alt: P('hero.imgAlt') }),
+  })}
+${tarjetas({
+    id: 'features', titulo: P('features.title'),
+    ancha: { titulo: P('features.who.title'), texto: P('features.who.body'), imagen: captura('p-contacto.png', P('features.who.alt')) },
+    medias: [
+      { titulo: P('features.opps.title'), texto: P('features.opps.body'), imagen: captura('p-oport.png', P('features.opps.alt')) },
+      { titulo: P('features.tasks.title'), texto: P('features.tasks.body'), imagen: captura('p-tareas.png', P('features.tasks.alt'), true), sangra: true },
+    ],
+  })}
+${pasos({ id: 'pasos', titulo: P('steps.title'), pasos: t.lista('portada.steps.items'), accion: { texto: t('nav.install'), href: instalar('home_howitworks') }, imagen: imagen({ src: 'form-conectar.png', ancho: 320, alt: P('steps.alt'), claseImg: 'captura mv-c mv-d2' }) })}
+${bloqueNegro({ titulo: P('privacy.title'), texto: P('privacy.body'), enlace: { texto: P('privacy.link'), href: ctx.enlace('privacy.html') } })}
+${resenas({
+    titulo: P('reviews.title'), etiquetaEstrellas: P('reviews.stars'),
+    cifras: { usuarios: partes.slice(0, -1).join(' '), union: partes.slice(-1)[0] || '', paises, fin },
+    citas: citas(ctx, { portada: true }),
+  })}
+${bloquePrecios({
+    pagina: 'portada', id: 'precios', titulo: P('pricing.title'),
+    selector: { leyenda: t('pricing.periodLegend'), mensual: '', anual: '' },
+    gratis: { nombre: P('pricing.free.name'), precio: P('pricing.free.price'), per: P('pricing.per'), nota: P('pricing.free.note'), accion: { texto: t('nav.install'), href: instalar('home_pricing_free') }, items: t.lista('portada.pricing.free.items') },
+    plus: {
+      nombre: P('pricing.plus.name'), mensual: plusPrecio, anual: P('pricing.plus.annualPrice'), anclaAnual: '228', per: P('pricing.per'), perAnual: P('pricing.perAnual'),
+      notaAnual: P('pricing.plus.note'), impuestos: P('pricing.plus.taxes'), ahorro: t('pricing.savePercent'), ahorroAnual: t('pricing.plus.save'), anterior: t('pricing.previousPrice'),
+      accion: { texto: P('pricing.plus.cta'), href: instalar('home_pricing_plus') }, items: t.lista('portada.pricing.plus.items'), prueba: P('pricing.plus.trial'),
+    },
+    enlaces: [{ texto: P('pricing.compare'), href: ctx.enlace('comparison.html') }, { texto: P('pricing.teams'), href: ctx.enlace('team.html') }],
+  })}
+${preguntas({ titulo: P('faq.title'), items: t.lista('portada.faq.items') })}
+${cierre({ titulo: P('close.title'), accion: { texto: t('nav.install'), href: instalar('home_close') }, secundario: { texto: P('close.pricing'), href: '#precios' }, linea: t.lista('portada.close.line') })}
+</main>
+${pieGmail(ctx)}`;
+}

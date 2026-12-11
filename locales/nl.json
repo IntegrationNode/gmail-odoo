@@ -716,7 +716,8 @@
     "langLabel": "Taal: {lang}",
     "sections": "Onderdelen van de Gmail-integratie",
     "outlook": "Outlook",
-    "services": "Diensten"
+    "services": "Diensten",
+    "install": "Gratis installeren"
   },
   "hero": {
     "title": "Odoo Integratie voor Gmail",
@@ -834,7 +835,8 @@
     "teamQuestion": "Teamprijzen nodig?",
     "viewPlans": "Bekijk alle abonnementen",
     "or": "of",
-    "contactUs": "neem contact op"
+    "contactUs": "neem contact op",
+    "periodLegend": "Factuurperiode"
   },
   "pricingPage": {
     "savePercent": "Bespaar {pct}%",
@@ -2225,5 +2227,143 @@
   "outlookWaitlist": {
     "text": "Gebruikt u Outlook in plaats van Gmail? We onderzoeken een Outlook-versie.",
     "cta": "Op de wachtlijst"
+  },
+  "portada": {
+    "hero": {
+      "title": "Uw Odoo, naast elke e-mail.",
+      "subtitle": "Odoo-integratie voor Gmail. Verbindt in 30 seconden met de URL van uw Odoo: zonder API-sleutel, zonder code.",
+      "how": "Bekijk hoe het werkt",
+      "compat": [
+        "Odoo 14 tot 20 · Community en Enterprise",
+        "Odoo.sh, eigen server of Odoo Online (Custom-abonnement)"
+      ],
+      "price": [
+        "Gratis abonnement · Plus, {price} per maand",
+        "Voor Chrome op de computer"
+      ],
+      "featured": "Uitgelicht in de Chrome Web Store",
+      "imgAlt": "Gmail met het Odoo-paneel rechts van de e-mail: contact, verkoopkansen en taken"
+    },
+    "features": {
+      "title": "Wat Odoo weet, zonder uw inbox te verlaten.",
+      "who": {
+        "title": "U weet met wie u praat.",
+        "body": "Als u een e-mail opent, toont het paneel het contact en zijn bedrijf in Odoo. U registreert hem met één klik in Odoo, met bijlagen en geschiedenis.",
+        "alt": "Odoo-contact in het paneel met de knop E-mail registreren"
+      },
+      "opps": {
+        "title": "Zijn verkoopkansen, met bedrag en fase.",
+        "body": "U ziet wat er openstaat met dat contact en maakt een nieuwe verkoopkans aan zonder naar Odoo te gaan.",
+        "alt": "Verkoopkansen van het contact in het paneel"
+      },
+      "tasks": {
+        "title": "Taken en tickets, zonder te zoeken.",
+        "body": "Projecten en support van hetzelfde contact, in hetzelfde paneel. Met Plus zoekt u in alles en ziet u elk record.",
+        "alt": "Taken van het contact in het paneel"
+      }
+    },
+    "steps": {
+      "title": "In twee minuten aan de slag.",
+      "items": [
+        [
+          "Installeer",
+          "Voeg de extensie toe vanuit de Chrome Web Store, in Chrome op de computer."
+        ],
+        [
+          "Verbind",
+          "Open Gmail en typ de URL van uw Odoo, of klik op „Odoo automatisch detecteren”. Bent u al aangemeld bij Odoo, dan is er niets meer nodig."
+        ],
+        [
+          "Werk",
+          "Open een e-mail: het paneel toont het contact en alles wat het in Odoo heeft."
+        ]
+      ],
+      "alt": "Het verbindingsformulier van de extensie: het vraagt alleen de URL van uw Odoo"
+    },
+    "privacy": {
+      "title": "Uw e-mails en uw Odoo gaan niet via ons.",
+      "body": "De extensie praat rechtstreeks met uw Odoo, met uw eigen gebruiker: u ziet en wijzigt alleen wat Odoo u al toestaat.",
+      "link": "Hoe wij met uw gegevens omgaan"
+    },
+    "reviews": {
+      "title": "Dat zeggen de gebruikers.",
+      "stats": "{users} gebruikers in {countries} landen.",
+      "stars": "5 van de 5 sterren"
+    },
+    "pricing": {
+      "title": "Begin gratis. Stap over op Plus als u het nodig hebt.",
+      "per": "/maand",
+      "perAnual": "/jaar",
+      "free": {
+        "name": "Gratis",
+        "note": "Zonder kaart en zonder tijdslimiet.",
+        "items": [
+          "Contacten en bedrijfsinfo bekijken",
+          "Verkoopkansen, taken en tickets aanmaken",
+          "E-mails in Odoo registreren",
+          "5 records per onderdeel bekijken"
+        ],
+        "price": "$0"
+      },
+      "plus": {
+        "name": "Plus",
+        "note": "Of {anual} per jaar, 20% minder.",
+        "taxes": "Exclusief btw.",
+        "cta": "Probeer Plus 14 dagen",
+        "items": [
+          "Alles uit het gratis abonnement",
+          "Realtime zoeken in verkoopkansen, taken en tickets",
+          "Alle records van elk onderdeel, per pagina",
+          "Ondersteuning voor meerdere bedrijven",
+          "Odoo-meldingen geordend in Gmail"
+        ],
+        "trial": "U start de proef vanuit het paneel in Gmail. Er is een kaart nodig: als u vóór de 14 dagen opzegt, wordt er niets in rekening gebracht.",
+        "price": "$19",
+        "annualPrice": "$182,40"
+      },
+      "compare": "Bekijk de volledige vergelijking",
+      "teams": "Bekijk de abonnementen voor teams"
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "items": [
+        [
+          "Werkt het met Odoo Online?",
+          "Ja, met het Custom-abonnement van Odoo Online, en ook met Odoo.sh en eigen servers, van versie 14 tot 20, Community en Enterprise."
+        ],
+        [
+          "Wat is het verschil met de officiële plug-in van Odoo?",
+          "De officiële plug-in is een add-on voor Google Workspace. Tot Odoo 19.1 moet u bij een eigen Odoo de code aanpassen; vanaf 19.2 accepteert hij elk domein als uw Odoo vanaf internet bereikbaar is. De extensie werkt vanuit uw browser, ook met een Odoo in uw interne netwerk, en voegt offertes, orders en financiële informatie toe aan het paneel."
+        ],
+        [
+          "Heb ik een API-sleutel nodig?",
+          "Nee. De URL van uw Odoo en uw sessie zijn genoeg. De API-sleutel is alleen nodig voor de automatische registratie van Plus, die in private bèta is."
+        ],
+        [
+          "Waarom waarschuwt Chrome dat ze mijn gegevens kan lezen?",
+          "Om het paneel in Gmail te tonen en met uw Odoo te praten, heeft de extensie toegang nodig tot Gmail en odoo.com, en Chrome waarschuwt altijd als een extensie om die toegang vraagt. Heeft uw Odoo een eigen domein, dan vraagt ze bij het verbinden alleen toegang tot dat domein."
+        ],
+        [
+          "Is het geschikt voor het hele team?",
+          "Ja. Iedereen installeert de extensie. Met het Team-abonnement, vanaf 3 personen, betaalt u Plus met één factuur, en de prijs per persoon daalt met 20% vanaf 5 en 28% vanaf 10."
+        ],
+        [
+          "Kan ik Plus op elk moment opzeggen?",
+          "Ja. U houdt Plus tot het einde van de betaalde periode en gaat daarna terug naar het gratis abonnement."
+        ],
+        [
+          "En als ik Outlook gebruik?",
+          "We onderzoeken een versie voor Outlook. Schrijf u in op de wachtlijst, dan laten we het u weten."
+        ]
+      ]
+    },
+    "close": {
+      "title": "Uw Odoo, naast elke e-mail.",
+      "pricing": "Bekijk de prijzen",
+      "line": [
+        "Gratis abonnement",
+        "Voor Chrome op de computer"
+      ]
+    }
   }
 }

@@ -716,7 +716,8 @@
     "langLabel": "Language: {lang}",
     "sections": "Sections of Gmail integration",
     "outlook": "Outlook",
-    "services": "Services"
+    "services": "Services",
+    "install": "Install free"
   },
   "hero": {
     "title": "Odoo Integration for Gmail",
@@ -834,7 +835,8 @@
     "teamQuestion": "Need team pricing?",
     "viewPlans": "View all plans",
     "or": "or",
-    "contactUs": "contact us"
+    "contactUs": "contact us",
+    "periodLegend": "Billing period"
   },
   "pricingPage": {
     "savePercent": "Save {pct}%",
@@ -2225,5 +2227,143 @@
   "outlookWaitlist": {
     "text": "Using Outlook instead of Gmail? We are evaluating an Outlook version.",
     "cta": "Join the waitlist"
+  },
+  "portada": {
+    "hero": {
+      "title": "Your Odoo, next to every email.",
+      "subtitle": "Odoo integration for Gmail. Connects in 30 seconds with your Odoo URL: no API key, no code.",
+      "how": "See how it works",
+      "compat": [
+        "Odoo 14 to 20 · Community and Enterprise",
+        "Odoo.sh, self-hosted or Odoo Online (Custom plan)"
+      ],
+      "price": [
+        "Free plan · Plus, {price} a month",
+        "For Chrome on desktop"
+      ],
+      "featured": "Featured on the Chrome Web Store",
+      "imgAlt": "Gmail with the Odoo panel to the right of the email: contact, opportunities and tasks"
+    },
+    "features": {
+      "title": "What Odoo knows, without leaving your inbox.",
+      "who": {
+        "title": "You know who you are talking to.",
+        "body": "When you open an email, the panel shows the contact and their company in Odoo. You log it to Odoo in one click, with attachments and history.",
+        "alt": "Odoo contact in the panel with the Log email button"
+      },
+      "opps": {
+        "title": "Their opportunities, with amount and stage.",
+        "body": "You see what is open with that contact and create a new opportunity without going to Odoo.",
+        "alt": "The contact's opportunities in the panel"
+      },
+      "tasks": {
+        "title": "Tasks and tickets, without looking for them.",
+        "body": "Projects and support for the same contact, in the same panel. With Plus, you search them all and see every record.",
+        "alt": "The contact's tasks in the panel"
+      }
+    },
+    "steps": {
+      "title": "Up and running in two minutes.",
+      "items": [
+        [
+          "Install",
+          "Add the extension from the Chrome Web Store, in Chrome on desktop."
+        ],
+        [
+          "Connect",
+          "Open Gmail and type your Odoo URL, or click “Auto-detect Odoo”. If you are already signed in to Odoo, nothing else is needed."
+        ],
+        [
+          "Work",
+          "Open an email: the panel shows the contact and everything they have in Odoo."
+        ]
+      ],
+      "alt": "The extension's connection form: it only asks for your Odoo URL"
+    },
+    "privacy": {
+      "title": "Your emails and your Odoo don't go through us.",
+      "body": "The extension talks directly to your Odoo, with your own user: you see and change only what Odoo already lets you.",
+      "link": "How we handle your data"
+    },
+    "reviews": {
+      "title": "In the words of the people who use it.",
+      "stats": "{users} users in {countries} countries.",
+      "stars": "5 out of 5 stars"
+    },
+    "pricing": {
+      "title": "Start free. Move to Plus when you need it.",
+      "per": "/month",
+      "perAnual": "/year",
+      "free": {
+        "name": "Free",
+        "note": "No card and no time limit.",
+        "items": [
+          "View contacts and company info",
+          "Create opportunities, tasks and tickets",
+          "Log emails to Odoo",
+          "View 5 records per section"
+        ],
+        "price": "$0"
+      },
+      "plus": {
+        "name": "Plus",
+        "note": "Or {anual} a year, 20% less.",
+        "taxes": "Taxes not included.",
+        "cta": "Try Plus for 14 days",
+        "items": [
+          "Everything in Free",
+          "Real-time search across opportunities, tasks and tickets",
+          "Every record in each section, page by page",
+          "Multi-company support",
+          "Odoo notifications organized in Gmail"
+        ],
+        "trial": "You start the trial from the panel in Gmail. A card is required: if you cancel before the 14 days are up, you aren't charged.",
+        "price": "$19",
+        "annualPrice": "$182.40"
+      },
+      "compare": "See the full comparison",
+      "teams": "See the plans for teams"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        [
+          "Does it work with Odoo Online?",
+          "Yes, with the Odoo Online Custom plan, and also with Odoo.sh and self-hosted servers, from version 14 to 20, Community and Enterprise."
+        ],
+        [
+          "How is it different from Odoo's official plugin?",
+          "The official plugin is a Google Workspace add-on. Up to Odoo 19.1, on a self-hosted Odoo it requires changing its code; from 19.2 it accepts any domain if your Odoo is reachable from the internet. The extension works from your browser, also with an Odoo on your internal network, and adds quotations, orders and financial information to the panel."
+        ],
+        [
+          "Do I need an API key?",
+          "No. Your Odoo URL and your session are enough. The API key is only needed for Plus automatic logging, which is in private beta."
+        ],
+        [
+          "Why does Chrome warn that it can read my data?",
+          "To show the panel in Gmail and talk to your Odoo, the extension needs access to Gmail and to odoo.com, and Chrome always warns when an extension asks for that access. If your Odoo has its own domain, it asks for access to that domain only when you connect."
+        ],
+        [
+          "Does it work for the whole team?",
+          "Yes. Each person installs the extension. With the Team plan, from 3 people, you pay for Plus with a single invoice, and the price per person drops 20% from 5 and 28% from 10."
+        ],
+        [
+          "Can I cancel Plus at any time?",
+          "Yes. You keep Plus until the end of the paid period and then go back to the free plan."
+        ],
+        [
+          "What if I use Outlook?",
+          "We're looking into an Outlook version. Join the waitlist and we'll let you know."
+        ]
+      ]
+    },
+    "close": {
+      "title": "Your Odoo, next to every email.",
+      "pricing": "See prices",
+      "line": [
+        "Free plan",
+        "For Chrome on desktop"
+      ]
+    }
   }
 }
