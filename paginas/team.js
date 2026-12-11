@@ -117,7 +117,8 @@ ${columnas({ titulo: T('why.title'), subtitulo: T('why.subtitle'), items: [1, 2,
 ${listaConCaptura({ titulo: T('plus.title'), items: [1, 2, 3, 4].map((n) => T(`plus.p${n}`)), imagen: imagen({ src: 'panel-plus.png', ancho: 340, alt: T('plus.imgAlt'), claseImg: 'mv-c' }) })}
 ${tablaTramos({
     id: 'team-pricing', titulo: T('price.title'), subtitulo: T('price.subtitle'), etiqueta: T('price.title'),
-    columnas: [T('price.colSize'), T('price.colMonthly'), `${T('price.colAnnual')} ${T('price.annualSave')}`],
+    // «· 20 % less» no se parte (en móvil dejaba «less» sola en otra línea): si no cabe, baja entero.
+    columnas: [T('price.colSize'), T('price.colMonthly'), `${T('price.colAnnual')} ${T('price.annualSave').replace(/ /g, ' ')}`],
     tramos: TRAMOS.map(([k, nota, clave, m, a]) => ({
       nombre: T(`price.${k}`), nota: nota ? T(`price.${nota}`) : '',
       mensual: { importe: importeEn(ctx, m), per: T('price.perMonth'), plan: 'team', clave: `${clave}m`, anterior: T('price.previous') },
