@@ -1,0 +1,33 @@
+{
+  "inicio": {
+    "lang": "en",
+    "titulo": "Odoo Integration for Gmail — Uninstall",
+    "h1": "Sorry to see you go",
+    "errores": [],
+    "estado": [],
+    "preguntaVersion": true,
+    "preguntaUso": true
+  },
+  "final": {
+    "lang": "en",
+    "titulo": "Odoo Integration for Gmail — Uninstall",
+    "h1": "Sorry to see you go",
+    "errores": [],
+    "estado": [
+      "Thanks — your answers were sent."
+    ],
+    "preguntaVersion": false,
+    "preguntaUso": false
+  },
+  "form": [
+    [
+      "entry.1591633300=I was just trying it out",
+      "entry.326955045=Nothing",
+      "entry.539732907=18.0 Community",
+      "entry.856095737=Less than a week",
+      "pageHistory=0,1",
+      "fvv=1"
+    ]
+  ],
+  "posthog": []
+}

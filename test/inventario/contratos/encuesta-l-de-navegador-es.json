@@ -1,0 +1,32 @@
+{
+  "inicio": {
+    "lang": "de",
+    "titulo": "Odoo Integration for Gmail — Deinstallation",
+    "h1": "Schade, dass Sie gehen",
+    "errores": [],
+    "estado": [],
+    "preguntaVersion": true,
+    "preguntaUso": true
+  },
+  "final": {
+    "lang": "de",
+    "titulo": "Odoo Integration for Gmail — Deinstallation",
+    "h1": "Schade, dass Sie gehen",
+    "errores": [],
+    "estado": [
+      "Danke – Ihre Antworten wurden gesendet."
+    ],
+    "preguntaVersion": false,
+    "preguntaUso": false
+  },
+  "form": [
+    [
+      "entry.1591633300=It slows down Gmail",
+      "entry.326955045=Schneller",
+      "entry.1629740373=de",
+      "pageHistory=0,1",
+      "fvv=1"
+    ]
+  ],
+  "posthog": []
+}
