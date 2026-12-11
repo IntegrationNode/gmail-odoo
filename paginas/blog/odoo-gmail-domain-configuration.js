@@ -1,32 +1,29 @@
-// Página blog/odoo-gmail-domain-configuration.html de la web (spec 122: convertida una vez desde static-i18n). Se edita aquí: el HTML en las
-// plantillas html``, los textos como ${t('clave')} en locales/<idioma>.json.
-import { html, raw } from '@integrationnode/ui/html';
+// Artículo del blog (odoo-gmail-domain-configuration.html) con el sistema de diseño (spec 123): la plantilla de lectura (LecturaArticuloB),
+// con los textos de hoy (`blogOdooGmailDomain.*`). El JSON-LD es el de antes.
+import { html } from '@integrationnode/ui/html';
+import { metaDe } from '../../sitio/cabecera-head.js';
+import { articulo, notaDe, figuraDe } from '../../sitio/lectura.js';
 import { prefijo } from '../../sitio/prefijo.js';
-import { idiomaScript } from '../../sitio/idioma.js';
 
-export const ruta = "blog/odoo-gmail-domain-configuration.html";
-export const prioridad = "0.8";
-export const frecuencia = "monthly";
-export const activa = "blog";
-export const urlBoton = "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&utm_medium=content&utm_campaign=odoo-gmail-domain-configuration&utm_content=navbar";
-export const pieConServicios = false;
-export const precios = false;
-export const ogTipo = "article";
+export const ruta = 'blog/odoo-gmail-domain-configuration.html';
+export const sistema = true;
+export const prioridad = '0.8';
+export const frecuencia = 'monthly';
+export const ogTipo = 'article';
 export const article = {
   "published_time": "2025-01-18",
   "author": "OdooIntegrations Team"
 };
-export const scripts = ["nav-menu.js"];
 
-export const meta = (t) => ({
-  descripcion: t("meta.blogOdooGmailDomain.description"),
-  ogTitulo: t("meta.blogOdooGmailDomain.ogTitle"),
-  ogDescripcion: t("meta.blogOdooGmailDomain.ogDescription"),
-  twitterTitulo: t("meta.blogOdooGmailDomain.twitterTitle"),
-  twitterDescripcion: t("meta.blogOdooGmailDomain.twitterDescription"),
-  titulo: t("meta.blogOdooGmailDomain.title"),
-});
 
+
+export function meta(t, ctx) {
+  return metaDe(ctx, { ogTipo, article, jsonld }, {
+    titulo: t('meta.blogOdooGmailDomain.title'), descripcion: t('meta.blogOdooGmailDomain.description'),
+    ogTitulo: t('meta.blogOdooGmailDomain.ogTitle'), ogDescripcion: t('meta.blogOdooGmailDomain.ogDescription'),
+    twitterTitulo: t('meta.blogOdooGmailDomain.twitterTitle'), twitterDescripcion: t('meta.blogOdooGmailDomain.twitterDescription'),
+  });
+}
 
 export const jsonld = [
   {
@@ -56,61 +53,27 @@ export const jsonld = [
   }
 ];
 
-export const cuerpo = (ctx) => {
+export function cuerpo(ctx) {
   const { t } = ctx;
   const p = prefijo(ctx);
-  return html`
-    <main>
-
-    <!-- Article Hero -->
-    <section class="article-hero">
-        <div class="container">
-            <a href="../blog.html" class="article-back">
-                <span class="material-symbols-outlined">arrow_back</span>
-                <span>${t("blogArticle.backToBlog")}</span>
-            </a>
-            <h1>${t("blogOdooGmailDomain.title")}</h1>
-            <div class="article-meta">
-                <span class="article-date">${t("blogOdooGmailDomain.date")}</span>
-                <span class="article-author">OdooIntegrations Team</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Article Content -->
-    <article class="article-section">
-        <div class="container">
-            <div class="article-content">
-                <!-- Intro -->
-                <p class="article-intro">${t("blogOdooGmailDomain.intro")}</p>
-
-                <!-- Section 1: Sending -->
-                <h2>
-                    <span class="section-number">1</span>
-                    <span>${t("blogOdooGmailDomain.section1.title")}</span>
-                </h2>
+  const nota = notaDe(ctx);
+  const figura = figuraDe(ctx);
+  return articulo(ctx, {
+    clave: 'blogOdooGmailDomain', campaign: 'odoo-gmail-domain-configuration', campaignSalida: 'odoo-gmail-domain-configuration',
+    contenido: html`
+                <p class="entradilla">${t("blogOdooGmailDomain.intro")}</p>
+                <h2>${t("blogOdooGmailDomain.section1.title")}</h2>
                 <p>${t("blogOdooGmailDomain.section1.p1")}</p>
                 <p>${t("blogOdooGmailDomain.section1.p2")}</p>
-
                 <h3>${t("blogOdooGmailDomain.section1.howItWorks")}</h3>
                 <p>${t("blogOdooGmailDomain.section1.howItWorksDesc")}</p>
                 <ul>
                     <li>${t("blogOdooGmailDomain.section1.benefit1")}</li>
                 </ul>
                 <p>${t("blogOdooGmailDomain.section1.transition")}</p>
-
-                <!-- Section 2: The Trap -->
-                <h2>
-                    <span class="section-number">2</span>
-                    <span>${t("blogOdooGmailDomain.section2.title")}</span>
-                </h2>
+                <h2>${t("blogOdooGmailDomain.section2.title")}</h2>
                 <p>${t("blogOdooGmailDomain.section2.p1")}</p>
-
-                <div class="warning-box">
-                    <span class="material-symbols-outlined">warning</span>
-                    <span>${t("blogOdooGmailDomain.section2.warning")}</span>
-                </div>
-
+                ${nota('aviso', html`<p>${t("blogOdooGmailDomain.section2.warning")}</p>`)}
                 <h3>${t("blogOdooGmailDomain.section2.whyNotTitle")}</h3>
                 <ol>
                     <li>
@@ -126,12 +89,7 @@ export const cuerpo = (ctx) => {
                         <span>${t("blogOdooGmailDomain.section2.problem3Desc")}</span>
                     </li>
                 </ol>
-
-                <!-- Section 3: Hybrid Strategy -->
-                <h2>
-                    <span class="section-number">3</span>
-                    <span>${t("blogOdooGmailDomain.section3.title")}</span>
-                </h2>
+                <h2>${t("blogOdooGmailDomain.section3.title")}</h2>
                 <p>${t("blogOdooGmailDomain.section3.p1")}</p>
                 <ul>
                     <li>
@@ -143,15 +101,9 @@ export const cuerpo = (ctx) => {
                         <span>${t("blogOdooGmailDomain.section3.individualsDesc")}</span>
                     </li>
                 </ul>
-
-                <!-- Section 4: The Solution -->
-                <h2>
-                    <span class="section-number">4</span>
-                    <span>${t("blogOdooGmailDomain.section4.title")}</span>
-                </h2>
+                <h2>${t("blogOdooGmailDomain.section4.title")}</h2>
                 <p>${t("blogOdooGmailDomain.section4.p1")}</p>
                 <p>${t("blogOdooGmailDomain.section4.p2")}</p>
-
                 <h3>${t("blogOdooGmailDomain.section4.extensionTitle")}</h3>
                 <p>${t("blogOdooGmailDomain.section4.extensionIntro")}</p>
                 <ul>
@@ -169,30 +121,6 @@ export const cuerpo = (ctx) => {
                     </li>
                 </ul>
                 <p>${t("blogOdooGmailDomain.section4.conclusion")}</p>
-
-                <!-- CTA -->
-                <div class="article-cta">
-                    <h3>${t("blogOdooGmailDomain.cta.title")}</h3>
-                    <p>${t("blogOdooGmailDomain.cta.subtitle")}</p>
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo-gmail-domain-configuration&amp;utm_content=footer_cta" target="_blank" class="btn btn-primary btn-lg">${t("blogOdooGmailDomain.cta.button")}</a>
-                </div>
-            </div>
-        </div>
-    </article>
-
-    <!-- Footer -->
-    </main>
-`;
-};
-
-export const final = (ctx) => {
-  const { t } = ctx;
-  const p = prefijo(ctx);
-  return html`
-
-    
-    ${idiomaScript()}
-    
-    
-`;
-};
+                `,
+  });
+}

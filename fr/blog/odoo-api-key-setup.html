@@ -1,190 +1,76 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comment créer une API Key dans Odoo (Toutes les versions) | Intégration Odoo pour Gmail</title>
+<meta name="description" content="Guide étape par étape pour créer des API keys dans Odoo 14 à 19. Découvrez les différences entre les versions et comment configurer une clé persistante pour les intégrations externes.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html">
+<link rel="alternate" hreflang="en" href="https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"><link rel="alternate" hreflang="es" href="https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html"><link rel="alternate" hreflang="fr" href="https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html"><link rel="alternate" hreflang="de" href="https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html"><link rel="alternate" hreflang="it" href="https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html"><link rel="alternate" hreflang="pt" href="https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html"><link rel="alternate" hreflang="nl" href="https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html"><link rel="alternate" hreflang="pl" href="https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html">
+<link rel="alternate" hreflang="x-default" href="https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html">
+<meta property="og:type" content="article"><meta property="og:url" content="https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html"><meta property="og:title" content="Comment créer une API Key dans Odoo (Toutes les versions)"><meta property="og:description" content="Guide étape par étape pour créer des API keys dans Odoo 14 à 19, avec des captures d&#39;écran pour chaque version."><meta property="og:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png"><meta property="og:site_name" content="Odoo Integration for Gmail">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Comment créer une API Key dans Odoo (Toutes les versions)"><meta name="twitter:description" content="Guide étape par étape pour créer des API keys dans Odoo 14 à 19, avec des captures d&#39;écran pour chaque version."><meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
+<meta property="article:published_time" content="2026-03-21"><meta property="article:author" content="OdooIntegrations Team">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Create an Odoo API Key: Step-by-Step Guide for Every Version","description":"Learn how to generate an API key in Odoo 14 through 19+ to connect external tools like browser extensions, scripts, and integrations.","image":"https://integrationnode.com/gmail-odoo/assets/og-image.png","author":{"@type":"Organization","name":"OdooIntegrations Team"},"publisher":{"@type":"Organization","name":"OdooIntegrations","logo":{"@type":"ImageObject","url":"https://integrationnode.com/gmail-odoo/favicon.png"}},"datePublished":"2026-03-21T00:00:00+00:00","dateModified":"2026-03-21T00:00:00+00:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-0YPS5MV3D6');</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="nVghWS1eMCEwMEz5xTbG+Q" async></script>
+<link rel="icon" type="image/png" href="../../favicon.png">
 
-      gtag('config', 'G-0YPS5MV3D6');
-    </script>
-    <!-- Ahrefs Analytics -->
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="nVghWS1eMCEwMEz5xTbG+Q" async></script>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guide étape par étape pour créer des API keys dans Odoo 14 à 19. Découvrez les différences entre les versions et comment configurer une clé persistante pour les intégrations externes.">
-    <meta name="robots" content="index, follow">
+<link rel="stylesheet" href="/gmail-odoo/assets/ui/sitio.e7ea13cc.css">
+<link rel="preload" href="/gmail-odoo/assets/ui/inter-latin.88a44ee5.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!(window.CSS&&CSS.supports('animation-trigger: --t play-forwards')&&CSS.supports('timeline-trigger: --t view()'))){var s=document.createElement('script');s.src="/gmail-odoo/assets/ui/movimiento.502fb3da.js";document.head.appendChild(s)}</script>
+<script defer src="/gmail-odoo/assets/ui/interaccion.2e07cf50.js"></script>
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html">
-
-    <!-- Hreflang -->
-    <link rel="alternate" hreflang="en" href="https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html">
-    <link rel="alternate" hreflang="es" href="https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html">
-    <link rel="alternate" hreflang="fr" href="https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html">
-    <link rel="alternate" hreflang="de" href="https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html">
-    <link rel="alternate" hreflang="it" href="https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html">
-    <link rel="alternate" hreflang="pt" href="https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html">
-    <link rel="alternate" hreflang="nl" href="https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html">
-    <link rel="alternate" hreflang="pl" href="https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html">
-    <link rel="alternate" hreflang="x-default" href="https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html">
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html">
-    <meta property="og:title" content="Comment créer une API Key dans Odoo (Toutes les versions)">
-    <meta property="og:description" content="Guide étape par étape pour créer des API keys dans Odoo 14 à 19, avec des captures d&#39;écran pour chaque version.">
-    <meta property="og:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
-    <meta property="og:site_name" content="Odoo Integration for Gmail">
-    <meta property="article:published_time" content="2026-03-21">
-    <meta property="article:author" content="OdooIntegrations Team">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Comment créer une API Key dans Odoo (Toutes les versions)">
-    <meta name="twitter:description" content="Guide étape par étape pour créer des API keys dans Odoo 14 à 19, avec des captures d&#39;écran pour chaque version.">
-    <meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
-
-    <title>Comment créer une API Key dans Odoo (Toutes les versions) | Intégration Odoo pour Gmail</title>
-    <link rel="icon" type="image/png" href="../../favicon.png">
-    <link rel="stylesheet" href="../../fonts/outlined.css">
-    <link rel="stylesheet" href="../../style.css?v=5874035b">
-
-    <script type="application/ld+json">
-    {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "How to Create an Odoo API Key: Step-by-Step Guide for Every Version",
-    "description": "Learn how to generate an API key in Odoo 14 through 19+ to connect external tools like browser extensions, scripts, and integrations.",
-    "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
-    "author": {
-        "@type": "Organization",
-        "name": "OdooIntegrations Team"
-    },
-    "publisher": {
-        "@type": "Organization",
-        "name": "OdooIntegrations",
-        "logo": {
-            "@type": "ImageObject",
-            "url": "https://integrationnode.com/gmail-odoo/favicon.png"
-        }
-    },
-    "datePublished": "2026-03-21T00:00:00+00:00",
-    "dateModified": "2026-03-21T00:00:00+00:00",
-    "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
-    }
-}
-    </script>
-    <script defer src="../../nav-menu.js"></script>
 </head>
-<body>
-    <!-- Header with Navigation -->
-    <header class="pricing-header">
-        <div class="container">
-            <nav class="nav">
-                <a href="https://integrationnode.com/" class="logo">IntegrationNode</a>
-                <div class="nav-links">
-                    <a href="../#features">Fonctionnalités</a>
-                    <a href="../pricing.html">Tarifs</a>
-                    <a href="../user-guide.html">Guide</a>
-                    <a href="../blog.html" class="active">Blog</a>
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo-api-key-setup&amp;utm_content=navbar" target="_blank" class="btn btn-sm btn-primary">Installer</a>
-                    <div class="product-dropdown" id="product-dropdown">
-                        <button class="product-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">swap_horiz</span>
-                            <span>Produits</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="product-menu" role="menu">
-                            <a class="product-item is-current" aria-current="true" href="../">Intégration Gmail</a>
-                            <a class="product-item" role="menuitem" href="https://integrationnode.com/shopify-odoo/">Intégration Shopify</a>
-                        </div>
-                    </div>
-                    <div class="lang-dropdown" id="lang-dropdown">
-                        <button class="lang-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">language</span>
-                            <span class="lang-current">FR</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="lang-menu" role="menu">
-                            <a href="../../blog/odoo-api-key-setup.html" role="menuitem" data-lang="en">English</a>
-                            <a href="../../es/blog/odoo-api-key-setup.html" role="menuitem" data-lang="es">Español</a>
-                            <a href="../../de/blog/odoo-api-key-setup.html" role="menuitem" data-lang="de">Deutsch</a>
-                            <a href="../../it/blog/odoo-api-key-setup.html" role="menuitem" data-lang="it">Italiano</a>
-                            <a href="../../pt/blog/odoo-api-key-setup.html" role="menuitem" data-lang="pt">Português</a>
-                            <a href="../../nl/blog/odoo-api-key-setup.html" role="menuitem" data-lang="nl">Nederlands</a>
-                            <a href="../../pl/blog/odoo-api-key-setup.html" role="menuitem" data-lang="pl">Polski</a>
-                        </div>
-                    </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
-                            aria-label="Ouvrir le menu" data-label-close="Fermer le menu">
-                        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
-                    </button>
-                </div>
-            </nav>
-        </div>
-    </header>
-
-    
-    <main>
-
-    <!-- Article Hero -->
-    <section class="article-hero">
-        <div class="container">
-            <a href="../blog.html" class="article-back">
-                <span class="material-symbols-outlined">arrow_back</span>
-                <span>Retour au Blog</span>
-            </a>
-            <h1>Comment créer une API Key dans Odoo (Toutes les versions)</h1>
-            <div class="article-meta">
-                <span class="article-date">21 Mars 2026</span>
-                <span class="article-author">OdooIntegrations Team</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Article Content -->
-    <article class="article-section">
-        <div class="container">
-            <div class="article-content">
-                <!-- Intro -->
-                <p class="article-intro">Les clés API permettent à des outils externes de se connecter en toute sécurité à votre instance Odoo sans utiliser votre mot de passe. Notre extension Gmail n&#39;en a pas besoin pour se connecter : elle utilise votre session Odoo. Une clé est un secours facultatif pour quand cette session expire, et l&#39;enregistrement automatique en exige une. La création d&#39;une clé varie légèrement selon votre version d&#39;Odoo. Ce guide couvre toutes les versions, d&#39;Odoo 14 à 19, étape par étape.</p>
-
-                <!-- Section 1: Before You Begin -->
-                <h2>
-                    <span class="section-number">1</span>
-                    <span>Avant de commencer</span>
-                </h2>
+<body data-pagina="blog/odoo-api-key-setup">
+<header class="cabecera">
+<nav class="nav-global" aria-label="IntegrationNode"><div class="nav-global__in">
+<a class="nav-global__marca" href="https://integrationnode.com/fr/">IntegrationNode</a>
+<a class="nav-global__enlace solo-escritorio" href="/gmail-odoo/fr/" aria-current="page">Gmail</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/shopify-odoo/fr/">Shopify</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/fr/services/?src=gmail">Services</a>
+<button type="button" class="nav-global__enlace nav-global__idioma solo-escritorio" popovertarget="ui-idiomas" aria-label="FR · Langue : Français" data-interaccion>FR<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-idiomas" class="menu-idioma" popover><ul class="menu-idioma__lista"><li><a href="/gmail-odoo/blog/odoo-api-key-setup.html" hreflang="en" lang="en">English</a></li><li><a href="/gmail-odoo/es/blog/odoo-api-key-setup.html" hreflang="es" lang="es">Español</a></li><li><a href="/gmail-odoo/fr/blog/odoo-api-key-setup.html" hreflang="fr" lang="fr" aria-current="true">Français<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/gmail-odoo/de/blog/odoo-api-key-setup.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/gmail-odoo/it/blog/odoo-api-key-setup.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/gmail-odoo/pt/blog/odoo-api-key-setup.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/gmail-odoo/nl/blog/odoo-api-key-setup.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/gmail-odoo/pl/blog/odoo-api-key-setup.html" hreflang="pl" lang="pl">Polski</a></li></ul></div>
+<button type="button" class="nav-global__menu solo-movil" commandfor="ui-menu" command="show-modal" aria-label="Ouvrir le menu" data-interaccion><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<dialog id="ui-menu" class="menu-global" aria-label="Menu">
+<div class="menu-global__capa" data-panel-contenido="menu">
+<div class="menu-global__cabeza"><a class="menu-global__marca" href="https://integrationnode.com/fr/">IntegrationNode</a><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Fermer le menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista"><li><a href="/gmail-odoo/fr/" aria-current="page">Gmail</a></li><li><a href="https://integrationnode.com/shopify-odoo/fr/">Shopify</a></li><li><a href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a></li><li><a href="https://integrationnode.com/fr/services/?src=gmail">Services</a></li></ul>
+<div class="menu-global__idioma"><button type="button" data-panel="idiomas" aria-label="FR · Langue : Français"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2 10h16M10 2c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>Français</span><svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+</div>
+<div class="menu-global__capa" data-panel-contenido="idiomas" hidden>
+<div class="menu-global__cabeza"><button type="button" class="menu-global__boton menu-global__volver" data-panel="menu" aria-label="Retour au menu"><svg width="12" height="18" viewBox="0 0 12 18" aria-hidden="true"><path d="M9 2.5L2.5 9 9 15.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Fermer le menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista menu-global__lista--idiomas"><li><a href="/gmail-odoo/blog/odoo-api-key-setup.html" hreflang="en" lang="en">English</a></li><li><a href="/gmail-odoo/es/blog/odoo-api-key-setup.html" hreflang="es" lang="es">Español</a></li><li><a href="/gmail-odoo/fr/blog/odoo-api-key-setup.html" hreflang="fr" lang="fr" aria-current="true">Français<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/gmail-odoo/de/blog/odoo-api-key-setup.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/gmail-odoo/it/blog/odoo-api-key-setup.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/gmail-odoo/pt/blog/odoo-api-key-setup.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/gmail-odoo/nl/blog/odoo-api-key-setup.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/gmail-odoo/pl/blog/odoo-api-key-setup.html" hreflang="pl" lang="pl">Polski</a></li></ul>
+</div>
+</dialog>
+</div></nav><nav class="nav-producto" aria-label="Intégration Gmail"><div class="nav-producto__in nav-links">
+<a class="nav-producto__nombre" href="/gmail-odoo/fr/">Intégration Gmail</a>
+<a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/fr/#features">Fonctionnalités</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/fr/pricing.html">Tarifs</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/fr/user-guide.html">Guide</a><a class="nav-producto__enlace solo-escritorio actual" href="/gmail-odoo/fr/blog.html" aria-current="page">Blog</a>
+<button type="button" class="nav-producto__secciones solo-movil" popovertarget="ui-secciones" aria-label="Sections de l&#39;intégration Gmail" data-interaccion><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-secciones" class="menu-secciones" popover><ul><li><a href="/gmail-odoo/fr/#features">Fonctionnalités</a></li><li><a href="/gmail-odoo/fr/pricing.html">Tarifs</a></li><li><a href="/gmail-odoo/fr/user-guide.html">Guide</a></li><li><a href="/gmail-odoo/fr/blog.html" aria-current="page">Blog</a></li></ul></div>
+<a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo-api-key-setup&amp;utm_content=navbar" class="boton boton--relleno boton--pequeno boton--nowrap btn-primary boton--corto" data-corto="Installer"><span class="boton__largo">Installer gratuitement</span></a>
+</div></nav>
+</header>
+<main><article class="lectura-articulo" data-interaccion>
+<a href="/gmail-odoo/fr/blog.html" class="enlace lectura__volver"><svg class="i-chev-izq" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M6.5 1.5L2 6l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Retour au Blog</a>
+<h1 class="lectura-articulo__titulo">Comment créer une API Key dans Odoo (Toutes les versions)</h1>
+<p class="lectura-articulo__meta">21 Mars 2026 · OdooIntegrations Team</p>
+<div class="prosa lectura-articulo__prosa">
+                <p class="entradilla">Les clés API permettent à des outils externes de se connecter en toute sécurité à votre instance Odoo sans utiliser votre mot de passe. Notre extension Gmail n&#39;en a pas besoin pour se connecter : elle utilise votre session Odoo. Une clé est un secours facultatif pour quand cette session expire, et l&#39;enregistrement automatique en exige une. La création d&#39;une clé varie légèrement selon votre version d&#39;Odoo. Ce guide couvre toutes les versions, d&#39;Odoo 14 à 19, étape par étape.</p>
+                <h2>Avant de commencer</h2>
                 <p>Avant de créer une API key, assurez-vous de remplir ces conditions :</p>
                 <ul>
                     <li>Vous devez être connecté à votre instance Odoo</li>
                     <li>Vous avez besoin d&#39;un compte utilisateur interne (pas un utilisateur portail)</li>
                     <li>Vous devez connaître la version d&#39;Odoo que vous utilisez</li>
                 </ul>
-                <p class="tip-box">Pour vérifier votre version d&#39;Odoo, regardez en bas de la page des Paramètres ou demandez à votre administrateur système.</p>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/01-profile-menu.png" alt="Menu de profil Odoo montrant l&#39;option My Profile" class="lightbox-img">
-                    <figcaption>Menu de profil Odoo montrant l&#39;option My Profile</figcaption>
-                </figure>
-
-                <!-- Section 2: Odoo 14-15 -->
-                <h2>
-                    <span class="section-number">2</span>
-                    <span>Odoo 14-15</span>
-                </h2>
+                <div class="nota" role="note" aria-label="Remarque"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p>Pour vérifier votre version d&#39;Odoo, regardez en bas de la page des Paramètres ou demandez à votre administrateur système.</p></div></div>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/01-profile-menu-690.f87cec4f.avif 690w, /gmail-odoo/img/01-profile-menu-920.f87cec4f.avif 920w, /gmail-odoo/img/01-profile-menu-1840.f87cec4f.avif 1840w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/01-profile-menu-690.f87cec4f.webp 690w, /gmail-odoo/img/01-profile-menu-920.f87cec4f.webp 920w, /gmail-odoo/img/01-profile-menu-1840.f87cec4f.webp 1840w" sizes="920px"><img src="/gmail-odoo/img/01-profile-menu-690.f87cec4f.png" srcset="/gmail-odoo/img/01-profile-menu-690.f87cec4f.png 690w, /gmail-odoo/img/01-profile-menu-920.f87cec4f.png 920w, /gmail-odoo/img/01-profile-menu-1840.f87cec4f.png 1840w" sizes="920px" width="920" height="476" alt="Menu de profil Odoo montrant l&#39;option My Profile" loading="lazy" decoding="async"></picture></button><figcaption>Menu de profil Odoo montrant l&#39;option My Profile</figcaption></figure>
+                <h2>Odoo 14-15</h2>
                 <p>Dans Odoo 14 et 15, les API keys se trouvent dans la section « Developer API Keys » des préférences utilisateur.</p>
-                <p>Naviguez vers : Icône de profil (en haut à droite) → My Profile → onglet Account Security</p>
-
-                <div class="warning-box">
-                    <span class="material-symbols-outlined">warning</span>
-                    <span>Odoo 15 uniquement : Si vous ne voyez pas la section « Developer API Keys », vous devez d&#39;abord activer Developer Mode. Allez dans Settings → Developer Tools → Activer le mode développeur, puis revenez à votre profil.</span>
-                </div>
-
+                <p class="ruta">Naviguez vers : <b>Icône de profil (en haut à droite)</b><span class="fl"> → </span><b>My Profile</b><span class="fl"> → </span><b>onglet Account Security</b></p>
+                <div class="nota" role="note" aria-label="Attention"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2L22 20.5H2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9.5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.1" fill="currentColor"/></svg><div><p>Odoo 15 uniquement : Si vous ne voyez pas la section « Developer API Keys », vous devez d&#39;abord activer Developer Mode. Allez dans Settings → Developer Tools → Activer le mode développeur, puis revenez à votre profil.</p></div></div>
                 <ol>
                     <li>Cliquez sur « New API Key »</li>
                     <li>Entrez un nom pour votre clé (ex : « Gmail Extension »)</li>
@@ -192,16 +78,9 @@
                     <li>Copiez la clé générée immédiatement — elle ne pourra pas être récupérée plus tard</li>
                 </ol>
                 <p>Dans ces versions, les API keys sont permanentes — elles n&#39;expirent jamais.</p>
-
-                <!-- No screenshots available for v14-15 -->
-
-                <!-- Section 3: Odoo 16-17 -->
-                <h2>
-                    <span class="section-number">3</span>
-                    <span>Odoo 16-17</span>
-                </h2>
+                <h2>Odoo 16-17</h2>
                 <p>À partir d&#39;Odoo 16, la section API Keys a été renommée et ne nécessite plus Developer Mode.</p>
-                <p>Naviguez vers : Icône de profil (en haut à droite) → My Profile → onglet Account Security</p>
+                <p class="ruta">Naviguez vers : <b>Icône de profil (en haut à droite)</b><span class="fl"> → </span><b>My Profile</b><span class="fl"> → </span><b>onglet Account Security</b></p>
                 <ol>
                     <li>Cliquez sur « New API Key »</li>
                     <li>Entrez un nom pour votre clé (ex : « Gmail Extension »)</li>
@@ -209,42 +88,17 @@
                     <li>Copiez la clé générée immédiatement — elle ne pourra pas être récupérée plus tard</li>
                 </ol>
                 <p>Les API keys dans Odoo 16-17 sont permanentes — elles n&#39;expirent jamais.</p>
-
                 <h3>Odoo 16</h3>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/06-v16-account-security.png" alt="Onglet Account Security montrant la section API Keys dans Odoo 16" class="lightbox-img">
-                    <figcaption>Onglet Account Security montrant la section API Keys dans Odoo 16</figcaption>
-                </figure>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/08-v16-wizard-name.png" alt="Assistant de création d&#39;API Key dans Odoo 16" class="lightbox-img">
-                    <figcaption>Assistant de création d&#39;API Key dans Odoo 16</figcaption>
-                </figure>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/10-v16-key-result.png" alt="API key générée dans Odoo 16" class="lightbox-img">
-                    <figcaption>API key générée dans Odoo 16</figcaption>
-                </figure>
-
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/06-v16-account-security-690.c1e7096c.avif 690w, /gmail-odoo/img/06-v16-account-security-920.c1e7096c.avif 920w, /gmail-odoo/img/06-v16-account-security-1840.c1e7096c.avif 1840w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/06-v16-account-security-690.c1e7096c.webp 690w, /gmail-odoo/img/06-v16-account-security-920.c1e7096c.webp 920w, /gmail-odoo/img/06-v16-account-security-1840.c1e7096c.webp 1840w" sizes="920px"><img src="/gmail-odoo/img/06-v16-account-security-690.c1e7096c.png" srcset="/gmail-odoo/img/06-v16-account-security-690.c1e7096c.png 690w, /gmail-odoo/img/06-v16-account-security-920.c1e7096c.png 920w, /gmail-odoo/img/06-v16-account-security-1840.c1e7096c.png 1840w" sizes="920px" width="920" height="476" alt="Onglet Account Security montrant la section API Keys dans Odoo 16" loading="lazy" decoding="async"></picture></button><figcaption>Onglet Account Security montrant la section API Keys dans Odoo 16</figcaption></figure>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/08-v16-wizard-name-690.33c195ea.avif 690w, /gmail-odoo/img/08-v16-wizard-name-920.33c195ea.avif 920w, /gmail-odoo/img/08-v16-wizard-name-1840.33c195ea.avif 1840w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/08-v16-wizard-name-690.33c195ea.webp 690w, /gmail-odoo/img/08-v16-wizard-name-920.33c195ea.webp 920w, /gmail-odoo/img/08-v16-wizard-name-1840.33c195ea.webp 1840w" sizes="920px"><img src="/gmail-odoo/img/08-v16-wizard-name-690.33c195ea.png" srcset="/gmail-odoo/img/08-v16-wizard-name-690.33c195ea.png 690w, /gmail-odoo/img/08-v16-wizard-name-920.33c195ea.png 920w, /gmail-odoo/img/08-v16-wizard-name-1840.33c195ea.png 1840w" sizes="920px" width="920" height="476" alt="Assistant de création d&#39;API Key dans Odoo 16" loading="lazy" decoding="async"></picture></button><figcaption>Assistant de création d&#39;API Key dans Odoo 16</figcaption></figure>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/10-v16-key-result-690.ec6542c3.avif 690w, /gmail-odoo/img/10-v16-key-result-920.ec6542c3.avif 920w, /gmail-odoo/img/10-v16-key-result-1840.ec6542c3.avif 1840w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/10-v16-key-result-690.ec6542c3.webp 690w, /gmail-odoo/img/10-v16-key-result-920.ec6542c3.webp 920w, /gmail-odoo/img/10-v16-key-result-1840.ec6542c3.webp 1840w" sizes="920px"><img src="/gmail-odoo/img/10-v16-key-result-690.ec6542c3.png" srcset="/gmail-odoo/img/10-v16-key-result-690.ec6542c3.png 690w, /gmail-odoo/img/10-v16-key-result-920.ec6542c3.png 920w, /gmail-odoo/img/10-v16-key-result-1840.ec6542c3.png 1840w" sizes="920px" width="920" height="476" alt="API key générée dans Odoo 16" loading="lazy" decoding="async"></picture></button><figcaption>API key générée dans Odoo 16</figcaption></figure>
                 <h3>Odoo 17</h3>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/07-v17-account-security.png" alt="Onglet Account Security montrant la section API Keys dans Odoo 17" class="lightbox-img">
-                    <figcaption>Onglet Account Security montrant la section API Keys dans Odoo 17</figcaption>
-                </figure>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/09-v17-wizard-name.png" alt="Assistant de création d&#39;API Key dans Odoo 17" class="lightbox-img">
-                    <figcaption>Assistant de création d&#39;API Key dans Odoo 17</figcaption>
-                </figure>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/11-v17-key-result.png" alt="API key générée dans Odoo 17" class="lightbox-img">
-                    <figcaption>API key générée dans Odoo 17</figcaption>
-                </figure>
-
-                <!-- Section 4: Odoo 18 -->
-                <h2>
-                    <span class="section-number">4</span>
-                    <span>Odoo 18</span>
-                </h2>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/07-v17-account-security-690.de0e82e7.avif 690w, /gmail-odoo/img/07-v17-account-security-920.de0e82e7.avif 920w, /gmail-odoo/img/07-v17-account-security-1840.de0e82e7.avif 1840w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/07-v17-account-security-690.de0e82e7.webp 690w, /gmail-odoo/img/07-v17-account-security-920.de0e82e7.webp 920w, /gmail-odoo/img/07-v17-account-security-1840.de0e82e7.webp 1840w" sizes="920px"><img src="/gmail-odoo/img/07-v17-account-security-690.de0e82e7.png" srcset="/gmail-odoo/img/07-v17-account-security-690.de0e82e7.png 690w, /gmail-odoo/img/07-v17-account-security-920.de0e82e7.png 920w, /gmail-odoo/img/07-v17-account-security-1840.de0e82e7.png 1840w" sizes="920px" width="920" height="476" alt="Onglet Account Security montrant la section API Keys dans Odoo 17" loading="lazy" decoding="async"></picture></button><figcaption>Onglet Account Security montrant la section API Keys dans Odoo 17</figcaption></figure>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/09-v17-wizard-name-690.52c45b97.avif 690w, /gmail-odoo/img/09-v17-wizard-name-920.52c45b97.avif 920w, /gmail-odoo/img/09-v17-wizard-name-1840.52c45b97.avif 1840w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/09-v17-wizard-name-690.52c45b97.webp 690w, /gmail-odoo/img/09-v17-wizard-name-920.52c45b97.webp 920w, /gmail-odoo/img/09-v17-wizard-name-1840.52c45b97.webp 1840w" sizes="920px"><img src="/gmail-odoo/img/09-v17-wizard-name-690.52c45b97.png" srcset="/gmail-odoo/img/09-v17-wizard-name-690.52c45b97.png 690w, /gmail-odoo/img/09-v17-wizard-name-920.52c45b97.png 920w, /gmail-odoo/img/09-v17-wizard-name-1840.52c45b97.png 1840w" sizes="920px" width="920" height="476" alt="Assistant de création d&#39;API Key dans Odoo 17" loading="lazy" decoding="async"></picture></button><figcaption>Assistant de création d&#39;API Key dans Odoo 17</figcaption></figure>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/11-v17-key-result-690.48c9e9f3.avif 690w, /gmail-odoo/img/11-v17-key-result-920.48c9e9f3.avif 920w, /gmail-odoo/img/11-v17-key-result-1840.48c9e9f3.avif 1840w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/11-v17-key-result-690.48c9e9f3.webp 690w, /gmail-odoo/img/11-v17-key-result-920.48c9e9f3.webp 920w, /gmail-odoo/img/11-v17-key-result-1840.48c9e9f3.webp 1840w" sizes="920px"><img src="/gmail-odoo/img/11-v17-key-result-690.48c9e9f3.png" srcset="/gmail-odoo/img/11-v17-key-result-690.48c9e9f3.png 690w, /gmail-odoo/img/11-v17-key-result-920.48c9e9f3.png 920w, /gmail-odoo/img/11-v17-key-result-1840.48c9e9f3.png 1840w" sizes="920px" width="920" height="476" alt="API key générée dans Odoo 17" loading="lazy" decoding="async"></picture></button><figcaption>API key générée dans Odoo 17</figcaption></figure>
+                <h2>Odoo 18</h2>
                 <p>Odoo 18 introduit l&#39;expiration des clés. Lors de la création d&#39;une API key, vous devez choisir sa durée de validité.</p>
-                <p>Naviguez vers : Icône de profil (en haut à droite) → My Profile → onglet Account Security</p>
+                <p class="ruta">Naviguez vers : <b>Icône de profil (en haut à droite)</b><span class="fl"> → </span><b>My Profile</b><span class="fl"> → </span><b>onglet Account Security</b></p>
                 <ol>
                     <li>Cliquez sur « New API Key »</li>
                     <li>Entrez un nom pour votre clé (ex : « Gmail Extension »)</li>
@@ -252,32 +106,13 @@
                     <li>Cliquez sur « Generate key »</li>
                     <li>Copiez la clé générée immédiatement — elle ne pourra pas être récupérée plus tard</li>
                 </ol>
-
-                <div class="warning-box">
-                    <span class="material-symbols-outlined">warning</span>
-                    <span>Si vous ne sélectionnez pas &quot;Persistent Key&quot;, votre clé API expirera après la durée choisie. L&#39;extension utilise alors votre session Odoo, et l&#39;enregistrement automatique s&#39;arrête jusqu&#39;à ce que vous ajoutiez une nouvelle clé dans Paramètres → Connexion.</span>
-                </div>
-
-                <figure class="article-figure">
-                    <img src="../../assets/blog/12-v18-account-security.png" alt="Onglet Account Security montrant les API Keys avec colonne de date d&#39;expiration dans Odoo 18" class="lightbox-img">
-                    <figcaption>Onglet Account Security montrant les API Keys avec colonne de date d&#39;expiration dans Odoo 18</figcaption>
-                </figure>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/13-v18-wizard-duration.png" alt="Assistant de création d&#39;API Key avec sélecteur de durée dans Odoo 18" class="lightbox-img">
-                    <figcaption>Assistant de création d&#39;API Key avec sélecteur de durée dans Odoo 18</figcaption>
-                </figure>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/14-v18-key-result.png" alt="API key générée dans Odoo 18" class="lightbox-img">
-                    <figcaption>API key générée dans Odoo 18</figcaption>
-                </figure>
-
-                <!-- Section 5: Odoo 19+ -->
-                <h2>
-                    <span class="section-number">5</span>
-                    <span>Odoo 19+</span>
-                </h2>
+                <div class="nota" role="note" aria-label="Attention"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2L22 20.5H2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9.5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.1" fill="currentColor"/></svg><div><p>Si vous ne sélectionnez pas &quot;Persistent Key&quot;, votre clé API expirera après la durée choisie. L&#39;extension utilise alors votre session Odoo, et l&#39;enregistrement automatique s&#39;arrête jusqu&#39;à ce que vous ajoutiez une nouvelle clé dans Paramètres → Connexion.</p></div></div>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/12-v18-account-security-690.da2f1ff7.avif 690w, /gmail-odoo/img/12-v18-account-security-920.da2f1ff7.avif 920w, /gmail-odoo/img/12-v18-account-security-1840.da2f1ff7.avif 1840w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/12-v18-account-security-690.da2f1ff7.webp 690w, /gmail-odoo/img/12-v18-account-security-920.da2f1ff7.webp 920w, /gmail-odoo/img/12-v18-account-security-1840.da2f1ff7.webp 1840w" sizes="920px"><img src="/gmail-odoo/img/12-v18-account-security-690.da2f1ff7.png" srcset="/gmail-odoo/img/12-v18-account-security-690.da2f1ff7.png 690w, /gmail-odoo/img/12-v18-account-security-920.da2f1ff7.png 920w, /gmail-odoo/img/12-v18-account-security-1840.da2f1ff7.png 1840w" sizes="920px" width="920" height="476" alt="Onglet Account Security montrant les API Keys avec colonne de date d&#39;expiration dans Odoo 18" loading="lazy" decoding="async"></picture></button><figcaption>Onglet Account Security montrant les API Keys avec colonne de date d&#39;expiration dans Odoo 18</figcaption></figure>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/13-v18-wizard-duration-690.9ef08247.avif 690w, /gmail-odoo/img/13-v18-wizard-duration-920.9ef08247.avif 920w, /gmail-odoo/img/13-v18-wizard-duration-1840.9ef08247.avif 1840w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/13-v18-wizard-duration-690.9ef08247.webp 690w, /gmail-odoo/img/13-v18-wizard-duration-920.9ef08247.webp 920w, /gmail-odoo/img/13-v18-wizard-duration-1840.9ef08247.webp 1840w" sizes="920px"><img src="/gmail-odoo/img/13-v18-wizard-duration-690.9ef08247.png" srcset="/gmail-odoo/img/13-v18-wizard-duration-690.9ef08247.png 690w, /gmail-odoo/img/13-v18-wizard-duration-920.9ef08247.png 920w, /gmail-odoo/img/13-v18-wizard-duration-1840.9ef08247.png 1840w" sizes="920px" width="920" height="476" alt="Assistant de création d&#39;API Key avec sélecteur de durée dans Odoo 18" loading="lazy" decoding="async"></picture></button><figcaption>Assistant de création d&#39;API Key avec sélecteur de durée dans Odoo 18</figcaption></figure>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/14-v18-key-result-690.e32a36b9.avif 690w, /gmail-odoo/img/14-v18-key-result-920.e32a36b9.avif 920w, /gmail-odoo/img/14-v18-key-result-1840.e32a36b9.avif 1840w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/14-v18-key-result-690.e32a36b9.webp 690w, /gmail-odoo/img/14-v18-key-result-920.e32a36b9.webp 920w, /gmail-odoo/img/14-v18-key-result-1840.e32a36b9.webp 1840w" sizes="920px"><img src="/gmail-odoo/img/14-v18-key-result-690.e32a36b9.png" srcset="/gmail-odoo/img/14-v18-key-result-690.e32a36b9.png 690w, /gmail-odoo/img/14-v18-key-result-920.e32a36b9.png 920w, /gmail-odoo/img/14-v18-key-result-1840.e32a36b9.png 1840w" sizes="920px" width="920" height="476" alt="API key générée dans Odoo 18" loading="lazy" decoding="async"></picture></button><figcaption>API key générée dans Odoo 18</figcaption></figure>
+                <h2>Odoo 19+</h2>
                 <p>Odoo 19 a redessiné l&#39;interface des préférences utilisateur. Le chemin et les noms des boutons ont changé, mais le processus est similaire à Odoo 18.</p>
-                <p>Naviguez vers : Icône de profil (en haut à droite) → My Preferences → onglet Security</p>
+                <p class="ruta">Naviguez vers : <b>Icône de profil (en haut à droite)</b><span class="fl"> → </span><b>My Preferences</b><span class="fl"> → </span><b>onglet Security</b></p>
                 <ol>
                     <li>Cliquez sur « Add API Key »</li>
                     <li>Entrez un nom pour votre clé (ex : « Gmail Extension »)</li>
@@ -285,235 +120,39 @@
                     <li>Cliquez sur « Generate key »</li>
                     <li>Copiez la clé générée immédiatement — elle ne pourra pas être récupérée plus tard</li>
                 </ol>
-
-                <div class="warning-box">
-                    <span class="material-symbols-outlined">warning</span>
-                    <span>Comme pour Odoo 18 : sélectionnez toujours « Persistent Key » pour éviter l&#39;expiration.</span>
-                </div>
-
+                <div class="nota" role="note" aria-label="Attention"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2L22 20.5H2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9.5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.1" fill="currentColor"/></svg><div><p>Comme pour Odoo 18 : sélectionnez toujours « Persistent Key » pour éviter l&#39;expiration.</p></div></div>
                 <p>Dans Odoo 19, les API keys existantes sont affichées sous forme de cartes (vue kanban) au lieu d&#39;une liste.</p>
-
-                <figure class="article-figure">
-                    <img src="../../assets/blog/15-v19-preferences-security.png" alt="Onglet Security montrant les API Keys en vue kanban dans Odoo 19" class="lightbox-img">
-                    <figcaption>Onglet Security montrant les API Keys en vue kanban dans Odoo 19</figcaption>
-                </figure>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/16-v19-wizard-duration.png" alt="Assistant de création d&#39;API Key avec sélecteur de durée dans Odoo 19" class="lightbox-img">
-                    <figcaption>Assistant de création d&#39;API Key avec sélecteur de durée dans Odoo 19</figcaption>
-                </figure>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/17-v19-key-result.png" alt="API key générée dans Odoo 19" class="lightbox-img">
-                    <figcaption>API key générée dans Odoo 19</figcaption>
-                </figure>
-
-                <!-- Section 6: Quick Reference -->
-                <h2>
-                    <span class="section-number">6</span>
-                    <span>Référence rapide</span>
-                </h2>
-                <div style="overflow-x: auto;">
-                    <table style="width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95em;">
-                        <thead>
-                            <tr style="background: var(--bg-secondary, #f5f5f5);">
-                                <th style="padding: 12px 16px; text-align: left; border-bottom: 2px solid var(--border-color, #e0e0e0);">Version</th>
-                                <th style="padding: 12px 16px; text-align: left; border-bottom: 2px solid var(--border-color, #e0e0e0);">Chemin</th>
-                                <th style="padding: 12px 16px; text-align: left; border-bottom: 2px solid var(--border-color, #e0e0e0);">Bouton</th>
-                                <th style="padding: 12px 16px; text-align: left; border-bottom: 2px solid var(--border-color, #e0e0e0);">Dev Mode</th>
-                                <th style="padding: 12px 16px; text-align: left; border-bottom: 2px solid var(--border-color, #e0e0e0);">Expiration</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <!-- Odoo 14 -->
-                            <tr>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Odoo 14</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">My Profile → Account Security</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">New API Key</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Non</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Permanente</td>
-                            </tr>
-                            <!-- Odoo 15 -->
-                            <tr>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Odoo 15</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">My Profile → Account Security</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">New API Key</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Oui</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Permanente</td>
-                            </tr>
-                            <!-- Odoo 16-17 -->
-                            <tr>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Odoo 16-17</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">My Profile → Account Security</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">New API Key</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Non</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Permanente</td>
-                            </tr>
-                            <!-- Odoo 18 -->
-                            <tr>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Odoo 18</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">My Profile → Account Security</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">New API Key</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Non</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Doit sélectionner « Persistent »</td>
-                            </tr>
-                            <!-- Odoo 19+ -->
-                            <tr>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Odoo 19+</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">My Preferences → Security</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Add API Key</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Non</td>
-                                <td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color, #e0e0e0);">Doit sélectionner « Persistent »</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <!-- Section 7: Troubleshooting -->
-                <h2>
-                    <span class="section-number">7</span>
-                    <span>Dépannage</span>
-                </h2>
-
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/15-v19-preferences-security-690.e809a762.avif 690w, /gmail-odoo/img/15-v19-preferences-security-920.e809a762.avif 920w, /gmail-odoo/img/15-v19-preferences-security-1840.e809a762.avif 1840w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/15-v19-preferences-security-690.e809a762.webp 690w, /gmail-odoo/img/15-v19-preferences-security-920.e809a762.webp 920w, /gmail-odoo/img/15-v19-preferences-security-1840.e809a762.webp 1840w" sizes="920px"><img src="/gmail-odoo/img/15-v19-preferences-security-690.e809a762.png" srcset="/gmail-odoo/img/15-v19-preferences-security-690.e809a762.png 690w, /gmail-odoo/img/15-v19-preferences-security-920.e809a762.png 920w, /gmail-odoo/img/15-v19-preferences-security-1840.e809a762.png 1840w" sizes="920px" width="920" height="476" alt="Onglet Security montrant les API Keys en vue kanban dans Odoo 19" loading="lazy" decoding="async"></picture></button><figcaption>Onglet Security montrant les API Keys en vue kanban dans Odoo 19</figcaption></figure>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/16-v19-wizard-duration-690.0a8f0234.avif 690w, /gmail-odoo/img/16-v19-wizard-duration-920.0a8f0234.avif 920w, /gmail-odoo/img/16-v19-wizard-duration-1840.0a8f0234.avif 1840w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/16-v19-wizard-duration-690.0a8f0234.webp 690w, /gmail-odoo/img/16-v19-wizard-duration-920.0a8f0234.webp 920w, /gmail-odoo/img/16-v19-wizard-duration-1840.0a8f0234.webp 1840w" sizes="920px"><img src="/gmail-odoo/img/16-v19-wizard-duration-690.0a8f0234.png" srcset="/gmail-odoo/img/16-v19-wizard-duration-690.0a8f0234.png 690w, /gmail-odoo/img/16-v19-wizard-duration-920.0a8f0234.png 920w, /gmail-odoo/img/16-v19-wizard-duration-1840.0a8f0234.png 1840w" sizes="920px" width="920" height="476" alt="Assistant de création d&#39;API Key avec sélecteur de durée dans Odoo 19" loading="lazy" decoding="async"></picture></button><figcaption>Assistant de création d&#39;API Key avec sélecteur de durée dans Odoo 19</figcaption></figure>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/17-v19-key-result-690.2be6f3dd.avif 690w, /gmail-odoo/img/17-v19-key-result-920.2be6f3dd.avif 920w, /gmail-odoo/img/17-v19-key-result-1840.2be6f3dd.avif 1840w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/17-v19-key-result-690.2be6f3dd.webp 690w, /gmail-odoo/img/17-v19-key-result-920.2be6f3dd.webp 920w, /gmail-odoo/img/17-v19-key-result-1840.2be6f3dd.webp 1840w" sizes="920px"><img src="/gmail-odoo/img/17-v19-key-result-690.2be6f3dd.png" srcset="/gmail-odoo/img/17-v19-key-result-690.2be6f3dd.png 690w, /gmail-odoo/img/17-v19-key-result-920.2be6f3dd.png 920w, /gmail-odoo/img/17-v19-key-result-1840.2be6f3dd.png 1840w" sizes="920px" width="920" height="476" alt="API key générée dans Odoo 19" loading="lazy" decoding="async"></picture></button><figcaption>API key générée dans Odoo 19</figcaption></figure>
+                <h2>Référence rapide</h2>
+                <table class="tabla"><thead><tr><th scope="col">Version</th><th scope="col">Chemin</th><th scope="col">Bouton</th><th scope="col">Dev Mode</th><th scope="col">Expiration</th></tr></thead>
+<tbody><tr><td>Odoo 14</td><td>My Profile → Account Security</td><td>New API Key</td><td>Non</td><td>Permanente</td></tr><tr><td>Odoo 15</td><td>My Profile → Account Security</td><td>New API Key</td><td>Oui</td><td>Permanente</td></tr><tr><td>Odoo 16-17</td><td>My Profile → Account Security</td><td>New API Key</td><td>Non</td><td>Permanente</td></tr><tr><td>Odoo 18</td><td>My Profile → Account Security</td><td>New API Key</td><td>Non</td><td>Doit sélectionner « Persistent »</td></tr><tr><td>Odoo 19+</td><td>My Preferences → Security</td><td>Add API Key</td><td>Non</td><td>Doit sélectionner « Persistent »</td></tr></tbody></table>
+<div class="fichas"><div class="ficha"><h4>Odoo 14</h4><dl><dt>Chemin</dt><dd>My Profile → Account Security</dd><dt>Bouton</dt><dd>New API Key</dd><dt>Dev Mode</dt><dd>Non</dd><dt>Expiration</dt><dd>Permanente</dd></dl></div><div class="ficha"><h4>Odoo 15</h4><dl><dt>Chemin</dt><dd>My Profile → Account Security</dd><dt>Bouton</dt><dd>New API Key</dd><dt>Dev Mode</dt><dd>Oui</dd><dt>Expiration</dt><dd>Permanente</dd></dl></div><div class="ficha"><h4>Odoo 16-17</h4><dl><dt>Chemin</dt><dd>My Profile → Account Security</dd><dt>Bouton</dt><dd>New API Key</dd><dt>Dev Mode</dt><dd>Non</dd><dt>Expiration</dt><dd>Permanente</dd></dl></div><div class="ficha"><h4>Odoo 18</h4><dl><dt>Chemin</dt><dd>My Profile → Account Security</dd><dt>Bouton</dt><dd>New API Key</dd><dt>Dev Mode</dt><dd>Non</dd><dt>Expiration</dt><dd>Doit sélectionner « Persistent »</dd></dl></div><div class="ficha"><h4>Odoo 19+</h4><dl><dt>Chemin</dt><dd>My Preferences → Security</dd><dt>Bouton</dt><dd>Add API Key</dd><dt>Dev Mode</dt><dd>Non</dd><dt>Expiration</dt><dd>Doit sélectionner « Persistent »</dd></dl></div></div>
+                <h2>Dépannage</h2>
                 <h3>« Odoo n&#39;accepte pas cette clé API »</h3>
                 <p>Vérifiez que vous avez copié la clé entière sans espaces supplémentaires. Si vous utilisez Odoo 18+, assurez-vous que la clé n&#39;a pas expiré — créez-en une nouvelle avec « Persistent Key » sélectionné.</p>
-
                 <h3>« Odoo n&#39;accepte plus votre clé API »</h3>
                 <p>Cela se produit dans Odoo 18+ lorsque la clé a été créée sans sélectionner « Persistent Key ». Créez une nouvelle clé et sélectionnez « Persistent Key » comme durée.</p>
-
                 <h3>Impossible de trouver le bouton API Key</h3>
                 <p>Dans Odoo 15, vous devez d&#39;abord activer Developer Mode (Settings → Developer Tools → Activer). Dans Odoo 19+, la section a été déplacée vers My Preferences → Security (pas Account Security).</p>
-
                 <h3>« Odoo met trop de temps à répondre »</h3>
                 <p>Vérifiez que l&#39;adresse de votre Odoo est correcte et joignable (par ex. votreentreprise.odoo.com). Il peut aussi être très occupé ou en train de redémarrer : réessayez dans un instant.</p>
-
-                <!-- CTA -->
-                <div class="article-cta">
-                    <h3>Prêt à vous connecter ?</h3>
-                    <p>Installez l&#39;extension et connectez-la avec votre session Odoo en quelques secondes. Pour ajouter votre clé, collez-la dans Paramètres → Connexion → Clé API (optionnelle), ou dans Options avancées lors de la connexion.</p>
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo-api-key-setup&amp;utm_content=footer_cta" target="_blank" class="btn btn-primary btn-lg">Obtenir l&#39;Extension</a>
                 </div>
-            </div>
-        </div>
-    </article>
-
-    <!-- Footer -->
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Intégration Odoo pour Gmail</h4>
-                    <p><span>Développé par</span> <strong>OdooIntegrations Team</strong></p>
-                </div>
-                <div class="footer-section">
-                    <h4>Ressources</h4>
-                    <ul>
-                        <li><a href="../">Accueil</a></li>
-                        <li><a href="../pricing.html">Tarifs</a></li>
-                        <li><a href="../user-guide.html">Guide</a></li>
-                        <li><a href="../changelog.html">Historique</a></li>
-                        <li><a href="../comparison.html">Comparaison</a></li>
-                        <li><a href="../blog.html">Blog</a></li>
-                        <li><a href="../privacy.html">Confidentialité</a></li>
-                        <li><a href="mailto:odoointegrations.team@gmail.com">Support</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Plus d&#39;intégrations</h4>
-                    <ul>
-                        <li><a href="https://integrationnode.com/gmail-odoo/">Intégration Gmail</a></li>
-                        <li><a href="https://integrationnode.com/shopify-odoo/">Intégration Shopify</a></li>
-                        <li><a href="https://integrationnode.com/">IntegrationNode</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Mentions légales</h4>
-                    <p class="small-text">Non affilié à Odoo S.A. ou Google LLC.</p>
-                    <p class="small-text">Odoo est une marque déposée d&#39;Odoo S.A.</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>2025 IntegrationNode. Tous droits réservés.</p>
-            </div>
-        </div>
-    </footer>
-
-
-    <!-- Figures & Lightbox -->
-    <style>
-    .article-figure {
-        margin: 20px 0; padding: 0;
-    }
-    .article-figure img {
-        max-width: 100%; border-radius: 8px;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        cursor: pointer;
-    }
-    .article-figure figcaption {
-        margin-top: 8px; font-size: 0.85em; color: #666;
-        text-align: center; font-style: italic;
-    }
-    .lightbox-overlay {
-        position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-        background: rgba(0,0,0,0.85); z-index: 9999;
-        display: flex; align-items: center; justify-content: center;
-        cursor: pointer; animation: lbFadeIn 0.2s;
-    }
-    .lightbox-overlay img {
-        max-width: 92%; max-height: 92vh;
-        border-radius: 8px; box-shadow: 0 4px 24px rgba(0,0,0,0.4);
-        animation: lbZoomIn 0.2s;
-    }
-    @keyframes lbFadeIn { from { opacity: 0; } to { opacity: 1; } }
-    @keyframes lbZoomIn { from { transform: scale(0.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-    </style>
-    <script>
-    document.querySelectorAll('.lightbox-img').forEach(function(img) {
-        img.addEventListener('click', function() {
-            var overlay = document.createElement('div');
-            overlay.className = 'lightbox-overlay';
-            var fullImg = document.createElement('img');
-            fullImg.src = img.src;
-            fullImg.alt = img.alt;
-            overlay.appendChild(fullImg);
-            overlay.addEventListener('click', function() { overlay.remove(); });
-            document.addEventListener('keydown', function handler(e) {
-                if (e.key === 'Escape') { overlay.remove(); document.removeEventListener('keydown', handler); }
-            });
-            document.body.appendChild(overlay);
-        });
-    });
-    </script>
-
-    
-    <script>
-    (function() {
-        var dropdown = document.getElementById('lang-dropdown');
-        if (!dropdown) return;
-
-        var toggle = dropdown.querySelector('.lang-toggle');
-
-        // Toggle dropdown
-        toggle.addEventListener('click', function(e) {
-            e.preventDefault();
-            var expanded = toggle.getAttribute('aria-expanded') === 'true';
-            toggle.setAttribute('aria-expanded', !expanded);
-            dropdown.classList.toggle('open');
-        });
-
-        // Close on click outside
-        document.addEventListener('click', function(e) {
-            if (!dropdown.contains(e.target)) {
-                toggle.setAttribute('aria-expanded', 'false');
-                dropdown.classList.remove('open');
-            }
-        });
-    })();
-    </script>
-    
-    
-
+</article>
+<section class="salida-lectura"><div class="salida-lectura__caja salida-lectura__caja--estrecha">
+<h2 class="salida-lectura__titulo">Prêt à vous connecter ?</h2>
+<p class="salida-lectura__texto">Installez l&#39;extension et connectez-la avec votre session Odoo en quelques secondes. Pour ajouter votre clé, collez-la dans Paramètres → Connexion → Clé API (optionnelle), ou dans Options avancées lors de la connexion.</p>
+<div class="salida-lectura__acciones"><a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo-api-key-setup&amp;utm_content=footer_cta" class="boton boton--relleno boton--normal">Obtenir l&#39;Extension</a><a href="/gmail-odoo/fr/blog.html" class="enlace acciones__enlace">Retour au Blog<svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+</div></section>
+<dialog class="visor" data-visor-dialogo aria-label="Capture d&#39;écran agrandie"></dialog>
+</main>
+<footer class="pie"><div class="pie__in">
+<div class="pie__marca"><div class="pie__nombre">IntegrationNode</div><p>Non affilié à Odoo S.A. ou Google LLC. Odoo est une marque déposée d&#39;Odoo S.A.</p></div>
+<div class="pie__col"><span class="pie__titulo">Produits</span>
+<a href="/gmail-odoo/fr/">Intégration Gmail</a><a href="https://integrationnode.com/shopify-odoo/fr/">Intégration Shopify</a><a href="https://integrationnode.com/outlook-odoo/?src=home">Outlook (liste d&#39;attente)</a></div><div class="pie__col"><span class="pie__titulo">Gmail</span>
+<a href="/gmail-odoo/fr/pricing.html">Tarifs</a><a href="/gmail-odoo/fr/user-guide.html">Guide</a><a href="/gmail-odoo/fr/changelog.html">Historique</a></div><div class="pie__col"><span class="pie__titulo">IntegrationNode</span>
+<a href="/gmail-odoo/fr/comparison.html">Comparaison</a><a href="/gmail-odoo/fr/blog.html">Blog</a><a href="/gmail-odoo/fr/privacy.html">Confidentialité</a></div>
+</div><p class="pie__copy">2025 IntegrationNode. Tous droits réservés.</p></footer>
 </body>
 </html>

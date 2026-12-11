@@ -2371,5 +2371,10 @@
         "For Chrome on desktop"
       ]
     }
+  },
+  "lectura": {
+    "nota": "Note",
+    "aviso": "Warning",
+    "visor": "Enlarged screenshot"
   }
 }

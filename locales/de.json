@@ -2371,5 +2371,10 @@
         "Für Chrome auf dem Computer"
       ]
     }
+  },
+  "lectura": {
+    "nota": "Hinweis",
+    "aviso": "Achtung",
+    "visor": "Vergrößerter Screenshot"
   }
 }

@@ -1,225 +1,69 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestire i contatti in Odoo: la guida pratica</title>
+<meta name="description" content="Crea, organizza e ripulisci i tuoi contatti in Odoo: aziende vs individui, unione dei duplicati, etichette e buone pratiche. Funziona da Odoo 14 a 19.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html">
+<link rel="alternate" hreflang="en" href="https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"><link rel="alternate" hreflang="es" href="https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html"><link rel="alternate" hreflang="fr" href="https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html"><link rel="alternate" hreflang="de" href="https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html"><link rel="alternate" hreflang="it" href="https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html"><link rel="alternate" hreflang="pt" href="https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html"><link rel="alternate" hreflang="nl" href="https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html"><link rel="alternate" hreflang="pl" href="https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html">
+<link rel="alternate" hreflang="x-default" href="https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html">
+<meta property="og:type" content="article"><meta property="og:url" content="https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html"><meta property="og:title" content="Gestire i contatti in Odoo: la guida pratica"><meta property="og:description" content="Aziende vs individui, unione dei duplicati, etichette e buone pratiche per contatti Odoo puliti e utili."><meta property="og:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png"><meta property="og:site_name" content="Odoo Integration for Gmail">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Gestire i contatti in Odoo: la guida pratica"><meta name="twitter:description" content="La guida completa per strutturare, ripulire e sfruttare i tuoi contatti Odoo (v14-19)."><meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
+<meta property="article:published_time" content="2026-06-16"><meta property="article:author" content="OdooIntegrations Team">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Gestire i contatti in Odoo: la guida pratica","description":"Crea, organizza e ripulisci i tuoi contatti in Odoo: aziende vs individui, unione dei duplicati, etichette e buone pratiche. Funziona da Odoo 14 a 19.","image":"https://integrationnode.com/gmail-odoo/assets/og-image.png","author":{"@type":"Organization","name":"OdooIntegrations Team"},"publisher":{"@type":"Organization","name":"OdooIntegrations","logo":{"@type":"ImageObject","url":"https://integrationnode.com/gmail-odoo/favicon.png"}},"datePublished":"2026-06-16T00:00:00+00:00","dateModified":"2026-06-16T00:00:00+00:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html#faq","mainEntity":[{"@type":"Question","name":"Azienda o individuo: quale scegliere in Odoo?","acceptedAnswer":{"@type":"Answer","text":"Odoo 19 non ha più un selettore esplicito Individuo/Azienda sulla scheda (esisteva come pulsante di opzione nelle versioni 14–18). In pratica, modella un'organizzazione come un contatto di primo livello e una persona collegandola alla sua azienda: crea prima l'azienda, poi aggiungi le persone come contatti figli dalla scheda Contatti dell'azienda, così ogni persona è collegata alla sua organizzazione."}},{"@type":"Question","name":"Come si uniscono i contatti duplicati in Odoo?","acceptedAnswer":{"@type":"Answer","text":"Apri l'app Contatti in vista elenco, seleziona i contatti da unire, poi apri il menu Azioni e scegli Unisci. Scegli il contatto di destinazione da conservare, controlla l'elenco e clicca su Unisci contatti. Tutti i documenti collegati vengono riassegnati al contatto conservato. I passaggi sono gli stessi dalla v14 alla v19."}},{"@type":"Question","name":"Come si salva un'email sulla scheda di un contatto?","acceptedAnswer":{"@type":"Answer","text":"Odoo conserva le email nel chatter della scheda, a patto che vi siano registrate. All'interno di Odoo, il chatter ti permette di inviare o registrare un messaggio. Per catturare le email che vivono in Gmail, installa Odoo Integration for Gmail: l'estensione mostra la scheda Odoo accanto alla tua casella di posta e registra l'email sul contatto con un clic, senza uscire da Gmail."}},{"@type":"Question","name":"Qual è la differenza tra un contatto e un lead/opportunità?","acceptedAnswer":{"@type":"Answer","text":"Un contatto (res.partner) è una scheda stabile per una persona o un'azienda con cui lavori. Un lead o un'opportunità (nel CRM) è un affare potenziale che avanza nella tua pipeline, di solito collegato a un contatto. Un contatto può generare più opportunità: il contatto è il dato duraturo, l'opportunità il processo commerciale temporaneo."}},{"@type":"Question","name":"Come si importano i contatti senza creare duplicati?","acceptedAnswer":{"@type":"Answer","text":"Scarica il modello di importazione di Odoo, mappa correttamente la colonna email e usa la colonna ID esterno alla reimportazione per aggiornare le schede esistenti invece di duplicarle. Odoo non ha un'unica casella anti-duplicato: dopo una grande importazione, esegui lo strumento Unisci dall'elenco dei contatti per ripulire ciò che è sfuggito."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-0YPS5MV3D6');</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="nVghWS1eMCEwMEz5xTbG+Q" async></script>
+<link rel="icon" type="image/png" href="../../favicon.png">
 
-      gtag('config', 'G-0YPS5MV3D6');
-    </script>
-    <!-- Ahrefs Analytics -->
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="nVghWS1eMCEwMEz5xTbG+Q" async></script>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Crea, organizza e ripulisci i tuoi contatti in Odoo: aziende vs individui, unione dei duplicati, etichette e buone pratiche. Funziona da Odoo 14 a 19.">
-    <meta name="robots" content="index, follow">
+<link rel="stylesheet" href="/gmail-odoo/assets/ui/sitio.e7ea13cc.css">
+<link rel="preload" href="/gmail-odoo/assets/ui/inter-latin.88a44ee5.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!(window.CSS&&CSS.supports('animation-trigger: --t play-forwards')&&CSS.supports('timeline-trigger: --t view()'))){var s=document.createElement('script');s.src="/gmail-odoo/assets/ui/movimiento.502fb3da.js";document.head.appendChild(s)}</script>
+<script defer src="/gmail-odoo/assets/ui/interaccion.2e07cf50.js"></script>
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html">
-
-    <!-- Hreflang -->
-    <link rel="alternate" hreflang="en" href="https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html">
-    <link rel="alternate" hreflang="es" href="https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html">
-    <link rel="alternate" hreflang="fr" href="https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html">
-    <link rel="alternate" hreflang="de" href="https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html">
-    <link rel="alternate" hreflang="it" href="https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html">
-    <link rel="alternate" hreflang="pt" href="https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html">
-    <link rel="alternate" hreflang="nl" href="https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html">
-    <link rel="alternate" hreflang="pl" href="https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html">
-    <link rel="alternate" hreflang="x-default" href="https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html">
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html">
-    <meta property="og:title" content="Gestire i contatti in Odoo: la guida pratica">
-    <meta property="og:description" content="Aziende vs individui, unione dei duplicati, etichette e buone pratiche per contatti Odoo puliti e utili.">
-    <meta property="og:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
-    <meta property="og:site_name" content="Odoo Integration for Gmail">
-    <meta property="article:published_time" content="2026-06-16">
-    <meta property="article:author" content="OdooIntegrations Team">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Gestire i contatti in Odoo: la guida pratica">
-    <meta name="twitter:description" content="La guida completa per strutturare, ripulire e sfruttare i tuoi contatti Odoo (v14-19).">
-    <meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
-
-    <title>Gestire i contatti in Odoo: la guida pratica</title>
-    <link rel="icon" type="image/png" href="../../favicon.png">
-    <link rel="stylesheet" href="../../fonts/outlined.css">
-    <link rel="stylesheet" href="../../style.css?v=5874035b">
-
-    <script type="application/ld+json">
-    {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Gestire i contatti in Odoo: la guida pratica",
-    "description": "Crea, organizza e ripulisci i tuoi contatti in Odoo: aziende vs individui, unione dei duplicati, etichette e buone pratiche. Funziona da Odoo 14 a 19.",
-    "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
-    "author": {
-        "@type": "Organization",
-        "name": "OdooIntegrations Team"
-    },
-    "publisher": {
-        "@type": "Organization",
-        "name": "OdooIntegrations",
-        "logo": {
-            "@type": "ImageObject",
-            "url": "https://integrationnode.com/gmail-odoo/favicon.png"
-        }
-    },
-    "datePublished": "2026-06-16T00:00:00+00:00",
-    "dateModified": "2026-06-16T00:00:00+00:00",
-    "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html"
-    }
-}
-    </script>
-    <script type="application/ld+json">
-    {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "@id": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html#faq",
-    "mainEntity": [
-        {
-            "@type": "Question",
-            "name": "Azienda o individuo: quale scegliere in Odoo?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Odoo 19 non ha più un selettore esplicito Individuo/Azienda sulla scheda (esisteva come pulsante di opzione nelle versioni 14–18). In pratica, modella un'organizzazione come un contatto di primo livello e una persona collegandola alla sua azienda: crea prima l'azienda, poi aggiungi le persone come contatti figli dalla scheda Contatti dell'azienda, così ogni persona è collegata alla sua organizzazione."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Come si uniscono i contatti duplicati in Odoo?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Apri l'app Contatti in vista elenco, seleziona i contatti da unire, poi apri il menu Azioni e scegli Unisci. Scegli il contatto di destinazione da conservare, controlla l'elenco e clicca su Unisci contatti. Tutti i documenti collegati vengono riassegnati al contatto conservato. I passaggi sono gli stessi dalla v14 alla v19."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Come si salva un'email sulla scheda di un contatto?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Odoo conserva le email nel chatter della scheda, a patto che vi siano registrate. All'interno di Odoo, il chatter ti permette di inviare o registrare un messaggio. Per catturare le email che vivono in Gmail, installa Odoo Integration for Gmail: l'estensione mostra la scheda Odoo accanto alla tua casella di posta e registra l'email sul contatto con un clic, senza uscire da Gmail."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Qual è la differenza tra un contatto e un lead/opportunità?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Un contatto (res.partner) è una scheda stabile per una persona o un'azienda con cui lavori. Un lead o un'opportunità (nel CRM) è un affare potenziale che avanza nella tua pipeline, di solito collegato a un contatto. Un contatto può generare più opportunità: il contatto è il dato duraturo, l'opportunità il processo commerciale temporaneo."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Come si importano i contatti senza creare duplicati?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Scarica il modello di importazione di Odoo, mappa correttamente la colonna email e usa la colonna ID esterno alla reimportazione per aggiornare le schede esistenti invece di duplicarle. Odoo non ha un'unica casella anti-duplicato: dopo una grande importazione, esegui lo strumento Unisci dall'elenco dei contatti per ripulire ciò che è sfuggito."
-            }
-        }
-    ]
-}
-    </script>
-    <script defer src="../../nav-menu.js"></script>
 </head>
-<body>
-    <!-- Header with Navigation -->
-    <header class="pricing-header">
-        <div class="container">
-            <nav class="nav">
-                <a href="https://integrationnode.com/" class="logo">IntegrationNode</a>
-                <div class="nav-links">
-                    <a href="../#features">Funzionalità</a>
-                    <a href="../pricing.html">Prezzi</a>
-                    <a href="../user-guide.html">Guida Utente</a>
-                    <a href="../blog.html" class="active">Blog</a>
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=manage-odoo-contacts&amp;utm_content=navbar" target="_blank" class="btn btn-sm btn-primary">Ottieni Estensione</a>
-                    <div class="product-dropdown" id="product-dropdown">
-                        <button class="product-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">swap_horiz</span>
-                            <span>Prodotti</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="product-menu" role="menu">
-                            <a class="product-item is-current" aria-current="true" href="../">Integrazione Gmail</a>
-                            <a class="product-item" role="menuitem" href="https://integrationnode.com/shopify-odoo/">Integrazione Shopify</a>
-                        </div>
-                    </div>
-                    <div class="lang-dropdown" id="lang-dropdown">
-                        <button class="lang-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">language</span>
-                            <span class="lang-current">IT</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="lang-menu" role="menu">
-                            <a href="../../blog/manage-odoo-contacts.html" role="menuitem" data-lang="en">English</a>
-                            <a href="../../es/blog/manage-odoo-contacts.html" role="menuitem" data-lang="es">Español</a>
-                            <a href="../../fr/blog/manage-odoo-contacts.html" role="menuitem" data-lang="fr">Français</a>
-                            <a href="../../de/blog/manage-odoo-contacts.html" role="menuitem" data-lang="de">Deutsch</a>
-                            <a href="../../pt/blog/manage-odoo-contacts.html" role="menuitem" data-lang="pt">Português</a>
-                            <a href="../../nl/blog/manage-odoo-contacts.html" role="menuitem" data-lang="nl">Nederlands</a>
-                            <a href="../../pl/blog/manage-odoo-contacts.html" role="menuitem" data-lang="pl">Polski</a>
-                        </div>
-                    </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
-                            aria-label="Apri menu" data-label-close="Chiudi menu">
-                        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
-                    </button>
-                </div>
-            </nav>
-        </div>
-    </header>
-
-    
-    <main>
-
-    <!-- Article Hero -->
-    <section class="article-hero">
-        <div class="container">
-            <a href="../blog.html" class="article-back">
-                <span class="material-symbols-outlined">arrow_back</span>
-                <span>Torna al Blog</span>
-            </a>
-            <h1>Gestire i contatti in Odoo: la guida pratica</h1>
-            <div class="article-meta">
-                <span class="article-date">16 giugno 2026</span>
-                <span class="article-author">OdooIntegrations Team</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Article Content -->
-    <article class="article-section">
-        <div class="container">
-            <div class="article-content">
-                <!-- Intro -->
-                <p class="article-intro">Schede duplicate, persone senza alcuna azienda associata, indirizzi di fatturazione introvabili: la gestione dei contatti in Odoo (“odoo contacts”) finisce spesso in secondo piano… finché non rallenta le tue vendite e falsa il tuo CRM. Un archivio di contatti pulito, al contrario, fa risparmiare tempo a tutta l&#39;azienda.</p>
+<body data-pagina="blog/manage-odoo-contacts">
+<header class="cabecera">
+<nav class="nav-global" aria-label="IntegrationNode"><div class="nav-global__in">
+<a class="nav-global__marca" href="https://integrationnode.com/it/">IntegrationNode</a>
+<a class="nav-global__enlace solo-escritorio" href="/gmail-odoo/it/" aria-current="page">Gmail</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/shopify-odoo/it/">Shopify</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/it/services/?src=gmail">Servizi</a>
+<button type="button" class="nav-global__enlace nav-global__idioma solo-escritorio" popovertarget="ui-idiomas" aria-label="IT · Lingua: Italiano" data-interaccion>IT<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-idiomas" class="menu-idioma" popover><ul class="menu-idioma__lista"><li><a href="/gmail-odoo/blog/manage-odoo-contacts.html" hreflang="en" lang="en">English</a></li><li><a href="/gmail-odoo/es/blog/manage-odoo-contacts.html" hreflang="es" lang="es">Español</a></li><li><a href="/gmail-odoo/fr/blog/manage-odoo-contacts.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/gmail-odoo/de/blog/manage-odoo-contacts.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/gmail-odoo/it/blog/manage-odoo-contacts.html" hreflang="it" lang="it" aria-current="true">Italiano<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/gmail-odoo/pt/blog/manage-odoo-contacts.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/gmail-odoo/nl/blog/manage-odoo-contacts.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/gmail-odoo/pl/blog/manage-odoo-contacts.html" hreflang="pl" lang="pl">Polski</a></li></ul></div>
+<button type="button" class="nav-global__menu solo-movil" commandfor="ui-menu" command="show-modal" aria-label="Apri menu" data-interaccion><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<dialog id="ui-menu" class="menu-global" aria-label="Menu">
+<div class="menu-global__capa" data-panel-contenido="menu">
+<div class="menu-global__cabeza"><a class="menu-global__marca" href="https://integrationnode.com/it/">IntegrationNode</a><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Chiudi menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista"><li><a href="/gmail-odoo/it/" aria-current="page">Gmail</a></li><li><a href="https://integrationnode.com/shopify-odoo/it/">Shopify</a></li><li><a href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a></li><li><a href="https://integrationnode.com/it/services/?src=gmail">Servizi</a></li></ul>
+<div class="menu-global__idioma"><button type="button" data-panel="idiomas" aria-label="IT · Lingua: Italiano"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2 10h16M10 2c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>Italiano</span><svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+</div>
+<div class="menu-global__capa" data-panel-contenido="idiomas" hidden>
+<div class="menu-global__cabeza"><button type="button" class="menu-global__boton menu-global__volver" data-panel="menu" aria-label="Torna al menu"><svg width="12" height="18" viewBox="0 0 12 18" aria-hidden="true"><path d="M9 2.5L2.5 9 9 15.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Chiudi menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista menu-global__lista--idiomas"><li><a href="/gmail-odoo/blog/manage-odoo-contacts.html" hreflang="en" lang="en">English</a></li><li><a href="/gmail-odoo/es/blog/manage-odoo-contacts.html" hreflang="es" lang="es">Español</a></li><li><a href="/gmail-odoo/fr/blog/manage-odoo-contacts.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/gmail-odoo/de/blog/manage-odoo-contacts.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/gmail-odoo/it/blog/manage-odoo-contacts.html" hreflang="it" lang="it" aria-current="true">Italiano<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/gmail-odoo/pt/blog/manage-odoo-contacts.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/gmail-odoo/nl/blog/manage-odoo-contacts.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/gmail-odoo/pl/blog/manage-odoo-contacts.html" hreflang="pl" lang="pl">Polski</a></li></ul>
+</div>
+</dialog>
+</div></nav><nav class="nav-producto" aria-label="Integrazione Gmail"><div class="nav-producto__in nav-links">
+<a class="nav-producto__nombre" href="/gmail-odoo/it/">Integrazione Gmail</a>
+<a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/it/#features">Funzionalità</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/it/pricing.html">Prezzi</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/it/user-guide.html">Guida Utente</a><a class="nav-producto__enlace solo-escritorio actual" href="/gmail-odoo/it/blog.html" aria-current="page">Blog</a>
+<button type="button" class="nav-producto__secciones solo-movil" popovertarget="ui-secciones" aria-label="Sezioni dell&#39;integrazione Gmail" data-interaccion><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-secciones" class="menu-secciones" popover><ul><li><a href="/gmail-odoo/it/#features">Funzionalità</a></li><li><a href="/gmail-odoo/it/pricing.html">Prezzi</a></li><li><a href="/gmail-odoo/it/user-guide.html">Guida Utente</a></li><li><a href="/gmail-odoo/it/blog.html" aria-current="page">Blog</a></li></ul></div>
+<a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=manage-odoo-contacts&amp;utm_content=navbar" class="boton boton--relleno boton--pequeno boton--nowrap btn-primary boton--corto" data-corto="Installa"><span class="boton__largo">Installa gratis</span></a>
+</div></nav>
+</header>
+<main><article class="lectura-articulo" data-interaccion>
+<a href="/gmail-odoo/it/blog.html" class="enlace lectura__volver"><svg class="i-chev-izq" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M6.5 1.5L2 6l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Torna al Blog</a>
+<h1 class="lectura-articulo__titulo">Gestire i contatti in Odoo: la guida pratica</h1>
+<p class="lectura-articulo__meta">16 giugno 2026 · OdooIntegrations Team</p>
+<div class="prosa lectura-articulo__prosa">
+                <p class="entradilla">Schede duplicate, persone senza alcuna azienda associata, indirizzi di fatturazione introvabili: la gestione dei contatti in Odoo (“odoo contacts”) finisce spesso in secondo piano… finché non rallenta le tue vendite e falsa il tuo CRM. Un archivio di contatti pulito, al contrario, fa risparmiare tempo a tutta l&#39;azienda.</p>
                 <p>Questa guida non spiega “cos&#39;è un contatto”: mostra, passo dopo passo, come strutturare, ripulire e sfruttare i tuoi contatti in Odoo. Gli screenshot sono presi su Odoo 19, ma l&#39;app Contatti è stabile: tutto funziona dalla versione 14 alla 19, con qualche nota dove l&#39;interfaccia cambia.</p>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/18-contacts-liste.png" alt="L&#39;elenco dei contatti nell&#39;app Contatti di Odoo" class="lightbox-img">
-                    <figcaption>L&#39;elenco dei contatti nell&#39;app Contatti di Odoo</figcaption>
-                </figure>
-
-                <!-- Section 1: Company vs individual -->
-                <h2>
-                    <span class="section-number">1</span>
-                    <span>Azienda vs individuo: strutturare i contatti</span>
-                </h2>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/18-contacts-liste-690.be23744b.avif 690w, /gmail-odoo/img/18-contacts-liste-920.be23744b.avif 920w, /gmail-odoo/img/18-contacts-liste-1200.be23744b.avif 1200w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/18-contacts-liste-690.be23744b.webp 690w, /gmail-odoo/img/18-contacts-liste-920.be23744b.webp 920w, /gmail-odoo/img/18-contacts-liste-1200.be23744b.webp 1200w" sizes="920px"><img src="/gmail-odoo/img/18-contacts-liste-690.be23744b.png" srcset="/gmail-odoo/img/18-contacts-liste-690.be23744b.png 690w, /gmail-odoo/img/18-contacts-liste-920.be23744b.png 920w, /gmail-odoo/img/18-contacts-liste-1200.be23744b.png 1200w" sizes="920px" width="920" height="619" alt="L&#39;elenco dei contatti nell&#39;app Contatti di Odoo" loading="lazy" decoding="async"></picture></button><figcaption>L&#39;elenco dei contatti nell&#39;app Contatti di Odoo</figcaption></figure>
+                <h2>Azienda vs individuo: strutturare i contatti</h2>
                 <p>Innanzitutto, un punto specifico di Odoo 19: la scheda contatto non mostra più un selettore esplicito «Individuo / Azienda». È un cambiamento rispetto alle versioni 14–18, dove impostavi il tipo con un pulsante di opzione in cima alla scheda. In Odoo 19, un contatto creato dall&#39;app Contatti è trattato come un&#39;azienda per impostazione predefinita: vedrai una piccola icona dell&#39;edificio accanto al nome.</p>
                 <p>È quindi la gerarchia — non un interruttore — a separare le aziende dalle persone. Il modo affidabile per aggiungere una persona parte dalla sua organizzazione: apri l&#39;azienda, vai alla scheda Contatti e usa Aggiungi contatti collegati. Ogni persona è così collegata alla sua azienda e puoi ritrovarle tutte dalla scheda dell&#39;azienda. Puoi anche collegare una persona esistente al suo datore di lavoro tramite il campo Azienda della sua scheda.</p>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/19-entreprise-particulier.png" alt="La scheda di un&#39;azienda in Odoo, con i suoi contatti collegati e le etichette" class="lightbox-img">
-                    <figcaption>La scheda di un&#39;azienda in Odoo, con i suoi contatti collegati e le etichette</figcaption>
-                </figure>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/19-entreprise-particulier-690.608a8dd0.avif 690w, /gmail-odoo/img/19-entreprise-particulier-920.608a8dd0.avif 920w, /gmail-odoo/img/19-entreprise-particulier-1200.608a8dd0.avif 1200w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/19-entreprise-particulier-690.608a8dd0.webp 690w, /gmail-odoo/img/19-entreprise-particulier-920.608a8dd0.webp 920w, /gmail-odoo/img/19-entreprise-particulier-1200.608a8dd0.webp 1200w" sizes="920px"><img src="/gmail-odoo/img/19-entreprise-particulier-690.608a8dd0.png" srcset="/gmail-odoo/img/19-entreprise-particulier-690.608a8dd0.png 690w, /gmail-odoo/img/19-entreprise-particulier-920.608a8dd0.png 920w, /gmail-odoo/img/19-entreprise-particulier-1200.608a8dd0.png 1200w" sizes="920px" width="920" height="619" alt="La scheda di un&#39;azienda in Odoo, con i suoi contatti collegati e le etichette" loading="lazy" decoding="async"></picture></button><figcaption>La scheda di un&#39;azienda in Odoo, con i suoi contatti collegati e le etichette</figcaption></figure>
                 <p>Una stessa azienda può avere più indirizzi. Quando aggiungi un contatto figlio, Odoo propone quattro tipi di indirizzo: scegli quello giusto, perché è quello usato automaticamente su preventivi, fatture e ordini di consegna:</p>
                 <ul>
                     <li>Indirizzo contatto: una persona dell&#39;organizzazione (commerciale, supporto, responsabile).</li>
@@ -227,16 +71,8 @@
                     <li>Indirizzo di spedizione: dove vengono spedite le merci.</li>
                     <li>Altro: qualsiasi indirizzo aggiuntivo (un magazzino secondario, ecc.).</li>
                 </ul>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/20-contacts-enfants-adresses.png" alt="Finestra di dialogo di Odoo per creare un contatto collegato, con i tipi Indirizzo contatto, fatturazione, spedizione e Altro" class="lightbox-img">
-                    <figcaption>Finestra di dialogo di Odoo per creare un contatto collegato, con i tipi Indirizzo contatto, fatturazione, spedizione e Altro</figcaption>
-                </figure>
-
-                <!-- Section 2: Duplicates -->
-                <h2>
-                    <span class="section-number">2</span>
-                    <span>Gestire i duplicati: come unirli</span>
-                </h2>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/20-contacts-enfants-adresses-690.000ba58c.avif 690w, /gmail-odoo/img/20-contacts-enfants-adresses-920.000ba58c.avif 920w, /gmail-odoo/img/20-contacts-enfants-adresses-1200.000ba58c.avif 1200w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/20-contacts-enfants-adresses-690.000ba58c.webp 690w, /gmail-odoo/img/20-contacts-enfants-adresses-920.000ba58c.webp 920w, /gmail-odoo/img/20-contacts-enfants-adresses-1200.000ba58c.webp 1200w" sizes="920px"><img src="/gmail-odoo/img/20-contacts-enfants-adresses-690.000ba58c.png" srcset="/gmail-odoo/img/20-contacts-enfants-adresses-690.000ba58c.png 690w, /gmail-odoo/img/20-contacts-enfants-adresses-920.000ba58c.png 920w, /gmail-odoo/img/20-contacts-enfants-adresses-1200.000ba58c.png 1200w" sizes="920px" width="920" height="619" alt="Finestra di dialogo di Odoo per creare un contatto collegato, con i tipi Indirizzo contatto, fatturazione, spedizione e Altro" loading="lazy" decoding="async"></picture></button><figcaption>Finestra di dialogo di Odoo per creare un contatto collegato, con i tipi Indirizzo contatto, fatturazione, spedizione e Altro</figcaption></figure>
+                <h2>Gestire i duplicati: come unirli</h2>
                 <p>I duplicati sono il problema più doloroso — e il meno spiegato. Due schede per lo stesso cliente, e la tua cronologia si divide in due: metà delle email qui, metà degli ordini là.</p>
                 <p>Da dove arrivano?</p>
                 <ul>
@@ -252,53 +88,24 @@
                     <li>Apri il menu Azioni e scegli Unisci.</li>
                     <li>Scegli il contatto di destinazione (quello che verrà conservato), controlla l&#39;elenco, poi clicca su Unisci contatti.</li>
                 </ol>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/21-fusion-doublons.png" alt="Procedura guidata di unione dei contatti di Odoo, con la selezione del contatto di destinazione" class="lightbox-img">
-                    <figcaption>Procedura guidata di unione dei contatti di Odoo, con la selezione del contatto di destinazione</figcaption>
-                </figure>
-                <p class="tip-box">Dalla versione 14 alla 18 lo strumento si trova nello stesso punto: seleziona le schede in vista elenco, poi il menu Azioni. La schermata è stata modernizzata nella v17-19, ma il principio è identico. Tutti i documenti collegati (ordini, fatture, email, opportunità) vengono automaticamente riassegnati al contatto conservato.</p>
-
-                <!-- Section 3: Tags -->
-                <h2>
-                    <span class="section-number">3</span>
-                    <span>Organizzare su larga scala: etichette e categorie</span>
-                </h2>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/21-fusion-doublons-690.c134da6b.avif 690w, /gmail-odoo/img/21-fusion-doublons-920.c134da6b.avif 920w, /gmail-odoo/img/21-fusion-doublons-1200.c134da6b.avif 1200w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/21-fusion-doublons-690.c134da6b.webp 690w, /gmail-odoo/img/21-fusion-doublons-920.c134da6b.webp 920w, /gmail-odoo/img/21-fusion-doublons-1200.c134da6b.webp 1200w" sizes="920px"><img src="/gmail-odoo/img/21-fusion-doublons-690.c134da6b.png" srcset="/gmail-odoo/img/21-fusion-doublons-690.c134da6b.png 690w, /gmail-odoo/img/21-fusion-doublons-920.c134da6b.png 920w, /gmail-odoo/img/21-fusion-doublons-1200.c134da6b.png 1200w" sizes="920px" width="920" height="619" alt="Procedura guidata di unione dei contatti di Odoo, con la selezione del contatto di destinazione" loading="lazy" decoding="async"></picture></button><figcaption>Procedura guidata di unione dei contatti di Odoo, con la selezione del contatto di destinazione</figcaption></figure>
+                <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p>Dalla versione 14 alla 18 lo strumento si trova nello stesso punto: seleziona le schede in vista elenco, poi il menu Azioni. La schermata è stata modernizzata nella v17-19, ma il principio è identico. Tutti i documenti collegati (ordini, fatture, email, opportunità) vengono automaticamente riassegnati al contatto conservato.</p></div></div>
+                <h2>Organizzare su larga scala: etichette e categorie</h2>
                 <p>La gerarchia azienda/persona descrive la struttura; le etichette descrivono tutto il resto. Un singolo contatto può avere più etichette — “VIP”, “Rivenditore”, “Newsletter” — senza toccare la gerarchia.</p>
                 <p>Gestisci l&#39;elenco delle etichette in Contatti ▸ Configurazione ▸ Etichette contatto, con un colore per individuarle a colpo d&#39;occhio.</p>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/22-etiquettes.png" alt="L&#39;elenco delle etichette contatto in Odoo, con nome, categoria e colore" class="lightbox-img">
-                    <figcaption>L&#39;elenco delle etichette contatto in Odoo, con nome, categoria e colore</figcaption>
-                </figure>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/22-etiquettes-690.45686c1a.avif 690w, /gmail-odoo/img/22-etiquettes-920.45686c1a.avif 920w, /gmail-odoo/img/22-etiquettes-1200.45686c1a.avif 1200w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/22-etiquettes-690.45686c1a.webp 690w, /gmail-odoo/img/22-etiquettes-920.45686c1a.webp 920w, /gmail-odoo/img/22-etiquettes-1200.45686c1a.webp 1200w" sizes="920px"><img src="/gmail-odoo/img/22-etiquettes-690.45686c1a.png" srcset="/gmail-odoo/img/22-etiquettes-690.45686c1a.png 690w, /gmail-odoo/img/22-etiquettes-920.45686c1a.png 920w, /gmail-odoo/img/22-etiquettes-1200.45686c1a.png 1200w" sizes="920px" width="920" height="619" alt="L&#39;elenco delle etichette contatto in Odoo, con nome, categoria e colore" loading="lazy" decoding="async"></picture></button><figcaption>L&#39;elenco delle etichette contatto in Odoo, con nome, categoria e colore</figcaption></figure>
                 <p>Il punto è filtrare e segmentare: in vista elenco, usa Filtri e Raggruppa per per isolare un&#39;etichetta, poi salva il filtro come preferito. In due clic ottieni l&#39;elenco di tutti i tuoi rivenditori, o di tutti i clienti di una regione — pronto da riutilizzare per una campagna email o un&#39;esportazione.</p>
-
-                <!-- Section 4: Chatter / follow-up -->
-                <h2>
-                    <span class="section-number">4</span>
-                    <span>Seguire un contatto: chatter, attività e cronologia</span>
-                </h2>
+                <h2>Seguire un contatto: chatter, attività e cronologia</h2>
                 <p>Ogni scheda ha un chatter: il flusso in basso (o a destra) della scheda. Lì registri una nota interna, pianifichi un&#39;attività (richiamare, dare seguito) e tieni traccia dell&#39;intera cronologia — incluse le email scambiate. È il “fascicolo” vivente del contatto: tutto ciò che è successo, in un unico posto.</p>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/23-chatter.png" alt="Il chatter su una scheda contatto di Odoo: messaggi, note e attività" class="lightbox-img">
-                    <figcaption>Il chatter su una scheda contatto di Odoo: messaggi, note e attività</figcaption>
-                </figure>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/23-chatter-690.4b3cbcdc.avif 690w, /gmail-odoo/img/23-chatter-920.4b3cbcdc.avif 920w, /gmail-odoo/img/23-chatter-1200.4b3cbcdc.avif 1200w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/23-chatter-690.4b3cbcdc.webp 690w, /gmail-odoo/img/23-chatter-920.4b3cbcdc.webp 920w, /gmail-odoo/img/23-chatter-1200.4b3cbcdc.webp 1200w" sizes="920px"><img src="/gmail-odoo/img/23-chatter-690.4b3cbcdc.png" srcset="/gmail-odoo/img/23-chatter-690.4b3cbcdc.png 690w, /gmail-odoo/img/23-chatter-920.4b3cbcdc.png 920w, /gmail-odoo/img/23-chatter-1200.4b3cbcdc.png 1200w" sizes="920px" width="920" height="382" alt="Il chatter su una scheda contatto di Odoo: messaggi, note e attività" loading="lazy" decoding="async"></picture></button><figcaption>Il chatter su una scheda contatto di Odoo: messaggi, note e attività</figcaption></figure>
                 <p>
                     <span>Il problema: quelle email vivono in Gmail e non arrivano mai sulla scheda del contatto, a meno che tu non le registri a mano. Puoi anche</span>
                     <a target="_blank" href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo_contacts_it&amp;utm_content=inline_mention">salvare l&#39;email sulla scheda del contatto Odoo con un clic, senza uscire da Gmail, con la nostra estensione.</a>
                 </p>
-
-                <!-- Section 5: Backbone of Odoo -->
-                <h2>
-                    <span class="section-number">5</span>
-                    <span>Il contatto: la spina dorsale di Odoo</span>
-                </h2>
+                <h2>Il contatto: la spina dorsale di Odoo</h2>
                 <p>Un contatto non è mai isolato: è il perno che collega CRM, Vendite e Fatturazione. Un&#39;opportunità, un preventivo, una fattura, un ticket — tutto rimanda alla stessa scheda contatto.</p>
                 <p>Da qui la regola semplice: un contatto completo e pulito = un CRM pulito. Ogni minuto speso a strutturare i tuoi contatti si ripaga su ogni preventivo e ogni follow-up, perché l&#39;intera catena si basa su questo dato.</p>
-
-                <!-- Section 6: Hygiene best practices -->
-                <h2>
-                    <span class="section-number">6</span>
-                    <span>Buone pratiche di igiene</span>
-                </h2>
+                <h2>Buone pratiche di igiene</h2>
                 <p>Poche abitudini mantengono il tuo archivio sano nel tempo:</p>
                 <ul>
                     <li>Compila l&#39;email e il paese: sono i campi chiave per la deduplicazione e la segmentazione.</li>
@@ -307,16 +114,8 @@
                     <li>All&#39;importazione, mappa con attenzione la colonna email e usa l&#39;ID esterno per aggiornare le schede esistenti invece di crearne di nuove.</li>
                     <li>Esegui regolarmente lo strumento di unione per eliminare i duplicati sfuggiti.</li>
                 </ul>
-                <figure class="article-figure">
-                    <img src="../../assets/blog/24-import.png" alt="Schermata di importazione dei contatti di Odoo, con il modello di file da scaricare" class="lightbox-img">
-                    <figcaption>Schermata di importazione dei contatti di Odoo, con il modello di file da scaricare</figcaption>
-                </figure>
-
-                <!-- FAQ -->
-                <h2>
-                    <span class="section-number">7</span>
-                    <span>Domande frequenti</span>
-                </h2>
+                <figure class="ancha"><button type="button" class="captura-ampliable" data-visor><picture><source type="image/avif" srcset="/gmail-odoo/img/24-import-690.ec072777.avif 690w, /gmail-odoo/img/24-import-920.ec072777.avif 920w, /gmail-odoo/img/24-import-1200.ec072777.avif 1200w" sizes="920px"><source type="image/webp" srcset="/gmail-odoo/img/24-import-690.ec072777.webp 690w, /gmail-odoo/img/24-import-920.ec072777.webp 920w, /gmail-odoo/img/24-import-1200.ec072777.webp 1200w" sizes="920px"><img src="/gmail-odoo/img/24-import-690.ec072777.png" srcset="/gmail-odoo/img/24-import-690.ec072777.png 690w, /gmail-odoo/img/24-import-920.ec072777.png 920w, /gmail-odoo/img/24-import-1200.ec072777.png 1200w" sizes="920px" width="920" height="619" alt="Schermata di importazione dei contatti di Odoo, con il modello di file da scaricare" loading="lazy" decoding="async"></picture></button><figcaption>Schermata di importazione dei contatti di Odoo, con il modello di file da scaricare</figcaption></figure>
+                <h2>Domande frequenti</h2>
                 
                 <h3>Azienda o individuo: quale scegliere in Odoo?</h3>
                 <p>Odoo 19 non ha più un selettore esplicito Individuo/Azienda sulla scheda (esisteva come pulsante di opzione nelle versioni 14–18). In pratica, modella un&#39;organizzazione come un contatto di primo livello e una persona collegandola alla sua azienda: crea prima l&#39;azienda, poi aggiungi le persone come contatti figli dalla scheda Contatti dell&#39;azienda, così ogni persona è collegata alla sua organizzazione.</p>
@@ -328,136 +127,21 @@
                 <p>Un contatto (res.partner) è una scheda stabile per una persona o un&#39;azienda con cui lavori. Un lead o un&#39;opportunità (nel CRM) è un affare potenziale che avanza nella tua pipeline, di solito collegato a un contatto. Un contatto può generare più opportunità: il contatto è il dato duraturo, l&#39;opportunità il processo commerciale temporaneo.</p>
                 <h3>Come si importano i contatti senza creare duplicati?</h3>
                 <p>Scarica il modello di importazione di Odoo, mappa correttamente la colonna email e usa la colonna ID esterno alla reimportazione per aggiornare le schede esistenti invece di duplicarle. Odoo non ha un&#39;unica casella anti-duplicato: dopo una grande importazione, esegui lo strumento Unisci dall&#39;elenco dei contatti per ripulire ciò che è sfuggito.</p>
-
-                <!-- CTA -->
-                <div class="article-cta">
-                    <h3>Gestisci i tuoi contatti Odoo ma vivi in Gmail?</h3>
-                    <p>Vedi la scheda del contatto e salva le tue email in Odoo con un clic — senza cambiare scheda.</p>
-                    <a target="_blank" class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo_contacts_it&amp;utm_content=footer_cta">Installa l&#39;estensione</a>
                 </div>
-            </div>
-        </div>
-    </article>
-
-    <!-- Footer -->
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Integrazione Odoo per Gmail</h4>
-                    <p><span>Creato da</span> <strong>OdooIntegrations Team</strong></p>
-                </div>
-                <div class="footer-section">
-                    <h4>Risorse</h4>
-                    <ul>
-                        <li><a href="../">Home</a></li>
-                        <li><a href="../pricing.html">Prezzi</a></li>
-                        <li><a href="../user-guide.html">Guida Utente</a></li>
-                        <li><a href="../changelog.html">Changelog</a></li>
-                        <li><a href="../comparison.html">Confronto</a></li>
-                        <li><a href="../blog.html">Blog</a></li>
-                        <li><a href="../privacy.html">Informativa sulla Privacy</a></li>
-                        <li><a href="mailto:odoointegrations.team@gmail.com">Supporto</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Altre integrazioni</h4>
-                    <ul>
-                        <li><a href="https://integrationnode.com/gmail-odoo/">Integrazione Gmail</a></li>
-                        <li><a href="https://integrationnode.com/shopify-odoo/">Integrazione Shopify</a></li>
-                        <li><a href="https://integrationnode.com/">IntegrationNode</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Legale</h4>
-                    <p class="small-text">Non affiliato con Odoo S.A. o Google LLC.</p>
-                    <p class="small-text">Odoo è un marchio di Odoo S.A.</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>2025 IntegrationNode. Tutti i diritti riservati.</p>
-            </div>
-        </div>
-    </footer>
-
-
-    <!-- Figures & Lightbox -->
-    <style>
-    .article-figure {
-        margin: 20px 0; padding: 0;
-    }
-    .article-figure img {
-        max-width: 100%; border-radius: 8px;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        cursor: pointer;
-    }
-    .article-figure figcaption {
-        margin-top: 8px; font-size: 0.85em; color: #666;
-        text-align: center; font-style: italic;
-    }
-    .lightbox-overlay {
-        position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-        background: rgba(0,0,0,0.85); z-index: 9999;
-        display: flex; align-items: center; justify-content: center;
-        cursor: pointer; animation: lbFadeIn 0.2s;
-    }
-    .lightbox-overlay img {
-        max-width: 92%; max-height: 92vh;
-        border-radius: 8px; box-shadow: 0 4px 24px rgba(0,0,0,0.4);
-        animation: lbZoomIn 0.2s;
-    }
-    @keyframes lbFadeIn { from { opacity: 0; } to { opacity: 1; } }
-    @keyframes lbZoomIn { from { transform: scale(0.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-    </style>
-    <script>
-    document.querySelectorAll('.lightbox-img').forEach(function(img) {
-        img.addEventListener('click', function() {
-            var overlay = document.createElement('div');
-            overlay.className = 'lightbox-overlay';
-            var fullImg = document.createElement('img');
-            fullImg.src = img.src;
-            fullImg.alt = img.alt;
-            overlay.appendChild(fullImg);
-            overlay.addEventListener('click', function() { overlay.remove(); });
-            document.addEventListener('keydown', function handler(e) {
-                if (e.key === 'Escape') { overlay.remove(); document.removeEventListener('keydown', handler); }
-            });
-            document.body.appendChild(overlay);
-        });
-    });
-    </script>
-
-    
-    <script>
-    (function() {
-        var dropdown = document.getElementById('lang-dropdown');
-        if (!dropdown) return;
-
-        var toggle = dropdown.querySelector('.lang-toggle');
-
-        // Toggle dropdown
-        toggle.addEventListener('click', function(e) {
-            e.preventDefault();
-            var expanded = toggle.getAttribute('aria-expanded') === 'true';
-            toggle.setAttribute('aria-expanded', !expanded);
-            dropdown.classList.toggle('open');
-        });
-
-        // Close on click outside
-        document.addEventListener('click', function(e) {
-            if (!dropdown.contains(e.target)) {
-                toggle.setAttribute('aria-expanded', 'false');
-                dropdown.classList.remove('open');
-            }
-        });
-    })();
-    </script>
-    
-    
-
+</article>
+<section class="salida-lectura"><div class="salida-lectura__caja salida-lectura__caja--estrecha">
+<h2 class="salida-lectura__titulo">Gestisci i tuoi contatti Odoo ma vivi in Gmail?</h2>
+<p class="salida-lectura__texto">Vedi la scheda del contatto e salva le tue email in Odoo con un clic — senza cambiare scheda.</p>
+<div class="salida-lectura__acciones"><a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo_contacts_it&amp;utm_content=footer_cta" class="boton boton--relleno boton--normal">Installa l&#39;estensione</a><a href="/gmail-odoo/it/blog.html" class="enlace acciones__enlace">Torna al Blog<svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+</div></section>
+<dialog class="visor" data-visor-dialogo aria-label="Screenshot ingrandito"></dialog>
+</main>
+<footer class="pie"><div class="pie__in">
+<div class="pie__marca"><div class="pie__nombre">IntegrationNode</div><p>Non affiliato con Odoo S.A. o Google LLC. Odoo è un marchio di Odoo S.A.</p></div>
+<div class="pie__col"><span class="pie__titulo">Prodotti</span>
+<a href="/gmail-odoo/it/">Integrazione Gmail</a><a href="https://integrationnode.com/shopify-odoo/it/">Integrazione Shopify</a><a href="https://integrationnode.com/outlook-odoo/?src=home">Outlook (lista d&#39;attesa)</a></div><div class="pie__col"><span class="pie__titulo">Gmail</span>
+<a href="/gmail-odoo/it/pricing.html">Prezzi</a><a href="/gmail-odoo/it/user-guide.html">Guida Utente</a><a href="/gmail-odoo/it/changelog.html">Changelog</a></div><div class="pie__col"><span class="pie__titulo">IntegrationNode</span>
+<a href="/gmail-odoo/it/comparison.html">Confronto</a><a href="/gmail-odoo/it/blog.html">Blog</a><a href="/gmail-odoo/it/privacy.html">Informativa sulla Privacy</a></div>
+</div><p class="pie__copy">2025 IntegrationNode. Tutti i diritti riservati.</p></footer>
 </body>
 </html>

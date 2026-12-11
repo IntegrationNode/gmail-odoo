@@ -1,187 +1,75 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odoo Gmail Integration: Ihre persönliche Domain nutzen ohne Chaos im Posteingang</title>
+<meta name="description" content="Erfahren Sie, wie Sie OAuth konfigurieren, um E-Mails von Odoo mit Ihrer Domain zu senden, und warum Sie nicht Ihr gesamtes Gmail mit Odoo synchronisieren sollten.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html">
+<link rel="alternate" hreflang="en" href="https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"><link rel="alternate" hreflang="es" href="https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html"><link rel="alternate" hreflang="fr" href="https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html"><link rel="alternate" hreflang="de" href="https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html"><link rel="alternate" hreflang="it" href="https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html"><link rel="alternate" hreflang="pt" href="https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html"><link rel="alternate" hreflang="nl" href="https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html"><link rel="alternate" hreflang="pl" href="https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html">
+<link rel="alternate" hreflang="x-default" href="https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html">
+<meta property="og:type" content="article"><meta property="og:url" content="https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html"><meta property="og:title" content="Odoo Gmail Integration: Persönliche Domain-Konfiguration"><meta property="og:description" content="Konfigurieren Sie OAuth für den E-Mail-Versand von Odoo mit Ihrer Domain. Lernen Sie die Hybrid-Strategie für persönliche vs. Team-Postfächer."><meta property="og:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png"><meta property="og:site_name" content="Odoo Integration for Gmail">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Odoo Gmail: Persönliche Domain-Konfiguration"><meta name="twitter:description" content="So senden Sie E-Mails von Odoo mit Ihrer Domain ohne Chaos im Posteingang."><meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
+<meta property="article:published_time" content="2025-01-18"><meta property="article:author" content="OdooIntegrations Team">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Odoo Gmail Integration: How to Use Your Personal Domain Without Creating Inbox Chaos","description":"Learn how to configure OAuth for sending emails from Odoo with your domain, and why you shouldn't sync your entire Gmail with Odoo.","image":"https://integrationnode.com/gmail-odoo/assets/og-image.png","author":{"@type":"Organization","name":"OdooIntegrations Team"},"publisher":{"@type":"Organization","name":"OdooIntegrations","logo":{"@type":"ImageObject","url":"https://integrationnode.com/gmail-odoo/favicon.png"}},"datePublished":"2025-01-18T00:00:00+00:00","dateModified":"2025-01-18T00:00:00+00:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-0YPS5MV3D6');</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="nVghWS1eMCEwMEz5xTbG+Q" async></script>
+<link rel="icon" type="image/png" href="../../favicon.png">
 
-      gtag('config', 'G-0YPS5MV3D6');
-    </script>
-    <!-- Ahrefs Analytics -->
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="nVghWS1eMCEwMEz5xTbG+Q" async></script>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Erfahren Sie, wie Sie OAuth konfigurieren, um E-Mails von Odoo mit Ihrer Domain zu senden, und warum Sie nicht Ihr gesamtes Gmail mit Odoo synchronisieren sollten.">
-    <meta name="robots" content="index, follow">
+<link rel="stylesheet" href="/gmail-odoo/assets/ui/sitio.e7ea13cc.css">
+<link rel="preload" href="/gmail-odoo/assets/ui/inter-latin.88a44ee5.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!(window.CSS&&CSS.supports('animation-trigger: --t play-forwards')&&CSS.supports('timeline-trigger: --t view()'))){var s=document.createElement('script');s.src="/gmail-odoo/assets/ui/movimiento.502fb3da.js";document.head.appendChild(s)}</script>
+<script defer src="/gmail-odoo/assets/ui/interaccion.2e07cf50.js"></script>
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html">
-
-    <!-- Hreflang -->
-    <link rel="alternate" hreflang="en" href="https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html">
-    <link rel="alternate" hreflang="es" href="https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html">
-    <link rel="alternate" hreflang="fr" href="https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html">
-    <link rel="alternate" hreflang="de" href="https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html">
-    <link rel="alternate" hreflang="it" href="https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html">
-    <link rel="alternate" hreflang="pt" href="https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html">
-    <link rel="alternate" hreflang="nl" href="https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html">
-    <link rel="alternate" hreflang="pl" href="https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html">
-    <link rel="alternate" hreflang="x-default" href="https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html">
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html">
-    <meta property="og:title" content="Odoo Gmail Integration: Persönliche Domain-Konfiguration">
-    <meta property="og:description" content="Konfigurieren Sie OAuth für den E-Mail-Versand von Odoo mit Ihrer Domain. Lernen Sie die Hybrid-Strategie für persönliche vs. Team-Postfächer.">
-    <meta property="og:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
-    <meta property="og:site_name" content="Odoo Integration for Gmail">
-    <meta property="article:published_time" content="2025-01-18">
-    <meta property="article:author" content="OdooIntegrations Team">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Odoo Gmail: Persönliche Domain-Konfiguration">
-    <meta name="twitter:description" content="So senden Sie E-Mails von Odoo mit Ihrer Domain ohne Chaos im Posteingang.">
-    <meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
-
-    <title>Odoo Gmail Integration: Ihre persönliche Domain nutzen ohne Chaos im Posteingang</title>
-    <link rel="icon" type="image/png" href="../../favicon.png">
-    <link rel="stylesheet" href="../../fonts/outlined.css">
-    <link rel="stylesheet" href="../../style.css?v=5874035b">
-
-    <script type="application/ld+json">
-    {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Odoo Gmail Integration: How to Use Your Personal Domain Without Creating Inbox Chaos",
-    "description": "Learn how to configure OAuth for sending emails from Odoo with your domain, and why you shouldn't sync your entire Gmail with Odoo.",
-    "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
-    "author": {
-        "@type": "Organization",
-        "name": "OdooIntegrations Team"
-    },
-    "publisher": {
-        "@type": "Organization",
-        "name": "OdooIntegrations",
-        "logo": {
-            "@type": "ImageObject",
-            "url": "https://integrationnode.com/gmail-odoo/favicon.png"
-        }
-    },
-    "datePublished": "2025-01-18T00:00:00+00:00",
-    "dateModified": "2025-01-18T00:00:00+00:00",
-    "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
-    }
-}
-    </script>
-    <script defer src="../../nav-menu.js"></script>
 </head>
-<body>
-    <!-- Header with Navigation -->
-    <header class="pricing-header">
-        <div class="container">
-            <nav class="nav">
-                <a href="https://integrationnode.com/" class="logo">IntegrationNode</a>
-                <div class="nav-links">
-                    <a href="../#features">Funktionen</a>
-                    <a href="../pricing.html">Preise</a>
-                    <a href="../user-guide.html">Handbuch</a>
-                    <a href="../blog.html" class="active">Blog</a>
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo-gmail-domain-configuration&amp;utm_content=navbar" target="_blank" class="btn btn-sm btn-primary">Installieren</a>
-                    <div class="product-dropdown" id="product-dropdown">
-                        <button class="product-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">swap_horiz</span>
-                            <span>Produkte</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="product-menu" role="menu">
-                            <a class="product-item is-current" aria-current="true" href="../">Gmail-Integration</a>
-                            <a class="product-item" role="menuitem" href="https://integrationnode.com/shopify-odoo/">Shopify-Integration</a>
-                        </div>
-                    </div>
-                    <div class="lang-dropdown" id="lang-dropdown">
-                        <button class="lang-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">language</span>
-                            <span class="lang-current">DE</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="lang-menu" role="menu">
-                            <a href="../../blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="en">English</a>
-                            <a href="../../es/blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="es">Español</a>
-                            <a href="../../fr/blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="fr">Français</a>
-                            <a href="../../it/blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="it">Italiano</a>
-                            <a href="../../pt/blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="pt">Português</a>
-                            <a href="../../nl/blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="nl">Nederlands</a>
-                            <a href="../../pl/blog/odoo-gmail-domain-configuration.html" role="menuitem" data-lang="pl">Polski</a>
-                        </div>
-                    </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
-                            aria-label="Menü öffnen" data-label-close="Menü schließen">
-                        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
-                    </button>
-                </div>
-            </nav>
-        </div>
-    </header>
-
-    
-    <main>
-
-    <!-- Article Hero -->
-    <section class="article-hero">
-        <div class="container">
-            <a href="../blog.html" class="article-back">
-                <span class="material-symbols-outlined">arrow_back</span>
-                <span>Zurück zum Blog</span>
-            </a>
-            <h1>Odoo Gmail Integration: Ihre persönliche Domain nutzen ohne Chaos im Posteingang</h1>
-            <div class="article-meta">
-                <span class="article-date">18. Januar 2025</span>
-                <span class="article-author">OdooIntegrations Team</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Article Content -->
-    <article class="article-section">
-        <div class="container">
-            <div class="article-content">
-                <!-- Intro -->
-                <p class="article-intro">Als Odoo-Benutzer haben Sie sich wahrscheinlich gefragt: &#39;Wie kann ich E-Mails von Odoo senden und der Kunde sieht, dass ich es bin (name@meinefirma.com) und nicht ein generischer Bot?&#39; Die technische Antwort ist einfach, aber die Strategie dahinter ist, wo viele Unternehmen scheitern. Ein Konfigurationsfehler kann zu Datenschutzproblemen, verlorenen E-Mails oder einem Gmail-Posteingang führen, in dem Nachrichten mysteriöserweise als &#39;gelesen&#39; erscheinen.</p>
-
-                <!-- Section 1: Sending -->
-                <h2>
-                    <span class="section-number">1</span>
-                    <span>Der Versand: Ihre Identität zuerst</span>
-                </h2>
+<body data-pagina="blog/odoo-gmail-domain-configuration">
+<header class="cabecera">
+<nav class="nav-global" aria-label="IntegrationNode"><div class="nav-global__in">
+<a class="nav-global__marca" href="https://integrationnode.com/de/">IntegrationNode</a>
+<a class="nav-global__enlace solo-escritorio" href="/gmail-odoo/de/" aria-current="page">Gmail</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/shopify-odoo/de/">Shopify</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/de/services/?src=gmail">Dienstleistungen</a>
+<button type="button" class="nav-global__enlace nav-global__idioma solo-escritorio" popovertarget="ui-idiomas" aria-label="DE · Sprache: Deutsch" data-interaccion>DE<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-idiomas" class="menu-idioma" popover><ul class="menu-idioma__lista"><li><a href="/gmail-odoo/blog/odoo-gmail-domain-configuration.html" hreflang="en" lang="en">English</a></li><li><a href="/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html" hreflang="es" lang="es">Español</a></li><li><a href="/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html" hreflang="de" lang="de" aria-current="true">Deutsch<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html" hreflang="pl" lang="pl">Polski</a></li></ul></div>
+<button type="button" class="nav-global__menu solo-movil" commandfor="ui-menu" command="show-modal" aria-label="Menü öffnen" data-interaccion><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<dialog id="ui-menu" class="menu-global" aria-label="Menü">
+<div class="menu-global__capa" data-panel-contenido="menu">
+<div class="menu-global__cabeza"><a class="menu-global__marca" href="https://integrationnode.com/de/">IntegrationNode</a><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Menü schließen"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista"><li><a href="/gmail-odoo/de/" aria-current="page">Gmail</a></li><li><a href="https://integrationnode.com/shopify-odoo/de/">Shopify</a></li><li><a href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a></li><li><a href="https://integrationnode.com/de/services/?src=gmail">Dienstleistungen</a></li></ul>
+<div class="menu-global__idioma"><button type="button" data-panel="idiomas" aria-label="DE · Sprache: Deutsch"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2 10h16M10 2c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>Deutsch</span><svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+</div>
+<div class="menu-global__capa" data-panel-contenido="idiomas" hidden>
+<div class="menu-global__cabeza"><button type="button" class="menu-global__boton menu-global__volver" data-panel="menu" aria-label="Zurück zum Menü"><svg width="12" height="18" viewBox="0 0 12 18" aria-hidden="true"><path d="M9 2.5L2.5 9 9 15.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Menü schließen"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista menu-global__lista--idiomas"><li><a href="/gmail-odoo/blog/odoo-gmail-domain-configuration.html" hreflang="en" lang="en">English</a></li><li><a href="/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html" hreflang="es" lang="es">Español</a></li><li><a href="/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html" hreflang="de" lang="de" aria-current="true">Deutsch<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html" hreflang="pl" lang="pl">Polski</a></li></ul>
+</div>
+</dialog>
+</div></nav><nav class="nav-producto" aria-label="Gmail-Integration"><div class="nav-producto__in nav-links">
+<a class="nav-producto__nombre" href="/gmail-odoo/de/">Gmail-Integration</a>
+<a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/de/#features">Funktionen</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/de/pricing.html">Preise</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/de/user-guide.html">Handbuch</a><a class="nav-producto__enlace solo-escritorio actual" href="/gmail-odoo/de/blog.html" aria-current="page">Blog</a>
+<button type="button" class="nav-producto__secciones solo-movil" popovertarget="ui-secciones" aria-label="Bereiche der Gmail-Integration" data-interaccion><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-secciones" class="menu-secciones" popover><ul><li><a href="/gmail-odoo/de/#features">Funktionen</a></li><li><a href="/gmail-odoo/de/pricing.html">Preise</a></li><li><a href="/gmail-odoo/de/user-guide.html">Handbuch</a></li><li><a href="/gmail-odoo/de/blog.html" aria-current="page">Blog</a></li></ul></div>
+<a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo-gmail-domain-configuration&amp;utm_content=navbar" class="boton boton--relleno boton--pequeno boton--nowrap btn-primary boton--corto" data-corto="Installieren"><span class="boton__largo">Kostenlos installieren</span></a>
+</div></nav>
+</header>
+<main><article class="lectura-articulo" data-interaccion>
+<a href="/gmail-odoo/de/blog.html" class="enlace lectura__volver"><svg class="i-chev-izq" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M6.5 1.5L2 6l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Zurück zum Blog</a>
+<h1 class="lectura-articulo__titulo">Odoo Gmail Integration: Ihre persönliche Domain nutzen ohne Chaos im Posteingang</h1>
+<p class="lectura-articulo__meta">18. Januar 2025 · OdooIntegrations Team</p>
+<div class="prosa lectura-articulo__prosa">
+                <p class="entradilla">Als Odoo-Benutzer haben Sie sich wahrscheinlich gefragt: &#39;Wie kann ich E-Mails von Odoo senden und der Kunde sieht, dass ich es bin (name@meinefirma.com) und nicht ein generischer Bot?&#39; Die technische Antwort ist einfach, aber die Strategie dahinter ist, wo viele Unternehmen scheitern. Ein Konfigurationsfehler kann zu Datenschutzproblemen, verlorenen E-Mails oder einem Gmail-Posteingang führen, in dem Nachrichten mysteriöserweise als &#39;gelesen&#39; erscheinen.</p>
+                <h2>Der Versand: Ihre Identität zuerst</h2>
                 <p>Damit Ihre Angebote und Rechnungen mit Ihrer Signatur und persönlichen E-Mail verschickt werden, bietet Odoo eine robuste Lösung: Google OAuth-Authentifizierung.</p>
                 <p>Im Gegensatz zu alten Konfigurationen mit SMTP-Passwörtern ermöglicht OAuth eine sichere Verbindung Ihres Google Workspace-Kontos, ohne Ihr echtes Passwort zu teilen.</p>
-
                 <h3>Wie funktioniert es technisch?</h3>
                 <p>Bei der Konfiguration eines Ausgangs-Mailservers mit OAuth verwendet Odoo einen &#39;VON-Filter&#39;. Beim E-Mail-Versand sucht das System nach einem Server, der zu Ihrer Absenderadresse passt.</p>
                 <ul>
                     <li>Das Ergebnis: Ihr Kunde erhält die E-Mail direkt von sie@ihrefirma.com, nutzt den Ruf Ihrer Domain und vermeidet den Spam-Ordner.</li>
                 </ul>
                 <p>Bis hierhin alles perfekt. Das Problem entsteht, wenn wir Antworten verwalten wollen.</p>
-
-                <!-- Section 2: The Trap -->
-                <h2>
-                    <span class="section-number">2</span>
-                    <span>Die Falle der persönlichen &#39;Eingangsserver&#39;</span>
-                </h2>
+                <h2>Die Falle der persönlichen &#39;Eingangsserver&#39;</h2>
                 <p>Es ist verlockend zu denken: &#39;Wenn ich meinen Ausgang verbunden habe, verbinde ich auch meinen Eingang, um alle E-Mails in Odoo zu haben&#39;. Vorsicht! Das ist der häufigste Fehler.</p>
-
-                <div class="warning-box">
-                    <span class="material-symbols-outlined">warning</span>
-                    <span>Die offizielle Odoo-Dokumentation warnt ausdrücklich, dass die Eingangs-Mailserver-Funktion für gemeinsame Postfächer (wie verkauf@ oder support@) konzipiert ist, nicht für persönliche Konten.</span>
-                </div>
-
+                <div class="nota" role="note" aria-label="Achtung"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2L22 20.5H2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9.5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.1" fill="currentColor"/></svg><div><p>Die offizielle Odoo-Dokumentation warnt ausdrücklich, dass die Eingangs-Mailserver-Funktion für gemeinsame Postfächer (wie verkauf@ oder support@) konzipiert ist, nicht für persönliche Konten.</p></div></div>
                 <h3>Warum sollten Sie Ihren persönlichen Eingang nicht direkt verbinden?</h3>
                 <ol>
                     <li>
@@ -197,12 +85,7 @@
                         <span>Gmail (besonders mit integriertem Gemini) ist ein überlegenes Verwaltungstool im Vergleich zur Odoo-Nachrichtenansicht. Durch erzwungenes Arbeiten in Odoo verlieren Sie Labels, intelligente Filter und Googles KI.</span>
                     </li>
                 </ol>
-
-                <!-- Section 3: Hybrid Strategy -->
-                <h2>
-                    <span class="section-number">3</span>
-                    <span>Die Hybrid-Strategie: Zentralisiert vs. Individuell</span>
-                </h2>
+                <h2>Die Hybrid-Strategie: Zentralisiert vs. Individuell</h2>
                 <p>Der richtige Arbeitsweg ist, die Strategie in zwei Flüsse zu teilen:</p>
                 <ul>
                     <li>
@@ -214,15 +97,9 @@
                         <span>Hier brauchen wir Selektivität. Sie wollen in Ihrem Gmail arbeiten und nur die geschäftsrelevanten E-Mails an Odoo senden (eine Verhandlung, eine unterschriebene Rechnung usw.).</span>
                     </li>
                 </ul>
-
-                <!-- Section 4: The Solution -->
-                <h2>
-                    <span class="section-number">4</span>
-                    <span>Die Lösung: Gmail verbinden ohne Gmail zu verlassen</span>
-                </h2>
+                <h2>Die Lösung: Gmail verbinden ohne Gmail zu verlassen</h2>
                 <p>Für persönliche Konten empfiehlt Odoo, keine Eingangsserver zu verwenden, sondern Add-ons oder Erweiterungen. Das Ziel ist, dass SIE die Kontrolle haben: Sie entscheiden, was im CRM gespeichert wird und was in Ihrem privaten Bereich bleibt.</p>
                 <p>Obwohl Odoo ein einfaches Add-on anbietet, finden viele Benutzer, dass der Workflow für diejenigen verbessert werden kann, die in ihrem Chrome-Browser leben und Agilität brauchen.</p>
-
                 <h3>Optimieren Sie Ihren Workflow mit Odoo Integration für Gmail</h3>
                 <p>Hier kommt unsere Chrome-Erweiterung ins Spiel, entwickelt als leistungsstarke Alternative für anspruchsvolle Benutzer. Anders als blinde Server-Synchronisation ermöglicht unsere Erweiterung:</p>
                 <ul>
@@ -240,90 +117,21 @@
                     </li>
                 </ul>
                 <p>Lassen Sie Odoo die Unternehmensdaten verwalten und Gmail Ihre persönliche Kommunikation, mit unserer Erweiterung als perfekte Brücke zwischen beiden Welten.</p>
-
-                <!-- CTA -->
-                <div class="article-cta">
-                    <h3>Bereit zum Ausprobieren?</h3>
-                    <p>Verbinden Sie Ihr Gmail mit Odoo in Sekunden mit unserer Chrome-Erweiterung.</p>
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo-gmail-domain-configuration&amp;utm_content=footer_cta" target="_blank" class="btn btn-primary btn-lg">Erweiterung kostenlos testen</a>
                 </div>
-            </div>
-        </div>
-    </article>
-
-    <!-- Footer -->
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Odoo Integration für Gmail</h4>
-                    <p><span>Entwickelt von</span> <strong>OdooIntegrations Team</strong></p>
-                </div>
-                <div class="footer-section">
-                    <h4>Ressourcen</h4>
-                    <ul>
-                        <li><a href="../">Startseite</a></li>
-                        <li><a href="../pricing.html">Preise</a></li>
-                        <li><a href="../user-guide.html">Handbuch</a></li>
-                        <li><a href="../changelog.html">Verlauf</a></li>
-                        <li><a href="../comparison.html">Vergleich</a></li>
-                        <li><a href="../blog.html">Blog</a></li>
-                        <li><a href="../privacy.html">Datenschutz</a></li>
-                        <li><a href="mailto:odoointegrations.team@gmail.com">Support</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Weitere Integrationen</h4>
-                    <ul>
-                        <li><a href="https://integrationnode.com/gmail-odoo/">Gmail-Integration</a></li>
-                        <li><a href="https://integrationnode.com/shopify-odoo/">Shopify-Integration</a></li>
-                        <li><a href="https://integrationnode.com/">IntegrationNode</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Rechtliches</h4>
-                    <p class="small-text">Nicht mit Odoo S.A. oder Google LLC verbunden.</p>
-                    <p class="small-text">Odoo ist eine Marke von Odoo S.A.</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>2025 IntegrationNode. Alle Rechte vorbehalten.</p>
-            </div>
-        </div>
-    </footer>
-
-
-    
-    <script>
-    (function() {
-        var dropdown = document.getElementById('lang-dropdown');
-        if (!dropdown) return;
-
-        var toggle = dropdown.querySelector('.lang-toggle');
-
-        // Toggle dropdown
-        toggle.addEventListener('click', function(e) {
-            e.preventDefault();
-            var expanded = toggle.getAttribute('aria-expanded') === 'true';
-            toggle.setAttribute('aria-expanded', !expanded);
-            dropdown.classList.toggle('open');
-        });
-
-        // Close on click outside
-        document.addEventListener('click', function(e) {
-            if (!dropdown.contains(e.target)) {
-                toggle.setAttribute('aria-expanded', 'false');
-                dropdown.classList.remove('open');
-            }
-        });
-    })();
-    </script>
-    
-    
-
+</article>
+<section class="salida-lectura"><div class="salida-lectura__caja salida-lectura__caja--estrecha">
+<h2 class="salida-lectura__titulo">Bereit zum Ausprobieren?</h2>
+<p class="salida-lectura__texto">Verbinden Sie Ihr Gmail mit Odoo in Sekunden mit unserer Chrome-Erweiterung.</p>
+<div class="salida-lectura__acciones"><a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=odoo-gmail-domain-configuration&amp;utm_content=footer_cta" class="boton boton--relleno boton--normal">Erweiterung kostenlos testen</a><a href="/gmail-odoo/de/blog.html" class="enlace acciones__enlace">Zurück zum Blog<svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+</div></section>
+<dialog class="visor" data-visor-dialogo aria-label="Vergrößerter Screenshot"></dialog>
+</main>
+<footer class="pie"><div class="pie__in">
+<div class="pie__marca"><div class="pie__nombre">IntegrationNode</div><p>Nicht mit Odoo S.A. oder Google LLC verbunden. Odoo ist eine Marke von Odoo S.A.</p></div>
+<div class="pie__col"><span class="pie__titulo">Produkte</span>
+<a href="/gmail-odoo/de/">Gmail-Integration</a><a href="https://integrationnode.com/shopify-odoo/de/">Shopify-Integration</a><a href="https://integrationnode.com/outlook-odoo/?src=home">Outlook (Warteliste)</a></div><div class="pie__col"><span class="pie__titulo">Gmail</span>
+<a href="/gmail-odoo/de/pricing.html">Preise</a><a href="/gmail-odoo/de/user-guide.html">Handbuch</a><a href="/gmail-odoo/de/changelog.html">Verlauf</a></div><div class="pie__col"><span class="pie__titulo">IntegrationNode</span>
+<a href="/gmail-odoo/de/comparison.html">Vergleich</a><a href="/gmail-odoo/de/blog.html">Blog</a><a href="/gmail-odoo/de/privacy.html">Datenschutz</a></div>
+</div><p class="pie__copy">2025 IntegrationNode. Alle Rechte vorbehalten.</p></footer>
 </body>
 </html>

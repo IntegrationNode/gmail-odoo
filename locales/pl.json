@@ -2371,5 +2371,10 @@
         "Dla Chrome na komputerze"
       ]
     }
+  },
+  "lectura": {
+    "nota": "Uwaga",
+    "aviso": "Uwaga",
+    "visor": "Powiększony zrzut ekranu"
   }
 }
