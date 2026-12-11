@@ -112,7 +112,7 @@
   },
   "userGuide": {
     "header": {
-      "title": "Benutzerhandbuch",
+      "title": "Benutzer­handbuch",
       "subtitle": "Alles, was Sie wissen müssen, um das Beste aus Odoo Integration für Gmail herauszuholen"
     },
     "quickNav": "Schnellnavigation",
@@ -1022,7 +1022,7 @@
     }
   },
   "privacyPage": {
-    "title": "Datenschutzrichtlinie",
+    "title": "Datenschutz­richtlinie",
     "lastUpdated": "Zuletzt aktualisiert",
     "backToHome": "Zurück zur Startseite",
     "overview": {
@@ -1267,7 +1267,7 @@
   },
   "changelogPage": {
     "header": {
-      "title": "Versionshistorie",
+      "title": "Versions­historie",
       "subtitle": "Verfolgen Sie neue Funktionen, Verbesserungen und Fehlerbehebungen in jeder Version"
     },
     "version": "Version",
