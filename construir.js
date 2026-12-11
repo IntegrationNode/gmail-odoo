@@ -9,13 +9,18 @@ import { join, dirname, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { construirSitio, vigilar } from '@integrationnode/ui/build';
 import documento from './sitio/documento.js';
+import { cabeceraSitio } from './sitio/cabecera-head.js';
 import { IDIOMAS, IDIOMA_POR_DEFECTO, BASE } from './sitio/prefijo.js';
 
 export const RAIZ = dirname(fileURLToPath(import.meta.url));
 const MANIFIESTO = '.salida.json';
 
+// Los scripts del sitio que cargan las páginas del sistema (spec 123, research R3): el build los copia tal cual.
+export const SCRIPTS = ['regional-pricing.js', 'offers-web.js', 'social-proof.js'];
+
 export const config = (raiz = RAIZ) => ({
   raiz, baseUrl: BASE, idiomas: IDIOMAS, idiomaPorDefecto: IDIOMA_POR_DEFECTO, documento, comunes: ['sitio/'],
+  scripts: SCRIPTS, cabecera: cabeceraSitio,
 });
 
 function listar(dir, base = dir) {

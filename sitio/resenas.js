@@ -62,3 +62,12 @@ export function conResenas(ctx, bloques) {
   }
   throw new Error(`[resenas] ${ctx.ruta} [${ctx.idioma}]: no hay nodo ${ID_APP} en el JSON-LD`);
 }
+
+// Para la pieza `resenas` del sistema (spec 123): las citas con sus textos de hoy.
+export function citas(ctx) {
+  const { t } = ctx;
+  return leerResenas(ctx.config.raiz).resenas.map((r) => {
+    const k = `testimonials.items.${r.clave}`;
+    return { texto: t(`${k}.quote`), autor: t(`${k}.author`), fecha: t(`${k}.date`) };
+  });
+}

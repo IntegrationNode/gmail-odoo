@@ -35,3 +35,9 @@ export function conFaqPage(ctx, bloques, nombre) {
   };
   return [...bloques.filter((b) => b['@type'] !== 'FAQPage'), faq];
 }
+
+// Para la pieza `preguntas` del sistema (spec 123): [[pregunta, respuesta]] con los textos de hoy.
+export function itemsPreguntas(ctx, nombre) {
+  const { t } = ctx;
+  return leerPreguntas(ctx.config.raiz, nombre).preguntas.map((p) => [t(p.q), t(p.a)]);
+}

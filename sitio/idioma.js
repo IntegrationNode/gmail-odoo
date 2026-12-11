@@ -1,11 +1,9 @@
 // El selector de idioma (research R5): los 7 enlaces van en el HTML, en el orden en…pl y sin el actual, con
 // la misma ruta relativa que calculaba el script de antes; el script se queda con abrir y cerrar.
 import { html, raw } from '@integrationnode/ui/html';
-import { IDIOMAS, IDIOMA_POR_DEFECTO, prefijo } from './prefijo.js';
+import { IDIOMAS, IDIOMA_POR_DEFECTO, prefijo, NOMBRES } from './prefijo.js';
 
-export const NOMBRES = {
-  en: 'English', es: 'Español', fr: 'Français', de: 'Deutsch', it: 'Italiano', pt: 'Português', nl: 'Nederlands', pl: 'Polski',
-};
+export { NOMBRES };
 
 export const enlacesIdioma = (ctx) => IDIOMAS.filter((l) => l !== ctx.idioma).map((l) => html`
                             <a href="${prefijo(ctx)}${l === IDIOMA_POR_DEFECTO ? '' : `${l}/`}${ctx.ruta}" role="menuitem" data-lang="${l}">${NOMBRES[l]}</a>`);

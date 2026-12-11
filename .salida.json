@@ -67,6 +67,7 @@
   "nl/team.html",
   "nl/user-guide.html",
   "odoo-gmail-plugin-alternative.html",
+  "offers-web.js",
   "pl/blog.html",
   "pl/blog/manage-odoo-contacts.html",
   "pl/blog/odoo-api-key-setup.html",
@@ -93,7 +94,9 @@
   "pt/privacy.html",
   "pt/team.html",
   "pt/user-guide.html",
+  "regional-pricing.js",
   "sitemap.xml",
+  "social-proof.js",
   "team.html",
   "user-guide.html"
 ]

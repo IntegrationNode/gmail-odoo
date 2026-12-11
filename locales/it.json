@@ -709,7 +709,14 @@
     "productShopify": "Integrazione Shopify",
     "currentLang": "IT",
     "menuOpen": "Apri menu",
-    "menuClose": "Chiudi menu"
+    "menuClose": "Chiudi menu",
+    "installShort": "Installa",
+    "menu": "Menu",
+    "menuBack": "Torna al menu",
+    "langLabel": "Lingua: {lang}",
+    "sections": "Sezioni dell'integrazione Gmail",
+    "outlook": "Outlook",
+    "services": "Servizi"
   },
   "hero": {
     "title": "Integrazione Odoo per Gmail",
@@ -1932,7 +1939,9 @@
     "odooTrademark": "Odoo è un marchio di Odoo S.A.",
     "moreIntegrations": "Altre integrazioni",
     "consultingServices": "Servizi di consulenza",
-    "copyright": "2025 IntegrationNode. Tutti i diritti riservati."
+    "copyright": "2025 IntegrationNode. Tutti i diritti riservati.",
+    "outlookWaitlist": "Outlook (lista d'attesa)",
+    "gmailColumn": "Gmail"
   },
   "blog": {
     "title": "Blog",

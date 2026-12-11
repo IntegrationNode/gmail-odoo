@@ -2,6 +2,10 @@
 // desde /gmail-odoo/ en producción.
 export const IDIOMAS = ['en', 'es', 'fr', 'de', 'it', 'pt', 'nl', 'pl'];
 export const IDIOMA_POR_DEFECTO = 'en';
+// El nombre de cada idioma escrito en su idioma (selector de idioma y menú ☰).
+export const NOMBRES = {
+  en: 'English', es: 'Español', fr: 'Français', de: 'Deutsch', it: 'Italiano', pt: 'Português', nl: 'Nederlands', pl: 'Polski',
+};
 export const BASE = 'https://integrationnode.com/gmail-odoo/';
 
 const profundidad = (ruta) => ruta.split('/').length - 1;
