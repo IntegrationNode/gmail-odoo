@@ -3,7 +3,7 @@
 // (los de la portada para la tarjeta de Plus y las preguntas). El JSON-LD es el de antes.
 import { precios as bloquePrecios, franjaTeam, tablaPrecios, preguntas, cierre } from '@integrationnode/ui/piezas';
 import { html } from '@integrationnode/ui/html';
-import { cabeceraGmail, pieGmail, tienda, UTM_SITIO } from '../sitio/marco.js';
+import { cabeceraGmail, pieGmail, tienda, UTM_SITIO, importeEn } from '../sitio/marco.js';
 import { metaDe } from '../sitio/cabecera-head.js';
 
 export const ruta = 'pricing.html';
@@ -158,7 +158,8 @@ export function cuerpo(ctx) {
     nombre: T('team.name'), texto: T('comparison.teamNote'),
     precio: { importe: plus, per: T('team.perSeatMonth'), anterior: T('previousPrice') },
     nota: team,
-    anual: { importe: P('pricing.plus.annualPrice'), lista: P('pricing.plus.annualPrice'), per: P('pricing.perAnual'), nota: html`${T('team.annualPerSeat')} ${T('team.badge')}. ${T('taxNote')}.` },
+    // El anual de Team, como el de Plus: tachado de 12 meses a precio de lista e insignia del ahorro anual (Laciel, 11-dic).
+    anual: { importe: P('pricing.plus.annualPrice'), lista: importeEn(ctx, 228), ancla: 'annualList', ahorroFijo: T('plus.save'), per: P('pricing.perAnual'), nota: html`${T('team.annualPerSeat')} ${T('team.badge')}. ${T('taxNote')}.` },
     ahorro: T('savePercent'),
     accion: { texto: T('team.ctaTeamPage'), href: ctx.enlace('team.html') },
   });

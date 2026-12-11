@@ -164,7 +164,10 @@
                 annualList: splitPrice(PLANS.plus.monthlyPrice * 12)
             },
             team: (function() {
-                var list = { perUser: splitPrice(PLANS.team.pricePerUser) };
+                // annualList: el anual por asiento medido como el de Plus, contra 12 meses a precio de lista ($228), para
+                // que la franja de Team de Precios y la tarjeta de Plus digan lo mismo (Laciel, 11-dic). Los tachados
+                // t1a… de la tabla de Team son otra cosa: el anual de cada tramo sin el descuento por país.
+                var list = { perUser: splitPrice(PLANS.team.pricePerUser), annualList: splitPrice(PLANS.team.pricePerUser * 12) };
                 PLANS.team.tiers.forEach(function(tier) {
                     list[tier.key + 'm'] = splitPrice(tier.monthly);
                     list[tier.key + 'a'] = splitPrice(tier.annual);
