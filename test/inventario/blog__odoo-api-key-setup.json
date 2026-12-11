@@ -68,8 +68,8 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/odoo-api-key-setup/navbar",
+        "blog/content/odoo-api-key-setup/footer_cta"
       ]
     },
     "en": {
@@ -139,8 +139,8 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/odoo-api-key-setup/navbar",
+        "blog/content/odoo-api-key-setup/footer_cta"
       ]
     },
     "es": {
@@ -210,8 +210,8 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/odoo-api-key-setup/navbar",
+        "blog/content/odoo-api-key-setup/footer_cta"
       ]
     },
     "fr": {
@@ -281,8 +281,8 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/odoo-api-key-setup/navbar",
+        "blog/content/odoo-api-key-setup/footer_cta"
       ]
     },
     "it": {
@@ -352,8 +352,8 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/odoo-api-key-setup/navbar",
+        "blog/content/odoo-api-key-setup/footer_cta"
       ]
     },
     "nl": {
@@ -423,8 +423,8 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/odoo-api-key-setup/navbar",
+        "blog/content/odoo-api-key-setup/footer_cta"
       ]
     },
     "pl": {
@@ -494,8 +494,8 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/odoo-api-key-setup/navbar",
+        "blog/content/odoo-api-key-setup/footer_cta"
       ]
     },
     "pt": {
@@ -565,8 +565,8 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/odoo-api-key-setup/navbar",
+        "blog/content/odoo-api-key-setup/footer_cta"
       ]
     }
   },

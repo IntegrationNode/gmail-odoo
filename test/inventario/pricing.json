@@ -159,11 +159,11 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "pricing_free",
-        "pricing_plus",
-        "pricing_cta_free",
-        "pricing_cta_plus"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/pricing_free",
+        "landing/web/site/pricing_plus",
+        "landing/web/site/pricing_cta_free",
+        "landing/web/site/pricing_cta_plus"
       ]
     },
     "en": {
@@ -324,11 +324,11 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "pricing_free",
-        "pricing_plus",
-        "pricing_cta_free",
-        "pricing_cta_plus"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/pricing_free",
+        "landing/web/site/pricing_plus",
+        "landing/web/site/pricing_cta_free",
+        "landing/web/site/pricing_cta_plus"
       ]
     },
     "es": {
@@ -489,11 +489,11 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "pricing_free",
-        "pricing_plus",
-        "pricing_cta_free",
-        "pricing_cta_plus"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/pricing_free",
+        "landing/web/site/pricing_plus",
+        "landing/web/site/pricing_cta_free",
+        "landing/web/site/pricing_cta_plus"
       ]
     },
     "fr": {
@@ -654,11 +654,11 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "pricing_free",
-        "pricing_plus",
-        "pricing_cta_free",
-        "pricing_cta_plus"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/pricing_free",
+        "landing/web/site/pricing_plus",
+        "landing/web/site/pricing_cta_free",
+        "landing/web/site/pricing_cta_plus"
       ]
     },
     "it": {
@@ -819,11 +819,11 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "pricing_free",
-        "pricing_plus",
-        "pricing_cta_free",
-        "pricing_cta_plus"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/pricing_free",
+        "landing/web/site/pricing_plus",
+        "landing/web/site/pricing_cta_free",
+        "landing/web/site/pricing_cta_plus"
       ]
     },
     "nl": {
@@ -984,11 +984,11 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "pricing_free",
-        "pricing_plus",
-        "pricing_cta_free",
-        "pricing_cta_plus"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/pricing_free",
+        "landing/web/site/pricing_plus",
+        "landing/web/site/pricing_cta_free",
+        "landing/web/site/pricing_cta_plus"
       ]
     },
     "pl": {
@@ -1149,11 +1149,11 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "pricing_free",
-        "pricing_plus",
-        "pricing_cta_free",
-        "pricing_cta_plus"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/pricing_free",
+        "landing/web/site/pricing_plus",
+        "landing/web/site/pricing_cta_free",
+        "landing/web/site/pricing_cta_plus"
       ]
     },
     "pt": {
@@ -1314,11 +1314,11 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "pricing_free",
-        "pricing_plus",
-        "pricing_cta_free",
-        "pricing_cta_plus"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/pricing_free",
+        "landing/web/site/pricing_plus",
+        "landing/web/site/pricing_cta_free",
+        "landing/web/site/pricing_cta_plus"
       ]
     }
   },

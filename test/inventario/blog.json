@@ -39,8 +39,8 @@
         "jsonld": []
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/blog_index/navbar",
+        "blog/content/blog_index/footer_cta"
       ]
     },
     "en": {
@@ -81,8 +81,8 @@
         "jsonld": []
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/blog_index/navbar",
+        "blog/content/blog_index/footer_cta"
       ]
     },
     "es": {
@@ -123,8 +123,8 @@
         "jsonld": []
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/blog_index/navbar",
+        "blog/content/blog_index/footer_cta"
       ]
     },
     "fr": {
@@ -165,8 +165,8 @@
         "jsonld": []
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/blog_index/navbar",
+        "blog/content/blog_index/footer_cta"
       ]
     },
     "it": {
@@ -207,8 +207,8 @@
         "jsonld": []
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/blog_index/navbar",
+        "blog/content/blog_index/footer_cta"
       ]
     },
     "nl": {
@@ -249,8 +249,8 @@
         "jsonld": []
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/blog_index/navbar",
+        "blog/content/blog_index/footer_cta"
       ]
     },
     "pl": {
@@ -291,8 +291,8 @@
         "jsonld": []
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/blog_index/navbar",
+        "blog/content/blog_index/footer_cta"
       ]
     },
     "pt": {
@@ -333,8 +333,8 @@
         "jsonld": []
       },
       "instalar": [
-        "navbar",
-        "footer_cta"
+        "blog/content/blog_index/navbar",
+        "blog/content/blog_index/footer_cta"
       ]
     }
   },

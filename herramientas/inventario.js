@@ -58,11 +58,17 @@ export function cabeza(html) {
   };
 }
 
-/** Los utm_content de los enlaces a la Chrome Web Store, en el orden del documento (null si no lleva). */
+/** Los enlaces a la Chrome Web Store, en el orden del documento, como «source/medium/campaign/content» de sus UTM
+ *  (docs/producto/utm-scheme.md: cada familia de páginas tiene sus tres primeros; el cuarto es la posición). */
 export function instalar(html) {
   const doc = leer(html);
   return [...recorrer(doc)].filter((n) => esElemento(n) && n.tagName === 'a' && (attr(n, 'href') || '').includes(TIENDA))
-    .map((a) => { try { return new URL(attr(a, 'href')).searchParams.get('utm_content'); } catch { return null; } });
+    .map((a) => {
+      try {
+        const q = new URL(attr(a, 'href')).searchParams;
+        return ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].map((k) => q.get(k) ?? '-').join('/');
+      } catch { return null; }
+    });
 }
 
 /** El inventario de una ruta: por idioma, su <head> y sus botones de instalar. */

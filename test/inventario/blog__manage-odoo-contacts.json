@@ -115,9 +115,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "inline_mention",
-        "footer_cta"
+        "blog/content/manage-odoo-contacts/navbar",
+        "blog/content/odoo_contacts_de/inline_mention",
+        "blog/content/odoo_contacts_de/footer_cta"
       ]
     },
     "en": {
@@ -234,9 +234,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "inline_mention",
-        "footer_cta"
+        "blog/content/manage-odoo-contacts/navbar",
+        "blog/content/odoo_contacts_en/inline_mention",
+        "blog/content/odoo_contacts_en/footer_cta"
       ]
     },
     "es": {
@@ -353,9 +353,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "inline_mention",
-        "footer_cta"
+        "blog/content/manage-odoo-contacts/navbar",
+        "blog/content/odoo_contacts_es/inline_mention",
+        "blog/content/odoo_contacts_es/footer_cta"
       ]
     },
     "fr": {
@@ -472,9 +472,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "inline_mention",
-        "footer_cta"
+        "blog/content/manage-odoo-contacts/navbar",
+        "blog/content/odoo_contacts_fr/inline_mention",
+        "blog/content/odoo_contacts_fr/footer_cta"
       ]
     },
     "it": {
@@ -591,9 +591,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "inline_mention",
-        "footer_cta"
+        "blog/content/manage-odoo-contacts/navbar",
+        "blog/content/odoo_contacts_it/inline_mention",
+        "blog/content/odoo_contacts_it/footer_cta"
       ]
     },
     "nl": {
@@ -710,9 +710,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "inline_mention",
-        "footer_cta"
+        "blog/content/manage-odoo-contacts/navbar",
+        "blog/content/odoo_contacts_nl/inline_mention",
+        "blog/content/odoo_contacts_nl/footer_cta"
       ]
     },
     "pl": {
@@ -829,9 +829,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "inline_mention",
-        "footer_cta"
+        "blog/content/manage-odoo-contacts/navbar",
+        "blog/content/odoo_contacts_pl/inline_mention",
+        "blog/content/odoo_contacts_pl/footer_cta"
       ]
     },
     "pt": {
@@ -948,9 +948,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "inline_mention",
-        "footer_cta"
+        "blog/content/manage-odoo-contacts/navbar",
+        "blog/content/odoo_contacts_pt/inline_mention",
+        "blog/content/odoo_contacts_pt/footer_cta"
       ]
     }
   },

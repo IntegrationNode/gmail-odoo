@@ -39,7 +39,7 @@
         "jsonld": []
       },
       "instalar": [
-        "privacy_navbar"
+        "landing/web/site/privacy_navbar"
       ]
     },
     "en": {
@@ -80,7 +80,7 @@
         "jsonld": []
       },
       "instalar": [
-        "privacy_navbar"
+        "landing/web/site/privacy_navbar"
       ]
     },
     "es": {
@@ -121,7 +121,7 @@
         "jsonld": []
       },
       "instalar": [
-        "privacy_navbar"
+        "landing/web/site/privacy_navbar"
       ]
     },
     "fr": {
@@ -162,7 +162,7 @@
         "jsonld": []
       },
       "instalar": [
-        "privacy_navbar"
+        "landing/web/site/privacy_navbar"
       ]
     },
     "it": {
@@ -203,7 +203,7 @@
         "jsonld": []
       },
       "instalar": [
-        "privacy_navbar"
+        "landing/web/site/privacy_navbar"
       ]
     },
     "nl": {
@@ -244,7 +244,7 @@
         "jsonld": []
       },
       "instalar": [
-        "privacy_navbar"
+        "landing/web/site/privacy_navbar"
       ]
     },
     "pl": {
@@ -285,7 +285,7 @@
         "jsonld": []
       },
       "instalar": [
-        "privacy_navbar"
+        "landing/web/site/privacy_navbar"
       ]
     },
     "pt": {
@@ -326,7 +326,7 @@
         "jsonld": []
       },
       "instalar": [
-        "privacy_navbar"
+        "landing/web/site/privacy_navbar"
       ]
     }
   },

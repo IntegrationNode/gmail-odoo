@@ -99,9 +99,9 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "team_page",
-        "team_page"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/team_page",
+        "landing/web/site/team_page"
       ]
     },
     "en": {
@@ -202,9 +202,9 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "team_page",
-        "team_page"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/team_page",
+        "landing/web/site/team_page"
       ]
     },
     "es": {
@@ -305,9 +305,9 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "team_page",
-        "team_page"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/team_page",
+        "landing/web/site/team_page"
       ]
     },
     "fr": {
@@ -408,9 +408,9 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "team_page",
-        "team_page"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/team_page",
+        "landing/web/site/team_page"
       ]
     },
     "it": {
@@ -511,9 +511,9 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "team_page",
-        "team_page"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/team_page",
+        "landing/web/site/team_page"
       ]
     },
     "nl": {
@@ -614,9 +614,9 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "team_page",
-        "team_page"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/team_page",
+        "landing/web/site/team_page"
       ]
     },
     "pl": {
@@ -717,9 +717,9 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "team_page",
-        "team_page"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/team_page",
+        "landing/web/site/team_page"
       ]
     },
     "pt": {
@@ -820,9 +820,9 @@
         ]
       },
       "instalar": [
-        "pricing_navbar",
-        "team_page",
-        "team_page"
+        "landing/web/site/pricing_navbar",
+        "landing/web/site/team_page",
+        "landing/web/site/team_page"
       ]
     }
   },

@@ -267,12 +267,12 @@
         ]
       },
       "instalar": [
-        "home_navbar",
-        "home_hero",
-        "home_hero_badge",
-        "home_howitworks",
-        "home_pricing_free",
-        "home_pricing_plus"
+        "landing/web/site/home_navbar",
+        "landing/web/site/home_hero",
+        "landing/web/site/home_hero_badge",
+        "landing/web/site/home_howitworks",
+        "landing/web/site/home_pricing_free",
+        "landing/web/site/home_pricing_plus"
       ]
     },
     "en": {
@@ -541,12 +541,12 @@
         ]
       },
       "instalar": [
-        "home_navbar",
-        "home_hero",
-        "home_hero_badge",
-        "home_howitworks",
-        "home_pricing_free",
-        "home_pricing_plus"
+        "landing/web/site/home_navbar",
+        "landing/web/site/home_hero",
+        "landing/web/site/home_hero_badge",
+        "landing/web/site/home_howitworks",
+        "landing/web/site/home_pricing_free",
+        "landing/web/site/home_pricing_plus"
       ]
     },
     "es": {
@@ -815,12 +815,12 @@
         ]
       },
       "instalar": [
-        "home_navbar",
-        "home_hero",
-        "home_hero_badge",
-        "home_howitworks",
-        "home_pricing_free",
-        "home_pricing_plus"
+        "landing/web/site/home_navbar",
+        "landing/web/site/home_hero",
+        "landing/web/site/home_hero_badge",
+        "landing/web/site/home_howitworks",
+        "landing/web/site/home_pricing_free",
+        "landing/web/site/home_pricing_plus"
       ]
     },
     "fr": {
@@ -1089,12 +1089,12 @@
         ]
       },
       "instalar": [
-        "home_navbar",
-        "home_hero",
-        "home_hero_badge",
-        "home_howitworks",
-        "home_pricing_free",
-        "home_pricing_plus"
+        "landing/web/site/home_navbar",
+        "landing/web/site/home_hero",
+        "landing/web/site/home_hero_badge",
+        "landing/web/site/home_howitworks",
+        "landing/web/site/home_pricing_free",
+        "landing/web/site/home_pricing_plus"
       ]
     },
     "it": {
@@ -1363,12 +1363,12 @@
         ]
       },
       "instalar": [
-        "home_navbar",
-        "home_hero",
-        "home_hero_badge",
-        "home_howitworks",
-        "home_pricing_free",
-        "home_pricing_plus"
+        "landing/web/site/home_navbar",
+        "landing/web/site/home_hero",
+        "landing/web/site/home_hero_badge",
+        "landing/web/site/home_howitworks",
+        "landing/web/site/home_pricing_free",
+        "landing/web/site/home_pricing_plus"
       ]
     },
     "nl": {
@@ -1637,12 +1637,12 @@
         ]
       },
       "instalar": [
-        "home_navbar",
-        "home_hero",
-        "home_hero_badge",
-        "home_howitworks",
-        "home_pricing_free",
-        "home_pricing_plus"
+        "landing/web/site/home_navbar",
+        "landing/web/site/home_hero",
+        "landing/web/site/home_hero_badge",
+        "landing/web/site/home_howitworks",
+        "landing/web/site/home_pricing_free",
+        "landing/web/site/home_pricing_plus"
       ]
     },
     "pl": {
@@ -1911,12 +1911,12 @@
         ]
       },
       "instalar": [
-        "home_navbar",
-        "home_hero",
-        "home_hero_badge",
-        "home_howitworks",
-        "home_pricing_free",
-        "home_pricing_plus"
+        "landing/web/site/home_navbar",
+        "landing/web/site/home_hero",
+        "landing/web/site/home_hero_badge",
+        "landing/web/site/home_howitworks",
+        "landing/web/site/home_pricing_free",
+        "landing/web/site/home_pricing_plus"
       ]
     },
     "pt": {
@@ -2185,12 +2185,12 @@
         ]
       },
       "instalar": [
-        "home_navbar",
-        "home_hero",
-        "home_hero_badge",
-        "home_howitworks",
-        "home_pricing_free",
-        "home_pricing_plus"
+        "landing/web/site/home_navbar",
+        "landing/web/site/home_hero",
+        "landing/web/site/home_hero_badge",
+        "landing/web/site/home_howitworks",
+        "landing/web/site/home_pricing_free",
+        "landing/web/site/home_pricing_plus"
       ]
     }
   },

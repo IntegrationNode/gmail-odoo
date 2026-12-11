@@ -125,9 +125,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "card",
-        "footer_cta"
+        "comparison/content/vs_appsscript/navbar",
+        "comparison/content/vs_appsscript/card",
+        "comparison/content/vs_appsscript/footer_cta"
       ]
     },
     "en": {
@@ -254,9 +254,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "card",
-        "footer_cta"
+        "comparison/content/vs_appsscript/navbar",
+        "comparison/content/vs_appsscript/card",
+        "comparison/content/vs_appsscript/footer_cta"
       ]
     },
     "es": {
@@ -383,9 +383,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "card",
-        "footer_cta"
+        "comparison/content/vs_appsscript/navbar",
+        "comparison/content/vs_appsscript/card",
+        "comparison/content/vs_appsscript/footer_cta"
       ]
     },
     "fr": {
@@ -512,9 +512,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "card",
-        "footer_cta"
+        "comparison/content/vs_appsscript/navbar",
+        "comparison/content/vs_appsscript/card",
+        "comparison/content/vs_appsscript/footer_cta"
       ]
     },
     "it": {
@@ -641,9 +641,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "card",
-        "footer_cta"
+        "comparison/content/vs_appsscript/navbar",
+        "comparison/content/vs_appsscript/card",
+        "comparison/content/vs_appsscript/footer_cta"
       ]
     },
     "nl": {
@@ -770,9 +770,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "card",
-        "footer_cta"
+        "comparison/content/vs_appsscript/navbar",
+        "comparison/content/vs_appsscript/card",
+        "comparison/content/vs_appsscript/footer_cta"
       ]
     },
     "pl": {
@@ -899,9 +899,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "card",
-        "footer_cta"
+        "comparison/content/vs_appsscript/navbar",
+        "comparison/content/vs_appsscript/card",
+        "comparison/content/vs_appsscript/footer_cta"
       ]
     },
     "pt": {
@@ -1028,9 +1028,9 @@
         ]
       },
       "instalar": [
-        "navbar",
-        "card",
-        "footer_cta"
+        "comparison/content/vs_appsscript/navbar",
+        "comparison/content/vs_appsscript/card",
+        "comparison/content/vs_appsscript/footer_cta"
       ]
     }
   },

@@ -127,7 +127,7 @@
         ]
       },
       "instalar": [
-        "userguide_navbar"
+        "landing/web/site/userguide_navbar"
       ]
     },
     "en": {
@@ -256,7 +256,7 @@
         ]
       },
       "instalar": [
-        "userguide_navbar"
+        "landing/web/site/userguide_navbar"
       ]
     },
     "es": {
@@ -385,7 +385,7 @@
         ]
       },
       "instalar": [
-        "userguide_navbar"
+        "landing/web/site/userguide_navbar"
       ]
     },
     "fr": {
@@ -514,7 +514,7 @@
         ]
       },
       "instalar": [
-        "userguide_navbar"
+        "landing/web/site/userguide_navbar"
       ]
     },
     "it": {
@@ -643,7 +643,7 @@
         ]
       },
       "instalar": [
-        "userguide_navbar"
+        "landing/web/site/userguide_navbar"
       ]
     },
     "nl": {
@@ -772,7 +772,7 @@
         ]
       },
       "instalar": [
-        "userguide_navbar"
+        "landing/web/site/userguide_navbar"
       ]
     },
     "pl": {
@@ -901,7 +901,7 @@
         ]
       },
       "instalar": [
-        "userguide_navbar"
+        "landing/web/site/userguide_navbar"
       ]
     },
     "pt": {
@@ -1030,7 +1030,7 @@
         ]
       },
       "instalar": [
-        "userguide_navbar"
+        "landing/web/site/userguide_navbar"
       ]
     }
   },
