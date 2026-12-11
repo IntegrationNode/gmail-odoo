@@ -97,3 +97,78 @@ for (const caso of CASOS.filter((c) => !solo || c.ruta === solo || c.luego === s
     expect(visto).toEqual(JSON.parse(readFileSync(fichero, 'utf8')));
   });
 }
+
+// La encuesta de desinstalación (spec 123, T058): lo que envía al Google Form, los eventos de PostHog, el idioma y lo
+// que enseña al final, en la página escrita a mano de main y en la del sistema. Se maneja por los textos visibles
+// (las etiquetas y el botón), que son los mismos en las dos: los ids y las clases cambian.
+const UUID = '12345678-1234-4123-8123-123456789abc';
+const CONTEXTO = `v=1.0.3.0&p=plus&s=logged&i=2026-11-20&ov=17.0&oe=e&h=odoo.com&a=${UUID}`;
+const ENCUESTA_URL = `${urlDe('uninstall/index.html', 'en')}`;
+const CASOS_ENCUESTA = [
+  { nombre: 'encuesta-en-con-datos', hash: `#${CONTEXTO}&l=en`, locale: 'en-US', motivos: ["It's too expensive", 'Other:'], otro: '  Moved to Outlook  ', mejorar: 'Outlook support' },
+  { nombre: 'encuesta-es-faltan-y-envia', hash: `#${CONTEXTO}&l=es`, locale: 'es-ES', vacio: true, motivos: ['Le faltan funciones que necesito'], mejorar: '   Más secciones   ' },
+  { nombre: 'encuesta-l-de-navegador-es', hash: '#l=de', locale: 'es-ES', motivos: ['Sie verlangsamt Gmail'], mejorar: 'Schneller' },
+  { nombre: 'encuesta-sin-fragmento', hash: '', locale: 'en-US', motivos: ['I was just trying it out'], mejorar: 'Nothing', version: '18.0 Community', uso: 'Less than a week' },
+  { nombre: 'encuesta-formulario-caido', hash: `#${CONTEXTO}&l=en`, locale: 'en-US', caido: true, motivos: ['It slows down Gmail'], mejorar: 'Speed' },
+];
+
+/** Lo que se ve: el idioma, el título, los errores y los mensajes de estado visibles. */
+const vistaEncuesta = (page) => page.evaluate(() => {
+  const visible = (e) => !!(e.offsetParent || e.getClientRects().length) && getComputedStyle(e).visibility !== 'hidden';
+  const textos = (sel) => [...document.querySelectorAll(sel)].filter(visible).map((e) => e.textContent.trim()).filter(Boolean);
+  return {
+    lang: document.documentElement.lang, titulo: document.title, h1: document.querySelector('h1').textContent.trim(),
+    errores: textos('[id$="-error"]:not([hidden])'), estado: textos('[role="status"]'),
+    preguntaVersion: [...document.querySelectorAll('input[name="odoo-version"]')].some(visible),
+    preguntaUso: [...document.querySelectorAll('input[name="usage"]')].some((e) => visible(e) || visible(e.closest('label'))),
+  };
+});
+
+for (const caso of CASOS_ENCUESTA.filter(() => !solo || solo === 'uninstall/index.html')) {
+  test.describe(() => {
+    test.use({ locale: caso.locale });
+    test(`contratos ${caso.nombre}`, async ({ page, context }) => {
+      const form = []; const posthog = [];
+      await context.route('**/*', async (ruta) => {
+        const url = new URL(ruta.request().url());
+        if (url.hostname === 'docs.google.com') {
+          form.push([...new URLSearchParams(ruta.request().postData() || '')].map(([k, v]) => `${k}=${v}`));
+          return caso.caido ? ruta.abort() : ruta.fulfill({ status: 200, body: '' });
+        }
+        if (url.hostname === 'eu.i.posthog.com') {
+          const { event, distinct_id: id, properties } = JSON.parse(ruta.request().postData());
+          posthog.push({ event, id, properties });
+          return ruta.fulfill({ status: 200, body: '1' });
+        }
+        return ruta.fallback();
+      });
+      await abrir(page, `${ENCUESTA_URL}${caso.hash}`);
+      await page.waitForTimeout(500);
+      const enviar = page.getByRole('button', { name: /^(Send|Enviar|Senden)$/ });
+      const r = { inicio: await vistaEncuesta(page) };
+      if (caso.vacio) {
+        await enviar.click();
+        await page.waitForTimeout(500);
+        r.faltan = await vistaEncuesta(page);
+      }
+      for (const m of caso.motivos) await page.getByText(m, { exact: true }).click();
+      if (caso.otro) await page.getByRole('textbox', { name: /^(Other reason|Otro motivo)$/ }).fill(caso.otro);
+      await page.locator('textarea[name="improve"]').fill(caso.mejorar);
+      if (caso.version) await page.locator('input[name="odoo-version"]').fill(caso.version);
+      if (caso.uso) await page.getByText(caso.uso, { exact: true }).click();
+      await enviar.click();
+      await page.waitForTimeout(1500);
+      r.final = await vistaEncuesta(page);
+      r.form = form;
+      r.posthog = posthog;
+      const fichero = join(DIR, `${caso.nombre}.json`);
+      if (grabando) {
+        mkdirSync(DIR, { recursive: true });
+        writeFileSync(fichero, `${JSON.stringify(r, null, 2)}\n`);
+        return;
+      }
+      expect(existsSync(fichero), `falta el inventario de ${caso.nombre} (check:design -- inventario)`).toBe(true);
+      expect(r).toEqual(JSON.parse(readFileSync(fichero, 'utf8')));
+    });
+  });
+}
