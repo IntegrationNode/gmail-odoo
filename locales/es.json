@@ -310,7 +310,8 @@
       "feature3": "20 % menos desde 5 asientos y 28 % desde 10",
       "cta": "Prueba Gratis 14 Días",
       "perSeatMonth": "/asiento/mes",
-      "ctaTeamPage": "Ver el plan de equipo"
+      "ctaTeamPage": "Ver el plan de equipo",
+      "annualPerSeat": "Anual, por asiento."
     },
     "comparison": {
       "title": "Comparación Detallada de Funciones",
@@ -337,14 +338,19 @@
       "autoLogging": "Registro automático de hilos de Gmail (beta privada)",
       "multiCompany": "Soporte multi-empresa",
       "customQuoteLevels": "Profundidad de citas configurable al registrar",
-      "allRecords": "Todos"
+      "allRecords": "Todos",
+      "included": "Incluido",
+      "notIncluded": "No incluido"
     },
     "cta": {
       "title": "¿Listo para potenciar tu flujo Gmail-Odoo?",
       "subtitle": "Empieza con nuestro plan Gratis y actualiza cuando necesites funciones avanzadas.",
       "getStarted": "Empezar Gratis",
       "upgrade": "Actualizar a PLUS"
-    }
+    },
+    "monthly": "Mensual",
+    "annualToggle": "Anual · 20 % menos",
+    "faqTrialQ": "¿Hay prueba gratuita de Plus?"
   },
   "teamPage": {
     "hero": {

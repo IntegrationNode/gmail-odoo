@@ -896,7 +896,8 @@
       "feature3": "20 % de moins dès 5 sièges et 28 % dès 10",
       "cta": "Essai Gratuit de 14 Jours",
       "perSeatMonth": "/siège/mois",
-      "ctaTeamPage": "Voir l’offre équipe"
+      "ctaTeamPage": "Voir l’offre équipe",
+      "annualPerSeat": "Annuel, par siège."
     },
     "comparison": {
       "title": "Comparaison détaillée des fonctionnalités",
@@ -923,14 +924,19 @@
       "autoLogging": "Enregistrement automatique des fils Gmail (bêta privée)",
       "multiCompany": "Support multi-entreprises",
       "customQuoteLevels": "Profondeur de citation personnalisable",
-      "allRecords": "Tous"
+      "allRecords": "Tous",
+      "included": "Inclus",
+      "notIncluded": "Non inclus"
     },
     "cta": {
       "title": "Prêt à booster votre workflow Gmail-Odoo ?",
       "subtitle": "Commencez avec notre plan Gratuit et passez à la version supérieure quand vous avez besoin de fonctionnalités avancées.",
       "getStarted": "Commencer gratuitement",
       "upgrade": "Passer à PLUS"
-    }
+    },
+    "monthly": "Mensuel",
+    "annualToggle": "Annuel · 20 % de moins",
+    "faqTrialQ": "Y a-t-il un essai gratuit de Plus ?"
   },
   "teamPage": {
     "hero": {

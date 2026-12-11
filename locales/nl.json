@@ -896,7 +896,8 @@
       "feature3": "20% minder vanaf 5 plekken en 28% vanaf 10",
       "cta": "14 Dagen Gratis Proberen",
       "perSeatMonth": "/plek/maand",
-      "ctaTeamPage": "Bekijk het teamabonnement"
+      "ctaTeamPage": "Bekijk het teamabonnement",
+      "annualPerSeat": "Jaarlijks, per plek."
     },
     "comparison": {
       "title": "Gedetailleerde Functievergelijking",
@@ -923,14 +924,19 @@
       "autoLogging": "Automatisch vastleggen van Gmail-conversaties (privébèta)",
       "multiCompany": "Multi-company ondersteuning",
       "customQuoteLevels": "Aanpasbare quote-diepte bij loggen",
-      "allRecords": "Alle"
+      "allRecords": "Alle",
+      "included": "Inbegrepen",
+      "notIncluded": "Niet inbegrepen"
     },
     "cta": {
       "title": "Klaar om uw Gmail-Odoo workflow te versnellen?",
       "subtitle": "Begin met ons Gratis abonnement en upgrade wanneer u geavanceerde functies nodig heeft.",
       "getStarted": "Gratis Beginnen",
       "upgrade": "Upgraden naar PLUS"
-    }
+    },
+    "monthly": "Maandelijks",
+    "annualToggle": "Jaarlijks · 20% minder",
+    "faqTrialQ": "Is er een gratis proefperiode voor Plus?"
   },
   "teamPage": {
     "hero": {
