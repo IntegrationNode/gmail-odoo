@@ -1,1496 +1,416 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historique des versions - Intégration Odoo pour Gmail</title>
+<meta name="description" content="Historique des versions et mises à jour de l&#39;extension Intégration Odoo pour Gmail. Suivez les nouvelles fonctionnalités, améliorations et corrections.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://integrationnode.com/gmail-odoo/fr/changelog.html">
+<link rel="alternate" hreflang="en" href="https://integrationnode.com/gmail-odoo/changelog.html"><link rel="alternate" hreflang="es" href="https://integrationnode.com/gmail-odoo/es/changelog.html"><link rel="alternate" hreflang="fr" href="https://integrationnode.com/gmail-odoo/fr/changelog.html"><link rel="alternate" hreflang="de" href="https://integrationnode.com/gmail-odoo/de/changelog.html"><link rel="alternate" hreflang="it" href="https://integrationnode.com/gmail-odoo/it/changelog.html"><link rel="alternate" hreflang="pt" href="https://integrationnode.com/gmail-odoo/pt/changelog.html"><link rel="alternate" hreflang="nl" href="https://integrationnode.com/gmail-odoo/nl/changelog.html"><link rel="alternate" hreflang="pl" href="https://integrationnode.com/gmail-odoo/pl/changelog.html">
+<link rel="alternate" hreflang="x-default" href="https://integrationnode.com/gmail-odoo/changelog.html">
+<meta property="og:type" content="article"><meta property="og:url" content="https://integrationnode.com/gmail-odoo/fr/changelog.html"><meta property="og:title" content="Historique des versions - Intégration Odoo pour Gmail"><meta property="og:description" content="Historique des versions et mises à jour. Suivez les nouvelles fonctionnalités, améliorations et corrections."><meta property="og:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png"><meta property="og:site_name" content="Odoo Integration for Gmail">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Historique des versions - Intégration Odoo pour Gmail"><meta name="twitter:description" content="Historique des versions et mises à jour. Suivez les nouvelles fonctionnalités, améliorations et corrections."><meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
 
-      gtag('config', 'G-0YPS5MV3D6');
-    </script>
-    <!-- Ahrefs Analytics -->
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="nVghWS1eMCEwMEz5xTbG+Q" async></script>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Historique des versions et mises à jour de l&#39;extension Intégration Odoo pour Gmail. Suivez les nouvelles fonctionnalités, améliorations et corrections.">
-    <meta name="robots" content="index, follow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-0YPS5MV3D6');</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="nVghWS1eMCEwMEz5xTbG+Q" async></script>
+<link rel="icon" type="image/png" href="../favicon.png">
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://integrationnode.com/gmail-odoo/fr/changelog.html">
 
-    <!-- Hreflang -->
-    <link rel="alternate" hreflang="en" href="https://integrationnode.com/gmail-odoo/changelog.html">
-    <link rel="alternate" hreflang="es" href="https://integrationnode.com/gmail-odoo/es/changelog.html">
-    <link rel="alternate" hreflang="fr" href="https://integrationnode.com/gmail-odoo/fr/changelog.html">
-    <link rel="alternate" hreflang="de" href="https://integrationnode.com/gmail-odoo/de/changelog.html">
-    <link rel="alternate" hreflang="it" href="https://integrationnode.com/gmail-odoo/it/changelog.html">
-    <link rel="alternate" hreflang="pt" href="https://integrationnode.com/gmail-odoo/pt/changelog.html">
-    <link rel="alternate" hreflang="nl" href="https://integrationnode.com/gmail-odoo/nl/changelog.html">
-    <link rel="alternate" hreflang="pl" href="https://integrationnode.com/gmail-odoo/pl/changelog.html">
-    <link rel="alternate" hreflang="x-default" href="https://integrationnode.com/gmail-odoo/changelog.html">
+<link rel="stylesheet" href="/gmail-odoo/assets/ui/sitio.d8772562.css">
+<link rel="preload" href="/gmail-odoo/assets/ui/inter-latin.88a44ee5.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!(window.CSS&&CSS.supports('animation-trigger: --t play-forwards')&&CSS.supports('timeline-trigger: --t view()'))){var s=document.createElement('script');s.src="/gmail-odoo/assets/ui/movimiento.502fb3da.js";document.head.appendChild(s)}</script>
+<script defer src="/gmail-odoo/assets/ui/interaccion.2e07cf50.js"></script>
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://integrationnode.com/gmail-odoo/fr/changelog.html">
-    <meta property="og:title" content="Historique des versions - Intégration Odoo pour Gmail">
-    <meta property="og:description" content="Historique des versions et mises à jour. Suivez les nouvelles fonctionnalités, améliorations et corrections.">
-    <meta property="og:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
-    <meta property="og:site_name" content="Odoo Integration for Gmail">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Historique des versions - Intégration Odoo pour Gmail">
-    <meta name="twitter:description" content="Historique des versions et mises à jour. Suivez les nouvelles fonctionnalités, améliorations et corrections.">
-    <meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
-
-    <title>Historique des versions - Intégration Odoo pour Gmail</title>
-    <link rel="icon" type="image/png" href="../favicon.png">
-    <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css?v=5874035b">
-    <style>
-        .changelog-page {
-            padding: var(--spacing-xl) 0;
-            background: var(--color-bg);
-            min-height: 70vh;
-        }
-
-        .changelog-header {
-            text-align: center;
-            margin-bottom: var(--spacing-lg);
-        }
-
-        .changelog-header h1 {
-            margin-bottom: var(--spacing-xs);
-        }
-
-        .changelog-header p {
-            color: var(--color-text-light);
-            font-size: 1.125rem;
-        }
-
-        .release-list {
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .release {
-            background: white;
-            border-radius: var(--radius-lg);
-            padding: var(--spacing-md);
-            margin-bottom: var(--spacing-md);
-            border: 1px solid var(--color-border);
-            box-shadow: var(--shadow-sm);
-            transition: all var(--transition-base);
-        }
-
-        .release:hover {
-            box-shadow: var(--shadow-lg);
-            transform: translateY(-2px);
-        }
-
-        .release-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: var(--spacing-sm);
-            padding-bottom: var(--spacing-sm);
-            border-bottom: 2px solid var(--color-border);
-        }
-
-        .version-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: var(--color-primary);
-            color: white;
-            padding: 0.5rem 1rem;
-            border-radius: var(--radius-md);
-            font-weight: 600;
-            font-size: 1.125rem;
-        }
-
-        .version-badge .material-symbols-outlined {
-            font-size: 20px;
-            font-variation-settings:
-                'FILL' 1,
-                'wght' 400,
-                'GRAD' 0,
-                'opsz' 20;
-        }
-
-        .release-date {
-            color: var(--color-text-light);
-            font-size: 0.875rem;
-            font-weight: 500;
-        }
-
-        .release-content h3 {
-            color: var(--color-primary);
-            font-size: 1rem;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            margin-top: var(--spacing-sm);
-            margin-bottom: var(--spacing-xs);
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .release-content h3 .material-symbols-outlined {
-            font-size: 20px;
-            font-variation-settings:
-                'FILL' 1,
-                'wght' 400,
-                'GRAD' 0,
-                'opsz' 20;
-        }
-
-        .release-content ul {
-            margin-left: 1.5rem;
-            margin-bottom: var(--spacing-sm);
-        }
-
-        .release-content li {
-            margin-bottom: 0.5rem;
-            color: var(--color-text);
-            line-height: 1.6;
-        }
-
-        .release-content li strong {
-            color: var(--color-text);
-        }
-
-        .badge-new {
-            display: inline-block;
-            background: var(--color-badge);
-            color: var(--color-badge-text);
-            padding: 0.125rem 0.5rem;
-            border-radius: 8px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            margin-left: 0.5rem;
-            text-transform: uppercase;
-        }
-
-        .badge-fixed {
-            display: inline-block;
-            background: #DCFCE7;
-            color: #166534;
-            padding: 0.125rem 0.5rem;
-            border-radius: 8px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            margin-left: 0.5rem;
-            text-transform: uppercase;
-        }
-
-        .badge-improved {
-            display: inline-block;
-            background: #FEF3C7;
-            color: #92400E;
-            padding: 0.125rem 0.5rem;
-            border-radius: 8px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            margin-left: 0.5rem;
-            text-transform: uppercase;
-        }
-
-        .subscription-notice {
-            background: var(--color-bg-highlight);
-            border-left: 4px solid var(--color-primary);
-            padding: var(--spacing-sm);
-            border-radius: var(--radius-sm);
-            margin-top: var(--spacing-xs);
-            font-size: 0.875rem;
-            color: var(--color-text-light);
-        }
-
-        .subscription-notice strong {
-            color: var(--color-primary);
-        }
-
-        @media (max-width: 768px) {
-            .release-header {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: var(--spacing-xs);
-            }
-
-            .changelog-header h1 {
-                font-size: 2rem;
-            }
-        }
-    </style>
-
-    <script defer src="../nav-menu.js"></script>
 </head>
-<body>
-    <!-- Header with Navigation -->
-    <header class="pricing-header">
-        <div class="container">
-            <nav class="nav">
-                <a href="https://integrationnode.com/" class="logo">IntegrationNode</a>
-                <div class="nav-links">
-                    <a href="./#features">Fonctionnalités</a>
-                    <a href="pricing.html">Tarifs</a>
-                    <a href="user-guide.html">Guide</a>
-                    <a href="blog.html">Blog</a>
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=changelog_navbar" target="_blank" class="btn btn-sm btn-primary">Installer</a>
-                    <div class="product-dropdown" id="product-dropdown">
-                        <button class="product-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">swap_horiz</span>
-                            <span>Produits</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="product-menu" role="menu">
-                            <a class="product-item is-current" aria-current="true" href="./">Intégration Gmail</a>
-                            <a class="product-item" role="menuitem" href="https://integrationnode.com/shopify-odoo/">Intégration Shopify</a>
-                        </div>
-                    </div>
-                    <div class="lang-dropdown" id="lang-dropdown">
-                        <button class="lang-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">language</span>
-                            <span class="lang-current">FR</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="lang-menu" role="menu">
-                            <a href="../changelog.html" role="menuitem" data-lang="en">English</a>
-                            <a href="../es/changelog.html" role="menuitem" data-lang="es">Español</a>
-                            <a href="../de/changelog.html" role="menuitem" data-lang="de">Deutsch</a>
-                            <a href="../it/changelog.html" role="menuitem" data-lang="it">Italiano</a>
-                            <a href="../pt/changelog.html" role="menuitem" data-lang="pt">Português</a>
-                            <a href="../nl/changelog.html" role="menuitem" data-lang="nl">Nederlands</a>
-                            <a href="../pl/changelog.html" role="menuitem" data-lang="pl">Polski</a>
-                        </div>
-                    </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
-                            aria-label="Ouvrir le menu" data-label-close="Fermer le menu">
-                        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
-                    </button>
-                </div>
-            </nav>
-        </div>
-    </header>
-
-    
-    <main>
-
-    <!-- Changelog Content -->
-    <section class="changelog-page">
-        <div class="container">
-            <div class="changelog-header">
-                <h1>Historique des versions</h1>
-                <p>Suivez les nouvelles fonctionnalités, améliorations et corrections dans chaque version</p>
-            </div>
-
-            <div class="release-list">
-
-                <!-- Version 1.0.4.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 1.0.4.0
-                        </div>
-                        <div class="release-date">December 12, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Moins de requêtes à Odoo à l&#39;ouverture d&#39;un e-mail</strong> - <span>Ouvrir un e-mail envoie désormais moins de requêtes à Odoo : le panneau travaille moins à chaque fois.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Les montants échus, identiques dans toutes les versions d&#39;Odoo</strong> - <span>Sur Odoo 20 et les dernières versions d&#39;Odoo Online, la section des paiements ne compte plus comme échues les factures que votre service comptable a retirées des relances, comme dans les versions précédentes.</span></li>
-                            <li><strong>Votre société est conservée quand vous changez de clé API</strong> - <span>Coller ou changer votre clé API dans Paramètres conserve le sélecteur de société et la société dans laquelle vous travailliez. Changer de société ou de plan avec le formulaire de reconnexion ouvert ne bloque plus le panneau en chargement.</span></li>
-                            <li><strong>L&#39;enregistrement automatique (bêta) n&#39;oublie aucune réponse</strong> - <span>Si Odoo est indisponible un moment ou si vous vous absentez plusieurs jours, les réponses de vos fils liés sont enregistrées dès qu&#39;Odoo revient, au lieu d&#39;être ignorées.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 1.0.3.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 1.0.3.0
-                        </div>
-                        <div class="release-date">December 5, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Choisissez le projet en créant une tâche</strong> - <span>Le + de la section Tâches ouvre « Créer une tâche dans… » : le dernier projet utilisé, vos favoris dans Odoo, une recherche pour n’importe quel autre, ou sans projet (privée).</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Quand votre base de données odoo.com expire</strong> - <span>Si votre base de données Odoo Online a expiré (par exemple à la fin de l’essai gratuit) ou a été suspendue, le panneau vous le dit et vous propose un bouton pour ouvrir Odoo, au lieu d’une erreur.</span></li>
-                            <li><strong>Se connecter dans ce navigateur</strong> - <span>Si Chrome a apporté votre connexion depuis un autre ordinateur, le panneau vous indique que ce navigateur a encore besoin d’accéder à votre Odoo, et le demande en un clic.</span></li>
-                            <li><strong>Un statut Plus plus clair</strong> - <span>Si la licence Plus de ce Chrome appartient à un autre compte Google, la fenêtre Plus vous le dit. Et si votre propre Plus n’est plus actif, le menu ⋮ indique « Plus non actif ».</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Le panneau suit le message que vous dépliez</strong> - <span>Déplier un message plus ancien d’un fil fait passer le panneau à son expéditeur dès le premier clic.</span></li>
-                            <li><strong>Le panneau ne reste plus bloqué quand Gmail est lent à charger</strong> - <span>Il apparaît de lui-même un instant plus tard, sans recharger la page.</span></li>
-                            <li><strong>Enregistrer après que Gmail actualise le fil</strong> - <span>Enregistrer un e-mail, ou créer un enregistrement à partir de lui, n’échoue plus quand Gmail actualise le fil ouvert.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 1.0.2.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 1.0.2.0
-                        </div>
-                        <div class="release-date">November 14, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Quand votre base de données Odoo change</strong> - <span>Si votre adresse Odoo ouvre désormais une autre base de données, par exemple après une mise à jour, le panneau vous le signale et s’y connecte en un clic. Si la base de données n’existe plus, il vous le dit au lieu d’afficher une erreur.</span></li>
-                            <li><strong>Quand Plus n’est plus actif</strong> - <span>Si un paiement n’aboutit pas ou si votre abonnement prend fin, le panneau vous prévient une fois, avec un lien pour vérifier votre abonnement. Déjà payé ? « J’ai payé, vérifier », dans Paramètres › Formule, vous rend Plus sans recharger Gmail.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Notifications Odoo sans recharger Gmail</strong> - <span>Après le passage à Plus ou la connexion à Odoo, vos notifications Odoo sont étiquetées dans Gmail aussitôt, sans recharger la page.</span></li>
-                            <li><strong>« Rechargez Gmail » après une mise à jour</strong> - <span>Quand un onglet Gmail perd le contact avec l’extension, le plus souvent juste après sa mise à jour, le panneau vous demande de recharger Gmail et vous donne le bouton, au lieu d’afficher une erreur.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 1.0.1.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 1.0.1.0
-                        </div>
-                        <div class="release-date">November 7, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Offre équipe</strong> - <span>Une offre pour toute l’équipe : une seule facture, et vous choisissez qui a un siège. Si vous avez déjà Plus, changez depuis Paramètres › Formule.</span></li>
-                            <li><strong>Invitez votre équipe</strong> - <span>Depuis le menu ⋮, ouvrez un brouillon Gmail avec une invitation que vous envoyez vous-même.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">workspace_premium</span> <span>Fonctionnalités PLUS</span></h3>
-                        <ul>
-                            <li><strong>Ce que vous avez avec Plus</strong> - <span>Sans e-mail ouvert, une courte liste montre les fonctionnalités Plus à essayer, comme la vue entreprise ou les notifications Odoo dans Gmail, et les coche au fur et à mesure.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Retrouvez votre clé de licence</strong> - <span>La fenêtre d’activation mène directement à vos achats Polar, où se trouve votre clé.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Adresses sans nom</strong> - <span>Les adresses de facturation et de livraison sans nom propre n’affichent plus d’erreur dans le panneau. Elles apparaissent avec le nom que leur donne Odoo et une icône de leur type.</span></li>
-                            <li><strong>Rechercher les notifications Odoo</strong> - <span>Rechercher app:odoo dans Gmail affiche désormais uniquement vos notifications Odoo (Plus).</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 1.0.0.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 1.0.0.0
-                        </div>
-                        <div class="release-date">October 31, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Un panneau repensé</strong> - <span>Un design plus épuré, avec des couleurs, une police et des boutons proches de ceux de Gmail, et des Paramètres en six sections. Vos données Odoo sont les mêmes, plus lisibles.</span></li>
-                            <li><strong>Annuler après l&#39;enregistrement</strong> - <span>E-mail enregistré au mauvais endroit ? Cliquez sur « Annuler » dans le message.</span></li>
-                            <li><strong>Odoo dans votre langue</strong> - <span>Les étapes, les statuts et les relances s&#39;affichent avec les mêmes noms que dans votre Odoo.</span></li>
-                            <li><strong>Premiers pas</strong> - <span>Sans e-mail ouvert, le panneau affiche une courte liste pour démarrer. Chaque étape se coche toute seule au fur et à mesure.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">workspace_premium</span> <span>Fonctionnalités PLUS</span></h3>
-                        <ul>
-                            <li><strong>Des sections par pages</strong> - <span>Tous les enregistrements de chaque section, page par page, au lieu de s&#39;arrêter à 50.</span></li>
-                            <li><strong>Nouveau nom : « Messages dans Odoo »</strong> - <span>C&#39;est la section « Activités récentes », avec un nom plus clair : les e-mails et notes Odoo où apparaît le contact.</span></li>
-                            <li><strong>Les relances en un coup d&#39;œil</strong> - <span>Combien de factures en retard a le contact, et quand part sa prochaine relance.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Ouvrir dans Odoo dans tous les menus</strong> - <span>Le menu ⋮ de chaque enregistrement commence désormais par Ouvrir dans Odoo.</span></li>
-                            <li><strong>Des messages qui disent quoi faire</strong> - <span>Quand quelque chose échoue, le panneau explique ce qui s&#39;est passé et propose le bouton qui règle le problème.</span></li>
-                            <li><strong>Qui d&#39;autre est dans l&#39;e-mail</strong> - <span>Avec la formule Gratuite, la ligne Autres contacts nomme désormais les personnes de l&#39;e-mail.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Notifications Odoo dans tous les comptes Gmail</strong> - <span>Les notifications sont désormais étiquetées dans tous les comptes Gmail du navigateur, pas seulement le premier.</span></li>
-                            <li><strong>Se connecter quand l&#39;autorisation était déjà accordée</strong> - <span>La connexion n&#39;échoue plus quand Chrome ne peut pas redemander une autorisation déjà accordée, sur Odoo Online ou sur votre propre serveur.</span></li>
-                            <li><strong>Des factures en retard vraiment en retard</strong> - <span>Le nombre de factures en retard ne compte que celles dont l&#39;échéance est passée, selon la date du jour de votre utilisateur Odoo.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.8.9.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.8.9.0
-                        </div>
-                        <div class="release-date">October 24, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Gmail s&#39;ouvre après l&#39;installation</strong> - <span>Si Gmail n&#39;est pas ouvert quand vous installez l&#39;extension, il s&#39;ouvre pour vous avec le panneau Odoo prêt à se connecter.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Les contacts créés dans Odoo apparaissent tout de suite</strong> - <span>Si vous créez un contact dans Odoo après que le panneau a affiché « Contact non trouvé », il apparaît désormais en rouvrant l&#39;e-mail, et le créer depuis le panneau ne duplique plus un contact qui existe déjà.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.8.8.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.8.8.0
-                        </div>
-                        <div class="release-date">October 18, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Détecter Odoo automatiquement</strong> - <span>La connexion se fait en un clic : le formulaire de connexion trouve l&#39;instance Odoo Online que vous avez ouverte dans un autre onglet. Le champ de la clé API se trouve désormais dans Options avancées.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Prise en charge d&#39;Odoo 20</strong> - <span>Les avatars des contacts et les logos des sociétés s&#39;affichent correctement sur Odoo 20, et la section Tickets ne disparaît plus lorsque votre helpdesk n&#39;a pas de référence de ticket.</span></li>
-                            <li><strong>Licence Plus plus fiable</strong> - <span>Plus ne repasse plus en gratuit à chaque session lorsque votre licence n&#39;est plus valide, et un avis vous indique quand l&#39;activation de cet appareil a été supprimée.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.8.7.1 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.8.7.1
-                        </div>
-                        <div class="release-date">October 15, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Connexion plus fiable</strong> - <span>Changer d&#39;instance ou d&#39;utilisateur Odoo, ou avoir plusieurs onglets Gmail ouverts, ne mélange plus les données de la connexion précédente.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.8.7.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.8.7.0
-                        </div>
-                        <div class="release-date">October 12, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">thumb_up</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Les onglets Gmail ouverts vous invitent à recharger après une mise à jour</strong> - <span>Quand l&#39;extension se mettait à jour avec Gmail ouvert, le panneau latéral cessait de fonctionner sans explication jusqu&#39;au rechargement de la page. Il affiche désormais un message avec un bouton pour recharger Gmail.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.8.6.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.8.6.0
-                        </div>
-                        <div class="release-date">October 10, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">thumb_up</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Fonctionne dans les onglets Gmail déjà ouverts</strong> - <span>Si vous installez l&#39;extension avec Gmail ouvert, le panneau latéral apparaît tout de suite. Avant, il ne s&#39;affichait qu&#39;après avoir rechargé la page.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.8.5.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.8.5.0
-                        </div>
-                        <div class="release-date">October 9, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Les paramètres modifiés sont conservés quand vous cliquez sur Enregistrer</strong> - <span>Des interrupteurs comme l&#39;ouverture automatique du panneau latéral ou l&#39;auto-logging, modifiés avant de cliquer sur Enregistrer dans Personnalisation, reprenaient leur valeur précédente. Ils restent désormais tels que vous les avez réglés.</span></li>
-                            <li><strong>Un bref souci de connexion ne masque plus vos sections</strong> - <span>Une courte coupure du réseau ou d&#39;Odoo masquait vos opportunités, tâches et tickets comme si vous n&#39;aviez pas l&#39;autorisation. Ils réapparaissent désormais dès l&#39;e-mail suivant.</span></li>
-                            <li><strong>Les erreurs de connexion disent ce qui s&#39;est passé</strong> - <span>Les erreurs de réseau, de proxy ou de pare-feu s&#39;affichaient comme une erreur interne d&#39;Odoo ou une réponse inattendue. Elles indiquent désormais ce qui s&#39;est passé et quoi vérifier.</span></li>
-                            <li><strong>Votre clé API est conservée en cas d&#39;erreur sans rapport</strong> - <span>La clé API enregistrée pouvait être supprimée quand un proxy ou une autre erreur s&#39;interposait. Elle n&#39;est désormais supprimée que si Odoo la rejette réellement.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.8.3.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.8.3.0
-                        </div>
-                        <div class="release-date">September 7, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Menu d&#39;actions sur les contacts associés</strong> - <span>Chaque contact associé dispose désormais de son propre menu : l&#39;ouvrir dans Odoo, lui écrire, l&#39;appeler ou copier son e-mail ou son téléphone. Avec un brouillon ouvert, vous pouvez aussi choisir si le contact va dans le champ À ou en copie. Disponible avec le plan PLUS.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Le panneau s&#39;ouvre même si une donnée du message ne peut pas être lue</strong> - <span>Si une donnée secondaire du message, comme sa date, ne pouvait pas être lue sur la page, le panneau restait vide. Il s&#39;ouvre désormais avec tout le reste, et l&#39;enregistrement d&#39;un e-mail ne dépend plus de cette donnée.</span></li>
-                            <li><strong>Les paramètres s&#39;ouvrent au premier clic</strong> - <span>Après avoir utilisé le menu des paramètres, les panneaux Paramètres et Compte demandaient un second clic pour répondre. Ils s&#39;ouvrent maintenant immédiatement.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.8.2.2 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.8.2.2
-                        </div>
-                        <div class="release-date">September 1, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Le panneau s&#39;ouvre sur les e-mails lents à charger</strong> - <span>Lorsque Gmail n&#39;avait pas fini d&#39;afficher le message, le panneau restait bloqué sur cet e-mail sans explication. Il s&#39;ouvre désormais normalement.</span></li>
-                            <li><strong>Les pièces jointes qui n&#39;arrivent pas sont signalées</strong> - <span>Si un fichier ne peut pas être joint à la fiche, un message le nomme au lieu d&#39;échouer en silence.</span></li>
-                            <li><strong>Un fichier en échec ne bloque plus les autres</strong> - <span>Lorsqu&#39;une pièce jointe échouait, les fichiers restants n&#39;étaient jamais envoyés. Ils le sont maintenant.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.8.2.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.8.2.0
-                        </div>
-                        <div class="release-date">August 22, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Les commandes confirmées du contact</strong><span class="badge-new">PLUS</span> - <span>Une nouvelle section liste les commandes déjà confirmées du contact. Jusqu&#39;ici, une commande quittait la section des devis dès sa confirmation et n&#39;apparaissait nulle part ailleurs : les e-mails de livraison, de facturation ou d&#39;incident ne pouvaient être enregistrés que sur le contact. Chaque ligne affiche la référence de la commande, son montant total et sa date, et vous pouvez enregistrer l&#39;e-mail sur la commande.</span></li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- Version 0.8.1.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.8.1.0
-                        </div>
-                        <div class="release-date">August 21, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Section financière sur Odoo 19</strong> - <span>Elle se charge à nouveau lorsque vous vous connectez avec une clé API. Les connexions par session n’étaient pas concernées.</span></li>
-                            <li><strong>Montant échu</strong> - <span>De nouveau calculé sur les révisions en ligne d’Odoo 19 (saas-19.1 et ultérieures). Odoo 19.0 n’était pas concernée.</span></li>
-                            <li><strong>Pièces jointes</strong> - <span>Elles sont à nouveau envoyées avec leur contenu sur les révisions en ligne saas-19.3 et ultérieures. Les précédentes n’étaient pas concernées.</span></li>
-                            <li><strong>Messages d’erreur d’Odoo</strong> - <span>Ils s’affichent traduits, et un identifiant refusé est retenté automatiquement.</span></li>
-                            <li><strong>Tâches clôturées</strong> - <span>Elles n’apparaissent plus dans la liste des tâches sur Odoo 14-16.</span></li>
-                            <li><strong>Montants dus sur Odoo 14</strong> - <span>Les montants dus et échus s’affichent désormais sur Odoo 14 Enterprise.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.8.0.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.8.0.0
-                        </div>
-                        <div class="release-date">August 1, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Menu d&#39;actions sur chaque enregistrement</strong> - <span>Survolez une opportunité, une tâche ou un ticket pour ouvrir un menu avec les actions disponibles pour cet enregistrement : copier un lien direct et activer ou désactiver l&#39;enregistrement automatique, qui occupait auparavant de la place dans la ligne.</span></li>
-                            <li><strong>Les devis qui attendent une décision</strong><span class="badge-new">PLUS</span> - <span>Une nouvelle section liste les devis brouillon et envoyés du contact, séparés selon qui doit agir : pas encore envoyé ou en attente du client. Chaque ligne affiche le montant et depuis combien de temps le devis attend ou dans combien de temps il expire, et vous pouvez enregistrer l&#39;e-mail sur un devis ou en créer un nouveau et le compléter dans Odoo.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Les contacts sont trouvés quelle que soit la casse</strong> - <span>Un e-mail enregistré dans Odoo avec des majuscules correspond désormais à l&#39;expéditeur et affiche sa fiche.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.7.1.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.7.1.0
-                        </div>
-                        <div class="release-date">July 24, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Les actions de création affichent désormais leur progression</strong> - <span>La création d&#39;une opportunité, d&#39;une tâche ou d&#39;un ticket affiche maintenant un état de traitement, et les clics répétés rapides ne créent plus d&#39;enregistrements en double dans Odoo.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.7.0.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.7.0.0
-                        </div>
-                        <div class="release-date">July 12, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Parcourez vos notifications par module</strong> - <span>Le menu Odoo Notifications regroupe désormais vos notifications en catégories — Opportunités, Tâches, Tickets, Factures et plus — chacune avec son nombre de non lues.</span></li>
-                            <li><strong>Décidez quand le panneau s&#39;ouvre</strong> - <span>Une nouvelle préférence dans les Paramètres vous permet d&#39;empêcher le panneau de s&#39;ouvrir automatiquement à chaque e-mail — ouvrez-le manuellement seulement quand vous en avez besoin.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.6.0.2 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.6.0.2
-                        </div>
-                        <div class="release-date">June 14, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Tâches sur Odoo 17</strong> - <span>Correction de l&#39;erreur de chargement de la section Tâches sur Odoo 17.</span></li>
-                            <li><strong>Tâches et coordonnées cohérentes</strong> - <span>Les tâches terminées restent masquées et les champs de contact se chargent correctement, quels que soient votre offre et votre version d&#39;Odoo.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.6.0.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.6.0.0
-                        </div>
-                        <div class="release-date">June 4, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Connectez-vous sans clé API</strong> - <span>Configurez l&#39;extension avec votre session Odoo active : plus besoin de générer ni de coller une clé API. La clé API reste facultative et n&#39;est requise que pour activer l&#39;enregistrement automatique en arrière-plan.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">thumb_up</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Ajoutez votre clé API à tout moment</strong> - <span>Vous pouvez désormais ajouter ou mettre à jour la clé API après la configuration, depuis le groupe Connexion dans les Paramètres, pour activer l&#39;enregistrement automatique en arrière-plan.</span></li>
-                            <li><strong>Contact par défaut plus intelligent</strong> - <span>Dans les fils avec un collègue et un contact externe, le panneau choisit désormais le contact externe et indique qui vous allez enregistrer dans Odoo avant la création.</span></li>
-                            <li><strong>Masquez plus de sections du panneau</strong> - <span>Les sections Société et Contacts associés peuvent désormais être désactivées depuis l&#39;onglet Personnalisation dans les Paramètres, comme les autres.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.5.2.1 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.5.2.1
-                        </div>
-                        <div class="release-date">May 25, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Section financière sur Odoo 16</strong> - <span>Correction d&#39;un problème introduit dans la v0.5.2.0 qui empêchait le chargement de la section d&#39;informations financières sur les instances Odoo 16.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.5.2.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.5.2.0
-                        </div>
-                        <div class="release-date">May 24, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Factures en retard en un coup d&#39;œil</strong> - <span>Les Insights Financiers mettent désormais en évidence le montant en retard et le nombre de factures de chaque contact. Sur Enterprise avec le Suivi des paiements activé, ils affichent également la date du prochain rappel et le niveau de relance.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">thumb_up</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Libellés financiers plus clairs</strong> - <span>&quot;Crédit&quot; devient &quot;Encours clients&quot; et &quot;Débit&quot; devient &quot;Encours fournisseurs&quot; pour s&#39;aligner sur la terminologie comptable standard.</span></li>
-                            <li><strong>Configuration sur hôtes Odoo multi-tenant</strong> - <span>La configuration fonctionne désormais sur les hôtes Odoo multi-tenant en propageant l&#39;identifiant de la base de données dans la requête d&#39;authentification.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.5.1.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.5.1.0
-                        </div>
-                        <div class="release-date">May 10, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Actions rapides sur les contacts</strong> - <span>Copiez l&#39;e-mail ou le téléphone, ou rédigez un nouveau message, en un clic depuis n&#39;importe quel contact dans Contacts associés.</span></li>
-                            <li><strong>Horodatages et liens directs dans les activités</strong> - <span>Survolez une date dans Activités récentes pour voir l&#39;heure exacte, et cliquez pour ouvrir la fiche associée. Sur Odoo 18 et versions ultérieures, le clic mène directement à ce message précis dans la fiche.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">thumb_up</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Messages d&#39;erreur de configuration plus clairs</strong> - <span>Lorsque l&#39;URL Odoo n&#39;est pas valide ou se trouve derrière un proxy qui renvoie une page HTML d&#39;erreur, le panneau latéral affiche désormais une indication actionnable au lieu de la réponse HTML brute.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.5.0.2 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.5.0.2
-                        </div>
-                        <div class="release-date">May 2, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><span>Correction d&#39;une erreur qui empêchait la section Financier de charger les données du client sur Odoo 16.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.5.0.1 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.5.0.1
-                        </div>
-                        <div class="release-date">April 28, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">thumb_up</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><span>Détection des doublons plus fiable entre enregistrement manuel et automatique</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.5.0.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.5.0.0
-                        </div>
-                        <div class="release-date">April 27, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Auto-logging (bêta privée)</strong><span class="badge-new">PLUS</span> - <span>Fini de cliquer « log » pour chaque réponse :</span>
-                                <ul>
-                                    <li><span>Liez un fil une seule fois et les messages suivants sont enregistrés automatiquement dans votre lead, tâche, ticket ou contact</span></li>
-                                    <li><span>Un même email peut laisser une trace sur plusieurs enregistrements à la fois (un lead ET un ticket, par exemple)</span></li>
-                                    <li><span>Distinguez d&#39;un coup d&#39;œil les emails que vous avez enregistrés et ceux entrés automatiquement</span></li>
-                                    <li><span>Sachez à tout moment combien de fils sont suivis</span></li>
-                                    <li><span>Si quelque chose ne va pas, vous le voyez dans Settings avant que ce ne soit un problème</span></li>
-                                </ul>
-                            </li>
-                            <li><strong>Support multi-société</strong><span class="badge-new">PLUS</span> - <span>Travaillez dans toutes vos sociétés Odoo sans quitter Gmail :</span>
-                                <ul>
-                                    <li><span>Changez de société Odoo directement depuis l&#39;en-tête du sidebar</span></li>
-                                    <li><span>Créez leads, tâches et tickets sans vous tromper de société — ils vont toujours dans la société active</span></li>
-                                    <li><span>Évitez les contacts en double : si ce client existe déjà dans une autre de vos sociétés, l&#39;extension vous prévient avant d&#39;en créer un</span></li>
-                                    <li><span>Décidez quoi faire quand la société d&#39;un client est dans une autre Odoo : partager, la répliquer ici, ou créer un contact indépendant</span></li>
-                                </ul>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.4.0.9 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.4.0.9
-                        </div>
-                        <div class="release-date">April 16, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">thumb_up</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Détails de l&#39;erreur</strong> — <span>Les messages d&#39;erreur incluent désormais une option « Afficher les détails » qui révèle la réponse technique du serveur, facilitant le signalement de problèmes sans ouvrir les outils de développement du navigateur.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.4.0.8 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.4.0.8
-                        </div>
-                        <div class="release-date">April 15, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><span>Correction de l&#39;erreur « Erreur inattendue » lors de l&#39;enregistrement de contacts depuis des e-mails avec un nom d&#39;expéditeur vide</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.4.0.6 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.4.0.6
-                        </div>
-                        <div class="release-date">April 2, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><span>Correction de la section Entreprise qui ne se chargeait pas pour les utilisateurs sans droits comptables</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.4.0.5 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.4.0.5
-                        </div>
-                        <div class="release-date">April 1, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><span>Correction des messages d&#39;erreur n&#39;affichant pas la bonne cause (ex. clé API invalide ou délai de connexion dépassé)</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.4.0.4 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.4.0.4
-                        </div>
-                        <div class="release-date">March 31, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><span>Messages d&#39;erreur améliorés</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.4.0.3 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.4.0.3
-                        </div>
-                        <div class="release-date">March 21, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><span>Lien d&#39;aide dans le formulaire de configuration avec un guide détaillé pour créer des clés API dans toutes les versions d&#39;Odoo (14-19)</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.4.0.2 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.4.0.2
-                        </div>
-                        <div class="release-date">March 21, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><span>Améliorations internes de stabilité et de rapport d&#39;erreurs</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.4.0.1 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.4.0.1
-                        </div>
-                        <div class="release-date">March 6, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><span>Corrections de bugs et améliorations de stabilité</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.4.0.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.4.0.0
-                        </div>
-                        <div class="release-date">March 4, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Organisation des Notifications</strong><span class="badge-new">PLUS</span> - <span>Un nouvel ensemble d&#39;outils pour gérer les notifications Odoo dans Gmail :</span>
-                                <ul>
-                                    <li><span>Badges de module (Tâche, Ticket, Opportunité...) apparaissent sur les emails de notification pour les identifier d&#39;un coup d&#39;œil</span></li>
-                                    <li><span>Badge &quot;Mentionné&quot; met en évidence les emails où quelqu&#39;un vous a tagué — rouge non lu, gris une fois lu (nécessite la Vue Conversation)</span></li>
-                                    <li><span>Raccourci d&#39;accès rapide dans la barre latérale Gmail pour filtrer toutes les notifications Odoo</span></li>
-                                    <li><span>Entièrement configurable — activez ou désactivez chaque fonction de notification indépendamment dans les Paramètres</span></li>
-                                </ul>
-                            </li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><span>Améliorations générales de stabilité et d&#39;expérience utilisateur</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><span>Correction du menu de paramètres qui ne se fermait pas lors du défilement de la page</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.3.1.3 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.3.1.3
-                        </div>
-                        <div class="release-date">February 22, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><span>Améliorations mineures</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.3.1.2 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.3.1.2
-                        </div>
-                        <div class="release-date">February 17, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Pièces jointes à la création</strong> - <span>Les pièces jointes de l&#39;email sont automatiquement téléversées lors de la création de tâches, opportunités et tickets</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.3.1.1 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.3.1.1
-                        </div>
-                        <div class="release-date">February 17, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">bug_report</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Date de l&#39;email</strong> - <span>La date originale de l&#39;email est désormais préservée lors de l&#39;enregistrement dans le chatter Odoo</span></li>
-                            <li><strong>Détection de contact</strong> - <span>Correction de la détection de contact après des changements dans le DOM de Gmail (ex. suppression d&#39;un message d&#39;une conversation)</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.3.1.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.3.1.0
-                        </div>
-                        <div class="release-date">February 13, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Détection des doublons</strong> - <span>Détection intelligente des doublons lors de l&#39;enregistrement des emails, indiquant qui l&#39;a déjà enregistré</span></li>
-                            <li><strong>Enregistrement d&#39;emails</strong> - <span>Les emails enregistrés apparaissent désormais correctement dans les Activités Récentes</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">bug_report</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Symbole de devise</strong> - <span>Correction de l&#39;affichage de la devise lors du regroupement des opportunités par étape</span></li>
-                            <li><strong>API Odoo 19.1</strong> - <span>Correction des problèmes de compatibilité avec l&#39;API JSON d&#39;Odoo 19.1</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.3.0.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.3.0.0
-                        </div>
-                        <div class="release-date">February 8, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Sidebar Global</strong> - <span>Icône persistante qui reste visible dans Gmail, se mettant à jour automatiquement lorsque vous changez d&#39;email</span></li>
-                            <li><strong>Regroupement</strong><span class="badge-new">PLUS</span> - <span>Regroupez opportunités, tâches et tickets par projet, étape ou équipe</span></li>
-                            <li><strong>Participants de l&#39;Email</strong><span class="badge-new">PLUS</span> - <span>Visualisez et basculez entre tous les contacts d&#39;une conversation</span></li>
-                            <li><strong>Activités Récentes</strong><span class="badge-new">PLUS</span> - <span>Consultez l&#39;historique complet des interactions avec un contact depuis les conversations d&#39;Odoo</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Rafraîchissement de l&#39;Interface</strong> - <span>Boutons et infobulles redessinés pour une interface plus propre et cohérente</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.2.2.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.2.2.0
-                        </div>
-                        <div class="release-date">January 31, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Connexions Self-hosted</strong> - <span>Messages plus clairs lorsque des autorisations supplémentaires sont nécessaires pour les instances Odoo personnalisées</span></li>
-                            <li><strong>Renforcement de la Sécurité</strong> - <span>Validation des URLs améliorée dans toute la barre latérale</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.2.1.1 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.2.1.1
-                        </div>
-                        <div class="release-date">January 26, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">bug_report</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Enregistrement d&#39;Emails avec Pièces Jointes</strong> - <span>Correction d&#39;un problème où l&#39;enregistrement d&#39;emails avec pièces jointes échouait sur Odoo 19+</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.2.1.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.2.1.0
-                        </div>
-                        <div class="release-date">January 25, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Compatibilité Odoo 19.1</strong> - <span>Fonctionne parfaitement avec la dernière version d&#39;Odoo</span></li>
-                            <li><strong>Langue Néerlandaise</strong> - <span>Interface désormais disponible en néerlandais (Nederlands)</span></li>
-                            <li><strong>Analyses Anonymes</strong> - <span>Nous collectons désormais des données d&#39;utilisation anonymes pour améliorer l&#39;extension. Aucune information personnelle n&#39;est collectée. Vous pouvez vous désinscrire à tout moment dans les Paramètres.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.2.0.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.2.0.0
-                        </div>
-                        <div class="release-date">January 16, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>14 Jours d&#39;Essai Gratuit</strong><span class="badge-new">PLUS</span> - <span>Essayez PLUS gratuitement pendant 14 jours avant d&#39;être facturé. Annulez à tout moment pendant la période d&#39;essai.</span></li>
-                            <li><strong>Tarification Régionale</strong> - <span>Ajustement automatique des prix en fonction de votre localisation via Parity Deals</span></li>
-                            <li><strong>Italien et Portugais</strong> - <span>Interface maintenant disponible en italien et portugais</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.1.2.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.1.2.0
-                        </div>
-                        <div class="release-date">January 7, 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Affichage de la Version</strong> - <span>Voyez la version de l&#39;extension directement dans l&#39;interface</span></li>
-                            <li><strong>Guide Utilisateur Localisé</strong> - <span>Le guide utilisateur s&#39;ouvre dans la langue de l&#39;utilisateur</span></li>
-                            <li><strong>Bouton Feedback</strong> - <span>Envoyez facilement vos commentaires depuis le menu paramètres pour nous aider à améliorer</span></li>
-                        </ul>
-
-                        <h3><span class="material-symbols-outlined">bug_report</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Correction de Détection du Destinataire TO</strong> - <span>Correction de la détection de contact lors de l&#39;envoi d&#39;emails à plusieurs destinataires (TO + CC)</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.1.1.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.1.1.0
-                        </div>
-                        <div class="release-date">December 24, 2025</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Indicateur Visuel des Emails Enregistrés</strong> - <span>Visualisez en un coup d&#39;œil quels emails ont déjà été enregistrés</span></li>
-                            <li><strong>Configuration des Niveaux de Citation</strong><span class="badge-new">PLUS</span> - <span>Contrôlez la quantité d&#39;historique de conversation à inclure lors de l&#39;enregistrement</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.1.0.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.1.0.0
-                        </div>
-                        <div class="release-date">December 6, 2025</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Support multilingue</strong> - <span>Traduction complète de l&#39;interface (anglais, espagnol, français, allemand)</span></li>
-                        </ul>
-
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Accessibilité</strong> - <span>Couleurs conformes WCAG AA et navigation au clavier</span></li>
-                            <li><strong>Notifications toast</strong> - <span>Retour d&#39;information moderne et non bloquant pour les actions</span></li>
-                            <li><strong>Limitation de débit</strong> - <span>Prévient les erreurs HTTP 429 avec le throttling des requêtes</span></li>
-                        </ul>
-
-                        <h3><span class="material-symbols-outlined">code</span> <span>Technique</span></h3>
-                        <ul>
-                            <li>Architecture refactorisée en TypeScript avec couche de services</li>
-                            <li>Infrastructure de tests Jest</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.0.0.6 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.0.0.6
-                        </div>
-                        <div class="release-date">November 30, 2025</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Correction de compatibilité Gmail</strong> - <span>Résolution de l&#39;erreur &quot;threadID element not found&quot; causée par les changements d&#39;interface Gmail</span></li>
-                        </ul>
-
-                        <h3><span class="material-symbols-outlined">update</span> <span>Dépendances</span></h3>
-                        <ul>
-                            <li>Mise à jour d&#39;InboxSDK de 2.2.8 à 2.2.11</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.0.0.5 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.0.0.5
-                        </div>
-                        <div class="release-date">November 16, 2025</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>En-têtes d&#39;emails style Gmail</strong> - <span>Les logs d&#39;emails affichent maintenant des en-têtes structurés (de/à/date/sujet) pour une meilleure lisibilité</span></li>
-                            <li><strong>Détection des doublons d&#39;emails</strong> - <span>Empêche d&#39;enregistrer accidentellement le même email plusieurs fois dans un enregistrement</span></li>
-                            <li><strong>Contacts associés améliorés</strong><span class="badge-new">PLUS</span> - <span>Affiche maintenant les titres de poste et une mise en page améliorée avec des icônes pour email et téléphone</span></li>
-                            <li><strong>Infobulles conditionnelles</strong> - <span>Les infobulles n&#39;apparaissent que lorsque le texte est tronqué, réduisant l&#39;encombrement de l&#39;interface</span></li>
-                        </ul>
-
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Correction de l&#39;accessibilité de l&#39;en-tête</strong> - <span>Les paramètres et le menu de déconnexion sont maintenant toujours accessibles pendant les états d&#39;erreur, empêchant les utilisateurs d&#39;être bloqués</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.0.0.4 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.0.0.4
-                        </div>
-                        <div class="release-date">November 12, 2025</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Support Odoo v19</strong> - <span>Compatibilité complète avec la dernière version d&#39;Odoo</span></li>
-                            <li><strong>Meilleure expérience des paramètres</strong> - <span>Paramètres redessinés avec une navigation plus facile</span></li>
-                            <li><strong>Comportement de recherche amélioré</strong><span class="badge-new">PLUS</span> - <span>Effacer la recherche réinitialise maintenant correctement à la vue initiale</span></li>
-                            <li><strong>Instructions de configuration plus claires</strong> - <span>Conseils améliorés pour la configuration de la clé API</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.0.0.3 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.0.0.3
-                        </div>
-                        <div class="release-date">November 10, 2025</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">build</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li>Corrections mineures et améliorations de la configuration</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.0.0.2 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">new_releases</span>
-                            <span>Version</span> 0.0.0.2
-                        </div>
-                        <div class="release-date">November 6, 2025</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">star</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Aperçus financiers</strong><span class="badge-new">PLUS</span> - <span>Consultez les métriques financières de vos clients et fournisseurs directement dans Gmail</span></li>
-                        </ul>
-
-                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Améliorations visuelles et design</strong> - <span>Design d&#39;interface et expérience utilisateur améliorés</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 0.0.0.1 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">rocket_launch</span>
-                            <span>Version</span> 0.0.0.1
-                        </div>
-                        <div class="release-date">November 2, 2025</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">celebration</span> <span>Version initiale</span></h3>
-                        <ul>
-                            <li><strong>Informations contact et entreprise</strong> - <span>Consultez les détails des contacts et entreprises Odoo directement dans Gmail</span></li>
-                            <li><strong>Opportunités CRM</strong> - <span>Consultez et créez des opportunités de vente depuis votre boîte mail</span></li>
-                            <li><strong>Tâches projet</strong> - <span>Consultez et créez des tâches associées aux contacts</span></li>
-                            <li><strong>Tickets Helpdesk</strong> - <span>Consultez et créez des tickets de support depuis les emails</span></li>
-                            <li><strong>Enregistrement d&#39;emails</strong> - <span>Sauvegardez les emails dans les fiches Odoo en un clic, pièces jointes incluses</span></li>
-                        </ul>
-
-                        <h3><span class="material-symbols-outlined">workspace_premium</span> <span>Fonctionnalités PLUS</span></h3>
-                        <ul>
-                            <li><strong>Recherche avancée</strong> - <span>Recherchez parmi toutes vos opportunités, tâches et tickets</span></li>
-                            <li><strong>Vues étendues</strong> - <span>Consultez jusqu&#39;à 50 enregistrements par section (vs 5 en plan Gratuit)</span></li>
-                            <li><strong>Contacts associés</strong> - <span>Voyez les autres contacts de la même entreprise</span></li>
-                            <li><strong>Personnalisation</strong> - <span>Choisissez les sections à afficher</span></li>
-                        </ul>
-                        <div class="subscription-notice">
-                            <strong>Abonnement PLUS requis :</strong> <span>Les fonctionnalités avancées sont disponibles avec un abonnement PLUS. Voir les tarifs pour plus de détails.</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- CTA Section -->
-            <div class="pricing-cta" style="margin-top: var(--spacing-xl); border-radius: var(--radius-lg);">
-                <div class="container">
-                    <h2>Prêt à essayer la dernière version ?</h2>
-                    <p>Commencez avec notre plan Gratuit ou passez à PLUS pour les fonctionnalités avancées.</p>
-                    <div class="cta-buttons">
-                        <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=changelog_cta" target="_blank" class="btn btn-primary btn-lg">Installer l&#39;extension</a>
-                        <a href="pricing.html" class="btn btn-secondary btn-lg">Voir les tarifs</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Intégration Odoo pour Gmail</h4>
-                    <p><span>Développé par</span> <strong>OdooIntegrations Team</strong></p>
-                </div>
-                <div class="footer-section">
-                    <h4>Ressources</h4>
-                    <ul>
-                        <li><a href="./">Accueil</a></li>
-                        <li><a href="pricing.html">Tarifs</a></li>
-                        <li><a href="user-guide.html">Guide</a></li>
-                        <li><a href="changelog.html">Historique</a></li>
-                        <li><a href="comparison.html">Comparaison</a></li>
-                        <li><a href="blog.html">Blog</a></li>
-                        <li><a href="privacy.html">Confidentialité</a></li>
-                        <li><a href="mailto:odoointegrations.team@gmail.com">Support</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Plus d&#39;intégrations</h4>
-                    <ul>
-                        <li><a href="https://integrationnode.com/gmail-odoo/">Intégration Gmail</a></li>
-                        <li><a href="https://integrationnode.com/shopify-odoo/">Intégration Shopify</a></li>
-                        <li><a href="https://integrationnode.com/">IntegrationNode</a></li>
-                        <li><a href="https://integrationnode.com/services/?src=gmail">Services de conseil</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Mentions légales</h4>
-                    <p class="small-text">Non affilié à Odoo S.A. ou Google LLC.</p>
-                    <p class="small-text">Odoo est une marque déposée d&#39;Odoo S.A.</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>2025 IntegrationNode. Tous droits réservés.</p>
-            </div>
-        </div>
-    </footer>
-
-
-    
-    <script>
-    (function() {
-        var dropdown = document.getElementById('lang-dropdown');
-        if (!dropdown) return;
-
-        var toggle = dropdown.querySelector('.lang-toggle');
-
-        // Toggle dropdown
-        toggle.addEventListener('click', function(e) {
-            e.preventDefault();
-            var expanded = toggle.getAttribute('aria-expanded') === 'true';
-            toggle.setAttribute('aria-expanded', !expanded);
-            dropdown.classList.toggle('open');
-        });
-
-        // Close on click outside
-        document.addEventListener('click', function(e) {
-            if (!dropdown.contains(e.target)) {
-                toggle.setAttribute('aria-expanded', 'false');
-                dropdown.classList.remove('open');
-            }
-        });
-    })();
-    </script>
-    
-    
-
+<body data-pagina="changelog">
+<header class="cabecera">
+<nav class="nav-global" aria-label="IntegrationNode"><div class="nav-global__in">
+<a class="nav-global__marca" href="https://integrationnode.com/fr/">IntegrationNode</a>
+<a class="nav-global__enlace solo-escritorio" href="/gmail-odoo/fr/" aria-current="page">Gmail</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/shopify-odoo/fr/">Shopify</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/fr/services/?src=gmail">Services</a>
+<button type="button" class="nav-global__enlace nav-global__idioma solo-escritorio" popovertarget="ui-idiomas" aria-label="FR · Langue : Français" data-interaccion>FR<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-idiomas" class="menu-idioma" popover><ul class="menu-idioma__lista"><li><a href="/gmail-odoo/changelog.html" hreflang="en" lang="en">English</a></li><li><a href="/gmail-odoo/es/changelog.html" hreflang="es" lang="es">Español</a></li><li><a href="/gmail-odoo/fr/changelog.html" hreflang="fr" lang="fr" aria-current="true">Français<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/gmail-odoo/de/changelog.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/gmail-odoo/it/changelog.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/gmail-odoo/pt/changelog.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/gmail-odoo/nl/changelog.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/gmail-odoo/pl/changelog.html" hreflang="pl" lang="pl">Polski</a></li></ul></div>
+<button type="button" class="nav-global__menu solo-movil" commandfor="ui-menu" command="show-modal" aria-label="Ouvrir le menu" data-interaccion><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<dialog id="ui-menu" class="menu-global" aria-label="Menu">
+<div class="menu-global__capa" data-panel-contenido="menu">
+<div class="menu-global__cabeza"><a class="menu-global__marca" href="https://integrationnode.com/fr/">IntegrationNode</a><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Fermer le menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista"><li><a href="/gmail-odoo/fr/" aria-current="page">Gmail</a></li><li><a href="https://integrationnode.com/shopify-odoo/fr/">Shopify</a></li><li><a href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a></li><li><a href="https://integrationnode.com/fr/services/?src=gmail">Services</a></li></ul>
+<div class="menu-global__idioma"><button type="button" data-panel="idiomas" aria-label="FR · Langue : Français"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2 10h16M10 2c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>Français</span><svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+</div>
+<div class="menu-global__capa" data-panel-contenido="idiomas" hidden>
+<div class="menu-global__cabeza"><button type="button" class="menu-global__boton menu-global__volver" data-panel="menu" aria-label="Retour au menu"><svg width="12" height="18" viewBox="0 0 12 18" aria-hidden="true"><path d="M9 2.5L2.5 9 9 15.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Fermer le menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista menu-global__lista--idiomas"><li><a href="/gmail-odoo/changelog.html" hreflang="en" lang="en">English</a></li><li><a href="/gmail-odoo/es/changelog.html" hreflang="es" lang="es">Español</a></li><li><a href="/gmail-odoo/fr/changelog.html" hreflang="fr" lang="fr" aria-current="true">Français<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/gmail-odoo/de/changelog.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/gmail-odoo/it/changelog.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/gmail-odoo/pt/changelog.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/gmail-odoo/nl/changelog.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/gmail-odoo/pl/changelog.html" hreflang="pl" lang="pl">Polski</a></li></ul>
+</div>
+</dialog>
+</div></nav><nav class="nav-producto" aria-label="Intégration Gmail"><div class="nav-producto__in nav-links">
+<a class="nav-producto__nombre" href="/gmail-odoo/fr/">Intégration Gmail</a>
+<a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/fr/#features">Fonctionnalités</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/fr/pricing.html">Tarifs</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/fr/user-guide.html">Guide</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/fr/blog.html">Blog</a>
+<button type="button" class="nav-producto__secciones solo-movil" popovertarget="ui-secciones" aria-label="Sections de l&#39;intégration Gmail" data-interaccion><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-secciones" class="menu-secciones" popover><ul><li><a href="/gmail-odoo/fr/#features">Fonctionnalités</a></li><li><a href="/gmail-odoo/fr/pricing.html">Tarifs</a></li><li><a href="/gmail-odoo/fr/user-guide.html">Guide</a></li><li><a href="/gmail-odoo/fr/blog.html">Blog</a></li></ul></div>
+<a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=changelog_navbar" class="boton boton--relleno boton--pequeno boton--nowrap btn-primary boton--corto" data-corto="Installer"><span class="boton__largo">Installer gratuitement</span></a>
+</div></nav>
+</header>
+<main><article class="lectura-articulo">
+
+<h1 class="lectura-articulo__titulo">Historique des versions</h1>
+
+<div class="prosa lectura-articulo__prosa"><p class="entradilla">Suivez les nouvelles fonctionnalités, améliorations et corrections dans chaque version</p>
+<section class="version" id="v1-0-3-0">
+<h2>Version 1.0.3.0</h2>
+<p class="fecha-version">December 5, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Choisissez le projet en créant une tâche</strong>. Le + de la section Tâches ouvre « Créer une tâche dans… » : le dernier projet utilisé, vos favoris dans Odoo, une recherche pour n’importe quel autre, ou sans projet (privée).</li></ul><h3>Améliorations</h3>
+<ul><li><strong>Quand votre base de données odoo.com expire</strong>. Si votre base de données Odoo Online a expiré (par exemple à la fin de l’essai gratuit) ou a été suspendue, le panneau vous le dit et vous propose un bouton pour ouvrir Odoo, au lieu d’une erreur.</li><li><strong>Se connecter dans ce navigateur</strong>. Si Chrome a apporté votre connexion depuis un autre ordinateur, le panneau vous indique que ce navigateur a encore besoin d’accéder à votre Odoo, et le demande en un clic.</li><li><strong>Un statut Plus plus clair</strong>. Si la licence Plus de ce Chrome appartient à un autre compte Google, la fenêtre Plus vous le dit. Et si votre propre Plus n’est plus actif, le menu ⋮ indique « Plus non actif ».</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Le panneau suit le message que vous dépliez</strong>. Déplier un message plus ancien d’un fil fait passer le panneau à son expéditeur dès le premier clic.</li><li><strong>Le panneau ne reste plus bloqué quand Gmail est lent à charger</strong>. Il apparaît de lui-même un instant plus tard, sans recharger la page.</li><li><strong>Enregistrer après que Gmail actualise le fil</strong>. Enregistrer un e-mail, ou créer un enregistrement à partir de lui, n’échoue plus quand Gmail actualise le fil ouvert.</li></ul>
+
+</section><section class="version" id="v1-0-2-0">
+<h2>Version 1.0.2.0</h2>
+<p class="fecha-version">November 14, 2026</p>
+<h3>Améliorations</h3>
+<ul><li><strong>Quand votre base de données Odoo change</strong>. Si votre adresse Odoo ouvre désormais une autre base de données, par exemple après une mise à jour, le panneau vous le signale et s’y connecte en un clic. Si la base de données n’existe plus, il vous le dit au lieu d’afficher une erreur.</li><li><strong>Quand Plus n’est plus actif</strong>. Si un paiement n’aboutit pas ou si votre abonnement prend fin, le panneau vous prévient une fois, avec un lien pour vérifier votre abonnement. Déjà payé ? « J’ai payé, vérifier », dans Paramètres › Formule, vous rend Plus sans recharger Gmail.</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Notifications Odoo sans recharger Gmail</strong>. Après le passage à Plus ou la connexion à Odoo, vos notifications Odoo sont étiquetées dans Gmail aussitôt, sans recharger la page.</li><li><strong>« Rechargez Gmail » après une mise à jour</strong>. Quand un onglet Gmail perd le contact avec l’extension, le plus souvent juste après sa mise à jour, le panneau vous demande de recharger Gmail et vous donne le bouton, au lieu d’afficher une erreur.</li></ul>
+
+</section><section class="version" id="v1-0-1-0">
+<h2>Version 1.0.1.0</h2>
+<p class="fecha-version">November 7, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Offre équipe</strong>. Une offre pour toute l’équipe : une seule facture, et vous choisissez qui a un siège. Si vous avez déjà Plus, changez depuis Paramètres › Formule.</li><li><strong>Invitez votre équipe</strong>. Depuis le menu ⋮, ouvrez un brouillon Gmail avec une invitation que vous envoyez vous-même.</li></ul><h3>Fonctionnalités PLUS</h3>
+<ul><li><strong>Ce que vous avez avec Plus</strong>. Sans e-mail ouvert, une courte liste montre les fonctionnalités Plus à essayer, comme la vue entreprise ou les notifications Odoo dans Gmail, et les coche au fur et à mesure.</li></ul><h3>Améliorations</h3>
+<ul><li><strong>Retrouvez votre clé de licence</strong>. La fenêtre d’activation mène directement à vos achats Polar, où se trouve votre clé.</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Adresses sans nom</strong>. Les adresses de facturation et de livraison sans nom propre n’affichent plus d’erreur dans le panneau. Elles apparaissent avec le nom que leur donne Odoo et une icône de leur type.</li><li><strong>Rechercher les notifications Odoo</strong>. Rechercher app:odoo dans Gmail affiche désormais uniquement vos notifications Odoo (Plus).</li></ul>
+
+</section><section class="version" id="v1-0-0-0">
+<h2>Version 1.0.0.0</h2>
+<p class="fecha-version">October 31, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Un panneau repensé</strong>. Un design plus épuré, avec des couleurs, une police et des boutons proches de ceux de Gmail, et des Paramètres en six sections. Vos données Odoo sont les mêmes, plus lisibles.</li><li><strong>Annuler après l&#39;enregistrement</strong>. E-mail enregistré au mauvais endroit ? Cliquez sur « Annuler » dans le message.</li><li><strong>Odoo dans votre langue</strong>. Les étapes, les statuts et les relances s&#39;affichent avec les mêmes noms que dans votre Odoo.</li><li><strong>Premiers pas</strong>. Sans e-mail ouvert, le panneau affiche une courte liste pour démarrer. Chaque étape se coche toute seule au fur et à mesure.</li></ul><h3>Fonctionnalités PLUS</h3>
+<ul><li><strong>Des sections par pages</strong>. Tous les enregistrements de chaque section, page par page, au lieu de s&#39;arrêter à 50.</li><li><strong>Nouveau nom : « Messages dans Odoo »</strong>. C&#39;est la section « Activités récentes », avec un nom plus clair : les e-mails et notes Odoo où apparaît le contact.</li><li><strong>Les relances en un coup d&#39;œil</strong>. Combien de factures en retard a le contact, et quand part sa prochaine relance.</li></ul><h3>Améliorations</h3>
+<ul><li><strong>Ouvrir dans Odoo dans tous les menus</strong>. Le menu ⋮ de chaque enregistrement commence désormais par Ouvrir dans Odoo.</li><li><strong>Des messages qui disent quoi faire</strong>. Quand quelque chose échoue, le panneau explique ce qui s&#39;est passé et propose le bouton qui règle le problème.</li><li><strong>Qui d&#39;autre est dans l&#39;e-mail</strong>. Avec la formule Gratuite, la ligne Autres contacts nomme désormais les personnes de l&#39;e-mail.</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Notifications Odoo dans tous les comptes Gmail</strong>. Les notifications sont désormais étiquetées dans tous les comptes Gmail du navigateur, pas seulement le premier.</li><li><strong>Se connecter quand l&#39;autorisation était déjà accordée</strong>. La connexion n&#39;échoue plus quand Chrome ne peut pas redemander une autorisation déjà accordée, sur Odoo Online ou sur votre propre serveur.</li><li><strong>Des factures en retard vraiment en retard</strong>. Le nombre de factures en retard ne compte que celles dont l&#39;échéance est passée, selon la date du jour de votre utilisateur Odoo.</li></ul>
+
+</section><section class="version" id="v0-8-9-0">
+<h2>Version 0.8.9.0</h2>
+<p class="fecha-version">October 24, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Gmail s&#39;ouvre après l&#39;installation</strong>. Si Gmail n&#39;est pas ouvert quand vous installez l&#39;extension, il s&#39;ouvre pour vous avec le panneau Odoo prêt à se connecter.</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Les contacts créés dans Odoo apparaissent tout de suite</strong>. Si vous créez un contact dans Odoo après que le panneau a affiché « Contact non trouvé », il apparaît désormais en rouvrant l&#39;e-mail, et le créer depuis le panneau ne duplique plus un contact qui existe déjà.</li></ul>
+
+</section><section class="version" id="v0-8-8-0">
+<h2>Version 0.8.8.0</h2>
+<p class="fecha-version">October 18, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Détecter Odoo automatiquement</strong>. La connexion se fait en un clic : le formulaire de connexion trouve l&#39;instance Odoo Online que vous avez ouverte dans un autre onglet. Le champ de la clé API se trouve désormais dans Options avancées.</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Prise en charge d&#39;Odoo 20</strong>. Les avatars des contacts et les logos des sociétés s&#39;affichent correctement sur Odoo 20, et la section Tickets ne disparaît plus lorsque votre helpdesk n&#39;a pas de référence de ticket.</li><li><strong>Licence Plus plus fiable</strong>. Plus ne repasse plus en gratuit à chaque session lorsque votre licence n&#39;est plus valide, et un avis vous indique quand l&#39;activation de cet appareil a été supprimée.</li></ul>
+
+</section><section class="version" id="v0-8-7-1">
+<h2>Version 0.8.7.1</h2>
+<p class="fecha-version">October 15, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li><strong>Connexion plus fiable</strong>. Changer d&#39;instance ou d&#39;utilisateur Odoo, ou avoir plusieurs onglets Gmail ouverts, ne mélange plus les données de la connexion précédente.</li></ul>
+
+</section><section class="version" id="v0-8-7-0">
+<h2>Version 0.8.7.0</h2>
+<p class="fecha-version">October 12, 2026</p>
+<h3>Améliorations</h3>
+<ul><li><strong>Les onglets Gmail ouverts vous invitent à recharger après une mise à jour</strong>. Quand l&#39;extension se mettait à jour avec Gmail ouvert, le panneau latéral cessait de fonctionner sans explication jusqu&#39;au rechargement de la page. Il affiche désormais un message avec un bouton pour recharger Gmail.</li></ul>
+
+</section><section class="version" id="v0-8-6-0">
+<h2>Version 0.8.6.0</h2>
+<p class="fecha-version">October 10, 2026</p>
+<h3>Améliorations</h3>
+<ul><li><strong>Fonctionne dans les onglets Gmail déjà ouverts</strong>. Si vous installez l&#39;extension avec Gmail ouvert, le panneau latéral apparaît tout de suite. Avant, il ne s&#39;affichait qu&#39;après avoir rechargé la page.</li></ul>
+
+</section><section class="version" id="v0-8-5-0">
+<h2>Version 0.8.5.0</h2>
+<p class="fecha-version">October 9, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li><strong>Les paramètres modifiés sont conservés quand vous cliquez sur Enregistrer</strong>. Des interrupteurs comme l&#39;ouverture automatique du panneau latéral ou l&#39;auto-logging, modifiés avant de cliquer sur Enregistrer dans Personnalisation, reprenaient leur valeur précédente. Ils restent désormais tels que vous les avez réglés.</li><li><strong>Un bref souci de connexion ne masque plus vos sections</strong>. Une courte coupure du réseau ou d&#39;Odoo masquait vos opportunités, tâches et tickets comme si vous n&#39;aviez pas l&#39;autorisation. Ils réapparaissent désormais dès l&#39;e-mail suivant.</li><li><strong>Les erreurs de connexion disent ce qui s&#39;est passé</strong>. Les erreurs de réseau, de proxy ou de pare-feu s&#39;affichaient comme une erreur interne d&#39;Odoo ou une réponse inattendue. Elles indiquent désormais ce qui s&#39;est passé et quoi vérifier.</li><li><strong>Votre clé API est conservée en cas d&#39;erreur sans rapport</strong>. La clé API enregistrée pouvait être supprimée quand un proxy ou une autre erreur s&#39;interposait. Elle n&#39;est désormais supprimée que si Odoo la rejette réellement.</li></ul>
+
+</section><section class="version" id="v0-8-3-0">
+<h2>Version 0.8.3.0</h2>
+<p class="fecha-version">September 7, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Menu d&#39;actions sur les contacts associés</strong>. Chaque contact associé dispose désormais de son propre menu : l&#39;ouvrir dans Odoo, lui écrire, l&#39;appeler ou copier son e-mail ou son téléphone. Avec un brouillon ouvert, vous pouvez aussi choisir si le contact va dans le champ À ou en copie. Disponible avec le plan PLUS.</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Le panneau s&#39;ouvre même si une donnée du message ne peut pas être lue</strong>. Si une donnée secondaire du message, comme sa date, ne pouvait pas être lue sur la page, le panneau restait vide. Il s&#39;ouvre désormais avec tout le reste, et l&#39;enregistrement d&#39;un e-mail ne dépend plus de cette donnée.</li><li><strong>Les paramètres s&#39;ouvrent au premier clic</strong>. Après avoir utilisé le menu des paramètres, les panneaux Paramètres et Compte demandaient un second clic pour répondre. Ils s&#39;ouvrent maintenant immédiatement.</li></ul>
+
+</section><section class="version" id="v0-8-2-2">
+<h2>Version 0.8.2.2</h2>
+<p class="fecha-version">September 1, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li><strong>Le panneau s&#39;ouvre sur les e-mails lents à charger</strong>. Lorsque Gmail n&#39;avait pas fini d&#39;afficher le message, le panneau restait bloqué sur cet e-mail sans explication. Il s&#39;ouvre désormais normalement.</li><li><strong>Les pièces jointes qui n&#39;arrivent pas sont signalées</strong>. Si un fichier ne peut pas être joint à la fiche, un message le nomme au lieu d&#39;échouer en silence.</li><li><strong>Un fichier en échec ne bloque plus les autres</strong>. Lorsqu&#39;une pièce jointe échouait, les fichiers restants n&#39;étaient jamais envoyés. Ils le sont maintenant.</li></ul>
+
+</section><section class="version" id="v0-8-2-0">
+<h2>Version 0.8.2.0</h2>
+<p class="fecha-version">August 22, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Les commandes confirmées du contact</strong> <span class="etiqueta">PLUS</span>. Une nouvelle section liste les commandes déjà confirmées du contact. Jusqu&#39;ici, une commande quittait la section des devis dès sa confirmation et n&#39;apparaissait nulle part ailleurs : les e-mails de livraison, de facturation ou d&#39;incident ne pouvaient être enregistrés que sur le contact. Chaque ligne affiche la référence de la commande, son montant total et sa date, et vous pouvez enregistrer l&#39;e-mail sur la commande.</li></ul>
+
+</section><section class="version" id="v0-8-1-0">
+<h2>Version 0.8.1.0</h2>
+<p class="fecha-version">August 21, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li><strong>Section financière sur Odoo 19</strong>. Elle se charge à nouveau lorsque vous vous connectez avec une clé API. Les connexions par session n’étaient pas concernées.</li><li><strong>Montant échu</strong>. De nouveau calculé sur les révisions en ligne d’Odoo 19 (saas-19.1 et ultérieures). Odoo 19.0 n’était pas concernée.</li><li><strong>Pièces jointes</strong>. Elles sont à nouveau envoyées avec leur contenu sur les révisions en ligne saas-19.3 et ultérieures. Les précédentes n’étaient pas concernées.</li><li><strong>Messages d’erreur d’Odoo</strong>. Ils s’affichent traduits, et un identifiant refusé est retenté automatiquement.</li><li><strong>Tâches clôturées</strong>. Elles n’apparaissent plus dans la liste des tâches sur Odoo 14-16.</li><li><strong>Montants dus sur Odoo 14</strong>. Les montants dus et échus s’affichent désormais sur Odoo 14 Enterprise.</li></ul>
+
+</section><section class="version" id="v0-8-0-0">
+<h2>Version 0.8.0.0</h2>
+<p class="fecha-version">August 1, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Menu d&#39;actions sur chaque enregistrement</strong>. Survolez une opportunité, une tâche ou un ticket pour ouvrir un menu avec les actions disponibles pour cet enregistrement : copier un lien direct et activer ou désactiver l&#39;enregistrement automatique, qui occupait auparavant de la place dans la ligne.</li><li><strong>Les devis qui attendent une décision</strong> <span class="etiqueta">PLUS</span>. Une nouvelle section liste les devis brouillon et envoyés du contact, séparés selon qui doit agir : pas encore envoyé ou en attente du client. Chaque ligne affiche le montant et depuis combien de temps le devis attend ou dans combien de temps il expire, et vous pouvez enregistrer l&#39;e-mail sur un devis ou en créer un nouveau et le compléter dans Odoo.</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Les contacts sont trouvés quelle que soit la casse</strong>. Un e-mail enregistré dans Odoo avec des majuscules correspond désormais à l&#39;expéditeur et affiche sa fiche.</li></ul>
+
+</section><section class="version" id="v0-7-1-0">
+<h2>Version 0.7.1.0</h2>
+<p class="fecha-version">July 24, 2026</p>
+<h3>Améliorations</h3>
+<ul><li><strong>Les actions de création affichent désormais leur progression</strong>. La création d&#39;une opportunité, d&#39;une tâche ou d&#39;un ticket affiche maintenant un état de traitement, et les clics répétés rapides ne créent plus d&#39;enregistrements en double dans Odoo.</li></ul>
+
+</section><section class="version" id="v0-7-0-0">
+<h2>Version 0.7.0.0</h2>
+<p class="fecha-version">July 12, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Parcourez vos notifications par module</strong>. Le menu Odoo Notifications regroupe désormais vos notifications en catégories — Opportunités, Tâches, Tickets, Factures et plus — chacune avec son nombre de non lues.</li><li><strong>Décidez quand le panneau s&#39;ouvre</strong>. Une nouvelle préférence dans les Paramètres vous permet d&#39;empêcher le panneau de s&#39;ouvrir automatiquement à chaque e-mail — ouvrez-le manuellement seulement quand vous en avez besoin.</li></ul>
+
+</section><section class="version" id="v0-6-0-2">
+<h2>Version 0.6.0.2</h2>
+<p class="fecha-version">June 14, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li><strong>Tâches sur Odoo 17</strong>. Correction de l&#39;erreur de chargement de la section Tâches sur Odoo 17.</li><li><strong>Tâches et coordonnées cohérentes</strong>. Les tâches terminées restent masquées et les champs de contact se chargent correctement, quels que soient votre offre et votre version d&#39;Odoo.</li></ul>
+
+</section><section class="version" id="v0-6-0-0">
+<h2>Version 0.6.0.0</h2>
+<p class="fecha-version">June 4, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Connectez-vous sans clé API</strong>. Configurez l&#39;extension avec votre session Odoo active : plus besoin de générer ni de coller une clé API. La clé API reste facultative et n&#39;est requise que pour activer l&#39;enregistrement automatique en arrière-plan.</li></ul><h3>Améliorations</h3>
+<ul><li><strong>Ajoutez votre clé API à tout moment</strong>. Vous pouvez désormais ajouter ou mettre à jour la clé API après la configuration, depuis le groupe Connexion dans les Paramètres, pour activer l&#39;enregistrement automatique en arrière-plan.</li><li><strong>Contact par défaut plus intelligent</strong>. Dans les fils avec un collègue et un contact externe, le panneau choisit désormais le contact externe et indique qui vous allez enregistrer dans Odoo avant la création.</li><li><strong>Masquez plus de sections du panneau</strong>. Les sections Société et Contacts associés peuvent désormais être désactivées depuis l&#39;onglet Personnalisation dans les Paramètres, comme les autres.</li></ul>
+
+</section><section class="version" id="v0-5-2-1">
+<h2>Version 0.5.2.1</h2>
+<p class="fecha-version">May 25, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li><strong>Section financière sur Odoo 16</strong>. Correction d&#39;un problème introduit dans la v0.5.2.0 qui empêchait le chargement de la section d&#39;informations financières sur les instances Odoo 16.</li></ul>
+
+</section><section class="version" id="v0-5-2-0">
+<h2>Version 0.5.2.0</h2>
+<p class="fecha-version">May 24, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Factures en retard en un coup d&#39;œil</strong>. Les Insights Financiers mettent désormais en évidence le montant en retard et le nombre de factures de chaque contact. Sur Enterprise avec le Suivi des paiements activé, ils affichent également la date du prochain rappel et le niveau de relance.</li></ul><h3>Améliorations</h3>
+<ul><li><strong>Libellés financiers plus clairs</strong>. &quot;Crédit&quot; devient &quot;Encours clients&quot; et &quot;Débit&quot; devient &quot;Encours fournisseurs&quot; pour s&#39;aligner sur la terminologie comptable standard.</li><li><strong>Configuration sur hôtes Odoo multi-tenant</strong>. La configuration fonctionne désormais sur les hôtes Odoo multi-tenant en propageant l&#39;identifiant de la base de données dans la requête d&#39;authentification.</li></ul>
+
+</section><section class="version" id="v0-5-1-0">
+<h2>Version 0.5.1.0</h2>
+<p class="fecha-version">May 10, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Actions rapides sur les contacts</strong>. Copiez l&#39;e-mail ou le téléphone, ou rédigez un nouveau message, en un clic depuis n&#39;importe quel contact dans Contacts associés.</li><li><strong>Horodatages et liens directs dans les activités</strong>. Survolez une date dans Activités récentes pour voir l&#39;heure exacte, et cliquez pour ouvrir la fiche associée. Sur Odoo 18 et versions ultérieures, le clic mène directement à ce message précis dans la fiche.</li></ul><h3>Améliorations</h3>
+<ul><li><strong>Messages d&#39;erreur de configuration plus clairs</strong>. Lorsque l&#39;URL Odoo n&#39;est pas valide ou se trouve derrière un proxy qui renvoie une page HTML d&#39;erreur, le panneau latéral affiche désormais une indication actionnable au lieu de la réponse HTML brute.</li></ul>
+
+</section><section class="version" id="v0-5-0-2">
+<h2>Version 0.5.0.2</h2>
+<p class="fecha-version">May 2, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li>Correction d&#39;une erreur qui empêchait la section Financier de charger les données du client sur Odoo 16.</li></ul>
+
+</section><section class="version" id="v0-5-0-1">
+<h2>Version 0.5.0.1</h2>
+<p class="fecha-version">April 28, 2026</p>
+<h3>Améliorations</h3>
+<ul><li>Détection des doublons plus fiable entre enregistrement manuel et automatique</li></ul>
+
+</section><section class="version" id="v0-5-0-0">
+<h2>Version 0.5.0.0</h2>
+<p class="fecha-version">April 27, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Auto-logging (bêta privée)</strong> <span class="etiqueta">PLUS</span>. Fini de cliquer « log » pour chaque réponse :<ul><li>Liez un fil une seule fois et les messages suivants sont enregistrés automatiquement dans votre lead, tâche, ticket ou contact</li><li>Un même email peut laisser une trace sur plusieurs enregistrements à la fois (un lead ET un ticket, par exemple)</li><li>Distinguez d&#39;un coup d&#39;œil les emails que vous avez enregistrés et ceux entrés automatiquement</li><li>Sachez à tout moment combien de fils sont suivis</li><li>Si quelque chose ne va pas, vous le voyez dans Settings avant que ce ne soit un problème</li></ul></li><li><strong>Support multi-société</strong> <span class="etiqueta">PLUS</span>. Travaillez dans toutes vos sociétés Odoo sans quitter Gmail :<ul><li>Changez de société Odoo directement depuis l&#39;en-tête du sidebar</li><li>Créez leads, tâches et tickets sans vous tromper de société — ils vont toujours dans la société active</li><li>Évitez les contacts en double : si ce client existe déjà dans une autre de vos sociétés, l&#39;extension vous prévient avant d&#39;en créer un</li><li>Décidez quoi faire quand la société d&#39;un client est dans une autre Odoo : partager, la répliquer ici, ou créer un contact indépendant</li></ul></li></ul>
+
+</section><section class="version" id="v0-4-0-9">
+<h2>Version 0.4.0.9</h2>
+<p class="fecha-version">April 16, 2026</p>
+<h3>Améliorations</h3>
+<ul><li><strong>Détails de l&#39;erreur</strong>. Les messages d&#39;erreur incluent désormais une option « Afficher les détails » qui révèle la réponse technique du serveur, facilitant le signalement de problèmes sans ouvrir les outils de développement du navigateur.</li></ul>
+
+</section><section class="version" id="v0-4-0-8">
+<h2>Version 0.4.0.8</h2>
+<p class="fecha-version">April 15, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li>Correction de l&#39;erreur « Erreur inattendue » lors de l&#39;enregistrement de contacts depuis des e-mails avec un nom d&#39;expéditeur vide</li></ul>
+
+</section><section class="version" id="v0-4-0-6">
+<h2>Version 0.4.0.6</h2>
+<p class="fecha-version">April 2, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li>Correction de la section Entreprise qui ne se chargeait pas pour les utilisateurs sans droits comptables</li></ul>
+
+</section><section class="version" id="v0-4-0-5">
+<h2>Version 0.4.0.5</h2>
+<p class="fecha-version">April 1, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li>Correction des messages d&#39;erreur n&#39;affichant pas la bonne cause (ex. clé API invalide ou délai de connexion dépassé)</li></ul>
+
+</section><section class="version" id="v0-4-0-4">
+<h2>Version 0.4.0.4</h2>
+<p class="fecha-version">March 31, 2026</p>
+<h3>Améliorations</h3>
+<ul><li>Messages d&#39;erreur améliorés</li></ul>
+
+</section><section class="version" id="v0-4-0-3">
+<h2>Version 0.4.0.3</h2>
+<p class="fecha-version">March 21, 2026</p>
+<h3>Améliorations</h3>
+<ul><li>Lien d&#39;aide dans le formulaire de configuration avec un guide détaillé pour créer des clés API dans toutes les versions d&#39;Odoo (14-19)</li></ul>
+
+</section><section class="version" id="v0-4-0-2">
+<h2>Version 0.4.0.2</h2>
+<p class="fecha-version">March 21, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li>Améliorations internes de stabilité et de rapport d&#39;erreurs</li></ul>
+
+</section><section class="version" id="v0-4-0-1">
+<h2>Version 0.4.0.1</h2>
+<p class="fecha-version">March 6, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li>Corrections de bugs et améliorations de stabilité</li></ul>
+
+</section><section class="version" id="v0-4-0-0">
+<h2>Version 0.4.0.0</h2>
+<p class="fecha-version">March 4, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Organisation des Notifications</strong> <span class="etiqueta">PLUS</span>. Un nouvel ensemble d&#39;outils pour gérer les notifications Odoo dans Gmail :<ul><li>Badges de module (Tâche, Ticket, Opportunité...) apparaissent sur les emails de notification pour les identifier d&#39;un coup d&#39;œil</li><li>Badge &quot;Mentionné&quot; met en évidence les emails où quelqu&#39;un vous a tagué — rouge non lu, gris une fois lu (nécessite la Vue Conversation)</li><li>Raccourci d&#39;accès rapide dans la barre latérale Gmail pour filtrer toutes les notifications Odoo</li><li>Entièrement configurable — activez ou désactivez chaque fonction de notification indépendamment dans les Paramètres</li></ul></li></ul><h3>Améliorations</h3>
+<ul><li>Améliorations générales de stabilité et d&#39;expérience utilisateur</li></ul><h3>Corrections de bugs</h3>
+<ul><li>Correction du menu de paramètres qui ne se fermait pas lors du défilement de la page</li></ul>
+
+</section><section class="version" id="v0-3-1-3">
+<h2>Version 0.3.1.3</h2>
+<p class="fecha-version">February 22, 2026</p>
+<h3>Améliorations</h3>
+<ul><li>Améliorations mineures</li></ul>
+
+</section><section class="version" id="v0-3-1-2">
+<h2>Version 0.3.1.2</h2>
+<p class="fecha-version">February 17, 2026</p>
+<h3>Améliorations</h3>
+<ul><li><strong>Pièces jointes à la création</strong>. Les pièces jointes de l&#39;email sont automatiquement téléversées lors de la création de tâches, opportunités et tickets</li></ul>
+
+</section><section class="version" id="v0-3-1-1">
+<h2>Version 0.3.1.1</h2>
+<p class="fecha-version">February 17, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li><strong>Date de l&#39;email</strong>. La date originale de l&#39;email est désormais préservée lors de l&#39;enregistrement dans le chatter Odoo</li><li><strong>Détection de contact</strong>. Correction de la détection de contact après des changements dans le DOM de Gmail (ex. suppression d&#39;un message d&#39;une conversation)</li></ul>
+
+</section><section class="version" id="v0-3-1-0">
+<h2>Version 0.3.1.0</h2>
+<p class="fecha-version">February 13, 2026</p>
+<h3>Améliorations</h3>
+<ul><li><strong>Détection des doublons</strong>. Détection intelligente des doublons lors de l&#39;enregistrement des emails, indiquant qui l&#39;a déjà enregistré</li><li><strong>Enregistrement d&#39;emails</strong>. Les emails enregistrés apparaissent désormais correctement dans les Activités Récentes</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Symbole de devise</strong>. Correction de l&#39;affichage de la devise lors du regroupement des opportunités par étape</li><li><strong>API Odoo 19.1</strong>. Correction des problèmes de compatibilité avec l&#39;API JSON d&#39;Odoo 19.1</li></ul>
+
+</section><section class="version" id="v0-3-0-0">
+<h2>Version 0.3.0.0</h2>
+<p class="fecha-version">February 8, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Sidebar Global</strong>. Icône persistante qui reste visible dans Gmail, se mettant à jour automatiquement lorsque vous changez d&#39;email</li><li><strong>Regroupement</strong> <span class="etiqueta">PLUS</span>. Regroupez opportunités, tâches et tickets par projet, étape ou équipe</li><li><strong>Participants de l&#39;Email</strong> <span class="etiqueta">PLUS</span>. Visualisez et basculez entre tous les contacts d&#39;une conversation</li><li><strong>Activités Récentes</strong> <span class="etiqueta">PLUS</span>. Consultez l&#39;historique complet des interactions avec un contact depuis les conversations d&#39;Odoo</li></ul><h3>Améliorations</h3>
+<ul><li><strong>Rafraîchissement de l&#39;Interface</strong>. Boutons et infobulles redessinés pour une interface plus propre et cohérente</li></ul>
+
+</section><section class="version" id="v0-2-2-0">
+<h2>Version 0.2.2.0</h2>
+<p class="fecha-version">January 31, 2026</p>
+<h3>Améliorations</h3>
+<ul><li><strong>Connexions Self-hosted</strong>. Messages plus clairs lorsque des autorisations supplémentaires sont nécessaires pour les instances Odoo personnalisées</li><li><strong>Renforcement de la Sécurité</strong>. Validation des URLs améliorée dans toute la barre latérale</li></ul>
+
+</section><section class="version" id="v0-2-1-1">
+<h2>Version 0.2.1.1</h2>
+<p class="fecha-version">January 26, 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li><strong>Enregistrement d&#39;Emails avec Pièces Jointes</strong>. Correction d&#39;un problème où l&#39;enregistrement d&#39;emails avec pièces jointes échouait sur Odoo 19+</li></ul>
+
+</section><section class="version" id="v0-2-1-0">
+<h2>Version 0.2.1.0</h2>
+<p class="fecha-version">January 25, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Compatibilité Odoo 19.1</strong>. Fonctionne parfaitement avec la dernière version d&#39;Odoo</li><li><strong>Langue Néerlandaise</strong>. Interface désormais disponible en néerlandais (Nederlands)</li><li><strong>Analyses Anonymes</strong>. Nous collectons désormais des données d&#39;utilisation anonymes pour améliorer l&#39;extension. Aucune information personnelle n&#39;est collectée. Vous pouvez vous désinscrire à tout moment dans les Paramètres.</li></ul>
+
+</section><section class="version" id="v0-2-0-0">
+<h2>Version 0.2.0.0</h2>
+<p class="fecha-version">January 16, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>14 Jours d&#39;Essai Gratuit</strong> <span class="etiqueta">PLUS</span>. Essayez PLUS gratuitement pendant 14 jours avant d&#39;être facturé. Annulez à tout moment pendant la période d&#39;essai.</li><li><strong>Tarification Régionale</strong>. Ajustement automatique des prix en fonction de votre localisation via Parity Deals</li><li><strong>Italien et Portugais</strong>. Interface maintenant disponible en italien et portugais</li></ul>
+
+</section><section class="version" id="v0-1-2-0">
+<h2>Version 0.1.2.0</h2>
+<p class="fecha-version">January 7, 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Affichage de la Version</strong>. Voyez la version de l&#39;extension directement dans l&#39;interface</li><li><strong>Guide Utilisateur Localisé</strong>. Le guide utilisateur s&#39;ouvre dans la langue de l&#39;utilisateur</li><li><strong>Bouton Feedback</strong>. Envoyez facilement vos commentaires depuis le menu paramètres pour nous aider à améliorer</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Correction de Détection du Destinataire TO</strong>. Correction de la détection de contact lors de l&#39;envoi d&#39;emails à plusieurs destinataires (TO + CC)</li></ul>
+
+</section><section class="version" id="v0-1-1-0">
+<h2>Version 0.1.1.0</h2>
+<p class="fecha-version">December 24, 2025</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Indicateur Visuel des Emails Enregistrés</strong>. Visualisez en un coup d&#39;œil quels emails ont déjà été enregistrés</li><li><strong>Configuration des Niveaux de Citation</strong> <span class="etiqueta">PLUS</span>. Contrôlez la quantité d&#39;historique de conversation à inclure lors de l&#39;enregistrement</li></ul>
+
+</section><section class="version" id="v0-1-0-0">
+<h2>Version 0.1.0.0</h2>
+<p class="fecha-version">December 6, 2025</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Support multilingue</strong>. Traduction complète de l&#39;interface (anglais, espagnol, français, allemand)</li></ul><h3>Améliorations</h3>
+<ul><li><strong>Accessibilité</strong>. Couleurs conformes WCAG AA et navigation au clavier</li><li><strong>Notifications toast</strong>. Retour d&#39;information moderne et non bloquant pour les actions</li><li><strong>Limitation de débit</strong>. Prévient les erreurs HTTP 429 avec le throttling des requêtes</li></ul><h3>Technique</h3>
+<ul><li>Architecture refactorisée en TypeScript avec couche de services</li><li>Infrastructure de tests Jest</li></ul>
+
+</section><section class="version" id="v0-0-0-6">
+<h2>Version 0.0.0.6</h2>
+<p class="fecha-version">November 30, 2025</p>
+<h3>Corrections de bugs</h3>
+<ul><li><strong>Correction de compatibilité Gmail</strong>. Résolution de l&#39;erreur &quot;threadID element not found&quot; causée par les changements d&#39;interface Gmail</li></ul><h3>Dépendances</h3>
+<ul><li>Mise à jour d&#39;InboxSDK de 2.2.8 à 2.2.11</li></ul>
+
+</section><section class="version" id="v0-0-0-5">
+<h2>Version 0.0.0.5</h2>
+<p class="fecha-version">November 16, 2025</p>
+<h3>Améliorations</h3>
+<ul><li><strong>En-têtes d&#39;emails style Gmail</strong>. Les logs d&#39;emails affichent maintenant des en-têtes structurés (de/à/date/sujet) pour une meilleure lisibilité</li><li><strong>Détection des doublons d&#39;emails</strong>. Empêche d&#39;enregistrer accidentellement le même email plusieurs fois dans un enregistrement</li><li><strong>Contacts associés améliorés</strong> <span class="etiqueta">PLUS</span>. Affiche maintenant les titres de poste et une mise en page améliorée avec des icônes pour email et téléphone</li><li><strong>Infobulles conditionnelles</strong>. Les infobulles n&#39;apparaissent que lorsque le texte est tronqué, réduisant l&#39;encombrement de l&#39;interface</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Correction de l&#39;accessibilité de l&#39;en-tête</strong>. Les paramètres et le menu de déconnexion sont maintenant toujours accessibles pendant les états d&#39;erreur, empêchant les utilisateurs d&#39;être bloqués</li></ul>
+
+</section><section class="version" id="v0-0-0-4">
+<h2>Version 0.0.0.4</h2>
+<p class="fecha-version">November 12, 2025</p>
+<h3>Améliorations</h3>
+<ul><li><strong>Support Odoo v19</strong>. Compatibilité complète avec la dernière version d&#39;Odoo</li><li><strong>Meilleure expérience des paramètres</strong>. Paramètres redessinés avec une navigation plus facile</li><li><strong>Comportement de recherche amélioré</strong> <span class="etiqueta">PLUS</span>. Effacer la recherche réinitialise maintenant correctement à la vue initiale</li><li><strong>Instructions de configuration plus claires</strong>. Conseils améliorés pour la configuration de la clé API</li></ul>
+
+</section><section class="version" id="v0-0-0-3">
+<h2>Version 0.0.0.3</h2>
+<p class="fecha-version">November 10, 2025</p>
+<h3>Corrections de bugs</h3>
+<ul><li>Corrections mineures et améliorations de la configuration</li></ul>
+
+</section><section class="version" id="v0-0-0-2">
+<h2>Version 0.0.0.2</h2>
+<p class="fecha-version">November 6, 2025</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Aperçus financiers</strong> <span class="etiqueta">PLUS</span>. Consultez les métriques financières de vos clients et fournisseurs directement dans Gmail</li></ul><h3>Améliorations</h3>
+<ul><li><strong>Améliorations visuelles et design</strong>. Design d&#39;interface et expérience utilisateur améliorés</li></ul>
+
+</section><section class="version" id="v0-0-0-1">
+<h2>Version 0.0.0.1</h2>
+<p class="fecha-version">November 2, 2025</p>
+<h3>Version initiale</h3>
+<ul><li><strong>Informations contact et entreprise</strong>. Consultez les détails des contacts et entreprises Odoo directement dans Gmail</li><li><strong>Opportunités CRM</strong>. Consultez et créez des opportunités de vente depuis votre boîte mail</li><li><strong>Tâches projet</strong>. Consultez et créez des tâches associées aux contacts</li><li><strong>Tickets Helpdesk</strong>. Consultez et créez des tickets de support depuis les emails</li><li><strong>Enregistrement d&#39;emails</strong>. Sauvegardez les emails dans les fiches Odoo en un clic, pièces jointes incluses</li></ul><h3>Fonctionnalités PLUS</h3>
+<ul><li><strong>Recherche avancée</strong>. Recherchez parmi toutes vos opportunités, tâches et tickets</li><li><strong>Vues étendues</strong>. Consultez jusqu&#39;à 50 enregistrements par section (vs 5 en plan Gratuit)</li><li><strong>Contacts associés</strong>. Voyez les autres contacts de la même entreprise</li><li><strong>Personnalisation</strong>. Choisissez les sections à afficher</li></ul>
+<div class="nota" role="note" aria-label="Remarque"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Abonnement PLUS requis :</strong> Les fonctionnalités avancées sont disponibles avec un abonnement PLUS. Voir les tarifs pour plus de détails.</p></div></div>
+</section></div>
+</article>
+<section class="salida-lectura"><div class="salida-lectura__caja salida-lectura__caja--estrecha">
+<h2 class="salida-lectura__titulo">Prêt à essayer la dernière version ?</h2>
+<p class="salida-lectura__texto">Commencez avec notre plan Gratuit ou passez à PLUS pour les fonctionnalités avancées.</p>
+<div class="salida-lectura__acciones"><a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=changelog_cta" class="boton boton--relleno boton--normal">Installer l&#39;extension</a><a href="/gmail-odoo/fr/pricing.html" class="enlace acciones__enlace">Voir les tarifs<svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+</div></section>
+
+</main>
+<footer class="pie"><div class="pie__in">
+<div class="pie__marca"><div class="pie__nombre">IntegrationNode</div><p>Non affilié à Odoo S.A. ou Google LLC. Odoo est une marque déposée d&#39;Odoo S.A.</p></div>
+<div class="pie__col"><span class="pie__titulo">Produits</span>
+<a href="/gmail-odoo/fr/">Intégration Gmail</a><a href="https://integrationnode.com/shopify-odoo/fr/">Intégration Shopify</a><a href="https://integrationnode.com/outlook-odoo/?src=home">Outlook (liste d&#39;attente)</a></div><div class="pie__col"><span class="pie__titulo">Gmail</span>
+<a href="/gmail-odoo/fr/pricing.html">Tarifs</a><a href="/gmail-odoo/fr/user-guide.html">Guide</a><a href="/gmail-odoo/fr/changelog.html">Historique</a></div><div class="pie__col"><span class="pie__titulo">IntegrationNode</span>
+<a href="/gmail-odoo/fr/comparison.html">Comparaison</a><a href="/gmail-odoo/fr/blog.html">Blog</a><a href="/gmail-odoo/fr/privacy.html">Confidentialité</a></div>
+</div><p class="pie__copy">2025 IntegrationNode. Tous droits réservés.</p></footer>
 </body>
 </html>

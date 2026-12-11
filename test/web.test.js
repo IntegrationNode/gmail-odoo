@@ -49,7 +49,7 @@ test('el build sale con las 96 rutas y el sitemap, y el manifiesto los lista', a
 test('publicar borra lo que ya no se genera y no toca lo que no es del build', async () => {
   const { dir, borrar } = copia();
   try {
-    writeFileSync(join(dir, 'paginas', 'prueba.js'), readFileSync(join(dir, 'paginas', 'privacy.js'), 'utf8').replace('"privacy.html"', '"prueba.html"'));
+    writeFileSync(join(dir, 'paginas', 'prueba.js'), readFileSync(join(dir, 'paginas', 'privacy.js'), 'utf8').replace("'privacy.html'", "'prueba.html'"));
     mkdirSync(join(dir, 'uninstall'));
     writeFileSync(join(dir, 'uninstall', 'index.html'), 'a mano');
     writeFileSync(join(dir, 'suelto.html'), 'no es del build');
@@ -133,4 +133,47 @@ test('el JSON-LD de las 96 páginas publicadas es válido para los resultados en
   assert.deepEqual(errores, []);
   const antes = PUBLICADAS.reduce((n, f) => n + (deRef(RAIZ, 'main', f).match(/<script type="application\/ld\+json">/g) || []).length, 0);
   assert.equal(bloques, antes, 'los mismos bloques de JSON-LD que lo publicado con static-i18n');
+});
+
+// El historial como datos (spec 123, research R6): cada clave de datos/historial.json existe en los 8 idiomas, y el
+// texto de cada versión publicada es el de la página de la 122 (mismas palabras en el mismo orden), que guarda
+// test/inventario/historial-texto.json. Una versión que aún no estaba en esa página solo pasa la primera prueba.
+const HISTORIAL = JSON.parse(readFileSync(join(RAIZ, 'datos', 'historial.json'), 'utf8'));
+const textoDe = (l) => JSON.parse(readFileSync(join(RAIZ, 'locales', `${l}.json`), 'utf8')).changelogPage;
+const valor = (obj, ruta) => ruta.split('.').reduce((x, p) => (x && typeof x === 'object' ? x[p] : undefined), obj);
+
+test('cada clave del historial existe en los 8 idiomas', () => {
+  const faltan = [];
+  for (const l of IDIOMAS) {
+    const d = textoDe(l);
+    const ver = (k) => { if (typeof valor(d, k) !== 'string') faltan.push(`${l}: changelogPage.${k}`); };
+    const cambio = (clave, c) => {
+      if (c.nombre) ver(`${clave}.${c.nombre}`);
+      if (c.descripcion) ver(`${clave}.${c.descripcion}`);
+      (c.sub || []).forEach((s) => cambio(clave, s));
+    };
+    for (const v of HISTORIAL) {
+      assert.match(v.version, /^\d+\.\d+\.\d+\.\d+$/);
+      for (const s of v.secciones) { ver(`sections.${s.tipo}`); s.cambios.forEach((c) => cambio(v.clave, c)); }
+      if (v.aviso) { ver(v.aviso.titulo); ver(v.aviso.texto); }
+    }
+  }
+  assert.deepEqual(faltan, []);
+  assert.equal(new Set(HISTORIAL.map((v) => v.version)).size, HISTORIAL.length, 'versiones repetidas');
+});
+
+test('el texto de cada versión del historial es el de la página vieja, en los 8 idiomas', () => {
+  const viejo = JSON.parse(readFileSync(join(RAIZ, 'test', 'inventario', 'historial-texto.json'), 'utf8'));
+  const entidades = { '&amp;': '&', '&quot;': '"', '&#39;': "'", '&lt;': '<', '&gt;': '>', '&nbsp;': ' ' };
+  const palabras = (h) => (h.replace(/<[^>]+>/g, ' ').replace(/&\w+;|&#\d+;/g, (e) => entidades[e] ?? ' ')
+    .match(/[\p{L}\p{N}]+/gu) || []).join(' ');
+  const distintas = [];
+  for (const l of IDIOMAS) {
+    const pagina = readFileSync(join(RAIZ, l === 'en' ? '' : l, 'changelog.html'), 'utf8');
+    for (const [, v, cuerpo] of pagina.matchAll(/<section class="version" id="v([\d-]+)">([\s\S]*?)<\/section>/g)) {
+      const version = v.replaceAll('-', '.');
+      if (viejo[l][version] !== undefined && palabras(cuerpo) !== viejo[l][version]) distintas.push(`${l} ${version}`);
+    }
+  }
+  assert.deepEqual(distintas, []);
 });

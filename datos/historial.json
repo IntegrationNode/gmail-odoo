@@ -1,0 +1,1391 @@
+[
+  {
+    "version": "1.0.3.0",
+    "fecha": "December 5, 2026",
+    "clave": "v1030",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "taskProject",
+            "descripcion": "taskProjectDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "dbInactive",
+            "descripcion": "dbInactiveDesc"
+          },
+          {
+            "nombre": "browserAccess",
+            "descripcion": "browserAccessDesc"
+          },
+          {
+            "nombre": "plusStatus",
+            "descripcion": "plusStatusDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "expandContact",
+            "descripcion": "expandContactDesc"
+          },
+          {
+            "nombre": "slowLoad",
+            "descripcion": "slowLoadDesc"
+          },
+          {
+            "nombre": "logRefresh",
+            "descripcion": "logRefreshDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.0.2.0",
+    "fecha": "November 14, 2026",
+    "clave": "v1020",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "dbChanged",
+            "descripcion": "dbChangedDesc"
+          },
+          {
+            "nombre": "plusLost",
+            "descripcion": "plusLostDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "noticesNoReload",
+            "descripcion": "noticesNoReloadDesc"
+          },
+          {
+            "nombre": "reloadGmail",
+            "descripcion": "reloadGmailDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.0.1.0",
+    "fecha": "November 7, 2026",
+    "clave": "v1010",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "team",
+            "descripcion": "teamDesc"
+          },
+          {
+            "nombre": "invite",
+            "descripcion": "inviteDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "plusFeatures",
+        "cambios": [
+          {
+            "nombre": "plusList",
+            "descripcion": "plusListDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "licenseKey",
+            "descripcion": "licenseKeyDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "nameless",
+            "descripcion": "namelessDesc"
+          },
+          {
+            "nombre": "appOdoo",
+            "descripcion": "appOdooDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.0.0.0",
+    "fecha": "October 31, 2026",
+    "clave": "v1000",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "look",
+            "descripcion": "lookDesc"
+          },
+          {
+            "nombre": "undo",
+            "descripcion": "undoDesc"
+          },
+          {
+            "nombre": "language",
+            "descripcion": "languageDesc"
+          },
+          {
+            "nombre": "firstSteps",
+            "descripcion": "firstStepsDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "plusFeatures",
+        "cambios": [
+          {
+            "nombre": "pager",
+            "descripcion": "pagerDesc"
+          },
+          {
+            "nombre": "messages",
+            "descripcion": "messagesDesc"
+          },
+          {
+            "nombre": "followup",
+            "descripcion": "followupDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "openInOdoo",
+            "descripcion": "openInOdooDesc"
+          },
+          {
+            "nombre": "clearMessages",
+            "descripcion": "clearMessagesDesc"
+          },
+          {
+            "nombre": "otherContacts",
+            "descripcion": "otherContactsDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "notices",
+            "descripcion": "noticesDesc"
+          },
+          {
+            "nombre": "permission",
+            "descripcion": "permissionDesc"
+          },
+          {
+            "nombre": "overdue",
+            "descripcion": "overdueDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.8.9.0",
+    "fecha": "October 24, 2026",
+    "clave": "v0890",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "installOpensGmail",
+            "descripcion": "installOpensGmailDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "contactNotFound",
+            "descripcion": "contactNotFoundDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.8.8.0",
+    "fecha": "October 18, 2026",
+    "clave": "v0880",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "autodetect",
+            "descripcion": "autodetectDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "odoo20",
+            "descripcion": "odoo20Desc"
+          },
+          {
+            "nombre": "plusLicense",
+            "descripcion": "plusLicenseDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.8.7.1",
+    "fecha": "October 15, 2026",
+    "clave": "v0871",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "reliableConnection",
+            "descripcion": "reliableConnectionDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.8.7.0",
+    "fecha": "October 12, 2026",
+    "clave": "v0870",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "updateNotice",
+            "descripcion": "updateNoticeDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.8.6.0",
+    "fecha": "October 10, 2026",
+    "clave": "v0860",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "openTabs",
+            "descripcion": "openTabsDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.8.5.0",
+    "fecha": "October 9, 2026",
+    "clave": "v0850",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "settingsSave",
+            "descripcion": "settingsSaveDesc"
+          },
+          {
+            "nombre": "sections",
+            "descripcion": "sectionsDesc"
+          },
+          {
+            "nombre": "connectionErrors",
+            "descripcion": "connectionErrorsDesc"
+          },
+          {
+            "nombre": "apiKey",
+            "descripcion": "apiKeyDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.8.3.0",
+    "fecha": "September 7, 2026",
+    "clave": "v0830",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "contactsMenu",
+            "descripcion": "contactsMenuDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "panel",
+            "descripcion": "panelDesc"
+          },
+          {
+            "nombre": "settingsClick",
+            "descripcion": "settingsClickDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.8.2.2",
+    "fecha": "September 1, 2026",
+    "clave": "v0822",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "panel",
+            "descripcion": "panelDesc"
+          },
+          {
+            "nombre": "attachmentNotice",
+            "descripcion": "attachmentNoticeDesc"
+          },
+          {
+            "nombre": "attachmentPartial",
+            "descripcion": "attachmentPartialDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.8.2.0",
+    "fecha": "August 22, 2026",
+    "clave": "v0820",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "salesOrders",
+            "descripcion": "salesOrdersDesc",
+            "plus": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.8.1.0",
+    "fecha": "August 21, 2026",
+    "clave": "v0810",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "financial",
+            "descripcion": "financialDesc"
+          },
+          {
+            "nombre": "overdue",
+            "descripcion": "overdueDesc"
+          },
+          {
+            "nombre": "attachments",
+            "descripcion": "attachmentsDesc"
+          },
+          {
+            "nombre": "errors",
+            "descripcion": "errorsDesc"
+          },
+          {
+            "nombre": "closedTasks",
+            "descripcion": "closedTasksDesc"
+          },
+          {
+            "nombre": "debtAmounts",
+            "descripcion": "debtAmountsDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.8.0.0",
+    "fecha": "August 1, 2026",
+    "clave": "v0800",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "recordMenu",
+            "descripcion": "recordMenuDesc"
+          },
+          {
+            "nombre": "quotations",
+            "descripcion": "quotationsDesc",
+            "plus": true
+          }
+        ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "contactMatching",
+            "descripcion": "contactMatchingDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.7.1.0",
+    "fecha": "July 24, 2026",
+    "clave": "v0710",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "createFeedback",
+            "descripcion": "createFeedbackDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.7.0.0",
+    "fecha": "July 12, 2026",
+    "clave": "v0700",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "notifCategories",
+            "descripcion": "notifCategoriesDesc"
+          },
+          {
+            "nombre": "sidebarAutoOpen",
+            "descripcion": "sidebarAutoOpenDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.6.0.2",
+    "fecha": "June 14, 2026",
+    "clave": "v0602",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "odoo17Tasks",
+            "descripcion": "odoo17TasksDesc"
+          },
+          {
+            "nombre": "versionDisplay",
+            "descripcion": "versionDisplayDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.6.0.0",
+    "fecha": "June 4, 2026",
+    "clave": "v0600",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "cookieAuth",
+            "descripcion": "cookieAuthDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "apiKeyInSettings",
+            "descripcion": "apiKeyInSettingsDesc"
+          },
+          {
+            "nombre": "smartContact",
+            "descripcion": "smartContactDesc"
+          },
+          {
+            "nombre": "hideSections",
+            "descripcion": "hideSectionsDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.5.2.1",
+    "fecha": "May 25, 2026",
+    "clave": "v0521",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "odoo16Financial",
+            "descripcion": "odoo16FinancialDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.5.2.0",
+    "fecha": "May 24, 2026",
+    "clave": "v0520",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "overdueBlock",
+            "descripcion": "overdueBlockDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "financialLabels",
+            "descripcion": "financialLabelsDesc"
+          },
+          {
+            "nombre": "multiTenantSetup",
+            "descripcion": "multiTenantSetupDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.5.1.0",
+    "fecha": "May 10, 2026",
+    "clave": "v0510",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "quickContactActions",
+            "descripcion": "quickContactActionsDesc"
+          },
+          {
+            "nombre": "activityTimestamps",
+            "descripcion": "activityTimestampsDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "clearerSetupErrors",
+            "descripcion": "clearerSetupErrorsDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.2",
+    "fecha": "May 2, 2026",
+    "clave": "v0502",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "descripcion": "financialOdoo16"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.1",
+    "fecha": "April 28, 2026",
+    "clave": "v0501",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "descripcion": "dedupCrossFlow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.0",
+    "fecha": "April 27, 2026",
+    "clave": "v0500",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "autoLogging",
+            "descripcion": "autoLoggingDesc",
+            "plus": true,
+            "sub": [
+              {
+                "descripcion": "autoLoggingThread"
+              },
+              {
+                "descripcion": "autoLoggingMultiple"
+              },
+              {
+                "descripcion": "autoLoggingDistinguish"
+              },
+              {
+                "descripcion": "autoLoggingVisibility"
+              },
+              {
+                "descripcion": "autoLoggingHealth"
+              }
+            ]
+          },
+          {
+            "nombre": "multiCompany",
+            "descripcion": "multiCompanyDesc",
+            "plus": true,
+            "sub": [
+              {
+                "descripcion": "multiCompanySwitch"
+              },
+              {
+                "descripcion": "multiCompanyCorrect"
+              },
+              {
+                "descripcion": "multiCompanyDuplicates"
+              },
+              {
+                "descripcion": "multiCompanyOptions"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.4.0.9",
+    "fecha": "April 16, 2026",
+    "clave": "v0409",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "errorDetails",
+            "descripcion": "errorDetailsDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.4.0.8",
+    "fecha": "April 15, 2026",
+    "clave": "v0408",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "descripcion": "contactNameFix"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.4.0.6",
+    "fecha": "April 2, 2026",
+    "clave": "v0406",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "descripcion": "financialFieldsFix"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.4.0.5",
+    "fecha": "April 1, 2026",
+    "clave": "v0405",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "descripcion": "errorClassification"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.4.0.4",
+    "fecha": "March 31, 2026",
+    "clave": "v0404",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "descripcion": "errorMessages"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.4.0.3",
+    "fecha": "March 21, 2026",
+    "clave": "v0403",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "descripcion": "setupGuide"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.4.0.2",
+    "fecha": "March 21, 2026",
+    "clave": "v0402",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "descripcion": "bugFixes"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.4.0.1",
+    "fecha": "March 6, 2026",
+    "clave": "v0401",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "descripcion": "bugFixes"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.4.0.0",
+    "fecha": "March 4, 2026",
+    "clave": "v0400",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "notificationOrganization",
+            "descripcion": "notificationOrganizationDesc",
+            "plus": true,
+            "sub": [
+              {
+                "descripcion": "moduleBadges"
+              },
+              {
+                "descripcion": "mentionedBadge"
+              },
+              {
+                "descripcion": "sidebarShortcut"
+              },
+              {
+                "descripcion": "configurable"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "descripcion": "generalImprovements"
+          }
+        ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "descripcion": "settingsScrollFix"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.3.1.3",
+    "fecha": "February 22, 2026",
+    "clave": "v0313",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "descripcion": "minorImprovements"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.3.1.2",
+    "fecha": "February 17, 2026",
+    "clave": "v0312",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "attachments",
+            "descripcion": "attachmentsDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.3.1.1",
+    "fecha": "February 17, 2026",
+    "clave": "v0311",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "emailDate",
+            "descripcion": "emailDateDesc"
+          },
+          {
+            "nombre": "contactDetection",
+            "descripcion": "contactDetectionDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.3.1.0",
+    "fecha": "February 13, 2026",
+    "clave": "v0310",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "duplicateDetection",
+            "descripcion": "duplicateDetectionDesc"
+          },
+          {
+            "nombre": "emailLogging",
+            "descripcion": "emailLoggingDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "currencySymbol",
+            "descripcion": "currencySymbolDesc"
+          },
+          {
+            "nombre": "odoo19Api",
+            "descripcion": "odoo19ApiDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.3.0.0",
+    "fecha": "February 8, 2026",
+    "clave": "v0300",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "globalSidebar",
+            "descripcion": "globalSidebarDesc"
+          },
+          {
+            "nombre": "grouping",
+            "descripcion": "groupingDesc",
+            "plus": true
+          },
+          {
+            "nombre": "emailParticipants",
+            "descripcion": "emailParticipantsDesc",
+            "plus": true
+          },
+          {
+            "nombre": "recentActivities",
+            "descripcion": "recentActivitiesDesc",
+            "plus": true
+          }
+        ]
+      },
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "uiRefresh",
+            "descripcion": "uiRefreshDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.2.2.0",
+    "fecha": "January 31, 2026",
+    "clave": "v0220",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "selfHosted",
+            "descripcion": "selfHostedDesc"
+          },
+          {
+            "nombre": "security",
+            "descripcion": "securityDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.2.1.1",
+    "fecha": "January 26, 2026",
+    "clave": "v0211",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "attachments",
+            "descripcion": "attachmentsDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.2.1.0",
+    "fecha": "January 25, 2026",
+    "clave": "v0210",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "odoo191",
+            "descripcion": "odoo191Desc"
+          },
+          {
+            "nombre": "dutch",
+            "descripcion": "dutchDesc"
+          },
+          {
+            "nombre": "analytics",
+            "descripcion": "analyticsDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.2.0.0",
+    "fecha": "January 16, 2026",
+    "clave": "v0200",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "freeTrial",
+            "descripcion": "freeTrialDesc",
+            "plus": true
+          },
+          {
+            "nombre": "regionalPricing",
+            "descripcion": "regionalPricingDesc"
+          },
+          {
+            "nombre": "newLanguages",
+            "descripcion": "newLanguagesDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.1.2.0",
+    "fecha": "January 7, 2026",
+    "clave": "v0120",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "versionDisplay",
+            "descripcion": "versionDisplayDesc"
+          },
+          {
+            "nombre": "localizedUserGuide",
+            "descripcion": "localizedUserGuideDesc"
+          },
+          {
+            "nombre": "feedbackButton",
+            "descripcion": "feedbackButtonDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "toRecipientFix",
+            "descripcion": "toRecipientFixDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.1.1.0",
+    "fecha": "December 24, 2025",
+    "clave": "v0110",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "visualIndicator",
+            "descripcion": "visualIndicatorDesc"
+          },
+          {
+            "nombre": "quoteLevels",
+            "descripcion": "quoteLevelsDesc",
+            "plus": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.1.0.0",
+    "fecha": "December 6, 2025",
+    "clave": "v0100",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "multiLanguage",
+            "descripcion": "multiLanguageDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "accessibility",
+            "descripcion": "accessibilityDesc"
+          },
+          {
+            "nombre": "toastNotifications",
+            "descripcion": "toastNotificationsDesc"
+          },
+          {
+            "nombre": "rateLimiting",
+            "descripcion": "rateLimitingDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "technical",
+        "cambios": [
+          {
+            "descripcion": "typescript"
+          },
+          {
+            "descripcion": "jest"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.0.0.6",
+    "fecha": "November 30, 2025",
+    "clave": "v0006",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "gmailFix",
+            "descripcion": "gmailFixDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "dependencies",
+        "cambios": [
+          {
+            "descripcion": "inboxsdk"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.0.0.5",
+    "fecha": "November 16, 2025",
+    "clave": "v0005",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "emailHeaders",
+            "descripcion": "emailHeadersDesc"
+          },
+          {
+            "nombre": "duplicateDetection",
+            "descripcion": "duplicateDetectionDesc"
+          },
+          {
+            "nombre": "relatedContacts",
+            "descripcion": "relatedContactsDesc",
+            "plus": true
+          },
+          {
+            "nombre": "conditionalTooltips",
+            "descripcion": "conditionalTooltipsDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "headerFix",
+            "descripcion": "headerFixDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.0.0.4",
+    "fecha": "November 12, 2025",
+    "clave": "v0004",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "odoo19",
+            "descripcion": "odoo19Desc"
+          },
+          {
+            "nombre": "settingsExp",
+            "descripcion": "settingsExpDesc"
+          },
+          {
+            "nombre": "searchBehavior",
+            "descripcion": "searchBehaviorDesc",
+            "plus": true
+          },
+          {
+            "nombre": "setupInstructions",
+            "descripcion": "setupInstructionsDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.0.0.3",
+    "fecha": "November 10, 2025",
+    "clave": "v0003",
+    "secciones": [
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "descripcion": "minorFixes"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.0.0.2",
+    "fecha": "November 6, 2025",
+    "clave": "v0002",
+    "secciones": [
+      {
+        "tipo": "newFeatures",
+        "cambios": [
+          {
+            "nombre": "financialInsights",
+            "descripcion": "financialInsightsDesc",
+            "plus": true
+          }
+        ]
+      },
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "visualEnhancements",
+            "descripcion": "visualEnhancementsDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.0.0.1",
+    "fecha": "November 2, 2025",
+    "clave": "v0001",
+    "secciones": [
+      {
+        "tipo": "initialRelease",
+        "cambios": [
+          {
+            "nombre": "contactCompany",
+            "descripcion": "contactCompanyDesc"
+          },
+          {
+            "nombre": "crmOpportunities",
+            "descripcion": "crmOpportunitiesDesc"
+          },
+          {
+            "nombre": "projectTasks",
+            "descripcion": "projectTasksDesc"
+          },
+          {
+            "nombre": "helpdeskTickets",
+            "descripcion": "helpdeskTicketsDesc"
+          },
+          {
+            "nombre": "emailLogging",
+            "descripcion": "emailLoggingDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "plusFeatures",
+        "cambios": [
+          {
+            "nombre": "advancedSearch",
+            "descripcion": "advancedSearchDesc"
+          },
+          {
+            "nombre": "extendedViews",
+            "descripcion": "extendedViewsDesc"
+          },
+          {
+            "nombre": "relatedContacts",
+            "descripcion": "relatedContactsDesc"
+          },
+          {
+            "nombre": "customization",
+            "descripcion": "customizationDesc"
+          }
+        ]
+      }
+    ],
+    "aviso": {
+      "titulo": "subscriptionRequired",
+      "texto": "subscriptionRequiredDesc"
+    }
+  }
+]

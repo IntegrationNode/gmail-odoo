@@ -1,50 +1,40 @@
-// Página privacy.html de la web (spec 122: convertida una vez desde static-i18n). Se edita aquí: el HTML en las
-// plantillas html``, los textos como ${t('clave')} en locales/<idioma>.json.
-import { html, raw } from '@integrationnode/ui/html';
-import { prefijo } from '../sitio/prefijo.js';
-import { idiomaScript } from '../sitio/idioma.js';
+// La política de privacidad (privacy.html) con el sistema de diseño (spec 123): la plantilla de lectura (tableros
+// Privacidad y PrivacidadMovil), con el texto tal cual (`privacyPage.*`). Al cambiar la política, cambia también
+// ACTUALIZADA.
+import { html } from '@integrationnode/ui/html';
+import { lecturaArticulo } from '@integrationnode/ui/piezas';
+import { cabeceraGmail, pieGmail } from '../sitio/marco.js';
+import { metaDe } from '../sitio/cabecera-head.js';
 
-export const ruta = "privacy.html";
-export const prioridad = "0.3";
-export const frecuencia = "yearly";
-export const activa = null;
-export const urlBoton = "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&utm_medium=web&utm_campaign=site&utm_content=privacy_navbar";
-export const pieConServicios = true;
-export const precios = false;
-export const ogTipo = "article";
-export const scripts = ["nav-menu.js"];
-
-export const meta = (t) => ({
-  descripcion: t("meta.privacy.description"),
-  ogTitulo: t("meta.privacy.ogTitle"),
-  ogDescripcion: t("meta.privacy.ogDescription"),
-  twitterTitulo: t("meta.privacy.twitterTitle"),
-  twitterDescripcion: t("meta.privacy.twitterDescription"),
-  titulo: t("meta.privacy.title"),
-});
-
-
+export const ruta = 'privacy.html';
+export const sistema = true;
+export const prioridad = '0.3';
+export const frecuencia = 'yearly';
+export const ogTipo = 'article';
 export const jsonld = [];
+const ACTUALIZADA = 'December 5, 2026';
 
-export const cuerpo = (ctx) => {
+export function meta(t, ctx) {
+  return metaDe(ctx, { ogTipo, jsonld }, {
+    titulo: t('meta.privacy.title'), descripcion: t('meta.privacy.description'),
+    ogTitulo: t('meta.privacy.ogTitle'), ogDescripcion: t('meta.privacy.ogDescription'),
+    twitterTitulo: t('meta.privacy.twitterTitle'), twitterDescripcion: t('meta.privacy.twitterDescription'),
+  });
+}
+
+export function cuerpo(ctx) {
   const { t } = ctx;
-  const p = prefijo(ctx);
-  return html`
-    <main>
-
-    <div class="privacy-page">
-        <div class="container">
-            <h1>${t("privacyPage.title")}</h1>
-            <p class="last-updated"><span>${t("privacyPage.lastUpdated")}</span>: December 5, 2026</p>
-
-            <section class="policy-section">
+  return html`${cabeceraGmail(ctx, { boton: 'privacy_navbar' })}
+${lecturaArticulo({
+    titulo: t('privacyPage.title'), fecha: `${t('privacyPage.lastUpdated')}: ${ACTUALIZADA}`,
+    contenido: html`
+            <section>
                 <h2>${t("privacyPage.overview.title")}</h2>
                 <p>${t("privacyPage.overview.intro")}</p>
                 <p><span>${t("privacyPage.overview.forms")}</span> <a href="#website-forms">${t("privacyPage.overview.formsLink")}</a>.</p>
                 <p><strong>${t("privacyPage.overview.developer")}</strong> OdooIntegrations Team</p>
             </section>
-
-            <section class="policy-section">
+            <section>
                 <h2>${t("privacyPage.infoCollect.title")}</h2>
                 <h3>${t("privacyPage.infoCollect.gmailData")}</h3>
                 <p>${t("privacyPage.infoCollect.gmailDataDesc")}</p>
@@ -56,7 +46,6 @@ export const cuerpo = (ctx) => {
                     <li><strong>${t("privacyPage.infoCollect.notificationHeaders")}</strong> <span>${t("privacyPage.infoCollect.notificationHeadersDesc")}</span></li>
                     <li><strong>${t("privacyPage.infoCollect.attachments")}</strong> <span>${t("privacyPage.infoCollect.attachmentsDesc")}</span></li>
                 </ul>
-
                 <h3>${t("privacyPage.infoCollect.odooData")}</h3>
                 <p>${t("privacyPage.infoCollect.odooDataDesc")}</p>
                 <ul>
@@ -67,7 +56,6 @@ export const cuerpo = (ctx) => {
                     <li>${t("privacyPage.infoCollect.odooData5")}</li>
                     <li>${t("privacyPage.infoCollect.odooData6")}</li>
                 </ul>
-
                 <h3>${t("privacyPage.infoCollect.autoLoggingData")}</h3>
                 <p>${t("privacyPage.infoCollect.autoLoggingDataDesc")}</p>
                 <ul>
@@ -76,7 +64,6 @@ export const cuerpo = (ctx) => {
                     <li>${t("privacyPage.infoCollect.autoLoggingData3")}</li>
                 </ul>
                 <p><strong>${t("privacyPage.infoCollect.autoLoggingDataNoteTitle")}</strong> <span>${t("privacyPage.infoCollect.autoLoggingDataNote")}</span></p>
-
                 <h3>${t("privacyPage.infoCollect.configData")}</h3>
                 <p>${t("privacyPage.infoCollect.configDataDesc")}</p>
                 <ul>
@@ -88,12 +75,10 @@ export const cuerpo = (ctx) => {
                     <li>${t("privacyPage.infoCollect.configData6")}</li>
                     <li>${t("privacyPage.infoCollect.configData7")}</li>
                 </ul>
-
                 <h3>${t("privacyPage.infoCollect.openTabs")}</h3>
                 <p>${t("privacyPage.infoCollect.openTabsDesc")}</p>
             </section>
-
-            <section class="policy-section">
+            <section>
                 <h2>${t("privacyPage.howWeUse.title")}</h2>
                 <p>${t("privacyPage.howWeUse.intro")}</p>
                 <ul>
@@ -109,15 +94,13 @@ export const cuerpo = (ctx) => {
                     <li><strong>${t("privacyPage.howWeUse.autodetect")}</strong> <span>${t("privacyPage.howWeUse.autodetectDesc")}</span></li>
                 </ul>
             </section>
-
-            <section class="policy-section">
+            <section>
                 <h2>${t("privacyPage.storage.title")}</h2>
                 <p><strong>${t("privacyPage.storage.localOnly")}</strong> <span>${t("privacyPage.storage.localOnlyDesc")}</span></p>
                 <p><strong>${t("privacyPage.storage.transmission")}</strong> <span>${t("privacyPage.storage.transmissionDesc")}</span></p>
                 <p><strong>${t("privacyPage.storage.cache")}</strong> <span>${t("privacyPage.storage.cacheDesc")}</span></p>
             </section>
-
-            <section class="policy-section">
+            <section>
                 <h2>${t("privacyPage.thirdParty.title")}</h2>
                 <h3>Polar (<span>${t("privacyPage.thirdParty.paymentProcessing")}</span>)</h3>
                 <p>${t("privacyPage.thirdParty.polarIntro")}</p>
@@ -127,15 +110,12 @@ export const cuerpo = (ctx) => {
                     <li>${t("privacyPage.thirdParty.polar3")}</li>
                     <li>${t("privacyPage.thirdParty.polar4")}</li>
                 </ul>
-                <p><strong>${t("privacyPage.thirdParty.polarPolicy")}</strong> <a href="https://polar.sh/legal/privacy" target="_blank">https://polar.sh/legal/privacy</a></p>
+                <p><strong>${t("privacyPage.thirdParty.polarPolicy")}</strong> <a href="https://polar.sh/legal/privacy" target="_blank" rel="noopener">https://polar.sh/legal/privacy</a></p>
                 <p><strong>${t("privacyPage.thirdParty.important")}</strong> <span>${t("privacyPage.thirdParty.importantDesc")}</span></p>
-
                 <h3>${t("privacyPage.thirdParty.pricing")}</h3>
                 <p>${t("privacyPage.thirdParty.parityDesc")}</p>
-
                 <h3>InboxSDK (<span>${t("privacyPage.thirdParty.gmailIntegration")}</span>)</h3>
                 <p>${t("privacyPage.thirdParty.inboxsdkDesc")}</p>
-
                 <h3>PostHog (<span>${t("privacyPage.thirdParty.analytics")}</span>)</h3>
                 <p>${t("privacyPage.thirdParty.posthogIntro")}</p>
                 <ul>
@@ -144,12 +124,11 @@ export const cuerpo = (ctx) => {
                     <li>${t("privacyPage.thirdParty.posthog3")}</li>
                     <li>${t("privacyPage.thirdParty.posthog4")}</li>
                 </ul>
-                <p><strong>${t("privacyPage.thirdParty.posthogPolicy")}</strong> <a href="https://posthog.com/privacy" target="_blank">https://posthog.com/privacy</a></p>
+                <p><strong>${t("privacyPage.thirdParty.posthogPolicy")}</strong> <a href="https://posthog.com/privacy" target="_blank" rel="noopener">https://posthog.com/privacy</a></p>
                 <p><strong>${t("privacyPage.thirdParty.optOut")}</strong> <span>${t("privacyPage.thirdParty.optOutDesc")}</span></p>
                 <p><strong>${t("privacyPage.thirdParty.errorReports")}</strong> <span>${t("privacyPage.thirdParty.errorReportsDesc")}</span> <a href="mailto:odoointegrations.team@gmail.com">odoointegrations.team@gmail.com</a>.</p>
             </section>
-
-            <section class="policy-section">
+            <section>
                 <h2>${t("privacyPage.dataSharing.title")}</h2>
                 <p><strong>${t("privacyPage.dataSharing.noShare")}</strong></p>
                 <p>${t("privacyPage.dataSharing.onlyWith")}</p>
@@ -170,10 +149,9 @@ export const cuerpo = (ctx) => {
                     <li>${t("privacyPage.dataSharing.notDeveloper")}</li>
                 </ul>
             </section>
-
-            <section class="policy-section">
+            <section>
                 <h2>${t("privacyPage.googleApi.title")}</h2>
-                <p><span>${t("privacyPage.googleApi.intro")}</span> <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">Google API Services User Data Policy</a>, <span>${t("privacyPage.googleApi.limitedUse")}</span></p>
+                <p><span>${t("privacyPage.googleApi.intro")}</span> <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, <span>${t("privacyPage.googleApi.limitedUse")}</span></p>
                 <p><strong>${t("privacyPage.googleApi.compliance")}</strong></p>
                 <ul>
                     <li>${t("privacyPage.googleApi.compliance1")}</li>
@@ -184,11 +162,9 @@ export const cuerpo = (ctx) => {
                     <li>${t("privacyPage.googleApi.compliance6")}</li>
                 </ul>
             </section>
-
-            <section class="policy-section">
+            <section>
                 <h2>${t("privacyPage.permissions.title")}</h2>
                 <p>${t("privacyPage.permissions.intro")}</p>
-
                 <h3>${t("privacyPage.permissions.required")}</h3>
                 <ul>
                     <li><strong>scripting:</strong> <span>${t("privacyPage.permissions.scripting")}</span></li>
@@ -198,7 +174,6 @@ export const cuerpo = (ctx) => {
                     <li><strong>host_permissions (api.polar.sh):</strong> <span>${t("privacyPage.permissions.hostPolar")}</span></li>
                     <li><strong>host_permissions (api.paritydeals.com):</strong> <span>${t("privacyPage.permissions.hostParity")}</span></li>
                 </ul>
-
                 <h3>${t("privacyPage.permissions.optional")}</h3>
                 <p>${t("privacyPage.permissions.optionalIntro")}</p>
                 <ul>
@@ -207,7 +182,6 @@ export const cuerpo = (ctx) => {
                     <li><strong>alarms:</strong> <span>${t("privacyPage.permissions.optionalAlarms")}</span></li>
                 </ul>
                 <p><strong>${t("privacyPage.permissions.note")}</strong> <span>${t("privacyPage.permissions.noteDesc")}</span></p>
-
                 <h3>${t("privacyPage.permissions.whenRequested")}</h3>
                 <p>${t("privacyPage.permissions.whenRequestedIntro")}</p>
                 <ul>
@@ -216,7 +190,6 @@ export const cuerpo = (ctx) => {
                     <li>${t("privacyPage.permissions.whenRequested3")}</li>
                 </ul>
                 <p><strong>${t("privacyPage.permissions.canDeny")}</strong> <span>${t("privacyPage.permissions.canDenyDesc")}</span></p>
-
                 <h3>${t("privacyPage.permissions.why")}</h3>
                 <p>${t("privacyPage.permissions.whyIntro")}</p>
                 <ul>
@@ -226,8 +199,7 @@ export const cuerpo = (ctx) => {
                     <li>${t("privacyPage.permissions.why4")}</li>
                 </ul>
             </section>
-
-            <section class="policy-section">
+            <section>
                 <h2>${t("privacyPage.rights.title")}</h2>
                 <p>${t("privacyPage.rights.intro")}</p>
                 <ul>
@@ -243,8 +215,7 @@ export const cuerpo = (ctx) => {
                     <li><strong>${t("privacyPage.rights.control")}</strong> <span>${t("privacyPage.rights.controlDesc")}</span></li>
                 </ul>
             </section>
-
-            <section class="policy-section">
+            <section>
                 <h2>${t("privacyPage.retention.title")}</h2>
                 <p>${t("privacyPage.retention.intro")}</p>
                 <ul>
@@ -254,8 +225,7 @@ export const cuerpo = (ctx) => {
                 </ul>
                 <p>${t("privacyPage.retention.uninstall")}</p>
             </section>
-
-            <section class="policy-section" id="website-forms">
+            <section id="website-forms">
                 <h2>${t("privacyPage.websiteForms.title")}</h2>
                 <p>${t("privacyPage.websiteForms.intro")}</p>
                 <ul>
@@ -263,7 +233,7 @@ export const cuerpo = (ctx) => {
                     <li><strong>${t("privacyPage.websiteForms.services")}</strong> <span>${t("privacyPage.websiteForms.servicesDesc")}</span></li>
                 </ul>
                 <p>${t("privacyPage.websiteForms.where")}</p>
-                <p><strong>${t("privacyPage.websiteForms.web3formsPolicy")}</strong> <a href="https://web3forms.com/privacy" target="_blank">https://web3forms.com/privacy</a></p>
+                <p><strong>${t("privacyPage.websiteForms.web3formsPolicy")}</strong> <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">https://web3forms.com/privacy</a></p>
                 <p>${t("privacyPage.websiteForms.purpose")}</p>
                 <ul>
                     <li>${t("privacyPage.websiteForms.purposeWaitlist")}</li>
@@ -278,49 +248,27 @@ export const cuerpo = (ctx) => {
                 <p>${t("privacyPage.websiteForms.legalBasis")}</p>
                 <p>${t("privacyPage.websiteForms.rights")}</p>
             </section>
-
-            <section class="policy-section">
+            <section>
                 <h2>${t("privacyPage.children.title")}</h2>
                 <p>${t("privacyPage.children.desc")}</p>
             </section>
-
-            <section class="policy-section">
+            <section>
                 <h2>${t("privacyPage.changes.title")}</h2>
                 <p>${t("privacyPage.changes.desc1")}</p>
                 <p>${t("privacyPage.changes.desc2")}</p>
             </section>
-
-            <section class="policy-section">
+            <section>
                 <h2>${t("privacyPage.contact.title")}</h2>
                 <p>${t("privacyPage.contact.desc")}</p>
                 <p><strong>${t("privacyPage.overview.developer")}</strong> OdooIntegrations Team<br>
                 <strong>Email:</strong> odoointegrations.team@gmail.com</p>
             </section>
-
-            <section class="policy-section">
+            <section>
                 <h2>${t("privacyPage.legal.title")}</h2>
                 <p>${t("privacyPage.legal.desc1")}</p>
                 <p>${t("privacyPage.legal.desc2")}</p>
                 <p>${t("privacyPage.legal.desc3")}</p>
-            </section>
-
-            <div class="back-link">
-                <a href="./">← <span>${t("privacyPage.backToHome")}</span></a>
-            </div>
-        </div>
-    </div>
-    </main>
-`;
-};
-
-export const final = (ctx) => {
-  const { t } = ctx;
-  const p = prefijo(ctx);
-  return html`
-
-    
-    ${idiomaScript()}
-    
-    
-`;
-};
+            </section>`,
+  })}
+${pieGmail(ctx)}`;
+}
