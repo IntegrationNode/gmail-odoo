@@ -19,16 +19,16 @@
 <meta name="color-scheme" content="light">
 <link rel="icon" type="image/png" href="../favicon.png">
 
-<style id="regional-pricing-hide">[data-plan][data-price], [data-plan][data-anchor] { opacity: 0; }</style>
+<style id="regional-pricing-hide">[data-plan][data-price], [data-plan][data-anchor] { opacity: 0; animation: ui-precio-visible 0s 4s forwards; } @keyframes ui-precio-visible { to { opacity: 1; } }</style>
 <noscript><style>[data-plan][data-price], [data-plan][data-anchor] { opacity: 1 !important; }</style></noscript>
-<link rel="stylesheet" href="/gmail-odoo/assets/ui/sitio.34476033.css">
+<link rel="stylesheet" href="/gmail-odoo/assets/ui/sitio.04826422.css">
 
 <script>if(!(window.CSS&&CSS.supports('animation-trigger: --t play-forwards')&&CSS.supports('timeline-trigger: --t view()'))){var s=document.createElement('script');s.src="/gmail-odoo/assets/ui/movimiento.502fb3da.js";document.head.appendChild(s)}</script>
-<script defer src="/gmail-odoo/assets/ui/interaccion.309dd68b.js"></script>
+<script defer src="/gmail-odoo/assets/ui/interaccion.2b97ddff.js"></script>
 <script defer src="/gmail-odoo/regional-pricing.js"></script><script defer src="/gmail-odoo/offers-web.js"></script>
 </head>
 <body data-pagina="pricing">
-<header class="cabecera">
+<a class="saltar" href="#contenido">Aller au contenu</a><header class="cabecera">
 <nav class="nav-global" aria-label="IntegrationNode"><div class="nav-global__in">
 <a class="nav-global__marca" href="https://integrationnode.com/fr/">IntegrationNode</a>
 <a class="nav-global__enlace solo-escritorio" href="/gmail-odoo/fr/" aria-current="page">Gmail</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/shopify-odoo/fr/">Shopify</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/fr/services/?src=gmail">Services</a>
@@ -54,7 +54,7 @@
 <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=pricing_navbar" class="boton boton--relleno boton--pequeno boton--nowrap btn-primary boton--corto" data-corto="Installer"><span class="boton__largo">Installer gratuitement</span></a>
 </div></nav>
 </header>
-<main>
+<main id="contenido">
 <section class="seccion seccion--gris planes planes--precios" id="precios"><div class="contenedor contenedor--precios">
 <h1 class="titulo-pagina">Tarification simple et transparente</h1>
 <p class="subtitulo-seccion">Commencez gratuitement, passez à Plus quand vous avez besoin de fonctionnalités puissantes. Annulez l&#39;essai Plus avant sa fin et rien ne sera facturé.</p>
@@ -89,15 +89,15 @@
 <div class="franja-team">
 <div><h2 class="franja-team__nombre">Team</h2><p class="franja-team__texto">Le plan Team inclut toutes les fonctionnalités PLUS ainsi que la facturation centralisée et la gestion des sièges.</p></div>
 <div class="relevo"><div class="relevo__mensual"><div><div class="cifra-fila"><s class="price-anchor" hidden><span class="sr-only">Prix précédent</span><span class="anchor-currency"></span><span data-plan="team" data-anchor="perUser">19</span> $</s><span class="cifra franja-team__cifra"><span class="amount" data-plan="team" data-price="perUser" data-price-format="large">19</span> $<span class="period"> /siège/mois</span></span></div>
-<p class="plan__nota plan__nota--ahorro"><span class="save-badge" data-plan="team" data-save="monthly" hidden>Économisez {pct} %</span></p><p class="franja-team__nota"><span>Dès 3 sièges. 20 % de moins dès 5 sièges et 28 % dès 10. Hors taxes.</span></p></div></div><div class="relevo__anual"><div><div class="cifra-fila"><s class="price-anchor" hidden><span class="sr-only">Prix précédent</span><span class="anchor-currency"></span><span data-plan="team" data-anchor="t1a">182,40</span> $</s><span class="cifra franja-team__cifra"><span data-plan="team" data-price="t1a" data-price-format="large">182,40</span> $<span class="period"> /an</span></span></div>
+<p class="plan__nota plan__nota--ahorro"><span class="save-badge" data-plan="team" data-save="monthly" hidden>Économisez {pct} %</span></p><p class="franja-team__nota"><span>Dès 3 sièges. 20 % de moins dès 5 sièges et 28 % dès 10. Hors taxes.</span></p></div></div><div class="relevo__anual"><div><div class="cifra-fila"><s class="price-anchor" hidden><span class="sr-only">Prix précédent</span><span class="anchor-currency"></span><span data-plan="team" data-anchor="t1a">182,40</span> $</s><span class="cifra franja-team__cifra"><span data-plan="team" data-price="t1a" data-price-format="large">182,40</span> $<span class="period"> /an</span></span></div>
 <p class="plan__nota plan__nota--ahorro"><span class="save-badge" data-plan="team" data-save="monthly" hidden>Économisez {pct} %</span></p><p class="franja-team__nota">Annuel, par siège. Dès 3 sièges. Hors taxes.</p></div></div></div>
 <a href="/gmail-odoo/fr/team.html" class="boton boton--linea boton--normal franja-team__cta boton--nowrap">Voir l’offre équipe</a>
 </div>
 <p class="planes__enlaces mv-t mv-d2"><a href="#full-comparison" class="enlace">Voir la comparaison complète<svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></p>
 </div></section>
 <section class="seccion tabla-precios-seccion" id="full-comparison"><div class="contenedor contenedor--precios">
-<h2 class="titulo-seccion titulo-seccion--centro">Comparaison détaillée des fonctionnalités</h2>
-<table class="tabla-precios">
+<h2 class="titulo-seccion titulo-seccion--centro" id="full-comparison-titulo">Comparaison détaillée des fonctionnalités</h2>
+<table class="tabla-precios" aria-labelledby="full-comparison-titulo">
 <thead><tr><th scope="col" class="tabla-precios__esquina"><span class="sr-only">Fonctionnalité</span></th><th scope="col" class="tabla-precios__plan"><span class="tabla-precios__nombre">Gratuit</span><span class="tabla-precios__precio">0 $</span></th><th scope="col" class="tabla-precios__plan"><span class="tabla-precios__nombre">Plus</span><span class="tabla-precios__precio tabla-precios__precio--destacado"><span data-plan="plus" data-price="monthly" data-price-format="text">19</span> $ /mois</span></th></tr></thead>
 <tbody>
 <tr><th scope="rowgroup" colspan="3" class="tabla-precios__grupo">Fonctionnalités de base</th></tr>

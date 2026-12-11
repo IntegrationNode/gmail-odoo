@@ -12,7 +12,11 @@
   var isSubLang = /\/(es|fr|de|it|pt|nl|pl)\//.test(path);
   var prefix = isSubLang ? '../' : '';
 
+  // Con «reducir movimiento», la cifra final sin contar (spec 123).
+  var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
   function countUp(el, target, suffix, duration) {
+    if (quieto) { el.textContent = target + suffix; return; }
     var start = null;
     function step(timestamp) {
       if (!start) start = timestamp;
@@ -50,9 +54,9 @@
       if (users <= 0 && countries <= 0) return;
 
       // Set initial values before animation
-      if (users > 0) userEl.textContent = '0+';
+      if (users > 0) { if (!quieto) userEl.textContent = '0+'; }
       else if (userEl.parentElement) userEl.parentElement.style.display = 'none';
-      if (countries > 0 && countryEl) countryEl.textContent = '0';
+      if (countries > 0 && countryEl && !quieto) countryEl.textContent = '0';
 
       // Animate when section enters viewport
       if ('IntersectionObserver' in window) {

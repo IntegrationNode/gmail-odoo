@@ -131,7 +131,8 @@
     "sections": "Secciones de Integración con Gmail",
     "outlook": "Outlook",
     "services": "Servicios",
-    "install": "Instalar gratis"
+    "install": "Instalar gratis",
+    "skipToContent": "Saltar al contenido"
   },
   "hero": {
     "title": "Integración de Odoo para Gmail",
@@ -307,7 +308,7 @@
       "everythingInPlus": "Todo en PLUS, más:",
       "feature1": "Facturación centralizada del equipo",
       "feature2": "Portal de gestión de asientos",
-      "feature3": "20 % menos desde 5 asientos y 28 % desde 10",
+      "feature3": "20 % menos desde 5 asientos y 28 % desde 10",
       "cta": "Prueba Gratis 14 Días",
       "perSeatMonth": "/asiento/mes",
       "ctaTeamPage": "Ver el plan de equipo",
@@ -386,7 +387,7 @@
       "c2t": "Tú decides quién tiene acceso",
       "c2x": "Das un asiento con el correo de la persona. Si alguien deja el equipo, le quitas el asiento y se lo das a otra, sin comprar nada.",
       "c3t": "Crece cuando lo necesites",
-      "c3x": "Añades asientos cuando entra alguien. Y cuanto más grande el equipo, menos pagas por asiento: hasta un 28 % menos."
+      "c3x": "Añades asientos cuando entra alguien. Y cuanto más grande el equipo, menos pagas por asiento: hasta un 28 % menos."
     },
     "price": {
       "eyebrow": "Precio",
@@ -395,12 +396,12 @@
       "colSize": "Tamaño del equipo",
       "colMonthly": "Mensual, por asiento",
       "colAnnual": "Anual, por asiento",
-      "annualSave": "· 20 % menos",
+      "annualSave": "· 20 % menos",
       "tier1": "3 – 4 asientos",
       "tier2": "5 – 9 asientos",
       "tier3": "10 o más",
-      "tier2badge": "20 % menos",
-      "tier3badge": "28 % menos",
+      "tier2badge": "20 % menos",
+      "tier3badge": "28 % menos",
       "perMonth": "/mes",
       "perYear": "/año",
       "previous": "Precio anterior",
@@ -2313,7 +2314,7 @@
       },
       "plus": {
         "name": "Plus",
-        "note": "O {anual} al año, un 20 % menos.",
+        "note": "O {anual} al año, un 20 % menos.",
         "taxes": "Impuestos no incluidos.",
         "cta": "Probar Plus 14 días",
         "items": [
@@ -2351,7 +2352,7 @@
         ],
         [
           "¿Sirve para todo el equipo?",
-          "Sí. Cada persona instala la extensión. Con el plan Team, desde 3 personas, pagáis Plus con una sola factura, y el precio por persona baja un 20 % desde 5 y un 28 % desde 10."
+          "Sí. Cada persona instala la extensión. Con el plan Team, desde 3 personas, pagáis Plus con una sola factura, y el precio por persona baja un 20 % desde 5 y un 28 % desde 10."
         ],
         [
           "¿Puedo cancelar Plus cuando quiera?",

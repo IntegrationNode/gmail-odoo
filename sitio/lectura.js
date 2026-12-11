@@ -8,7 +8,7 @@ import { cabeceraGmail, pieGmail, tienda } from './marco.js';
 export const notaDe = (ctx) => (tipo, contenido) => html`<div class="nota" role="note" aria-label="${ctx.t(tipo === 'aviso' ? 'lectura.aviso' : 'lectura.nota')}">${tipo === 'aviso' ? ICON.aviso : ICON.info}<div>${contenido}</div></div>`;
 
 /** Una captura de la prosa, más ancha que el texto (920 px), con su pie, que es su texto alternativo. */
-export const figuraDe = (ctx) => (src, alt) => html`<figure class="ancha">${ctx.imagen({ src, ancho: 920, anchos: [690, 920, 1840], alt })}<figcaption>${alt}</figcaption></figure>`;
+export const figuraDe = (ctx) => (src, alt) => html`<figure class="ancha">${ctx.imagen({ src, ancho: 920, anchos: [690, 920, 1840], sizes: '(max-width: 967px) calc(100vw - 48px), 920px', alt })}<figcaption>${alt}</figcaption></figure>`;
 
 /**
  * articulo(ctx, { clave, campaign, campaignSalida, contenido }): un artículo del blog. `clave` es la de sus textos

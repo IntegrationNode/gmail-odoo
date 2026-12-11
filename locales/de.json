@@ -717,7 +717,8 @@
     "sections": "Bereiche der Gmail-Integration",
     "outlook": "Outlook",
     "services": "Dienstleistungen",
-    "install": "Kostenlos installieren"
+    "install": "Kostenlos installieren",
+    "skipToContent": "Zum Inhalt springen"
   },
   "hero": {
     "title": "Odoo Integration für Gmail",
@@ -893,7 +894,7 @@
       "everythingInPlus": "Alles in PLUS, plus:",
       "feature1": "Zentrale Teamabrechnung",
       "feature2": "Platzverwaltungsportal",
-      "feature3": "20 % weniger ab 5 Plätzen und 28 % ab 10",
+      "feature3": "20 % weniger ab 5 Plätzen und 28 % ab 10",
       "cta": "14 Tage Kostenlos Testen",
       "perSeatMonth": "/Platz/Monat",
       "ctaTeamPage": "Team-Tarif ansehen",
@@ -972,7 +973,7 @@
       "c2t": "Sie entscheiden, wer Zugriff hat",
       "c2x": "Sie vergeben einen Platz mit der E-Mail der Person. Verlässt jemand das Team, entziehen Sie den Platz und geben ihn einer anderen Person, ohne etwas zu kaufen.",
       "c3t": "Wachsen, wenn Sie es brauchen",
-      "c3x": "Sie fügen Plätze hinzu, wenn jemand dazukommt. Und je größer das Team, desto weniger zahlen Sie pro Platz: bis zu 28 % weniger."
+      "c3x": "Sie fügen Plätze hinzu, wenn jemand dazukommt. Und je größer das Team, desto weniger zahlen Sie pro Platz: bis zu 28 % weniger."
     },
     "price": {
       "eyebrow": "Preis",
@@ -981,12 +982,12 @@
       "colSize": "Teamgröße",
       "colMonthly": "Monatlich, pro Platz",
       "colAnnual": "Jährlich, pro Platz",
-      "annualSave": "· 20 % weniger",
+      "annualSave": "· 20 % weniger",
       "tier1": "3 – 4 Plätze",
       "tier2": "5 – 9 Plätze",
       "tier3": "10 oder mehr",
-      "tier2badge": "20 % weniger",
-      "tier3badge": "28 % weniger",
+      "tier2badge": "20 % weniger",
+      "tier3badge": "28 % weniger",
       "perMonth": "/Monat",
       "perYear": "/Jahr",
       "previous": "Vorheriger Preis",
@@ -2313,7 +2314,7 @@
       },
       "plus": {
         "name": "Plus",
-        "note": "Oder {anual} pro Jahr, 20 % günstiger.",
+        "note": "Oder {anual} pro Jahr, 20 % günstiger.",
         "taxes": "Zzgl. Steuern.",
         "cta": "Plus 14 Tage testen",
         "items": [
@@ -2351,7 +2352,7 @@
         ],
         [
           "Eignet sie sich für das ganze Team?",
-          "Ja. Jede Person installiert die Erweiterung. Mit dem Team-Tarif ab 3 Personen zahlen Sie Plus mit einer einzigen Rechnung, und der Preis pro Person sinkt ab 5 um 20 % und ab 10 um 28 %."
+          "Ja. Jede Person installiert die Erweiterung. Mit dem Team-Tarif ab 3 Personen zahlen Sie Plus mit einer einzigen Rechnung, und der Preis pro Person sinkt ab 5 um 20 % und ab 10 um 28 %."
         ],
         [
           "Kann ich Plus jederzeit kündigen?",

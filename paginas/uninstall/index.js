@@ -14,6 +14,8 @@ export const sistema = true;
 export const idiomas = ['en'];
 export const indexar = false;
 export const medicion = false;
+// Sin JavaScript el formulario no puede enviar: se oculta y queda el enlace al de Google (spec 123).
+export const cabecera = '<noscript><style>#survey, .formulario__intro { display: none; }</style></noscript>';
 export const scripts = ['uninstall/encuesta.js'];
 export const comunes = ['datos/encuesta.json', 'uninstall/encuesta.js'];
 

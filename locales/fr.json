@@ -717,7 +717,8 @@
     "sections": "Sections de l'intégration Gmail",
     "outlook": "Outlook",
     "services": "Services",
-    "install": "Installer gratuitement"
+    "install": "Installer gratuitement",
+    "skipToContent": "Aller au contenu"
   },
   "hero": {
     "title": "Intégration Odoo pour Gmail",
@@ -893,7 +894,7 @@
       "everythingInPlus": "Tout dans PLUS, plus :",
       "feature1": "Facturation centralisée de l'équipe",
       "feature2": "Portail de gestion des sièges",
-      "feature3": "20 % de moins dès 5 sièges et 28 % dès 10",
+      "feature3": "20 % de moins dès 5 sièges et 28 % dès 10",
       "cta": "Essai Gratuit de 14 Jours",
       "perSeatMonth": "/siège/mois",
       "ctaTeamPage": "Voir l’offre équipe",
@@ -972,7 +973,7 @@
       "c2t": "Vous décidez qui a accès",
       "c2x": "Vous attribuez un siège avec l’e-mail de la personne. Si quelqu’un quitte l’équipe, vous lui retirez son siège et le donnez à quelqu’un d’autre, sans rien acheter.",
       "c3t": "Grandissez quand vous en avez besoin",
-      "c3x": "Vous ajoutez des sièges quand quelqu’un arrive. Et plus l’équipe est grande, moins vous payez par siège : jusqu’à 28 % de moins."
+      "c3x": "Vous ajoutez des sièges quand quelqu’un arrive. Et plus l’équipe est grande, moins vous payez par siège : jusqu’à 28 % de moins."
     },
     "price": {
       "eyebrow": "Prix",
@@ -981,12 +982,12 @@
       "colSize": "Taille de l’équipe",
       "colMonthly": "Mensuel, par siège",
       "colAnnual": "Annuel, par siège",
-      "annualSave": "· 20 % de moins",
+      "annualSave": "· 20 % de moins",
       "tier1": "3 – 4 sièges",
       "tier2": "5 – 9 sièges",
       "tier3": "10 ou plus",
-      "tier2badge": "20 % de moins",
-      "tier3badge": "28 % de moins",
+      "tier2badge": "20 % de moins",
+      "tier3badge": "28 % de moins",
       "perMonth": "/mois",
       "perYear": "/an",
       "previous": "Prix précédent",

@@ -717,7 +717,8 @@
     "sections": "Sections of Gmail integration",
     "outlook": "Outlook",
     "services": "Services",
-    "install": "Install free"
+    "install": "Install free",
+    "skipToContent": "Skip to content"
   },
   "hero": {
     "title": "Odoo Integration for Gmail",

@@ -1,5 +1,7 @@
 // La portada (index.html) con el sistema de diseño (spec 123): «Portada elegida» de la spec 121, con sus textos
 // (decisión de Laciel del 11-dic) en locales/<idioma>.json, `portada.*`. El JSON-LD es el de antes.
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { html, raw } from '@integrationnode/ui/html';
 import { hero, escenarioGmail, tarjetas, pasos, bloqueNegro, resenas, precios as bloquePrecios, preguntas, cierre, cls, dinero } from '@integrationnode/ui/piezas';
 import { cabeceraGmail, pieGmail, tienda, UTM_SITIO } from '../sitio/marco.js';
@@ -159,6 +161,16 @@ function conPrecio(texto, importe) {
   return html`${antes}${d.pre}<span data-plan="plus" data-price="monthly" data-price-format="text">${d.num}</span>${d.post}${despues}`;
 }
 
+// Las cifras de la tienda en el HTML (las del último build): sin JavaScript, o si falla assets/data/cws-stats.json,
+// la frase no se queda en «— usuarios». social-proof.js las pone al día al cargar.
+function cifrasTienda(ctx) {
+  try {
+    const { users, countries } = JSON.parse(readFileSync(join(ctx.config.raiz, 'assets', 'data', 'cws-stats.json'), 'utf8'));
+    const u = parseInt(users, 10); const c = parseInt(countries, 10);
+    return u > 0 && c > 0 ? { usuarios: `${u}+`, paises: String(c) } : undefined;
+  } catch { return undefined; }
+}
+
 export function cuerpo(ctx) {
   const { t, imagen } = ctx;
   const P = (k) => t(`portada.${k}`);
@@ -189,7 +201,7 @@ ${pasos({ id: 'pasos', titulo: P('steps.title'), pasos: t.lista('portada.steps.i
 ${bloqueNegro({ titulo: P('privacy.title'), texto: P('privacy.body'), enlace: { texto: P('privacy.link'), href: ctx.enlace('privacy.html') } })}
 ${resenas({
     titulo: P('reviews.title'), etiquetaEstrellas: P('reviews.stars'),
-    cifras: { usuarios: partes.slice(0, -1).join(' '), union: partes.slice(-1)[0] || '', paises, fin },
+    cifras: { usuarios: partes.slice(0, -1).join(' '), union: partes.slice(-1)[0] || '', paises, fin, valores: cifrasTienda(ctx) },
     citas: citas(ctx, { portada: true }),
   })}
 ${bloquePrecios({

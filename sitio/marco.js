@@ -1,6 +1,7 @@
 // La cabecera y el pie de las páginas del sistema en la web de Gmail (spec 123, contracts/pagina.md), con las piezas
 // del paquete y los textos de locales/. Los enlaces dentro del sitio salen de ctx.enlace() (camino absoluto bajo
 // /gmail-odoo/, que también sirve en la vista previa); los de los otros sitios, de urlDe() con su ?src=.
+import { html } from '@integrationnode/ui/html';
 import { barraGlobal, barraProducto, barraFlotante, cabecera, pie } from '@integrationnode/ui/piezas';
 import { urlDe } from '@integrationnode/ui/sitios';
 import { NOMBRES } from './prefijo.js';
@@ -45,7 +46,9 @@ export function cabeceraGmail(ctx, { activa = null, utm = UTM_SITIO, boton, flot
     },
     menu: { abrir: t('nav.menuOpen'), cerrar: t('nav.menuClose'), volver: t('nav.menuBack'), etiqueta: t('nav.menu') },
   });
-  if (!producto) return cabecera({ global });
+  // «Saltar al contenido»: el primer enlace de la página, a <main id="contenido"> (lo pone el documento del paquete).
+  const saltar = html`<a class="saltar" href="#contenido">${t('nav.skipToContent')}</a>`;
+  if (!producto) return html`${saltar}${cabecera({ global })}`;
   const accion = { texto: t('nav.install'), href: tienda(utm, boton) };
   const barra = barraProducto({
     nombre: t('nav.productGmail'), href: ctx.enlace('index.html'), etiquetaSecciones: t('nav.sections'),
@@ -62,7 +65,7 @@ export function cabeceraGmail(ctx, { activa = null, utm = UTM_SITIO, boton, flot
     secundario: { texto: t('nav.pricing'), href: ctx.enlace('pricing.html') },
     accion: { texto: t('nav.install'), corto: t('nav.installShort'), href: tienda(utm, flotante.boton) },
   }) : '';
-  return cabecera({ global, producto: barra, flotante: arriba });
+  return html`${saltar}${cabecera({ global, producto: barra, flotante: arriba })}`;
 }
 
 /** El pie de la web de Gmail (Portada elegida): marca y aviso legal, productos, Gmail e IntegrationNode. */
