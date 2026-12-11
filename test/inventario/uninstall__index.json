@@ -1,0 +1,27 @@
+{
+  "ruta": "uninstall/index.html",
+  "idiomas": {
+    "en": {
+      "head": {
+        "titulo": "Odoo Integration for Gmail — Uninstall",
+        "descripcion": null,
+        "robots": "noindex, nofollow",
+        "verificacion": null,
+        "canonical": null,
+        "hreflang": {},
+        "og": {},
+        "twitter": {},
+        "article": {},
+        "ga4": null,
+        "ahrefs": null,
+        "jsonld": []
+      },
+      "instalar": []
+    }
+  },
+  "instalarNuevos": [],
+  "cambiosBuscados": {
+    "canonical": "la encuesta sale del build (research R9): canonical y hreflang como las demás páginas",
+    "hreflang": "ídem"
+  }
+}

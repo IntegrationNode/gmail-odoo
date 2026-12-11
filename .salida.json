@@ -1,9 +1,9 @@
 [
   "assets/ui/inter-latin-ext.30e2461e.woff2",
   "assets/ui/inter-latin.88a44ee5.woff2",
-  "assets/ui/interaccion.1006c766.js",
+  "assets/ui/interaccion.3b297a3c.js",
   "assets/ui/movimiento.502fb3da.js",
-  "assets/ui/sitio.d8772562.css",
+  "assets/ui/sitio.a3b00122.css",
   "blog.html",
   "blog/manage-odoo-contacts.html",
   "blog/odoo-api-key-setup.html",
@@ -319,5 +319,7 @@
   "sitemap.xml",
   "social-proof.js",
   "team.html",
+  "uninstall/encuesta.js",
+  "uninstall/index.html",
   "user-guide.html"
 ]

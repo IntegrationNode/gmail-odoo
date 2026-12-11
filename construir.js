@@ -16,7 +16,7 @@ export const RAIZ = dirname(fileURLToPath(import.meta.url));
 const MANIFIESTO = '.salida.json';
 
 // Los scripts del sitio que cargan las páginas del sistema (spec 123, research R3): el build los copia tal cual.
-export const SCRIPTS = ['regional-pricing.js', 'offers-web.js', 'social-proof.js'];
+export const SCRIPTS = ['regional-pricing.js', 'offers-web.js', 'social-proof.js', 'uninstall/encuesta.js'];
 
 export const config = (raiz = RAIZ) => ({
   raiz, baseUrl: BASE, idiomas: IDIOMAS, idiomaPorDefecto: IDIOMA_POR_DEFECTO, documento, comunes: ['sitio/'],

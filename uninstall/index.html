@@ -1,573 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!--
-      Encuesta de desinstalación (spec 034, mail-client-extensions).
-      Escrita a mano y fuera de src/: el build de static-i18n no la toca ni la traduce.
-      Sin GA4 ni Ahrefs: la página recibe el identificador anónimo del usuario.
-      Contratos: specs/034-uninstall-survey-context/contracts/*.md
-    -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex, nofollow">
-    <title>Odoo Integration for Gmail — Uninstall</title>
-    <link rel="icon" type="image/png" href="../favicon.png">
-    <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css">
-    <style>
-        .nav-product { color: var(--color-text-light); font-weight: 500; }
-        .uninstall-page { padding: var(--spacing-lg) 0; background: var(--color-bg); min-height: 80vh; }
-        .uninstall-card {
-            max-width: 640px; margin: 0 auto; background: var(--color-bg-light);
-            border: 1px solid var(--color-border); border-radius: 12px; padding: 2rem;
-        }
-        .uninstall-card h1 { font-size: 1.75rem; margin-bottom: 0.5rem; }
-        .uninstall-card .intro { color: var(--color-text-light); margin-bottom: 1.5rem; }
-        /* Spec 031 (US3): quien desinstala con Gmail abierto conserva el panel hasta recargar. */
-        .uninstall-card .reload-note {
-            margin: 0.75rem 0 1.25rem; padding: 0.75rem 1rem; border-radius: 8px;
-            background: var(--color-bg); border-left: 3px solid var(--color-primary);
-        }
-        .uninstall-card fieldset, .uninstall-card .field { border: 0; padding: 0; margin: 0 0 1.5rem; }
-        .uninstall-card legend, .uninstall-card .field > label {
-            display: block; font-weight: 600; margin-bottom: 0.5rem; padding: 0;
-        }
-        .uninstall-card .required { color: var(--color-danger); }
-        .uninstall-card .option { display: flex; align-items: flex-start; gap: 0.5rem; margin: 0.35rem 0; font-weight: 400; }
-        .uninstall-card .option input { margin-top: 0.3rem; }
-        .uninstall-card textarea, .uninstall-card input[type="text"] {
-            width: 100%; box-sizing: border-box; font: inherit; padding: 0.6rem 0.75rem;
-            border: 1px solid var(--color-border); border-radius: 8px; background: #fff;
-        }
-        .uninstall-card textarea { min-height: 96px; resize: vertical; }
-        .uninstall-card input[type="text"].other-text { margin-top: 0.35rem; }
-        .uninstall-card [aria-invalid="true"] { border-color: var(--color-danger); }
-        .uninstall-card fieldset[aria-invalid="true"] legend { color: var(--color-danger); }
-        .uninstall-card .error { color: var(--color-danger); font-size: 0.9rem; margin-top: 0.35rem; }
-        .uninstall-card .status { margin-top: 1rem; }
-        .uninstall-card .status.is-error { color: var(--color-danger); }
-        .uninstall-card .thanks { font-size: 1.1rem; }
-        .uninstall-card button[disabled] { opacity: 0.6; cursor: progress; }
-        @media (max-width: 600px) { .uninstall-card { padding: 1.25rem; border-radius: 0; border-left: 0; border-right: 0; } }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odoo Integration for Gmail — Uninstall</title>
+
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://integrationnode.com/gmail-odoo/uninstall/">
+<link rel="alternate" hreflang="en" href="https://integrationnode.com/gmail-odoo/uninstall/">
+<link rel="alternate" hreflang="x-default" href="https://integrationnode.com/gmail-odoo/uninstall/">
+
+
+
+
+
+<link rel="icon" type="image/png" href="../favicon.png">
+
+
+<link rel="stylesheet" href="/gmail-odoo/assets/ui/sitio.a3b00122.css">
+<link rel="preload" href="/gmail-odoo/assets/ui/inter-latin.88a44ee5.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!(window.CSS&&CSS.supports('animation-trigger: --t play-forwards')&&CSS.supports('timeline-trigger: --t view()'))){var s=document.createElement('script');s.src="/gmail-odoo/assets/ui/movimiento.502fb3da.js";document.head.appendChild(s)}</script>
+<script defer src="/gmail-odoo/assets/ui/interaccion.3b297a3c.js"></script>
+<script defer src="/gmail-odoo/uninstall/encuesta.js"></script>
 </head>
-<body>
-    <header class="pricing-header">
-        <div class="container">
-            <nav class="nav">
-                <a href="https://integrationnode.com/" class="logo">IntegrationNode</a>
-                <span class="nav-product">Odoo Integration for Gmail</span>
-            </nav>
-        </div>
-    </header>
+<body data-pagina="uninstall/index">
+<header class="cabecera">
+<nav class="nav-global" aria-label="IntegrationNode"><div class="nav-global__in">
+<a class="nav-global__marca" href="https://integrationnode.com/">IntegrationNode</a>
+<a class="nav-global__enlace solo-escritorio" href="/gmail-odoo/" aria-current="page">Gmail</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/shopify-odoo/">Shopify</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/services/?src=gmail">Services</a>
+<button type="button" class="nav-global__enlace nav-global__idioma solo-escritorio" popovertarget="ui-idiomas" aria-label="EN · Language: English" data-interaccion>EN<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-idiomas" class="menu-idioma" popover><ul class="menu-idioma__lista"><li><a href="/gmail-odoo/uninstall/" hreflang="en" lang="en" aria-current="true">English<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li></ul></div>
+<button type="button" class="nav-global__menu solo-movil" commandfor="ui-menu" command="show-modal" aria-label="Open menu" data-interaccion><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<dialog id="ui-menu" class="menu-global" aria-label="Menu">
+<div class="menu-global__capa" data-panel-contenido="menu">
+<div class="menu-global__cabeza"><a class="menu-global__marca" href="https://integrationnode.com/">IntegrationNode</a><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Close menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista"><li><a href="/gmail-odoo/" aria-current="page">Gmail</a></li><li><a href="https://integrationnode.com/shopify-odoo/">Shopify</a></li><li><a href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a></li><li><a href="https://integrationnode.com/services/?src=gmail">Services</a></li></ul>
+<div class="menu-global__idioma"><button type="button" data-panel="idiomas" aria-label="EN · Language: English"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2 10h16M10 2c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>English</span><svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+</div>
+<div class="menu-global__capa" data-panel-contenido="idiomas" hidden>
+<div class="menu-global__cabeza"><button type="button" class="menu-global__boton menu-global__volver" data-panel="menu" aria-label="Back to menu"><svg width="12" height="18" viewBox="0 0 12 18" aria-hidden="true"><path d="M9 2.5L2.5 9 9 15.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Close menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista menu-global__lista--idiomas"><li><a href="/gmail-odoo/uninstall/" hreflang="en" lang="en" aria-current="true">English<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li></ul>
+</div>
+</dialog>
+</div></nav>
+</header>
+<main class="pagina-encuesta"><div class="pagina-encuesta__in">
+<h1 class="pagina-encuesta__titulo">Sorry to see you go</h1>
+<p class="pagina-encuesta__aviso"><svg class="i-recargar" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10a6 6 0 1 1-1.76-4.24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M14.6 2.4v3.6H11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>If you have Gmail open, reload it to remove the extension&#39;s panel.</span></p>
+<noscript><p class="formulario__nota">JavaScript is off — <a href="https://docs.google.com/forms/d/e/1FAIpQLSfRhLcliEjGmyu1XCWht0AqP-7ykj7nONW_CVpNm6DV-SRK9Q/viewform">you can answer the survey here</a>.</p></noscript>
+<div class="formulario formulario--encuesta">
+<p class="formulario__intro">A few quick questions help us make Odoo Integration for Gmail better. It takes less than a minute.</p>
+<form class="formulario__form" id="survey" novalidate data-interaccion data-formulario data-gracias="survey-gracias">
+<fieldset class="formulario__grupo" id="reasons" aria-describedby="reasons-error" data-error="Please choose at least one reason." data-obligatorio>
+<legend class="formulario__etiqueta"><span>Why did you uninstall?</span> <span class="formulario__ast" aria-hidden="true">*</span> <span class="sr-only">(required)</span></legend>
+<div class="formulario__opciones"><label class="formulario__opcion"><input type="checkbox" name="reason" value="It doesn&#39;t work properly / has bugs" id="reasons-0"><span class="formulario__casilla"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.3l2.9 2.9L11.5 4" pathLength="1" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><span>It doesn&#39;t work properly / has bugs</span></label><label class="formulario__opcion"><input type="checkbox" name="reason" value="It&#39;s too expensive" id="reasons-1"><span class="formulario__casilla"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.3l2.9 2.9L11.5 4" pathLength="1" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><span>It&#39;s too expensive</span></label><label class="formulario__opcion"><input type="checkbox" name="reason" value="Missing features I need" id="reasons-2"><span class="formulario__casilla"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.3l2.9 2.9L11.5 4" pathLength="1" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><span>Missing features I need</span></label><label class="formulario__opcion"><input type="checkbox" name="reason" value="Too difficult to set up or configure" id="reasons-3"><span class="formulario__casilla"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.3l2.9 2.9L11.5 4" pathLength="1" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><span>Too difficult to set up or configure</span></label><label class="formulario__opcion"><input type="checkbox" name="reason" value="It slows down Gmail" id="reasons-4"><span class="formulario__casilla"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.3l2.9 2.9L11.5 4" pathLength="1" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><span>It slows down Gmail</span></label><label class="formulario__opcion"><input type="checkbox" name="reason" value="I was just trying it out" id="reasons-5"><span class="formulario__casilla"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.3l2.9 2.9L11.5 4" pathLength="1" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><span>I was just trying it out</span></label><label class="formulario__opcion"><input type="checkbox" name="reason" value="Privacy or security concerns" id="reasons-6"><span class="formulario__casilla"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.3l2.9 2.9L11.5 4" pathLength="1" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><span>Privacy or security concerns</span></label></div>
+<div class="formulario__otro"><label class="formulario__opcion"><input type="checkbox" name="reason" value="__other_option__" id="reasons-otro"><span class="formulario__casilla"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.3l2.9 2.9L11.5 4" pathLength="1" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><span>Other:</span></label>
+<div class="formulario__otro-campo"><input type="text" class="campo" id="reason-other-text" name="reason-other" aria-label="Other reason" aria-describedby="reason-other-text-error" maxlength="500" data-error="Please tell us the other reason.">
+<p class="campo__error" id="reason-other-text-error" hidden></p></div></div>
+<p class="campo__error" id="reasons-error" hidden></p>
+</fieldset><div class="formulario__campo">
+<label for="improve" class="formulario__etiqueta"><span>What could we improve?</span> <span class="formulario__ast" aria-hidden="true">*</span></label>
+<textarea class="campo campo--area" id="improve" name="improve" required maxlength="2000" aria-describedby="improve-error" data-error="Please tell us what we could improve."></textarea>
+<p class="campo__error" id="improve-error" hidden></p>
 
-    <main class="uninstall-page">
-        <div class="container">
-            <div class="uninstall-card">
-                <h1 data-i18n="heading">Sorry to see you go</h1>
-                <p class="reload-note" data-i18n="reloadNote">If you have Gmail open, reload it to remove the extension's panel.</p>
-                <p class="intro" data-i18n="intro">A few quick questions help us make Odoo Integration for Gmail better. It takes less than a minute.</p>
+</div><div class="formulario__campo" hidden>
+<label for="odoo-version" class="formulario__etiqueta"><span>What is your Odoo version?</span></label>
+<input type="text" class="campo campo--corto" id="odoo-version" name="odoo-version" maxlength="40" placeholder="e.g. 17.0 Enterprise">
 
-                <noscript>
-                    <p>JavaScript is off — <a href="https://docs.google.com/forms/d/e/1FAIpQLSfRhLcliEjGmyu1XCWht0AqP-7ykj7nONW_CVpNm6DV-SRK9Q/viewform">you can answer the survey here</a>.</p>
-                </noscript>
 
-                <form id="survey" novalidate hidden>
-                    <fieldset id="reasons" aria-describedby="reasons-error">
-                        <legend><span data-i18n="why">Why did you uninstall?</span> <span class="required" aria-hidden="true">*</span> <span class="sr-only" data-i18n="required">(required)</span></legend>
-                        <div id="reason-options"></div>
-                        <label class="option">
-                            <input type="checkbox" name="reason" value="__other_option__" id="reason-other">
-                            <span data-i18n="other">Other:</span>
-                        </label>
-                        <input type="text" class="other-text" id="reason-other-text" aria-label="Other reason" data-i18n-aria="otherAria" aria-describedby="reason-other-error" maxlength="500">
-                        <p class="error" id="reason-other-error" hidden></p>
-                        <p class="error" id="reasons-error" hidden></p>
-                    </fieldset>
+</div><fieldset class="formulario__grupo" id="usage" hidden>
+<legend class="formulario__etiqueta">How long did you use the extension?</legend>
+<div class="formulario__pildoras"><label class="formulario__pildora"><input type="radio" name="usage" value="Less than a day" id="usage-0"><svg class="formulario__marca" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.3l3.2 3.2L13 4.7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Less than a day</span></label><label class="formulario__pildora"><input type="radio" name="usage" value="Less than a week" id="usage-1"><svg class="formulario__marca" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.3l3.2 3.2L13 4.7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Less than a week</span></label><label class="formulario__pildora"><input type="radio" name="usage" value="1–4 weeks" id="usage-2"><svg class="formulario__marca" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.3l3.2 3.2L13 4.7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>1–4 weeks</span></label><label class="formulario__pildora"><input type="radio" name="usage" value="1–3 months" id="usage-3"><svg class="formulario__marca" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.3l3.2 3.2L13 4.7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>1–3 months</span></label><label class="formulario__pildora"><input type="radio" name="usage" value="More than 3 months" id="usage-4"><svg class="formulario__marca" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.3l3.2 3.2L13 4.7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>More than 3 months</span></label></div>
 
-                    <div class="field">
-                        <label for="improve"><span data-i18n="improve">What could we improve?</span> <span class="required" aria-hidden="true">*</span></label>
-                        <textarea id="improve" name="improve" required aria-describedby="improve-error" maxlength="2000"></textarea>
-                        <p class="error" id="improve-error" hidden></p>
-                    </div>
+</fieldset>
+<div class="formulario__envio">
+<button type="submit" class="boton boton--relleno boton--normal formulario__enviar"><span class="formulario__enviar-texto">Send</span><span class="formulario__enviando"><svg class="formulario__giro" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="2"/><path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Sending…</span></span></button>
+<p class="formulario__red" role="status" aria-live="polite" hidden><span>Couldn&#39;t send. Check your connection and try again.</span></p>
 
-                    <div class="field" id="odoo-version-field" hidden>
-                        <label for="odoo-version" data-i18n="odooVersion">What is your Odoo version?</label>
-                        <input type="text" id="odoo-version" name="odoo-version" maxlength="40" placeholder="e.g. 17.0 Enterprise" data-i18n-placeholder="odooPlaceholder">
-                    </div>
-
-                    <fieldset id="usage-field" hidden>
-                        <legend data-i18n="usage">How long did you use the extension?</legend>
-                        <div id="usage-options"></div>
-                    </fieldset>
-
-                    <button type="submit" class="btn btn-primary" id="send" data-i18n="send">Send</button>
-                    <p class="status" id="status" role="status" aria-live="polite"></p>
-                </form>
-            </div>
-        </div>
-    </main>
-
-    <script>
-    (function () {
-        'use strict';
-
-        // ---------- Contrato de la URL (contracts/uninstall-url.md) ----------
-        // Los mismos patrones que gmail-extension/src/background/services/uninstall-survey/uninstall-url.ts.
-        var PATTERNS = {
-            v: /^\d+(\.\d+){1,3}$/,
-            p: /^(free|plus)$/,
-            s: /^(none|connected|logged)$/,
-            ov: /^[0-9A-Za-z.~+-]{1,24}$/,
-            oe: /^(e|c)$/,
-            h: /^(odoo\.com|odoo\.sh|self-hosted)$/,
-            l: /^(en|es|fr|de|it|nl|pt_BR)$/,
-            a: /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i,
-            d: /^1$/
-        };
-
-        function isValidInstallDate(value) {
-            if (value === 'old') return true;
-            if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
-            var date = new Date(value + 'T00:00:00Z');
-            if (isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== value) return false;
-            return date.getTime() <= Date.now();
-        }
-
-        /** Solo los parámetros válidos; los desconocidos se ignoran. */
-        function readContext() {
-            var params = new URLSearchParams(location.hash.slice(1));
-            var ctx = {};
-            Object.keys(PATTERNS).forEach(function (key) {
-                var value = params.get(key);
-                if (value !== null && PATTERNS[key].test(value)) ctx[key] = value;
-            });
-            var i = params.get('i');
-            if (i !== null && isValidInstallDate(i)) ctx.i = i;
-            return ctx;
-        }
-
-        var ctx = readContext();
-
-        // ---------- Google Form (contracts/form-submission.md) ----------
-        var FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfRhLcliEjGmyu1XCWht0AqP-7ykj7nONW_CVpNm6DV-SRK9Q/formResponse';
-        var ENTRY = {
-            reasons: 'entry.1591633300',
-            improve: 'entry.326955045',
-            odooVersion: 'entry.539732907',
-            usage: 'entry.856095737',
-            version: 'entry.1696159737',
-            plan: 'entry.1470649061'
-        };
-        // Preguntas internas de la sección 2, a la que el formulario nunca lleva (T015, 13-oct-2026).
-        var INTERNAL_ENTRY = {
-            stage: 'entry.1178820917',
-            installDate: 'entry.1135346881',
-            edition: 'entry.1311209028',
-            hosting: 'entry.2071997415',
-            locale: 'entry.1629740373',
-            analyticsId: 'entry.1003726422',
-            build: 'entry.364659386'
-        };
-        // '0,1' declara que se pasó por la sección 2: sin eso Google descarta sus valores (verificado en T001).
-        var PAGE_HISTORY = '0,1';
-
-        // Textos exactos del Form: un carácter distinto rompe el envío sin aviso.
-        var REASONS = [
-            { key: 'bugs', label: "It doesn't work properly / has bugs" },
-            { key: 'expensive', label: "It's too expensive" },
-            { key: 'missing_features', label: 'Missing features I need' },
-            { key: 'setup', label: 'Too difficult to set up or configure' },
-            { key: 'slow', label: 'It slows down Gmail' },
-            { key: 'trying', label: 'I was just trying it out' },
-            { key: 'privacy', label: 'Privacy or security concerns' }
-        ];
-        var USAGE = ['Less than a day', 'Less than a week', '1–4 weeks', '1–3 months', 'More than 3 months'];
-
-        function daysSinceInstall() {
-            if (!ctx.i || ctx.i === 'old') return undefined;
-            var install = Date.parse(ctx.i + 'T00:00:00Z');
-            var now = new Date();
-            var today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
-            return Math.max(0, Math.floor((today - install) / 86400000));
-        }
-
-        /** Tramo de «How long» a partir de la fecha (data-model §3). */
-        function usageBucket() {
-            if (ctx.i === 'old') return USAGE[4];
-            var days = daysSinceInstall();
-            if (days === undefined) return undefined;
-            if (days === 0) return USAGE[0];
-            if (days <= 6) return USAGE[1];
-            if (days <= 30) return USAGE[2];
-            if (days <= 92) return USAGE[3];
-            return USAGE[4];
-        }
-
-        var EDITION = { e: 'enterprise', c: 'community' };
-
-        // ---------- Idioma (FR-011) ----------
-        // Se traduce lo que se ve. Lo que se envía al Form son siempre los textos en inglés
-        // de REASONS y USAGE: un carácter distinto rompe el envío sin aviso.
-        var I18N = {
-            en: {
-                title: 'Odoo Integration for Gmail — Uninstall',
-                heading: 'Sorry to see you go',
-                intro: 'A few quick questions help us make Odoo Integration for Gmail better. It takes less than a minute.',
-                reloadNote: "If you have Gmail open, reload it to remove the extension's panel.",
-                why: 'Why did you uninstall?', required: '(required)',
-                reasons: { bugs: "It doesn't work properly / has bugs", expensive: "It's too expensive", missing_features: 'Missing features I need', setup: 'Too difficult to set up or configure', slow: 'It slows down Gmail', trying: 'I was just trying it out', privacy: 'Privacy or security concerns' },
-                other: 'Other:', otherAria: 'Other reason',
-                improve: 'What could we improve?',
-                odooVersion: 'What is your Odoo version?', odooPlaceholder: 'e.g. 17.0 Enterprise',
-                usage: 'How long did you use the extension?',
-                usageOptions: ['Less than a day', 'Less than a week', '1–4 weeks', '1–3 months', 'More than 3 months'],
-                send: 'Send', sending: 'Sending…',
-                errReason: 'Please choose at least one reason.', errOther: 'Please tell us the other reason.', errImprove: 'Please tell us what we could improve.',
-                thanks: 'Thanks — your answers were sent.', netError: "Couldn't send. Check your connection and try again."
-            },
-            es: {
-                title: 'Odoo Integration for Gmail — Desinstalación',
-                heading: 'Lamentamos que te vayas',
-                intro: 'Unas preguntas rápidas nos ayudan a mejorar Odoo Integration for Gmail. Te llevará menos de un minuto.',
-                reloadNote: 'Si tienes Gmail abierto, recárgalo para quitar el panel de la extensión.',
-                why: '¿Por qué desinstalaste la extensión?', required: '(obligatoria)',
-                reasons: { bugs: 'No funciona bien / tiene errores', expensive: 'Es demasiado cara', missing_features: 'Le faltan funciones que necesito', setup: 'Es muy difícil de instalar o configurar', slow: 'Hace que Gmail vaya lento', trying: 'Solo la estaba probando', privacy: 'Me preocupa la privacidad o la seguridad' },
-                other: 'Otro:', otherAria: 'Otro motivo',
-                improve: '¿Qué podríamos mejorar?',
-                odooVersion: '¿Qué versión de Odoo usas?', odooPlaceholder: 'p. ej., 17.0 Enterprise',
-                usage: '¿Cuánto tiempo usaste la extensión?',
-                usageOptions: ['Menos de un día', 'Menos de una semana', '1–4 semanas', '1–3 meses', 'Más de 3 meses'],
-                send: 'Enviar', sending: 'Enviando…',
-                errReason: 'Elige al menos un motivo.', errOther: 'Cuéntanos cuál es el otro motivo.', errImprove: 'Cuéntanos qué podríamos mejorar.',
-                thanks: 'Gracias, ya recibimos tus respuestas.', netError: 'No se pudo enviar. Revisa tu conexión y vuelve a intentarlo.'
-            },
-            fr: {
-                title: 'Odoo Integration for Gmail — Désinstallation',
-                heading: 'Désolés de vous voir partir',
-                intro: "Quelques questions rapides nous aident à améliorer Odoo Integration for Gmail. Cela prend moins d'une minute.",
-                reloadNote: "Si Gmail est ouvert, rechargez-le pour faire disparaître le panneau de l'extension.",
-                why: "Pourquoi avez-vous désinstallé l'extension ?", required: '(obligatoire)',
-                reasons: { bugs: 'Elle ne fonctionne pas correctement / a des bugs', expensive: 'Elle est trop chère', missing_features: "Il manque des fonctionnalités dont j'ai besoin", setup: 'Trop difficile à installer ou à configurer', slow: 'Elle ralentit Gmail', trying: "Je voulais juste l'essayer", privacy: 'Inquiétudes concernant la confidentialité ou la sécurité' },
-                other: 'Autre :', otherAria: 'Autre raison',
-                improve: 'Que pourrions-nous améliorer ?',
-                odooVersion: "Quelle version d'Odoo utilisez-vous ?", odooPlaceholder: 'ex. 17.0 Enterprise',
-                usage: "Combien de temps avez-vous utilisé l'extension ?",
-                usageOptions: ["Moins d'un jour", "Moins d'une semaine", '1 à 4 semaines', '1 à 3 mois', 'Plus de 3 mois'],
-                send: 'Envoyer', sending: 'Envoi…',
-                errReason: 'Veuillez choisir au moins une raison.', errOther: "Veuillez préciser l'autre raison.", errImprove: 'Dites-nous ce que nous pourrions améliorer.',
-                thanks: 'Merci, vos réponses ont bien été envoyées.', netError: 'Envoi impossible. Vérifiez votre connexion et réessayez.'
-            },
-            de: {
-                title: 'Odoo Integration for Gmail — Deinstallation',
-                heading: 'Schade, dass Sie gehen',
-                intro: 'Ein paar kurze Fragen helfen uns, Odoo Integration for Gmail zu verbessern. Es dauert weniger als eine Minute.',
-                reloadNote: 'Wenn Gmail geöffnet ist, laden Sie es neu, damit die Seitenleiste der Erweiterung verschwindet.',
-                why: 'Warum haben Sie die Erweiterung deinstalliert?', required: '(Pflichtfeld)',
-                reasons: { bugs: 'Sie funktioniert nicht richtig / hat Fehler', expensive: 'Sie ist zu teuer', missing_features: 'Mir fehlen Funktionen, die ich brauche', setup: 'Zu schwierig einzurichten oder zu konfigurieren', slow: 'Sie verlangsamt Gmail', trying: 'Ich wollte sie nur ausprobieren', privacy: 'Bedenken zu Datenschutz oder Sicherheit' },
-                other: 'Sonstiges:', otherAria: 'Anderer Grund',
-                improve: 'Was könnten wir verbessern?',
-                odooVersion: 'Welche Odoo-Version verwenden Sie?', odooPlaceholder: 'z. B. 17.0 Enterprise',
-                usage: 'Wie lange haben Sie die Erweiterung genutzt?',
-                usageOptions: ['Weniger als einen Tag', 'Weniger als eine Woche', '1–4 Wochen', '1–3 Monate', 'Mehr als 3 Monate'],
-                send: 'Senden', sending: 'Wird gesendet…',
-                errReason: 'Bitte wählen Sie mindestens einen Grund.', errOther: 'Bitte nennen Sie den anderen Grund.', errImprove: 'Bitte sagen Sie uns, was wir verbessern könnten.',
-                thanks: 'Danke – Ihre Antworten wurden gesendet.', netError: 'Senden fehlgeschlagen. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.'
-            },
-            it: {
-                title: 'Odoo Integration for Gmail — Disinstallazione',
-                heading: 'Ci dispiace vederti andare via',
-                intro: 'Qualche domanda veloce ci aiuta a migliorare Odoo Integration for Gmail. Ci vuole meno di un minuto.',
-                reloadNote: "Se hai Gmail aperto, ricaricalo per far sparire il pannello dell'estensione.",
-                why: "Perché hai disinstallato l'estensione?", required: '(obbligatoria)',
-                reasons: { bugs: 'Non funziona bene / ha dei bug', expensive: 'È troppo cara', missing_features: 'Mancano funzioni di cui ho bisogno', setup: 'Troppo difficile da installare o configurare', slow: 'Rallenta Gmail', trying: 'La stavo solo provando', privacy: 'Dubbi su privacy o sicurezza' },
-                other: 'Altro:', otherAria: 'Altro motivo',
-                improve: 'Cosa potremmo migliorare?',
-                odooVersion: 'Quale versione di Odoo usi?', odooPlaceholder: 'es. 17.0 Enterprise',
-                usage: "Per quanto tempo hai usato l'estensione?",
-                usageOptions: ['Meno di un giorno', 'Meno di una settimana', '1–4 settimane', '1–3 mesi', 'Più di 3 mesi'],
-                send: 'Invia', sending: 'Invio in corso…',
-                errReason: 'Scegli almeno un motivo.', errOther: "Indica l'altro motivo.", errImprove: 'Dicci cosa potremmo migliorare.',
-                thanks: 'Grazie, le tue risposte sono state inviate.', netError: 'Invio non riuscito. Controlla la connessione e riprova.'
-            },
-            nl: {
-                title: 'Odoo Integration for Gmail — Verwijderen',
-                heading: 'Jammer dat je vertrekt',
-                intro: 'Een paar korte vragen helpen ons Odoo Integration for Gmail te verbeteren. Het duurt minder dan een minuut.',
-                reloadNote: 'Heb je Gmail open? Laad het dan opnieuw om het paneel van de extensie te laten verdwijnen.',
-                why: 'Waarom heb je de extensie verwijderd?', required: '(verplicht)',
-                reasons: { bugs: 'Werkt niet goed / bevat fouten', expensive: 'Is te duur', missing_features: 'Mist functies die ik nodig heb', setup: 'Te moeilijk om in te stellen of te configureren', slow: 'Maakt Gmail traag', trying: 'Ik was het alleen aan het uitproberen', privacy: 'Zorgen over privacy of beveiliging' },
-                other: 'Anders:', otherAria: 'Andere reden',
-                improve: 'Wat kunnen we verbeteren?',
-                odooVersion: 'Welke versie van Odoo gebruik je?', odooPlaceholder: 'bijv. 17.0 Enterprise',
-                usage: 'Hoe lang heb je de extensie gebruikt?',
-                usageOptions: ['Minder dan een dag', 'Minder dan een week', '1–4 weken', '1–3 maanden', 'Meer dan 3 maanden'],
-                send: 'Versturen', sending: 'Bezig met versturen…',
-                errReason: 'Kies ten minste één reden.', errOther: 'Vertel ons wat de andere reden is.', errImprove: 'Vertel ons wat we kunnen verbeteren.',
-                thanks: 'Bedankt, je antwoorden zijn verstuurd.', netError: 'Versturen mislukt. Controleer je verbinding en probeer het opnieuw.'
-            },
-            pt_BR: {
-                title: 'Odoo Integration for Gmail — Desinstalação',
-                heading: 'Que pena que você vai embora',
-                intro: 'Algumas perguntas rápidas nos ajudam a melhorar o Odoo Integration for Gmail. Leva menos de um minuto.',
-                reloadNote: 'Se você estiver com o Gmail aberto, recarregue-o para que o painel da extensão desapareça.',
-                why: 'Por que você desinstalou a extensão?', required: '(obrigatória)',
-                reasons: { bugs: 'Não funciona direito / tem bugs', expensive: 'É cara demais', missing_features: 'Faltam recursos de que preciso', setup: 'É muito difícil de instalar ou configurar', slow: 'Deixa o Gmail lento', trying: 'Eu só estava testando', privacy: 'Preocupações com privacidade ou segurança' },
-                other: 'Outro:', otherAria: 'Outro motivo',
-                improve: 'O que poderíamos melhorar?',
-                odooVersion: 'Qual versão do Odoo você usa?', odooPlaceholder: 'ex.: 17.0 Enterprise',
-                usage: 'Por quanto tempo você usou a extensão?',
-                usageOptions: ['Menos de um dia', 'Menos de uma semana', '1–4 semanas', '1–3 meses', 'Mais de 3 meses'],
-                send: 'Enviar', sending: 'Enviando…',
-                errReason: 'Escolha pelo menos um motivo.', errOther: 'Conte qual é o outro motivo.', errImprove: 'Conte o que poderíamos melhorar.',
-                thanks: 'Obrigado, suas respostas foram enviadas.', netError: 'Não foi possível enviar. Verifique sua conexão e tente novamente.'
-            }
-        };
-
-        /** El de la extensión (`l`); si no llega, el del navegador si es uno de los 7; si no, inglés. */
-        function pickLanguage() {
-            if (ctx.l && I18N[ctx.l]) return ctx.l;
-            var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || 'en'];
-            for (var i = 0; i < langs.length; i++) {
-                var code = String(langs[i]).toLowerCase();
-                if (code.indexOf('pt') === 0) return 'pt_BR';
-                var base = code.split('-')[0];
-                if (I18N[base]) return base;
-            }
-            return 'en';
-        }
-
-        var LANG = pickLanguage();
-        var TEXT = I18N[LANG];
-
-        function applyTexts() {
-            document.documentElement.lang = LANG === 'pt_BR' ? 'pt-BR' : LANG;
-            document.title = TEXT.title;
-            Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (el) {
-                el.textContent = TEXT[el.getAttribute('data-i18n')];
-            });
-            Array.prototype.forEach.call(document.querySelectorAll('[data-i18n-aria]'), function (el) {
-                el.setAttribute('aria-label', TEXT[el.getAttribute('data-i18n-aria')]);
-            });
-            Array.prototype.forEach.call(document.querySelectorAll('[data-i18n-placeholder]'), function (el) {
-                el.setAttribute('placeholder', TEXT[el.getAttribute('data-i18n-placeholder')]);
-            });
-        }
-
-        // ---------- PostHog (contracts/posthog-events.md) ----------
-        var POSTHOG_URL = 'https://eu.i.posthog.com/capture/';
-        var POSTHOG_KEY = 'phc_OAwR3rWOBJk9KH5PDXxG2ZXbq0ieq4j71elbZrOw66p';
-
-        function baseProperties() {
-            var props = { source: 'uninstall_page', is_unpacked: ctx.d === '1' };
-            if (ctx.s) props.stage = ctx.s;
-            if (ctx.v) props.extension_version = ctx.v;
-            if (ctx.p) props.plan = ctx.p;
-            if (ctx.ov) props.odoo_version = ctx.ov;
-            if (ctx.oe) props.odoo_edition = EDITION[ctx.oe];
-            if (ctx.h) props.host_pattern = ctx.h;
-            var days = daysSinceInstall();
-            if (days !== undefined) props.days_since_install = days;
-            if (ctx.l) props.locale = ctx.l;
-            return props;
-        }
-
-        /** Sin identificador no hay eventos (FR-002). Un fallo nunca afecta a la encuesta (FR-010). */
-        function capture(event, extra) {
-            if (!ctx.a) return;
-            try {
-                var properties = baseProperties();
-                Object.keys(extra || {}).forEach(function (k) { properties[k] = extra[k]; });
-                fetch(POSTHOG_URL, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'text/plain' },
-                    body: JSON.stringify({
-                        api_key: POSTHOG_KEY,
-                        event: event,
-                        distinct_id: ctx.a,
-                        properties: properties,
-                        timestamp: new Date().toISOString()
-                    }),
-                    keepalive: true
-                }).catch(function () { /* bloqueador o sin red: la encuesta sigue */ });
-            } catch (e) { /* idem */ }
-        }
-
-        /** Una vez por desinstalación: recargar no repite el evento. */
-        function trackUninstall() {
-            if (!ctx.a) return;
-            var mark = 'uninstall_tracked:' + ctx.a;
-            try {
-                if (sessionStorage.getItem(mark)) return;
-                sessionStorage.setItem(mark, '1');
-            } catch (e) { /* sin sessionStorage se manda igual */ }
-            capture('extension_uninstalled');
-        }
-
-        // ---------- Formulario ----------
-        var form = document.getElementById('survey');
-        var askOdooVersion = !ctx.ov;
-        var askUsage = !ctx.i;
-
-        function renderOptions() {
-            var reasonBox = document.getElementById('reason-options');
-            REASONS.forEach(function (r, idx) {
-                var label = document.createElement('label');
-                label.className = 'option';
-                var input = document.createElement('input');
-                input.type = 'checkbox';
-                input.name = 'reason';
-                input.value = r.label;
-                input.id = 'reason-' + idx;
-                var span = document.createElement('span');
-                span.textContent = TEXT.reasons[r.key];
-                label.appendChild(input);
-                label.appendChild(span);
-                reasonBox.appendChild(label);
-            });
-            var usageBox = document.getElementById('usage-options');
-            USAGE.forEach(function (text, idx) {
-                var label = document.createElement('label');
-                label.className = 'option';
-                var input = document.createElement('input');
-                input.type = 'radio';
-                input.name = 'usage';
-                input.value = text;
-                input.id = 'usage-' + idx;
-                var span = document.createElement('span');
-                span.textContent = TEXT.usageOptions[idx];
-                label.appendChild(input);
-                label.appendChild(span);
-                usageBox.appendChild(label);
-            });
-            // Solo se pregunta lo que no llega de la extensión (FR-007).
-            document.getElementById('odoo-version-field').hidden = !askOdooVersion;
-            document.getElementById('usage-field').hidden = !askUsage;
-        }
-
-        function setError(container, errorEl, message) {
-            container.setAttribute('aria-invalid', message ? 'true' : 'false');
-            errorEl.textContent = message || '';
-            errorEl.hidden = !message;
-        }
-
-        function checkedReasons() {
-            return Array.prototype.slice.call(form.querySelectorAll('input[name="reason"]:checked'))
-                .map(function (input) { return input.value; });
-        }
-
-        /** Las obligatorias del Form: si faltan, Google rechaza el envío sin que se vea. */
-        function validate() {
-            var reasons = checkedReasons();
-            var otherChecked = reasons.indexOf('__other_option__') !== -1;
-            var otherText = document.getElementById('reason-other-text');
-            var improve = document.getElementById('improve');
-            var firstInvalid = null;
-
-            setError(document.getElementById('reasons'), document.getElementById('reasons-error'),
-                reasons.length === 0 ? TEXT.errReason : '');
-            if (reasons.length === 0) firstInvalid = firstInvalid || document.getElementById('reason-0');
-
-            var otherMissing = otherChecked && !otherText.value.trim();
-            setError(otherText, document.getElementById('reason-other-error'),
-                otherMissing ? TEXT.errOther : '');
-            if (otherMissing) firstInvalid = firstInvalid || otherText;
-
-            var improveMissing = !improve.value.trim();
-            setError(improve, document.getElementById('improve-error'),
-                improveMissing ? TEXT.errImprove : '');
-            if (improveMissing) firstInvalid = firstInvalid || improve;
-
-            if (firstInvalid) firstInvalid.focus();
-            return !firstInvalid;
-        }
-
-        function buildBody() {
-            var body = new URLSearchParams();
-            var reasons = checkedReasons();
-            reasons.forEach(function (value) { body.append(ENTRY.reasons, value); });
-            if (reasons.indexOf('__other_option__') !== -1) {
-                body.append(ENTRY.reasons + '.other_option_response', document.getElementById('reason-other-text').value.trim());
-            }
-            body.append(ENTRY.improve, document.getElementById('improve').value.trim());
-
-            var odooVersion = askOdooVersion ? document.getElementById('odoo-version').value.trim() : ctx.ov;
-            if (odooVersion) body.append(ENTRY.odooVersion, odooVersion);
-
-            var usage = askUsage
-                ? (form.querySelector('input[name="usage"]:checked') || {}).value
-                : usageBucket();
-            if (usage) body.append(ENTRY.usage, usage);
-
-            if (ctx.v) body.append(ENTRY.version, ctx.v);
-            if (ctx.p) body.append(ENTRY.plan, ctx.p);
-
-            var internal = {
-                stage: ctx.s,
-                installDate: ctx.i === 'old' ? 'before 2026-03-04' : ctx.i,
-                edition: ctx.oe ? EDITION[ctx.oe] : undefined,
-                hosting: ctx.h,
-                locale: ctx.l,
-                analyticsId: ctx.a,
-                build: ctx.d === '1' ? 'unpacked' : undefined
-            };
-            Object.keys(internal).forEach(function (k) {
-                if (INTERNAL_ENTRY[k] && internal[k]) body.append(INTERNAL_ENTRY[k], internal[k]);
-            });
-
-            body.append('pageHistory', PAGE_HISTORY);
-            body.append('fvv', '1');
-            return body;
-        }
-
-        function reasonKeys() {
-            return checkedReasons().map(function (value) {
-                if (value === '__other_option__') return 'other';
-                for (var i = 0; i < REASONS.length; i++) if (REASONS[i].label === value) return REASONS[i].key;
-                return 'other';
-            });
-        }
-
-        var sending = false;
-        form.addEventListener('submit', function (event) {
-            event.preventDefault();
-            if (sending || !validate()) return;
-            sending = true;
-            var button = document.getElementById('send');
-            var status = document.getElementById('status');
-            button.disabled = true;
-            button.textContent = TEXT.sending;
-            status.textContent = '';
-            status.classList.remove('is-error');
-
-            var submitted = { reasons: reasonKeys(), asked_odoo_version: askOdooVersion, asked_usage_time: askUsage };
-
-            fetch(FORM_URL, { method: 'POST', mode: 'no-cors', keepalive: true, body: buildBody() })
-                .then(function () {
-                    // Respuesta opaca: lo que no lanza se da por enviado.
-                    capture('uninstall_survey_submitted', submitted);
-                    var card = form.parentNode;
-                    form.remove();
-                    var thanks = document.createElement('p');
-                    thanks.className = 'thanks';
-                    thanks.setAttribute('role', 'status');
-                    thanks.textContent = TEXT.thanks;
-                    card.appendChild(thanks);
-                })
-                .catch(function () {
-                    sending = false;
-                    button.disabled = false;
-                    button.textContent = TEXT.send;
-                    status.classList.add('is-error');
-                    status.textContent = TEXT.netError;
-                });
-        });
-
-        applyTexts();
-        renderOptions();
-        form.hidden = false;
-        trackUninstall();
-    })();
-    </script>
+</div>
+</form>
+<div class="formulario__gracias" id="survey-gracias" role="status" hidden><svg class="formulario__gracias-icono" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle class="formulario__circulo" cx="22" cy="22" r="20.5" pathLength="1" fill="none" stroke="currentColor" stroke-width="1.6"/><path class="formulario__tilde" d="M13.5 22.5l6 6 11-12" pathLength="1" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="formulario__gracias-textos"><p class="formulario__gracias-texto">Thanks — your answers were sent.</p></div></div>
+</div>
+</div></main>
+<footer class="pie pie--minimo"><div class="pie__in">
+<div class="pie__marca"><div class="pie__nombre">IntegrationNode</div><p>Not affiliated with Odoo S.A. or Google LLC. Odoo is a trademark of Odoo S.A.</p></div>
+<div class="pie__linea"><a href="/gmail-odoo/privacy.html">Privacy Policy</a><span>2025 IntegrationNode. All rights reserved.</span></div>
+</div></footer>
+<script type="application/json" id="encuesta-datos">{"motivos":[{"clave":"bugs","valor":"It doesn't work properly / has bugs"},{"clave":"expensive","valor":"It's too expensive"},{"clave":"missing_features","valor":"Missing features I need"},{"clave":"setup","valor":"Too difficult to set up or configure"},{"clave":"slow","valor":"It slows down Gmail"},{"clave":"trying","valor":"I was just trying it out"},{"clave":"privacy","valor":"Privacy or security concerns"}],"otro":"__other_option__","uso":["Less than a day","Less than a week","1–4 weeks","1–3 months","More than 3 months"],"textos":{"en":{"title":"Odoo Integration for Gmail — Uninstall","heading":"Sorry to see you go","intro":"A few quick questions help us make Odoo Integration for Gmail better. It takes less than a minute.","reloadNote":"If you have Gmail open, reload it to remove the extension's panel.","why":"Why did you uninstall?","required":"(required)","reasons":{"bugs":"It doesn't work properly / has bugs","expensive":"It's too expensive","missing_features":"Missing features I need","setup":"Too difficult to set up or configure","slow":"It slows down Gmail","trying":"I was just trying it out","privacy":"Privacy or security concerns"},"other":"Other:","otherAria":"Other reason","improve":"What could we improve?","odooVersion":"What is your Odoo version?","odooPlaceholder":"e.g. 17.0 Enterprise","usage":"How long did you use the extension?","usageOptions":["Less than a day","Less than a week","1–4 weeks","1–3 months","More than 3 months"],"send":"Send","sending":"Sending…","errReason":"Please choose at least one reason.","errOther":"Please tell us the other reason.","errImprove":"Please tell us what we could improve.","thanks":"Thanks — your answers were sent.","netError":"Couldn't send. Check your connection and try again."},"es":{"title":"Odoo Integration for Gmail — Desinstalación","heading":"Lamentamos que te vayas","intro":"Unas preguntas rápidas nos ayudan a mejorar Odoo Integration for Gmail. Te llevará menos de un minuto.","reloadNote":"Si tienes Gmail abierto, recárgalo para quitar el panel de la extensión.","why":"¿Por qué desinstalaste la extensión?","required":"(obligatoria)","reasons":{"bugs":"No funciona bien / tiene errores","expensive":"Es demasiado cara","missing_features":"Le faltan funciones que necesito","setup":"Es muy difícil de instalar o configurar","slow":"Hace que Gmail vaya lento","trying":"Solo la estaba probando","privacy":"Me preocupa la privacidad o la seguridad"},"other":"Otro:","otherAria":"Otro motivo","improve":"¿Qué podríamos mejorar?","odooVersion":"¿Qué versión de Odoo usas?","odooPlaceholder":"p. ej., 17.0 Enterprise","usage":"¿Cuánto tiempo usaste la extensión?","usageOptions":["Menos de un día","Menos de una semana","1–4 semanas","1–3 meses","Más de 3 meses"],"send":"Enviar","sending":"Enviando…","errReason":"Elige al menos un motivo.","errOther":"Cuéntanos cuál es el otro motivo.","errImprove":"Cuéntanos qué podríamos mejorar.","thanks":"Gracias, ya recibimos tus respuestas.","netError":"No se pudo enviar. Revisa tu conexión y vuelve a intentarlo."},"fr":{"title":"Odoo Integration for Gmail — Désinstallation","heading":"Désolés de vous voir partir","intro":"Quelques questions rapides nous aident à améliorer Odoo Integration for Gmail. Cela prend moins d'une minute.","reloadNote":"Si Gmail est ouvert, rechargez-le pour faire disparaître le panneau de l'extension.","why":"Pourquoi avez-vous désinstallé l'extension ?","required":"(obligatoire)","reasons":{"bugs":"Elle ne fonctionne pas correctement / a des bugs","expensive":"Elle est trop chère","missing_features":"Il manque des fonctionnalités dont j'ai besoin","setup":"Trop difficile à installer ou à configurer","slow":"Elle ralentit Gmail","trying":"Je voulais juste l'essayer","privacy":"Inquiétudes concernant la confidentialité ou la sécurité"},"other":"Autre :","otherAria":"Autre raison","improve":"Que pourrions-nous améliorer ?","odooVersion":"Quelle version d'Odoo utilisez-vous ?","odooPlaceholder":"ex. 17.0 Enterprise","usage":"Combien de temps avez-vous utilisé l'extension ?","usageOptions":["Moins d'un jour","Moins d'une semaine","1 à 4 semaines","1 à 3 mois","Plus de 3 mois"],"send":"Envoyer","sending":"Envoi…","errReason":"Veuillez choisir au moins une raison.","errOther":"Veuillez préciser l'autre raison.","errImprove":"Dites-nous ce que nous pourrions améliorer.","thanks":"Merci, vos réponses ont bien été envoyées.","netError":"Envoi impossible. Vérifiez votre connexion et réessayez."},"de":{"title":"Odoo Integration for Gmail — Deinstallation","heading":"Schade, dass Sie gehen","intro":"Ein paar kurze Fragen helfen uns, Odoo Integration for Gmail zu verbessern. Es dauert weniger als eine Minute.","reloadNote":"Wenn Gmail geöffnet ist, laden Sie es neu, damit die Seitenleiste der Erweiterung verschwindet.","why":"Warum haben Sie die Erweiterung deinstalliert?","required":"(Pflichtfeld)","reasons":{"bugs":"Sie funktioniert nicht richtig / hat Fehler","expensive":"Sie ist zu teuer","missing_features":"Mir fehlen Funktionen, die ich brauche","setup":"Zu schwierig einzurichten oder zu konfigurieren","slow":"Sie verlangsamt Gmail","trying":"Ich wollte sie nur ausprobieren","privacy":"Bedenken zu Datenschutz oder Sicherheit"},"other":"Sonstiges:","otherAria":"Anderer Grund","improve":"Was könnten wir verbessern?","odooVersion":"Welche Odoo-Version verwenden Sie?","odooPlaceholder":"z. B. 17.0 Enterprise","usage":"Wie lange haben Sie die Erweiterung genutzt?","usageOptions":["Weniger als einen Tag","Weniger als eine Woche","1–4 Wochen","1–3 Monate","Mehr als 3 Monate"],"send":"Senden","sending":"Wird gesendet…","errReason":"Bitte wählen Sie mindestens einen Grund.","errOther":"Bitte nennen Sie den anderen Grund.","errImprove":"Bitte sagen Sie uns, was wir verbessern könnten.","thanks":"Danke – Ihre Antworten wurden gesendet.","netError":"Senden fehlgeschlagen. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."},"it":{"title":"Odoo Integration for Gmail — Disinstallazione","heading":"Ci dispiace vederti andare via","intro":"Qualche domanda veloce ci aiuta a migliorare Odoo Integration for Gmail. Ci vuole meno di un minuto.","reloadNote":"Se hai Gmail aperto, ricaricalo per far sparire il pannello dell'estensione.","why":"Perché hai disinstallato l'estensione?","required":"(obbligatoria)","reasons":{"bugs":"Non funziona bene / ha dei bug","expensive":"È troppo cara","missing_features":"Mancano funzioni di cui ho bisogno","setup":"Troppo difficile da installare o configurare","slow":"Rallenta Gmail","trying":"La stavo solo provando","privacy":"Dubbi su privacy o sicurezza"},"other":"Altro:","otherAria":"Altro motivo","improve":"Cosa potremmo migliorare?","odooVersion":"Quale versione di Odoo usi?","odooPlaceholder":"es. 17.0 Enterprise","usage":"Per quanto tempo hai usato l'estensione?","usageOptions":["Meno di un giorno","Meno di una settimana","1–4 settimane","1–3 mesi","Più di 3 mesi"],"send":"Invia","sending":"Invio in corso…","errReason":"Scegli almeno un motivo.","errOther":"Indica l'altro motivo.","errImprove":"Dicci cosa potremmo migliorare.","thanks":"Grazie, le tue risposte sono state inviate.","netError":"Invio non riuscito. Controlla la connessione e riprova."},"nl":{"title":"Odoo Integration for Gmail — Verwijderen","heading":"Jammer dat je vertrekt","intro":"Een paar korte vragen helpen ons Odoo Integration for Gmail te verbeteren. Het duurt minder dan een minuut.","reloadNote":"Heb je Gmail open? Laad het dan opnieuw om het paneel van de extensie te laten verdwijnen.","why":"Waarom heb je de extensie verwijderd?","required":"(verplicht)","reasons":{"bugs":"Werkt niet goed / bevat fouten","expensive":"Is te duur","missing_features":"Mist functies die ik nodig heb","setup":"Te moeilijk om in te stellen of te configureren","slow":"Maakt Gmail traag","trying":"Ik was het alleen aan het uitproberen","privacy":"Zorgen over privacy of beveiliging"},"other":"Anders:","otherAria":"Andere reden","improve":"Wat kunnen we verbeteren?","odooVersion":"Welke versie van Odoo gebruik je?","odooPlaceholder":"bijv. 17.0 Enterprise","usage":"Hoe lang heb je de extensie gebruikt?","usageOptions":["Minder dan een dag","Minder dan een week","1–4 weken","1–3 maanden","Meer dan 3 maanden"],"send":"Versturen","sending":"Bezig met versturen…","errReason":"Kies ten minste één reden.","errOther":"Vertel ons wat de andere reden is.","errImprove":"Vertel ons wat we kunnen verbeteren.","thanks":"Bedankt, je antwoorden zijn verstuurd.","netError":"Versturen mislukt. Controleer je verbinding en probeer het opnieuw."},"pt_BR":{"title":"Odoo Integration for Gmail — Desinstalação","heading":"Que pena que você vai embora","intro":"Algumas perguntas rápidas nos ajudam a melhorar o Odoo Integration for Gmail. Leva menos de um minuto.","reloadNote":"Se você estiver com o Gmail aberto, recarregue-o para que o painel da extensão desapareça.","why":"Por que você desinstalou a extensão?","required":"(obrigatória)","reasons":{"bugs":"Não funciona direito / tem bugs","expensive":"É cara demais","missing_features":"Faltam recursos de que preciso","setup":"É muito difícil de instalar ou configurar","slow":"Deixa o Gmail lento","trying":"Eu só estava testando","privacy":"Preocupações com privacidade ou segurança"},"other":"Outro:","otherAria":"Outro motivo","improve":"O que poderíamos melhorar?","odooVersion":"Qual versão do Odoo você usa?","odooPlaceholder":"ex.: 17.0 Enterprise","usage":"Por quanto tempo você usou a extensão?","usageOptions":["Menos de um dia","Menos de uma semana","1–4 semanas","1–3 meses","Mais de 3 meses"],"send":"Enviar","sending":"Enviando…","errReason":"Escolha pelo menos um motivo.","errOther":"Conte qual é o outro motivo.","errImprove":"Conte o que poderíamos melhorar.","thanks":"Obrigado, suas respostas foram enviadas.","netError":"Não foi possível enviar. Verifique sua conexão e tente novamente."}}}</script>
 </body>
 </html>

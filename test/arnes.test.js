@@ -30,8 +30,10 @@ test('los filtros casan el título exacto y nada más', () => {
 });
 
 test('las páginas salen del manifiesto y las capturas tienen nombre de fichero', () => {
-  assert.equal(RUTAS.length, 12);
+  // Las 12 páginas y la encuesta, que sale del build desde la spec 123.
+  assert.equal(RUTAS.length, 13);
   assert.ok(RUTAS.includes('blog/manage-odoo-contacts.html'));
+  assert.ok(RUTAS.includes(ENCUESTA));
   assert.equal(nombreCaptura('blog/odoo-api-key-setup.html', 'de', 768), 'blog-odoo-api-key-setup-de-768.png');
 });
 

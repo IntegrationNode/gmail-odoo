@@ -31,11 +31,12 @@ const callado = async (fn) => {
   try { return await fn(); } finally { console.log = log; }
 };
 
-test('el build sale con las 96 rutas y el sitemap, y el manifiesto los lista', async () => {
+test('el build sale con las 96 rutas, la encuesta y el sitemap, y el manifiesto los lista', async () => {
   const { dir, borrar } = copia();
   try {
     const r = await callado(() => construir(dir));
-    assert.equal(r.paginas, 12);
+    assert.equal(r.paginas, 13);
+    assert.ok(leerManifiesto(dir).includes('uninstall/index.html'), 'la encuesta sale del build (spec 123)');
     for (const f of PUBLICADAS) assert.ok(existsSync(join(dir, f)), `falta ${f} publicada`);
     const manifiesto = leerManifiesto(dir);
     for (const f of [...PUBLICADAS, 'sitemap.xml']) assert.ok(manifiesto.includes(f), `el manifiesto no lista ${f}`);
@@ -50,8 +51,8 @@ test('publicar borra lo que ya no se genera y no toca lo que no es del build', a
   const { dir, borrar } = copia();
   try {
     writeFileSync(join(dir, 'paginas', 'prueba.js'), readFileSync(join(dir, 'paginas', 'privacy.js'), 'utf8').replace("'privacy.html'", "'prueba.html'"));
-    mkdirSync(join(dir, 'uninstall'));
-    writeFileSync(join(dir, 'uninstall', 'index.html'), 'a mano');
+    mkdirSync(join(dir, 'a-mano'));
+    writeFileSync(join(dir, 'a-mano', 'index.html'), 'a mano');
     writeFileSync(join(dir, 'suelto.html'), 'no es del build');
     await callado(() => construir(dir));
     assert.ok(existsSync(join(dir, 'de', 'prueba.html')));
@@ -59,7 +60,7 @@ test('publicar borra lo que ya no se genera y no toca lo que no es del build', a
     const r = await callado(() => construir(dir));
     assert.ok(!existsSync(join(dir, 'de', 'prueba.html')), 'la página quitada desaparece de la raíz');
     assert.equal(r.borrados.length, 8);
-    assert.equal(readFileSync(join(dir, 'uninstall', 'index.html'), 'utf8'), 'a mano');
+    assert.equal(readFileSync(join(dir, 'a-mano', 'index.html'), 'utf8'), 'a mano');
     assert.equal(readFileSync(join(dir, 'suelto.html'), 'utf8'), 'no es del build');
     assert.ok(!leerManifiesto(dir).includes('prueba.html'));
   } finally { borrar(); }
