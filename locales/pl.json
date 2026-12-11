@@ -1433,6 +1433,16 @@
       "install": "Zainstaluj rozszerzenie",
       "viewPricing": "Zobacz cennik"
     },
+    "v1040": {
+      "fewerCalls": "Mniej zapytań do Odoo przy otwieraniu e-maila",
+      "fewerCallsDesc": "Otwarcie e-maila wysyła teraz mniej zapytań do Odoo, więc panel za każdym razem ma mniej pracy.",
+      "overdue": "Zaległe kwoty, takie same w każdej wersji Odoo",
+      "overdueDesc": "W Odoo 20 i najnowszych wersjach Odoo Online sekcja płatności nie liczy już jako zaległych faktur, które Twój dział księgowości wyłączył z monitów, tak jak we wcześniejszych wersjach.",
+      "companyKept": "Twoja firma zostaje po zmianie klucza API",
+      "companyKeptDesc": "Wklejenie lub zmiana klucza API w Settings zachowuje wybór firmy i firmę, w której pracujesz. Zmiana firmy lub planu przy otwartym formularzu ponownego połączenia nie zostawia już panelu w stanie ładowania.",
+      "autologReliable": "Automatyczne rejestrowanie (beta) nie pomija żadnej odpowiedzi",
+      "autologReliableDesc": "Jeśli Odoo przez chwilę nie działa albo nie ma Cię przez kilka dni, odpowiedzi w Twoich powiązanych wątkach zostaną zarejestrowane, gdy Odoo wróci, zamiast zostać pominięte."
+    },
     "v1030": {
       "taskProject": "Wybierz projekt przy tworzeniu zadania",
       "taskProjectDesc": "Przycisk + w sekcji Tasks otwiera „Create task in…”: ostatnio używany projekt, Twoje ulubione w Odoo, wyszukiwanie dowolnego innego albo bez projektu (prywatne).",

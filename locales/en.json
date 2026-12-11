@@ -1433,6 +1433,16 @@
       "install": "Install Extension",
       "viewPricing": "View Pricing"
     },
+    "v1040": {
+      "fewerCalls": "Fewer requests to Odoo when you open an email",
+      "fewerCallsDesc": "Opening an email now makes fewer requests to Odoo, so the panel does less work each time.",
+      "overdue": "Overdue amounts, the same on every Odoo version",
+      "overdueDesc": "On Odoo 20 and the latest Odoo Online versions, the payment section no longer counts as overdue the invoices your accounting team took out of follow-up, just as on earlier versions.",
+      "companyKept": "Your company stays when you change your API key",
+      "companyKeptDesc": "Pasting or changing your API key in Settings keeps the company selector and the company you were working in. Switching company or plan with the reconnect form open no longer leaves the panel loading.",
+      "autologReliable": "Automatic logging (beta) catches every reply",
+      "autologReliableDesc": "If Odoo is down for a while or you're away for days, replies in your linked threads are logged once Odoo is back, instead of being skipped."
+    },
     "v1030": {
       "taskProject": "Choose the project when you create a task",
       "taskProjectDesc": "The + in the Tasks section opens “Create task in…”: the last project you used, your favorites in Odoo, a search for any other, or no project (private).",

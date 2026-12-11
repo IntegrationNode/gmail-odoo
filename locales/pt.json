@@ -1433,6 +1433,16 @@
       "install": "Instalar Extensão",
       "viewPricing": "Ver Preços"
     },
+    "v1040": {
+      "fewerCalls": "Menos requisições ao Odoo ao abrir um e-mail",
+      "fewerCallsDesc": "Abrir um e-mail agora faz menos requisições ao Odoo, então o painel trabalha menos a cada vez.",
+      "overdue": "Valores vencidos, iguais em todas as versões do Odoo",
+      "overdueDesc": "No Odoo 20 e nas versões mais recentes do Odoo Online, a seção de pagamentos não conta mais como vencidas as faturas que sua contabilidade tirou da cobrança, como nas versões anteriores.",
+      "companyKept": "Sua empresa continua ao trocar a chave de API",
+      "companyKeptDesc": "Colar ou trocar a chave de API em Configurações mantém o seletor de empresa e a empresa em que você estava trabalhando. Trocar de empresa ou de plano com o formulário de reconexão aberto não deixa mais o painel carregando.",
+      "autologReliable": "O registro automático (beta) não perde nenhuma resposta",
+      "autologReliableDesc": "Se o Odoo ficar fora do ar por um tempo ou você passar dias sem acessar, as respostas das suas conversas vinculadas são registradas assim que o Odoo voltar, em vez de serem puladas."
+    },
     "v1030": {
       "taskProject": "Escolha o projeto ao criar uma tarefa",
       "taskProjectDesc": "O + da seção Tarefas abre “Criar tarefa em…”: o último projeto usado, seus favoritos no Odoo, uma busca por qualquer outro ou sem projeto (privada).",

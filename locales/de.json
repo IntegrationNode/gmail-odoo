@@ -1433,6 +1433,16 @@
       "install": "Erweiterung installieren",
       "viewPricing": "Preise anzeigen"
     },
+    "v1040": {
+      "fewerCalls": "Weniger Anfragen an Odoo beim Öffnen einer E-Mail",
+      "fewerCallsDesc": "Beim Öffnen einer E-Mail gehen jetzt weniger Anfragen an Odoo, das Panel hat also jedes Mal weniger zu tun.",
+      "overdue": "Überfällige Beträge, gleich in jeder Odoo-Version",
+      "overdueDesc": "In Odoo 20 und den neuesten Odoo-Online-Versionen zählt der Zahlungsbereich Rechnungen, die Ihre Buchhaltung aus dem Mahnwesen genommen hat, nicht mehr als überfällig, wie schon in früheren Versionen.",
+      "companyKept": "Ihr Unternehmen bleibt, wenn Sie den API-Schlüssel ändern",
+      "companyKeptDesc": "Wenn Sie Ihren API-Schlüssel in den Einstellungen einfügen oder ändern, bleiben die Unternehmensauswahl und das Unternehmen, in dem Sie gearbeitet haben, erhalten. Ein Unternehmens- oder Planwechsel bei offenem Formular zum erneuten Verbinden lässt das Panel nicht mehr beim Laden hängen.",
+      "autologReliable": "Die automatische Protokollierung (Beta) erfasst jede Antwort",
+      "autologReliableDesc": "Ist Odoo eine Weile nicht erreichbar oder sind Sie tagelang weg, werden Antworten in Ihren verknüpften Verläufen protokolliert, sobald Odoo wieder da ist, statt übersprungen zu werden."
+    },
     "v1030": {
       "taskProject": "Projekt beim Erstellen einer Aufgabe wählen",
       "taskProjectDesc": "Das + im Bereich Aufgaben öffnet „Aufgabe erstellen in…“: das zuletzt verwendete Projekt, Ihre Favoriten in Odoo, eine Suche nach jedem anderen oder ohne Projekt (privat).",

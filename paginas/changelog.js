@@ -218,6 +218,29 @@ export const cuerpo = (ctx) => {
 
             <div class="release-list">
 
+                <!-- Version 1.0.4.0 -->
+                <div class="release">
+                    <div class="release-header">
+                        <div class="version-badge">
+                            <span class="material-symbols-outlined">new_releases</span>
+                            <span>${t("changelogPage.version")}</span> 1.0.4.0
+                        </div>
+                        <div class="release-date">December 12, 2026</div>
+                    </div>
+                    <div class="release-content">
+                        <h3><span class="material-symbols-outlined">auto_awesome</span> <span>${t("changelogPage.sections.improvements")}</span></h3>
+                        <ul>
+                            <li><strong>${t("changelogPage.v1040.fewerCalls")}</strong> - <span>${t("changelogPage.v1040.fewerCallsDesc")}</span></li>
+                        </ul>
+                        <h3><span class="material-symbols-outlined">build</span> <span>${t("changelogPage.sections.bugFixes")}</span></h3>
+                        <ul>
+                            <li><strong>${t("changelogPage.v1040.overdue")}</strong> - <span>${t("changelogPage.v1040.overdueDesc")}</span></li>
+                            <li><strong>${t("changelogPage.v1040.companyKept")}</strong> - <span>${t("changelogPage.v1040.companyKeptDesc")}</span></li>
+                            <li><strong>${t("changelogPage.v1040.autologReliable")}</strong> - <span>${t("changelogPage.v1040.autologReliableDesc")}</span></li>
+                        </ul>
+                    </div>
+                </div>
+
                 <!-- Version 1.0.3.0 -->
                 <div class="release">
                     <div class="release-header">

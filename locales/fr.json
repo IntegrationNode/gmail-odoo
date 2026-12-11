@@ -1433,6 +1433,16 @@
       "install": "Installer l'extension",
       "viewPricing": "Voir les tarifs"
     },
+    "v1040": {
+      "fewerCalls": "Moins de requêtes à Odoo à l'ouverture d'un e-mail",
+      "fewerCallsDesc": "Ouvrir un e-mail envoie désormais moins de requêtes à Odoo : le panneau travaille moins à chaque fois.",
+      "overdue": "Les montants échus, identiques dans toutes les versions d'Odoo",
+      "overdueDesc": "Sur Odoo 20 et les dernières versions d'Odoo Online, la section des paiements ne compte plus comme échues les factures que votre service comptable a retirées des relances, comme dans les versions précédentes.",
+      "companyKept": "Votre société est conservée quand vous changez de clé API",
+      "companyKeptDesc": "Coller ou changer votre clé API dans Paramètres conserve le sélecteur de société et la société dans laquelle vous travailliez. Changer de société ou de plan avec le formulaire de reconnexion ouvert ne bloque plus le panneau en chargement.",
+      "autologReliable": "L'enregistrement automatique (bêta) n'oublie aucune réponse",
+      "autologReliableDesc": "Si Odoo est indisponible un moment ou si vous vous absentez plusieurs jours, les réponses de vos fils liés sont enregistrées dès qu'Odoo revient, au lieu d'être ignorées."
+    },
     "v1030": {
       "taskProject": "Choisissez le projet en créant une tâche",
       "taskProjectDesc": "Le + de la section Tâches ouvre « Créer une tâche dans… » : le dernier projet utilisé, vos favoris dans Odoo, une recherche pour n’importe quel autre, ou sans projet (privée).",

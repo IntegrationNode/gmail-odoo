@@ -1433,6 +1433,16 @@
       "install": "Installa Estensione",
       "viewPricing": "Vedi Prezzi"
     },
+    "v1040": {
+      "fewerCalls": "Meno richieste a Odoo quando apri un'email",
+      "fewerCallsDesc": "Aprire un'email ora fa meno richieste a Odoo, quindi il pannello lavora meno ogni volta.",
+      "overdue": "Gli importi scaduti, uguali in tutte le versioni di Odoo",
+      "overdueDesc": "Su Odoo 20 e sulle ultime versioni di Odoo Online, la sezione dei pagamenti non conta più come scadute le fatture che la contabilità ha escluso dai solleciti, come nelle versioni precedenti.",
+      "companyKept": "La tua azienda resta quando cambi la chiave API",
+      "companyKeptDesc": "Incollare o cambiare la chiave API nelle Impostazioni mantiene il selettore dell'azienda e l'azienda in cui stavi lavorando. Cambiare azienda o piano con il modulo di riconnessione aperto non lascia più il pannello in caricamento.",
+      "autologReliable": "La registrazione automatica (beta) non perde nessuna risposta",
+      "autologReliableDesc": "Se Odoo non risponde per un po' o sei via per giorni, le risposte nei tuoi thread collegati vengono registrate appena Odoo torna disponibile, invece di essere saltate."
+    },
     "v1030": {
       "taskProject": "Scegli il progetto quando crei un’attività",
       "taskProjectDesc": "Il + della sezione Attività apre «Crea attività in…»: l’ultimo progetto usato, i tuoi preferiti in Odoo, una ricerca per qualsiasi altro o senza progetto (privata).",
