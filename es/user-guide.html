@@ -1,320 +1,124 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de Usuario - Integración de Odoo para Gmail</title>
+<meta name="description" content="Guía completa de Integración de Odoo para Gmail - Aprende a instalar, configurar y usar todas las funciones incluyendo registro de emails, oportunidades CRM, tareas y tickets.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://integrationnode.com/gmail-odoo/es/user-guide.html">
+<link rel="alternate" hreflang="en" href="https://integrationnode.com/gmail-odoo/user-guide.html"><link rel="alternate" hreflang="es" href="https://integrationnode.com/gmail-odoo/es/user-guide.html"><link rel="alternate" hreflang="fr" href="https://integrationnode.com/gmail-odoo/fr/user-guide.html"><link rel="alternate" hreflang="de" href="https://integrationnode.com/gmail-odoo/de/user-guide.html"><link rel="alternate" hreflang="it" href="https://integrationnode.com/gmail-odoo/it/user-guide.html"><link rel="alternate" hreflang="pt" href="https://integrationnode.com/gmail-odoo/pt/user-guide.html"><link rel="alternate" hreflang="nl" href="https://integrationnode.com/gmail-odoo/nl/user-guide.html"><link rel="alternate" hreflang="pl" href="https://integrationnode.com/gmail-odoo/pl/user-guide.html">
+<link rel="alternate" hreflang="x-default" href="https://integrationnode.com/gmail-odoo/user-guide.html">
+<meta property="og:type" content="article"><meta property="og:url" content="https://integrationnode.com/gmail-odoo/es/user-guide.html"><meta property="og:title" content="Guía de Usuario - Integración de Odoo para Gmail"><meta property="og:description" content="Guía completa para instalar, configurar y usar Integración de Odoo para Gmail. Aprende sobre registro de emails, CRM, tareas y más."><meta property="og:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png"><meta property="og:site_name" content="Odoo Integration for Gmail">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Guía de Usuario - Integración de Odoo para Gmail"><meta name="twitter:description" content="Guía completa para instalar, configurar y usar Integración de Odoo para Gmail."><meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
 
-      gtag('config', 'G-0YPS5MV3D6');
-    </script>
-    <!-- Ahrefs Analytics -->
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="nVghWS1eMCEwMEz5xTbG+Q" async></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://integrationnode.com/gmail-odoo/user-guide.html#article","headline":"Odoo Integration for Gmail - Complete User Guide","description":"Step-by-step guide to install, configure, and use Odoo Integration for Gmail. Learn about email logging, CRM features, tasks, tickets, and troubleshooting.","datePublished":"2025-11-22T00:00:00+00:00","dateModified":"2026-08-23T00:00:00+00:00","author":{"@id":"https://integrationnode.com/gmail-odoo/#organization"},"publisher":{"@id":"https://integrationnode.com/gmail-odoo/#organization"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://integrationnode.com/gmail-odoo/user-guide.html"},"keywords":["odoo gmail setup","odoo gmail configuration","odoo gmail tutorial","odoo extension guide"],"articleSection":"Documentation","inLanguage":"en","proficiencyLevel":"Beginner"},{"@type":"HowTo","name":"How to Set Up Odoo Integration for Gmail","description":"Quick setup guide for the Odoo Gmail Chrome extension","totalTime":"PT2M","estimatedCost":{"@type":"MonetaryAmount","currency":"USD","value":"0"},"step":[{"@type":"HowToStep","position":1,"name":"Install Extension","text":"Visit Chrome Web Store and click 'Add to Chrome' to install Odoo Integration for Gmail.","url":"https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm"},{"@type":"HowToStep","position":2,"name":"Enter Odoo URL","text":"Open Gmail, click the extension icon, and enter your Odoo instance URL (e.g., https://yourcompany.odoo.com)."},{"@type":"HowToStep","position":3,"name":"Sign in to Odoo","text":"Open your Odoo instance in the same browser and sign in. The extension connects using your active Odoo session."},{"@type":"HowToStep","position":4,"name":"Connect","text":"Click Connect and the extension verifies your active session — no API key required. You're ready to use Odoo from Gmail!"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://integrationnode.com/gmail-odoo/"},{"@type":"ListItem","position":2,"name":"User Guide","item":"https://integrationnode.com/gmail-odoo/user-guide.html"}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-0YPS5MV3D6');</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="nVghWS1eMCEwMEz5xTbG+Q" async></script>
+<link rel="icon" type="image/png" href="../favicon.png">
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guía completa de Integración de Odoo para Gmail - Aprende a instalar, configurar y usar todas las funciones incluyendo registro de emails, oportunidades CRM, tareas y tickets.">
-    <meta name="robots" content="index, follow">
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://integrationnode.com/gmail-odoo/es/user-guide.html">
+<link rel="stylesheet" href="/gmail-odoo/assets/ui/sitio.d8772562.css">
+<link rel="preload" href="/gmail-odoo/assets/ui/inter-latin.88a44ee5.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!(window.CSS&&CSS.supports('animation-trigger: --t play-forwards')&&CSS.supports('timeline-trigger: --t view()'))){var s=document.createElement('script');s.src="/gmail-odoo/assets/ui/movimiento.502fb3da.js";document.head.appendChild(s)}</script>
+<script defer src="/gmail-odoo/assets/ui/interaccion.1006c766.js"></script>
 
-    <!-- Hreflang -->
-    <link rel="alternate" hreflang="en" href="https://integrationnode.com/gmail-odoo/user-guide.html">
-    <link rel="alternate" hreflang="es" href="https://integrationnode.com/gmail-odoo/es/user-guide.html">
-    <link rel="alternate" hreflang="fr" href="https://integrationnode.com/gmail-odoo/fr/user-guide.html">
-    <link rel="alternate" hreflang="de" href="https://integrationnode.com/gmail-odoo/de/user-guide.html">
-    <link rel="alternate" hreflang="it" href="https://integrationnode.com/gmail-odoo/it/user-guide.html">
-    <link rel="alternate" hreflang="pt" href="https://integrationnode.com/gmail-odoo/pt/user-guide.html">
-    <link rel="alternate" hreflang="nl" href="https://integrationnode.com/gmail-odoo/nl/user-guide.html">
-    <link rel="alternate" hreflang="pl" href="https://integrationnode.com/gmail-odoo/pl/user-guide.html">
-    <link rel="alternate" hreflang="x-default" href="https://integrationnode.com/gmail-odoo/user-guide.html">
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://integrationnode.com/gmail-odoo/es/user-guide.html">
-    <meta property="og:title" content="Guía de Usuario - Integración de Odoo para Gmail">
-    <meta property="og:description" content="Guía completa para instalar, configurar y usar Integración de Odoo para Gmail. Aprende sobre registro de emails, CRM, tareas y más.">
-    <meta property="og:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
-    <meta property="og:site_name" content="Odoo Integration for Gmail">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Guía de Usuario - Integración de Odoo para Gmail">
-    <meta name="twitter:description" content="Guía completa para instalar, configurar y usar Integración de Odoo para Gmail.">
-    <meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
-
-    <title>Guía de Usuario - Integración de Odoo para Gmail</title>
-    <link rel="icon" type="image/png" href="../favicon.png">
-    <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css?v=5874035b">
-    <style>
-        .guide-page { padding: var(--spacing-xl) 0; background: var(--color-bg); min-height: 70vh; }
-        .guide-header { text-align: center; margin-bottom: var(--spacing-lg); }
-        .guide-header h1 { margin-bottom: var(--spacing-xs); }
-        .guide-header p { color: var(--color-text-light); font-size: 1.125rem; }
-        .guide-content { display: flex; gap: 2rem; max-width: 1200px; margin: 0 auto; align-items: flex-start; }
-        .guide-nav { background: white; border-radius: var(--radius-lg); padding: var(--spacing-md); border: 1px solid var(--color-border); box-shadow: var(--shadow-sm); position: sticky; top: 100px; width: 240px; flex-shrink: 0; height: fit-content; }
-        .guide-nav h2 { font-size: 1.1rem; margin-bottom: var(--spacing-sm); color: var(--color-primary); }
-        .guide-nav ul { display: flex; flex-direction: column; gap: 0.25rem; list-style: none; padding: 0; margin: 0; }
-        .guide-nav a { color: var(--color-text); text-decoration: none; padding: 0.5rem 0.75rem; border-radius: var(--radius-sm); display: flex; align-items: center; gap: 0.5rem; transition: all var(--transition-base); font-size: 0.9rem; }
-        .guide-nav a:hover { background: var(--color-bg-highlight); color: var(--color-primary); }
-        .guide-main { flex: 1; min-width: 0; }
-        .guide-nav .material-symbols-outlined { font-size: 18px; color: var(--color-primary); }
-        .guide-section { background: white; border-radius: var(--radius-lg); padding: var(--spacing-lg); margin-bottom: var(--spacing-md); border: 1px solid var(--color-border); box-shadow: var(--shadow-sm); scroll-margin-top: 100px; }
-        .guide-nav a.active { background: var(--color-bg-highlight); color: var(--color-primary); font-weight: 500; }
-        .guide-section h2 { color: var(--color-primary); font-size: 1.5rem; margin-bottom: var(--spacing-md); padding-bottom: var(--spacing-sm); border-bottom: 2px solid var(--color-border); display: flex; align-items: center; gap: 0.5rem; }
-        .guide-section h3 { color: var(--color-text); font-size: 1.25rem; margin-top: var(--spacing-md); margin-bottom: var(--spacing-sm); }
-        .guide-section h4 { color: var(--color-text); font-size: 1rem; margin-top: var(--spacing-sm); margin-bottom: var(--spacing-xs); }
-        .guide-section p { margin-bottom: var(--spacing-sm); line-height: 1.7; }
-        .guide-section ul, .guide-section ol { margin-left: 1.5rem; margin-bottom: var(--spacing-sm); }
-        .guide-section li { margin-bottom: 0.5rem; line-height: 1.6; }
-        .guide-section code { background: var(--color-bg-highlight); padding: 0.125rem 0.375rem; border-radius: var(--radius-sm); font-family: monospace; font-size: 0.875rem; }
-        .feature-badge { display: inline-block; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; }
-        .badge-free { background: #DCFCE7; color: #166534; }
-        .badge-plus { background: var(--color-badge); color: var(--color-badge-text); }
-        .info-box { background: var(--color-bg-highlight); border-left: 4px solid var(--color-primary); padding: var(--spacing-sm); border-radius: var(--radius-sm); margin: var(--spacing-sm) 0; }
-        .info-box ol { margin: 0.5rem 0 0.5rem 1.5rem; }
-        .info-box.warning { border-left-color: #F59E0B; background: #FEF3C7; }
-        .info-box strong { color: var(--color-primary); }
-        .info-box.warning strong { color: #92400E; }
-        .comparison-table { width: 100%; border-collapse: collapse; margin: var(--spacing-sm) 0; }
-        .comparison-table th, .comparison-table td { padding: 0.75rem; text-align: left; border-bottom: 1px solid var(--color-border); }
-        .comparison-table th { background: var(--color-bg-highlight); font-weight: 600; }
-        .steps-list { counter-reset: step-counter; list-style: none; padding: 0; }
-        .steps-list li { counter-increment: step-counter; padding-left: 2.5rem; position: relative; margin-bottom: var(--spacing-sm); }
-        .steps-list li::before { content: counter(step-counter); position: absolute; left: 0; top: 0; width: 1.75rem; height: 1.75rem; background: var(--color-primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.875rem; font-weight: 600; }
-        .faq-item { margin-bottom: var(--spacing-sm); }
-        .faq-item h4 { color: var(--color-primary); margin-bottom: 0.25rem; }
-        @media (max-width: 1024px) { .guide-content { flex-direction: column; } .guide-nav { position: static; width: 100%; } .guide-nav ul { flex-direction: row; flex-wrap: wrap; gap: 0.5rem; } .guide-nav a { padding: 0.5rem 1rem; } }
-        @media (max-width: 768px) { .guide-header h1 { font-size: 2rem; } .guide-section { padding: var(--spacing-md); } }
-    </style>
-
-    <script type="application/ld+json">
-    {
-    "@context": "https://schema.org",
-    "@graph": [
-        {
-            "@type": "TechArticle",
-            "@id": "https://integrationnode.com/gmail-odoo/user-guide.html#article",
-            "headline": "Odoo Integration for Gmail - Complete User Guide",
-            "description": "Step-by-step guide to install, configure, and use Odoo Integration for Gmail. Learn about email logging, CRM features, tasks, tickets, and troubleshooting.",
-            "datePublished": "2025-11-22T00:00:00+00:00",
-            "dateModified": "2026-08-23T00:00:00+00:00",
-            "author": {
-                "@id": "https://integrationnode.com/gmail-odoo/#organization"
-            },
-            "publisher": {
-                "@id": "https://integrationnode.com/gmail-odoo/#organization"
-            },
-            "mainEntityOfPage": {
-                "@type": "WebPage",
-                "@id": "https://integrationnode.com/gmail-odoo/user-guide.html"
-            },
-            "keywords": [
-                "odoo gmail setup",
-                "odoo gmail configuration",
-                "odoo gmail tutorial",
-                "odoo extension guide"
-            ],
-            "articleSection": "Documentation",
-            "inLanguage": "en",
-            "proficiencyLevel": "Beginner"
-        },
-        {
-            "@type": "HowTo",
-            "name": "How to Set Up Odoo Integration for Gmail",
-            "description": "Quick setup guide for the Odoo Gmail Chrome extension",
-            "totalTime": "PT2M",
-            "estimatedCost": {
-                "@type": "MonetaryAmount",
-                "currency": "USD",
-                "value": "0"
-            },
-            "step": [
-                {
-                    "@type": "HowToStep",
-                    "position": 1,
-                    "name": "Install Extension",
-                    "text": "Visit Chrome Web Store and click 'Add to Chrome' to install Odoo Integration for Gmail.",
-                    "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm"
-                },
-                {
-                    "@type": "HowToStep",
-                    "position": 2,
-                    "name": "Enter Odoo URL",
-                    "text": "Open Gmail, click the extension icon, and enter your Odoo instance URL (e.g., https://yourcompany.odoo.com)."
-                },
-                {
-                    "@type": "HowToStep",
-                    "position": 3,
-                    "name": "Sign in to Odoo",
-                    "text": "Open your Odoo instance in the same browser and sign in. The extension connects using your active Odoo session."
-                },
-                {
-                    "@type": "HowToStep",
-                    "position": 4,
-                    "name": "Connect",
-                    "text": "Click Connect and the extension verifies your active session — no API key required. You're ready to use Odoo from Gmail!"
-                }
-            ]
-        },
-        {
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Home",
-                    "item": "https://integrationnode.com/gmail-odoo/"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "User Guide",
-                    "item": "https://integrationnode.com/gmail-odoo/user-guide.html"
-                }
-            ]
-        }
-    ]
-}
-    </script>
-    <script defer src="../nav-menu.js"></script>
 </head>
-<body>
-    <!-- Header with Navigation -->
-    <header class="pricing-header">
-        <div class="container">
-            <nav class="nav">
-                <a href="https://integrationnode.com/" class="logo">IntegrationNode</a>
-                <div class="nav-links">
-                    <a href="./#features">Funciones</a>
-                    <a href="pricing.html">Precios</a>
-                    <a href="user-guide.html" class="active">Guía de Usuario</a>
-                    <a href="blog.html">Blog</a>
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=userguide_navbar" target="_blank" class="btn btn-sm btn-primary">Obtener Extensión</a>
-                    <div class="product-dropdown" id="product-dropdown">
-                        <button class="product-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">swap_horiz</span>
-                            <span>Productos</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="product-menu" role="menu">
-                            <a class="product-item is-current" aria-current="true" href="./">Integración con Gmail</a>
-                            <a class="product-item" role="menuitem" href="https://integrationnode.com/shopify-odoo/">Integración con Shopify</a>
-                        </div>
-                    </div>
-                    <div class="lang-dropdown" id="lang-dropdown">
-                        <button class="lang-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">language</span>
-                            <span class="lang-current">ES</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="lang-menu" role="menu">
-                            <a href="../user-guide.html" role="menuitem" data-lang="en">English</a>
-                            <a href="../fr/user-guide.html" role="menuitem" data-lang="fr">Français</a>
-                            <a href="../de/user-guide.html" role="menuitem" data-lang="de">Deutsch</a>
-                            <a href="../it/user-guide.html" role="menuitem" data-lang="it">Italiano</a>
-                            <a href="../pt/user-guide.html" role="menuitem" data-lang="pt">Português</a>
-                            <a href="../nl/user-guide.html" role="menuitem" data-lang="nl">Nederlands</a>
-                            <a href="../pl/user-guide.html" role="menuitem" data-lang="pl">Polski</a>
-                        </div>
-                    </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
-                            aria-label="Abrir menú" data-label-close="Cerrar menú">
-                        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
-                    </button>
-                </div>
-            </nav>
-        </div>
-    </header>
-
-    
-    <main>
-
-    <!-- Guide Content -->
-    <section class="guide-page">
-        <div class="container">
-            <div class="guide-header">
-                <h1>Guía de Usuario</h1>
-                <p>Todo lo que necesitas saber para sacar el máximo partido a Integración de Odoo para Gmail</p>
-            </div>
-
-            <div class="guide-content">
-                <!-- Table of Contents -->
-                <nav class="guide-nav">
-                    <h2>Navegación Rápida</h2>
-                    <ul>
-                        <li><a href="#installation"><span class="material-symbols-outlined">download</span> <span>Instalación</span></a></li>
-                        <li><a href="#configuration"><span class="material-symbols-outlined">settings</span> <span>Configuración</span></a></li>
-                        <li><a href="#features"><span class="material-symbols-outlined">star</span> <span>Resumen de Funciones</span></a></li>
-                        <li><a href="#subscription"><span class="material-symbols-outlined">credit_card</span> <span>Suscripción</span></a></li>
-                        <li><a href="#team"><span class="material-symbols-outlined">groups</span> <span>Plan de equipo</span></a></li>
-                        <li><a href="#email-logging"><span class="material-symbols-outlined">mail</span> <span>Registro de Emails</span></a></li>
-                        <li><a href="#record-menu"><span class="material-symbols-outlined">more_vert</span> <span>Acciones de registro</span></a></li>
-                        <li><a href="#autolog"><span class="material-symbols-outlined">sync</span> <span>Registro automático</span></a></li>
-                        <li><a href="#related-contacts"><span class="material-symbols-outlined">groups</span> <span>Contactos relacionados</span></a></li>
-                        <li><a href="#recent-activities"><span class="material-symbols-outlined">history</span> <span>Mensajes en Odoo</span></a></li>
-                        <li><a href="#opportunities"><span class="material-symbols-outlined">handshake</span> <span>Oportunidades</span></a></li>
-                        <li><a href="#quotations"><span class="material-symbols-outlined">request_quote</span> <span>Presupuestos</span></a></li>
-                        <li><a href="#sales-orders"><span class="material-symbols-outlined">receipt_long</span> <span>Pedidos de venta</span></a></li>
-                        <li><a href="#tasks-tickets"><span class="material-symbols-outlined">task</span> <span>Tareas y Tickets</span></a></li>
-                        <li><a href="#financial"><span class="material-symbols-outlined">account_balance</span> <span>Información financiera</span></a></li>
-                        <li><a href="#notifications"><span class="material-symbols-outlined">notifications</span> <span>Avisos de Odoo</span></a></li>
-                        <li><a href="#multi-company"><span class="material-symbols-outlined">business</span> <span>Multi-compañía</span></a></li>
-                        <li><a href="#troubleshooting"><span class="material-symbols-outlined">help</span> <span>Solución de Problemas</span></a></li>
-                        <li><a href="#faq"><span class="material-symbols-outlined">quiz</span> <span>Preguntas Frecuentes</span></a></li>
-                    </ul>
-                </nav>
-
-                <div class="guide-main">
-                <!-- Quick Start Callout -->
-                <div class="info-box">
-                    <strong>Inicio rápido (2 minutos, sin API key)</strong>
-                    <ol>
-                        <li>Instala la extensión y abre Gmail.</li>
-                        <li>Inicia sesión en tu Odoo en el mismo navegador Chrome — la extensión usa tu sesión activa.</li>
-                        <li>Ingresa tu URL de Odoo (ej. https://tuempresa.odoo.com — HTTPS, sin barra final) y haz clic en Conectar a Odoo. En odoo.com también puedes pulsar Autodetectar Odoo para encontrarlo en una pestaña abierta.</li>
-                    </ol>
-                    <span>Abre cualquier email y tu contacto de Odoo aparecerá en la barra lateral. Eso es todo — sin API key, sin código.</span>
-                </div>
-
-                <!-- Installation Section -->
-                <section id="installation" class="guide-section">
-                    <h2><span class="material-symbols-outlined">download</span> <span>Instalación</span></h2>
+<body data-pagina="user-guide">
+<script>
+    (function() {
+        var SITE_LANGS = ['es', 'fr', 'de', 'it', 'pt', 'nl', 'pl'];
+        var params = new URLSearchParams(window.location.search);
+        if (params.get('from') !== 'checkout') return;
+        var parts = window.location.pathname.split('/');
+        for (var i = 0; i < parts.length; i++) {
+            if (SITE_LANGS.indexOf(parts[i]) >= 0) return; // ya está en una carpeta de idioma
+        }
+        var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+        for (var j = 0; j < langs.length; j++) {
+            var code = String(langs[j]).toLowerCase().split('-')[0];
+            if (code === 'en') return;
+            if (SITE_LANGS.indexOf(code) >= 0) {
+                window.location.replace(code + '/user-guide.html' + (window.location.hash || '#team-invite'));
+                return;
+            }
+        }
+    })();
+    </script>
+<header class="cabecera">
+<nav class="nav-global" aria-label="IntegrationNode"><div class="nav-global__in">
+<a class="nav-global__marca" href="https://integrationnode.com/es/">IntegrationNode</a>
+<a class="nav-global__enlace solo-escritorio" href="/gmail-odoo/es/" aria-current="page">Gmail</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/shopify-odoo/es/">Shopify</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/es/services/?src=gmail">Servicios</a>
+<button type="button" class="nav-global__enlace nav-global__idioma solo-escritorio" popovertarget="ui-idiomas" aria-label="ES · Idioma: Español" data-interaccion>ES<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-idiomas" class="menu-idioma" popover><ul class="menu-idioma__lista"><li><a href="/gmail-odoo/user-guide.html" hreflang="en" lang="en">English</a></li><li><a href="/gmail-odoo/es/user-guide.html" hreflang="es" lang="es" aria-current="true">Español<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/gmail-odoo/fr/user-guide.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/gmail-odoo/de/user-guide.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/gmail-odoo/it/user-guide.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/gmail-odoo/pt/user-guide.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/gmail-odoo/nl/user-guide.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/gmail-odoo/pl/user-guide.html" hreflang="pl" lang="pl">Polski</a></li></ul></div>
+<button type="button" class="nav-global__menu solo-movil" commandfor="ui-menu" command="show-modal" aria-label="Abrir menú" data-interaccion><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<dialog id="ui-menu" class="menu-global" aria-label="Menú">
+<div class="menu-global__capa" data-panel-contenido="menu">
+<div class="menu-global__cabeza"><a class="menu-global__marca" href="https://integrationnode.com/es/">IntegrationNode</a><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Cerrar menú"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista"><li><a href="/gmail-odoo/es/" aria-current="page">Gmail</a></li><li><a href="https://integrationnode.com/shopify-odoo/es/">Shopify</a></li><li><a href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a></li><li><a href="https://integrationnode.com/es/services/?src=gmail">Servicios</a></li></ul>
+<div class="menu-global__idioma"><button type="button" data-panel="idiomas" aria-label="ES · Idioma: Español"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2 10h16M10 2c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>Español</span><svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+</div>
+<div class="menu-global__capa" data-panel-contenido="idiomas" hidden>
+<div class="menu-global__cabeza"><button type="button" class="menu-global__boton menu-global__volver" data-panel="menu" aria-label="Volver al menú"><svg width="12" height="18" viewBox="0 0 12 18" aria-hidden="true"><path d="M9 2.5L2.5 9 9 15.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Cerrar menú"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista menu-global__lista--idiomas"><li><a href="/gmail-odoo/user-guide.html" hreflang="en" lang="en">English</a></li><li><a href="/gmail-odoo/es/user-guide.html" hreflang="es" lang="es" aria-current="true">Español<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/gmail-odoo/fr/user-guide.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/gmail-odoo/de/user-guide.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/gmail-odoo/it/user-guide.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/gmail-odoo/pt/user-guide.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/gmail-odoo/nl/user-guide.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/gmail-odoo/pl/user-guide.html" hreflang="pl" lang="pl">Polski</a></li></ul>
+</div>
+</dialog>
+</div></nav><nav class="nav-producto" aria-label="Integración con Gmail"><div class="nav-producto__in nav-links">
+<a class="nav-producto__nombre" href="/gmail-odoo/es/">Integración con Gmail</a>
+<a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/es/#features">Funciones</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/es/pricing.html">Precios</a><a class="nav-producto__enlace solo-escritorio actual" href="/gmail-odoo/es/user-guide.html" aria-current="page">Guía de Usuario</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/es/blog.html">Blog</a>
+<button type="button" class="nav-producto__secciones solo-movil" popovertarget="ui-secciones" aria-label="Secciones de Integración con Gmail" data-interaccion><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-secciones" class="menu-secciones" popover><ul><li><a href="/gmail-odoo/es/#features">Funciones</a></li><li><a href="/gmail-odoo/es/pricing.html">Precios</a></li><li><a href="/gmail-odoo/es/user-guide.html" aria-current="page">Guía de Usuario</a></li><li><a href="/gmail-odoo/es/blog.html">Blog</a></li></ul></div>
+<a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=userguide_navbar" class="boton boton--relleno boton--pequeno boton--nowrap btn-primary boton--corto" data-corto="Instalar"><span class="boton__largo">Instalar gratis</span></a>
+</div></nav>
+</header>
+<main class="lectura-guia-pagina"><details class="navegacion-rapida solo-movil" data-navegacion data-interaccion>
+<summary>Navegación Rápida<span class="navegacion-rapida__flecha"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></summary>
+<ul class="navegacion-rapida__lista"><li><a href="#installation">Instalación</a></li><li><a href="#configuration">Configuración</a></li><li><a href="#features">Resumen de Funciones</a></li><li><a href="#subscription">Suscripción</a></li><li><a href="#team">Plan de equipo</a></li><li><a href="#email-logging">Registro de Emails</a></li><li><a href="#record-menu">Acciones de registro</a></li><li><a href="#autolog">Registro automático</a></li><li><a href="#related-contacts">Contactos relacionados</a></li><li><a href="#recent-activities">Mensajes en Odoo</a></li><li><a href="#opportunities">Oportunidades</a></li><li><a href="#quotations">Presupuestos</a></li><li><a href="#sales-orders">Pedidos de venta</a></li><li><a href="#tasks-tickets">Tareas y Tickets</a></li><li><a href="#financial">Información financiera</a></li><li><a href="#notifications">Avisos de Odoo</a></li><li><a href="#multi-company">Multi-compañía</a></li><li><a href="#troubleshooting">Solución de Problemas</a></li><li><a href="#faq">Preguntas Frecuentes</a></li></ul>
+</details>
+<div class="lectura-guia"><div class="lectura-guia__rejilla">
+<div></div>
+<header class="lectura-guia__cabeza"><h1 class="lectura__h1">Guía de Usuario</h1><p class="lectura-guia__subtitulo">Todo lo que necesitas saber para sacar el máximo partido a Integración de Odoo para Gmail</p></header>
+<nav class="indice solo-escritorio" data-indice data-interaccion aria-labelledby="indice-titulo">
+<p class="indice__titulo" id="indice-titulo">Navegación Rápida</p>
+<div class="indice__lista"><span class="indice__marca" aria-hidden="true"></span><ul><li><a href="#installation">Instalación</a></li><li><a href="#configuration">Configuración</a></li><li><a href="#features">Resumen de Funciones</a></li><li><a href="#subscription">Suscripción</a></li><li><a href="#team">Plan de equipo</a></li><li><a href="#email-logging">Registro de Emails</a></li><li><a href="#record-menu">Acciones de registro</a></li><li><a href="#autolog">Registro automático</a></li><li><a href="#related-contacts">Contactos relacionados</a></li><li><a href="#recent-activities">Mensajes en Odoo</a></li><li><a href="#opportunities">Oportunidades</a></li><li><a href="#quotations">Presupuestos</a></li><li><a href="#sales-orders">Pedidos de venta</a></li><li><a href="#tasks-tickets">Tareas y Tickets</a></li><li><a href="#financial">Información financiera</a></li><li><a href="#notifications">Avisos de Odoo</a></li><li><a href="#multi-company">Multi-compañía</a></li><li><a href="#troubleshooting">Solución de Problemas</a></li><li><a href="#faq">Preguntas Frecuentes</a></li></ul></div>
+</nav>
+<div class="prosa prosa--guia">
+                <div class="rapido">
+<h2>Inicio rápido (2 minutos, sin API key)</h2>
+<ol>
+<li>Instala la extensión y abre Gmail.</li>
+<li>Inicia sesión en tu Odoo en el mismo navegador Chrome — la extensión usa tu sesión activa.</li>
+<li>Ingresa tu URL de Odoo (ej. <code>https://tuempresa.odoo.com</code> — HTTPS, sin barra final) y haz clic en Conectar a Odoo. En odoo.com también puedes pulsar Autodetectar Odoo para encontrarlo en una pestaña abierta.</li>
+</ol>
+<p>Abre cualquier email y tu contacto de Odoo aparecerá en la barra lateral. Eso es todo — sin API key, sin código.</p>
+</div>
+                <section id="installation">
+                    <h2>Instalación</h2>
                     <h3>Requisitos Previos</h3>
                     <ul>
                         <li><strong>Navegador Chrome</strong>: <span>Versión 88 o superior</span></li>
                         <li><strong>Instancia de Odoo</strong>: <span>Versión 14.0 o superior (on-premise, Odoo.sh u Odoo Online plan Custom)</span></li>
                     </ul>
                     <h3>Instalación Paso a Paso</h3>
-                    <ol class="steps-list">
-                        <li><strong>Visita Chrome Web Store</strong><br><span>Ve a Integración de Odoo para Gmail o busca &quot;Odoo Integration for Gmail&quot; en Chrome Web Store.</span></li>
-                        <li><strong>Añadir a Chrome</strong><br><span>Haz clic en el botón &quot;Añadir a Chrome&quot; y revisa los permisos solicitados.</span></li>
-                        <li><strong>Verificar Instalación</strong><br><span>Verás un mensaje de confirmación y el icono de la extensión aparecerá en tu barra de herramientas de Chrome.</span></li>
-                        <li><strong>Fijar la Extensión (Recomendado)</strong><br><span>Haz clic en el icono de puzzle en la barra de Chrome, busca &quot;Odoo Integration for Gmail&quot; y haz clic en el icono de pin.</span></li>
+                    <ol class="pasos">
+                        <li><strong>Visita Chrome Web Store</strong><span>Ve a Integración de Odoo para Gmail o busca &quot;Odoo Integration for Gmail&quot; en Chrome Web Store.</span></li>
+                        <li><strong>Añadir a Chrome</strong><span>Haz clic en el botón &quot;Añadir a Chrome&quot; y revisa los permisos solicitados.</span></li>
+                        <li><strong>Verificar Instalación</strong><span>Verás un mensaje de confirmación y el icono de la extensión aparecerá en tu barra de herramientas de Chrome.</span></li>
+                        <li><strong>Fijar la Extensión (Recomendado)</strong><span>Haz clic en el icono de puzzle en la barra de Chrome, busca &quot;Odoo Integration for Gmail&quot; y haz clic en el icono de pin.</span></li>
                     </ol>
-                    <div class="info-box">
-                        <strong>Nota sobre &quot;Enhanced Safe Browsing&quot;:</strong> <span>Si ves un mensaje diciendo &quot;This extension is not trusted by Enhanced Safe Browsing&quot;, esto es normal para extensiones recién publicadas. La extensión ha sido revisada y aprobada por Chrome Web Store.</span>
-                    </div>
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Nota sobre &quot;Enhanced Safe Browsing&quot;:</strong></p> <span>Si ves un mensaje diciendo &quot;This extension is not trusted by Enhanced Safe Browsing&quot;, esto es normal para extensiones recién publicadas. La extensión ha sido revisada y aprobada por Chrome Web Store.</span></div></div>
                 </section>
-
-                <!-- Configuration Section -->
-                <section id="configuration" class="guide-section">
-                    <h2><span class="material-symbols-outlined">settings</span> <span>Configuración</span></h2>
+                <section id="configuration">
+                    <h2>Configuración</h2>
                     <h3>Configuración Inicial</h3>
-                    <ol class="steps-list">
-                        <li><strong>Abrir Gmail</strong><br><span>Navega a mail.google.com y abre cualquier email para ver la barra lateral.</span></li>
-                        <li><strong>Inicia sesión en Odoo</strong><br><span>Asegúrate de tener la sesión iniciada en tu instancia de Odoo en el mismo navegador — la extensión se conecta usando tu sesión activa.</span></li>
-                        <li><strong>Introduce tu URL de Odoo</strong><br><span>Introduce la URL de tu instancia de Odoo (ej: https://tuempresa.odoo.com). Usa HTTPS y no incluyas barra final.</span></li>
-                        <li><strong>Conectar</strong><br><span>Haz clic en Conectar a Odoo y la extensión comprobará tu sesión activa. La clave API es opcional: el registro automático la necesita, y también sirve de respaldo si tu sesión caduca.</span></li>
+                    <ol class="pasos">
+                        <li><strong>Abrir Gmail</strong><span>Navega a mail.google.com y abre cualquier email para ver la barra lateral.</span></li>
+                        <li><strong>Inicia sesión en Odoo</strong><span>Asegúrate de tener la sesión iniciada en tu instancia de Odoo en el mismo navegador — la extensión se conecta usando tu sesión activa.</span></li>
+                        <li><strong>Introduce tu URL de Odoo</strong><span>Introduce la URL de tu instancia de Odoo (ej: https://tuempresa.odoo.com). Usa HTTPS y no incluyas barra final.</span></li>
+                        <li><strong>Conectar</strong><span>Haz clic en Conectar a Odoo y la extensión comprobará tu sesión activa. La clave API es opcional: el registro automático la necesita, y también sirve de respaldo si tu sesión caduca.</span></li>
                     </ol>
-                    <div class="warning-box" style="background: #e8f4f8; border-color: #0288d1;">
-                        <span class="material-symbols-outlined" style="color: #0288d1;">info</span>
-                        <span><span>Añadir una API key es opcional. Si añades una, los pasos para crearla varían entre versiones de Odoo.</span> <a href="blog/odoo-api-key-setup.html">Consulta la guía detallada para tu versión →</a></span>
-                    </div>
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p>Añadir una API key es opcional. Si añades una, los pasos para crearla varían entre versiones de Odoo. <a href="blog/odoo-api-key-setup.html">Consulta la guía detallada para tu versión →</a></p></div></div>
                     <h3>Actualizar Configuración</h3>
                     <p>Para conectar la extensión a otro Odoo:</p>
                     <ol>
@@ -326,11 +130,9 @@
                     <h3>Decidir cuándo se abre el panel</h3>
                     <p>Por defecto, el panel de Odoo se abre solo cada vez que abres un correo. Para abrirlo únicamente cuando lo necesites, desactiva «Abrir el panel al abrir un correo» en Configuración → General. El panel se queda cerrado hasta que pulses el icono de Odoo en la barra lateral derecha de Gmail. El cambio se aplica al momento, sin recargar Gmail.</p>
                 </section>
-
-                <!-- Features Overview Section -->
-                <section id="features" class="guide-section">
-                    <h2><span class="material-symbols-outlined">star</span> <span>Resumen de Funciones</span></h2>
-                    <h3><span>Plan GRATIS</span> <span class="feature-badge badge-free">Gratis</span></h3>
+                <section id="features">
+                    <h2>Resumen de Funciones</h2>
+                    <h3>Plan GRATIS <span class="etiqueta">Gratis</span></h3>
                     <ul>
                         <li><strong>Ver Contactos</strong>: <span>Ve información de partners de Odoo directamente en Gmail</span></li>
                         <li><strong>Detección Inteligente de Contactos</strong>: <span>Identifica automáticamente remitente o destinatario</span></li>
@@ -340,7 +142,7 @@
                         <li><strong>Actualizar</strong>: <span>Actualiza manualmente los datos del contacto</span></li>
                         <li><strong>Deshacer</strong>: <span>¿Registraste un correo en el registro equivocado? Pulsa Deshacer en el aviso que lo confirma</span></li>
                     </ul>
-                    <h3><span>Plan PLUS</span> <span class="feature-badge badge-plus">Plus</span></h3>
+                    <h3>Plan PLUS <span class="etiqueta">Plus</span></h3>
                     <p>Todo lo del plan GRATIS, más:</p>
                     <ul>
                         <li><strong>Búsqueda Avanzada</strong>: <span>Todos los registros de cada sección, por páginas, con búsqueda en oportunidades, tareas y tickets (el plan GRATIS muestra los 5 primeros)</span></li>
@@ -359,18 +161,14 @@
                         <li><strong>Pedidos confirmados</strong>: <span>Consulta los pedidos de venta ya confirmados del contacto, con la referencia, el importe y la fecha, y registra en el pedido correcto los correos de entrega o facturación</span></li>
                     </ul>
                 </section>
-
-                <!-- Subscription Management Section -->
-                <section id="subscription" class="guide-section">
-                    <h2><span class="material-symbols-outlined">credit_card</span> <span>Gestión de Suscripción</span></h2>
-
+                <section id="subscription">
+                    <h2>Gestión de Suscripción</h2>
                     <h3>Cómo Suscribirse a PLUS</h3>
-                    <ol class="steps-list">
+                    <ol class="pasos">
                         <li>Haz clic en «Prueba Plus 14 días» en el menú del panel (tres puntos en la cabecera) o en Configuración → Plan</li>
                         <li>Completa el proceso de pago en Polar</li>
                         <li>Recibirás tu clave de licencia por email</li>
                     </ol>
-
                     <h4>Activar tu Licencia</h4>
                     <p>Introduce tu clave de licencia de una de estas formas:</p>
                     <ul>
@@ -378,69 +176,51 @@
                         <li>Ve a Configuración → Plan y pulsa «Ya tengo una licencia»</li>
                         <li>En la ventana de Plus que se abre desde «Prueba Plus 14 días», pulsa «Ya tengo una licencia»</li>
                     </ul>
-
-                    <div class="info-box">
-                        <strong>Información de la Licencia:</strong> <span>Tu licencia funciona en hasta 3 instancias (diferentes equipos o navegadores). Debe usarse con la misma cuenta de Gmail con la que se adquirió. Para liberar un equipo, pulsa «Desactivar aquí» en Configuración → Plan.</span>
-                    </div>
-
-                    <div class="info-box">
-                        <strong>Prueba Gratuita:</strong> <span>PLUS incluye 14 días de prueba gratuita. La prueba pide tarjeta, pero no se cobra nada hasta que termina. Cancela en cualquier momento antes para evitar cargos.</span>
-                    </div>
-
-                    <div class="info-box">
-                        <strong>Precios Regionales:</strong> <span>Ofrecemos precios justos. Los precios se ajustan automáticamente en el checkout mediante un descuento.</span>
-                    </div>
-
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Información de la Licencia:</strong></p> <span>Tu licencia funciona en hasta 3 instancias (diferentes equipos o navegadores). Debe usarse con la misma cuenta de Gmail con la que se adquirió. Para liberar un equipo, pulsa «Desactivar aquí» en Configuración → Plan.</span></div></div>
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Prueba Gratuita:</strong></p> <span>PLUS incluye 14 días de prueba gratuita. La prueba pide tarjeta, pero no se cobra nada hasta que termina. Cancela en cualquier momento antes para evitar cargos.</span></div></div>
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Precios Regionales:</strong></p> <span>Ofrecemos precios justos. Los precios se ajustan automáticamente en el checkout mediante un descuento.</span></div></div>
                     <h3>Cómo Cancelar tu Suscripción</h3>
                     <p>Puedes cancelar tu suscripción PLUS en cualquier momento:</p>
-                    <ol class="steps-list">
+                    <ol class="pasos">
                         <li>En Configuración → Plan, pulsa «Administrar suscripción» para abrir el portal de clientes de Polar (el enlace también está en tu correo de compra)</li>
                         <li>Inicia sesión con el email usado para tu suscripción</li>
                         <li>Haz clic en &quot;Cancelar Suscripción&quot; en los detalles de tu suscripción</li>
                     </ol>
                     <p>Tus funciones PLUS permanecerán activas hasta el final de tu período de facturación actual.</p>
                 </section>
-
-                <!-- Plan de equipo (spec 080, tablero «Spec080-guia-equipo»). Las anclas team-invite, team-invited y
-                     team-switch son la interfaz con la extensión y con el pago de Polar: no se cambian sin cambiarlos. -->
-                <section id="team" class="guide-section">
-                    <h2><span class="material-symbols-outlined">groups</span> <span>Plan de equipo</span></h2>
+                <section id="team">
+                    <h2>Plan de equipo</h2>
                     <p><span>El plan de equipo da Plus a cada persona de tu equipo con una sola factura. Precio y prueba:</span> <a href="team.html">la página de Team →</a></p>
-
                     <h3 id="team-invite">Invitar a tu equipo</h3>
                     <p>Si pagas el plan de equipo, tú repartes los asientos. Cada persona recibe un correo y activa su propia clave.</p>
-                    <ol class="steps-list">
+                    <ol class="pasos">
                         <li><strong>Entra en el portal de Polar</strong> <span>Con el correo con el que pagaste; Polar te manda un código para entrar.</span> <a href="https://polar.sh/integration-node/portal" target="_blank" rel="noopener">Abrir el portal →</a></li>
                         <li><strong>Abre «Seat Management» e invita</strong> <span>Escribe el correo de Gmail de cada persona. Si tú también usas la extensión, asígnate un asiento.</span></li>
                         <li><strong>Listo</strong> <span>A cada persona le llega un correo de Polar. Lo que tiene que hacer está en «Te invitó tu equipo», aquí debajo.</span></li>
                     </ol>
-                    <div class="info-box"><span>¿Alguien deja el equipo? Quítale el asiento en el portal y dáselo a otra persona. Quitarle el asiento no baja la factura: para pagar menos, baja también el número de asientos.</span></div>
-
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p>¿Alguien deja el equipo? Quítale el asiento en el portal y dáselo a otra persona. Quitarle el asiento no baja la factura: para pagar menos, baja también el número de asientos.</p></div></div>
                     <h3 id="team-invited">Te invitó tu equipo</h3>
                     <p>Quien paga el plan te ha dado un asiento. Tu clave es solo tuya y funciona en el Gmail al que te invitaron.</p>
-                    <ol class="steps-list">
+                    <ol class="pasos">
                         <li><strong>Acepta el asiento</strong> <span>Abre el correo de invitación de Polar y pulsa «Claim seat».</span></li>
                         <li><strong>Copia tu clave</strong> <span>En el portal de Polar, copia tu clave de licencia. El equipo aparece allí con el nombre de quien paga.</span></li>
                         <li><strong>Actívala en Gmail</strong> <span>En el panel de la extensión: ⋮ › Configuración › Plan › Ya tengo una licencia. Pega la clave y pulsa Activar.</span></li>
                     </ol>
-                    <div class="info-box"><span>¿Ya tenías Plus en este navegador? La clave del asiento sustituye a la tuya al activarla.</span></div>
-                    <div class="info-box"><span>¿No te llegó el correo? Pídeselo a quien paga el plan.</span></div>
-
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p>¿Ya tenías Plus en este navegador? La clave del asiento sustituye a la tuya al activarla.</p></div></div>
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p>¿No te llegó el correo? Pídeselo a quien paga el plan.</p></div></div>
                     <h3 id="team-switch">Pasar de Plus a Team</h3>
                     <p>Si ya pagas Plus, no hace falta cancelar. El cambio se aplica al momento y Polar descuenta lo que no has usado.</p>
-                    <ol class="steps-list">
+                    <ol class="pasos">
                         <li><strong>Entra en el portal de Polar</strong> <span>Con el correo con el que pagas Plus.</span> <a href="https://polar.sh/integration-node/portal" target="_blank" rel="noopener">Ir al portal →</a></li>
                         <li><strong>Cambia de plan</strong> <span>Pulsa «Change plan» y elige Team, mensual o anual.</span></li>
                         <li><strong>Reparte los asientos</strong> <span>Tu clave de Plus sigue valiendo y ya ocupa uno de los asientos. En «Seat Management», ajusta los asientos e invita a tu equipo, como en «Invitar a tu equipo».</span></li>
                     </ol>
-                    <div class="warning-box"><span class="material-symbols-outlined">warning</span><span>No hay vuelta atrás. Para volver a Plus individual hay que cancelar Team y contratar Plus de nuevo.</span></div>
+                    <div class="nota" role="note" aria-label="Atención"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2L22 20.5H2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9.5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.1" fill="currentColor"/></svg><div><p>No hay vuelta atrás. Para volver a Plus individual hay que cancelar Team y contratar Plus de nuevo.</p></div></div>
                 </section>
-
-                <!-- Email Logging Section -->
-                <section id="email-logging" class="guide-section">
-                    <h2><span class="material-symbols-outlined">mail</span> <span>Registro de Emails</span></h2>
+                <section id="email-logging">
+                    <h2>Registro de Emails</h2>
                     <h3>Cómo Registrar un Email</h3>
-                    <ol class="steps-list">
+                    <ol class="pasos">
                         <li>Abre el email que quieres registrar</li>
                         <li>Ve el contacto en la barra lateral</li>
                         <li>Para registrarlo en el contacto, pulsa Registrar correo, bajo su nombre</li>
@@ -456,45 +236,29 @@
                         <li>Todos los adjuntos (archivos, imágenes, PDFs)</li>
                         <li>Pie de página «Logged from Gmail in 1-click»</li>
                     </ul>
-                    <div class="info-box">
-                        <strong>Registrado como Nota Interna:</strong> <span>Los emails se registran como notas internas en el chatter de Odoo. Esto significa que solo los usuarios internos (empleados) pueden verlos. Los usuarios del portal (clientes) NO verán los emails registrados. Las notificaciones solo se envían a los seguidores internos del registro.</span>
-                    </div>
-
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Registrado como Nota Interna:</strong></p> <span>Los emails se registran como notas internas en el chatter de Odoo. Esto significa que solo los usuarios internos (empleados) pueden verlos. Los usuarios del portal (clientes) NO verán los emails registrados. Las notificaciones solo se envían a los seguidores internos del registro.</span></div></div>
                     <h3>Detección de Duplicados</h3>
                     <p>La extensión tiene dos capas de detección de duplicados:</p>
                     <ol>
                         <li><strong>Indicador visual (0-6 horas)</strong>: <span>Te ayuda a identificar de un vistazo qué registros ya tienen este email</span></li>
                         <li><strong>Validación del servidor (siempre)</strong>: <span>Odoo previene duplicados incluso si el indicador visual ha expirado</span></li>
                     </ol>
-                    <div class="info-box">
-                        <strong>Importante:</strong> <span>Incluso sin el indicador visual, no puedes crear duplicados accidentalmente. El servidor de Odoo valida cada solicitud de registro y rechaza duplicados.</span>
-                    </div>
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Importante:</strong></p> <span>Incluso sin el indicador visual, no puedes crear duplicados accidentalmente. El servidor de Odoo valida cada solicitud de registro y rechaza duplicados.</span></div></div>
                 </section>
-
-                <!-- Record Actions Menu Section -->
-                <section id="record-menu" class="guide-section">
-                    <h2><span class="material-symbols-outlined">more_vert</span> <span>Acciones sobre un registro</span></h2>
+                <section id="record-menu">
+                    <h2>Acciones sobre un registro</h2>
                     <p>Cada fila de oportunidad, tarea, ticket, presupuesto, pedido y contacto relacionado tiene su propio menú de acciones. Sitúa el puntero sobre la fila y pulsa el botón ⋮ que aparece en su borde derecho. El menú empieza siempre por Abrir en Odoo y Copiar enlace.</p>
-
                     <h3>Copiar un enlace al registro</h3>
                     <p>Copia un enlace directo a ese registro en Odoo, listo para pegarlo en una respuesta o en un chat. Apunta al mismo registro que se abre al pulsar la fila.</p>
-
-                    <h3><span>Activar o desactivar el registro automático</span> <span class="feature-badge badge-plus">Plus</span></h3>
+                    <h3>Activar o desactivar el registro automático <span class="etiqueta">Plus</span></h3>
                     <p>Activar registro automático vincula el hilo actual a ese registro, y Desactivar registro automático lo desvincula. La opción solo aparece cuando el registro automático está disponible para el hilo. Si está en pausa, se muestra desactivada, para que distingas un vínculo en pausa de uno que nunca se creó.</p>
-
                     <h3>Cerrar el menú</h3>
                     <p>Las opciones que no se aplican a una fila se omiten en lugar de mostrarse en gris, así el menú solo enseña lo que de verdad puedes hacer. Pulsa fuera del menú, o la tecla Escape, para cerrarlo sin activar nada.</p>
                 </section>
-
-                <!-- Auto-logging Section -->
-                <section id="autolog" class="guide-section">
-                    <h2><span class="material-symbols-outlined">sync</span> <span>Registro automático</span> <span class="feature-badge badge-plus">Plus</span></h2>
+                <section id="autolog">
+                    <h2>Registro automático <span class="etiqueta">Plus</span></h2>
                     <p>El registro automático vincula un hilo de Gmail con uno o más registros de Odoo para que cada correo nuevo del hilo se registre solo en el chatter del registro, sin tener que pulsar el icono del sobre en cada respuesta.</p>
-
-                    <div class="info-box">
-                        <strong>Beta privada:</strong> <span>El registro automático está en beta privada. Pronto estará disponible para todos los suscriptores PLUS. Si quieres probarlo antes, escríbenos desde Enviar comentarios, en el menú del panel.</span>
-                    </div>
-
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Beta privada:</strong></p> <span>El registro automático está en beta privada. Pronto estará disponible para todos los suscriptores PLUS. Si quieres probarlo antes, escríbenos desde Enviar comentarios, en el menú del panel.</span></div></div>
                     <h3>Requisitos</h3>
                     <ul>
                         <li>Plan PLUS (y acceso a la beta durante la fase privada)</li>
@@ -502,18 +266,14 @@
                         <li>El interruptor «Activar registro automático» encendido, en Configuración → Registro de correos</li>
                         <li>Gmail conectado: pulsa Conectar Gmail en Configuración → Registro de correos</li>
                     </ul>
-
                     <h3>Cómo activar el registro automático en un hilo</h3>
-                    <ol class="steps-list">
+                    <ol class="pasos">
                         <li>Abre el hilo en Gmail y consulta el contacto en la barra lateral</li>
                         <li>Localiza el registro que quieres seguir (una oportunidad, tarea, ticket, pedido o el propio contacto)</li>
                         <li>En un registro de las listas, abre su menú ⋮ y elige Activar registro automático. Para el propio contacto, usa el botón de registro automático que está junto a Registrar correo. Un aviso lo confirma, y un icono de sincronización se queda junto al nombre del registro mientras el registro automático está activo</li>
                         <li>A partir de ese momento, cada correo nuevo del hilo se registra solo en el chatter de ese registro</li>
                     </ol>
-                    <div class="info-box warning">
-                        <strong>Solo correos futuros:</strong> <span>El registro automático solo funciona hacia adelante. Los correos que ya estaban en el hilo antes de activarlo NO se registran de forma retroactiva. Para registrar correos anteriores, usa el botón del sobre como siempre.</span>
-                    </div>
-
+                    <div class="nota" role="note" aria-label="Atención"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2L22 20.5H2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9.5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.1" fill="currentColor"/></svg><div><p><strong>Solo correos futuros:</strong></p> <span>El registro automático solo funciona hacia adelante. Los correos que ya estaban en el hilo antes de activarlo NO se registran de forma retroactiva. Para registrar correos anteriores, usa el botón del sobre como siempre.</span></div></div>
                     <h3>Qué se registra</h3>
                     <p>Cada correo nuevo se añade como nota interna en el chatter del registro, con:</p>
                     <ul>
@@ -523,10 +283,7 @@
                         <li>Contactos vinculados: los destinatarios se buscan en Odoo por su dirección y se asocian al mensaje</li>
                         <li>Un pie de página «Auto-logged from Gmail» con enlace a la extensión</li>
                     </ul>
-                    <div class="info-box">
-                        <strong>Registrado como nota interna:</strong> <span>Los correos registrados automáticamente se guardan como notas internas (mt_note), no como mensajes públicos. Solo los usuarios internos de Odoo pueden verlos; los usuarios del portal (clientes), no.</span>
-                    </div>
-
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Registrado como nota interna:</strong></p> <span>Los correos registrados automáticamente se guardan como notas internas (mt_note), no como mensajes públicos. Solo los usuarios internos de Odoo pueden verlos; los usuarios del portal (clientes), no.</span></div></div>
                     <h3>Vincular un hilo a varios registros</h3>
                     <p>Puedes activar el registro automático del mismo hilo en varios registros (por ejemplo, una oportunidad y una tarea de la misma conversación):</p>
                     <ul>
@@ -534,7 +291,6 @@
                         <li>1 hilo → varios registros: cada correo nuevo se registra en cada registro vinculado, uno tras otro.</li>
                         <li>El mismo registro no se puede vincular dos veces desde el mismo hilo: los duplicados se rechazan.</li>
                     </ul>
-
                     <h3>Gestionar el registro automático</h3>
                     <h4>Desde la barra lateral (por hilo)</h4>
                     <p>Cuando el hilo abierto tiene el registro automático activo en algún registro, aparece una sección «Registro automático», con el número de registros vinculados, arriba de la barra lateral:</p>
@@ -551,7 +307,6 @@
                         <li>Consulta los hilos con registro automático, cuántos son y cuándo fue la última comprobación</li>
                         <li>Desactívalos todos de una vez con «Desactivar todos»</li>
                     </ul>
-
                     <h3>Límites y casos particulares</h3>
                     <ul>
                         <li><strong>No retroactivo</strong>: <span>Solo se registran los correos que llegan después de activarlo. Los que ya estaban se registran a mano.</span></li>
@@ -560,43 +315,30 @@
                         <li><strong>Gmail desconectado</strong>: <span>Si la conexión con Gmail caduca o se revoca, el registro automático se detiene en todos los hilos hasta que vuelvas a conectarla desde Configuración → Registro de correos.</span></li>
                     </ul>
                 </section>
-
-                <!-- Related Contacts Section -->
-                <section id="related-contacts" class="guide-section">
-                    <h2><span class="material-symbols-outlined">groups</span> <span>Trabajar con contactos relacionados</span> <span class="feature-badge badge-plus">Plus</span></h2>
+                <section id="related-contacts">
+                    <h2>Trabajar con contactos relacionados <span class="etiqueta">Plus</span></h2>
                     <p>La sección Contactos relacionados de la barra lateral lista colegas de la misma empresa que el remitente del correo. Desde ahí, o desde el menú ⋮ de cada contacto, puedes ejecutar acciones rápidas sin salir de Gmail.</p>
-
                     <h3>Abrir un contacto en Odoo</h3>
                     <p>Haz clic en cualquier parte de la tarjeta del contacto — el avatar, el nombre o el cargo — para abrir su ficha en Odoo en una pestaña nueva.</p>
-
                     <h3>Enviar un correo nuevo a un contacto</h3>
                     <p>Haz clic en el icono del email junto a la dirección del contacto. Si no tienes ningún borrador abierto, Gmail abre una nueva ventana de redacción con esa dirección rellenada en el campo Para.</p>
-
                     <h3>Añadir un contacto a un correo que ya estás escribiendo</h3>
                     <p>Si ya tienes una ventana de redacción de Gmail abierta cuando haces clic en el icono del email, el contacto se añade como destinatario de ese borrador en lugar de abrir uno nuevo. La extensión decide dónde: si el campo Para está vacío, el contacto va ahí; si ya tiene a alguien, el contacto se añade a CC y la ventana de redacción se minimiza para que puedas seguir haciendo clic en otros contactos y construir la lista de destinatarios.</p>
-
                     <h3>Copiar el email o el teléfono de un contacto</h3>
                     <p>Haz clic en el texto del email o del teléfono — no en el icono que tiene al lado — para copiarlo al portapapeles. Una pequeña notificación confirma la copia.</p>
-
                     <h3>Llamar a un contacto</h3>
                     <p>Haz clic en el icono del teléfono para iniciar una llamada. La acción se delega en la app que tu sistema tenga asociada a los números de teléfono — el marcador del móvil, FaceTime, Skype, Microsoft Teams, etc. Si no tienes ninguna app configurada, el clic no hace nada.</p>
                 </section>
-
-                <!-- Recent Activities Section -->
-                <section id="recent-activities" class="guide-section">
-                    <h2><span class="material-symbols-outlined">history</span> <span>Navegar por los mensajes en Odoo</span> <span class="feature-badge badge-plus">Plus</span></h2>
+                <section id="recent-activities">
+                    <h2>Navegar por los mensajes en Odoo <span class="etiqueta">Plus</span></h2>
                     <p>La sección Mensajes en Odoo muestra los últimos correos y notas de Odoo en los que aparece el contacto —en su ficha o en una oportunidad, tarea, pedido…—, para que veas lo que se ha hablado sin salir de Gmail.</p>
-
                     <h3>Ver exactamente cuándo se envió un mensaje</h3>
                     <p>Cada entrada muestra una fecha relativa como &quot;hace 5 días&quot;. Pasa el ratón sobre la fecha para ver el día y la hora exactos, formateados según el idioma de tu navegador.</p>
-
                     <h3>Saltar a un mensaje concreto en Odoo</h3>
                     <p>Haz clic en cualquier entrada de Mensajes en Odoo para abrir la ficha relacionada de Odoo en una pestaña nueva. En Odoo 18 y posteriores, el clic va un paso más allá: Odoo hace scroll hasta ese mensaje exacto y lo resalta. En Odoo 16 y 17 la ficha se abre normalmente — el clic sigue ahorrándote la navegación, solo tendrás que hacer scroll tú para encontrar el mensaje.</p>
                 </section>
-
-                <!-- Opportunities Section -->
-                <section id="opportunities" class="guide-section">
-                    <h2><span class="material-symbols-outlined">handshake</span> <span>Gestionar Oportunidades</span></h2>
+                <section id="opportunities">
+                    <h2>Gestionar Oportunidades</h2>
                     <h3>Ver Oportunidades</h3>
                     <h4>Qué registros se muestran:</h4>
                     <ul>
@@ -605,7 +347,7 @@
                     </ul>
                     <h3>Crear Leads desde Emails</h3>
                     <p>Convierte una conversación de email en una oportunidad de Odoo con un clic:</p>
-                    <ol class="steps-list">
+                    <ol class="pasos">
                         <li>Abre el email que quieres convertir en lead</li>
                         <li>Ve el contacto en la barra lateral</li>
                         <li>Desplázate a la sección de Oportunidades</li>
@@ -619,29 +361,22 @@
                         <li>El lead se abre en Odoo en una nueva pestaña para edición adicional</li>
                         <li>Mientras se crea el registro, el botón muestra un estado de proceso, y pulsarlo varias veces seguidas no crea duplicados</li>
                     </ul>
-                    <div class="info-box warning">
-                        <strong>Importante:</strong> <span>El email NO se registra automáticamente. Para asociar el email con el nuevo lead, vuelve a Gmail y haz clic en el icono del sobre junto a la oportunidad.</span>
-                    </div>
+                    <div class="nota" role="note" aria-label="Atención"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2L22 20.5H2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9.5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.1" fill="currentColor"/></svg><div><p><strong>Importante:</strong></p> <span>El email NO se registra automáticamente. Para asociar el email con el nuevo lead, vuelve a Gmail y haz clic en el icono del sobre junto a la oportunidad.</span></div></div>
                 </section>
-
-                <!-- Pending Quotations Section -->
-                <section id="quotations" class="guide-section">
-                    <h2><span class="material-symbols-outlined">request_quote</span> <span>Presupuestos pendientes</span> <span class="feature-badge badge-plus">Plus</span></h2>
+                <section id="quotations">
+                    <h2>Presupuestos pendientes <span class="etiqueta">Plus</span></h2>
                     <p>La sección Presupuestos lista los presupuestos del contacto que siguen abiertos —borradores y ya enviados— para que veas qué está esperando una decisión sin salir de Gmail.</p>
-
                     <h3>Requisitos</h3>
                     <ul>
                         <li>Plan PLUS. En el plan gratuito la sección sigue ahí, bloqueada y con un enlace para mejorar.</li>
                         <li>Tener Ventas instalado en Odoo y permiso para crear presupuestos. Si tu usuario tiene Ventas en solo lectura, la sección no aparece.</li>
                     </ul>
-
                     <h3>Cómo se organiza la lista</h3>
                     <ul>
                         <li><strong>Sin enviar</strong>: <span>presupuestos aún en borrador: el siguiente paso es tuyo.</span></li>
                         <li><strong>Esperando al cliente</strong>: <span>ya enviados: el siguiente paso es del cliente.</span></li>
                     </ul>
                     <p>Cada fila muestra el importe y una señal temporal: cuánto lleva esperando el presupuesto (&quot;Creado hace 5 días&quot;) o cuándo caduca (&quot;Caduca mañana&quot;, &quot;Caducado&quot;). Los presupuestos caducados, o que caducan en menos de una semana, se destacan.</p>
-
                     <h3>Qué puedes hacer</h3>
                     <ul>
                         <li>Pulsa una fila para abrir el presupuesto en Odoo.</li>
@@ -650,24 +385,17 @@
                         <li>Abre el menú ⋮ de la fila para abrir el presupuesto en Odoo o copiar un enlace, y usa el buscador cuando la lista se alargue.</li>
                     </ul>
                     <p>Cuando confirmas un presupuesto, sale de esta lista y pasa a Pedidos de venta confirmados, donde puedes seguir registrando la correspondencia posterior.</p>
-
-                    <div class="info-box">
-                        <span>¿No trabajas con presupuestos? Oculta la sección desde Configuración → Panel.</span>
-                    </div>
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p>¿No trabajas con presupuestos? Oculta la sección desde Configuración → Panel.</p></div></div>
                 </section>
-
-                <!-- Confirmed Sales Orders Section -->
-                <section id="sales-orders" class="guide-section">
-                    <h2><span class="material-symbols-outlined">receipt_long</span> <span>Pedidos de venta confirmados</span> <span class="feature-badge badge-plus">Plus</span></h2>
+                <section id="sales-orders">
+                    <h2>Pedidos de venta confirmados <span class="etiqueta">Plus</span></h2>
                     <p>La sección Pedidos de venta muestra los pedidos ya confirmados del contacto, para que la conversación posterior a la venta —entregas, cambios de cantidades, facturación, incidencias— quede registrada en el pedido y no en otro sitio.</p>
                     <p>Cierra un hueco real: cuando un presupuesto se confirma, deja la sección de Presupuestos y hasta ahora ninguna otra lo recogía. A partir de ese momento el correo solo podía registrarse contra el contacto, justo cuando empieza la fase con más correspondencia.</p>
-
                     <h3>Requisitos</h3>
                     <ul>
                         <li>Plan PLUS. Con el plan gratuito la sección sigue ahí, con su nombre y un enlace para mejorar el plan, y no hace ninguna consulta a Odoo.</li>
                         <li>Tener Ventas instalado en Odoo y permiso de lectura sobre los pedidos de venta. Basta con solo lectura: a diferencia de Presupuestos, esta sección no crea registros, así que también sirve a los perfiles que hacen seguimiento de pedidos sin editarlos.</li>
                     </ul>
-
                     <h3>Qué muestra la lista</h3>
                     <ul>
                         <li>Solo pedidos vigentes: confirmados y en curso, incluidos los bloqueados. Quedan fuera los cancelados y los presupuestos que aún no se han confirmado.</li>
@@ -675,7 +403,6 @@
                         <li>No hay filtro de antigüedad: un pedido cuenta mientras esté vigente, sea de cuando sea. Cuando hay más pedidos de los que caben, la cabecera indica cuántos se muestran del total.</li>
                         <li>En la vista de empresa, la lista incluye además los pedidos de los contactos que pertenecen a esa empresa.</li>
                     </ul>
-
                     <h3>Qué puedes hacer</h3>
                     <ul>
                         <li>Pulsa una fila para abrir el pedido en Odoo.</li>
@@ -684,15 +411,10 @@
                         <li>Usa el buscador para localizar un pedido por su referencia. Es la vía para alcanzar un pedido antiguo que no esté entre los más recientes.</li>
                     </ul>
                     <p>La sección no crea pedidos: un pedido nace de confirmar un presupuesto en Odoo, no de leer un correo.</p>
-
-                    <div class="info-box">
-                        <span>¿No haces seguimiento de pedidos desde el correo? Oculta la sección desde Configuración → Panel.</span>
-                    </div>
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p>¿No haces seguimiento de pedidos desde el correo? Oculta la sección desde Configuración → Panel.</p></div></div>
                 </section>
-
-                <!-- Tasks & Tickets Section -->
-                <section id="tasks-tickets" class="guide-section">
-                    <h2><span class="material-symbols-outlined">task</span> <span>Tareas y Tickets</span></h2>
+                <section id="tasks-tickets">
+                    <h2>Tareas y Tickets</h2>
                     <h3>Gestionar Tareas</h3>
                     <p><strong>Requisitos:</strong> <span>Módulo Project de Odoo instalado</span></p>
                     <h4>Qué registros se muestran:</h4>
@@ -706,19 +428,15 @@
                     <h3>Crear una tarea o un ticket desde un email</h3>
                     <p>Pulsa Crear en la sección. El registro se crea con el asunto y el cuerpo del email, sus adjuntos se suben en segundo plano y se abre en Odoo en una pestaña nueva para que completes el resto. Mientras se crea, el botón muestra un estado de proceso, y pulsarlo varias veces seguidas no crea duplicados.</p>
                 </section>
-
-                <!-- Financial Insights Section -->
-                <section id="financial" class="guide-section">
-                    <h2><span class="material-symbols-outlined">account_balance</span> <span>Información financiera</span> <span class="feature-badge badge-plus">Plus</span></h2>
+                <section id="financial">
+                    <h2>Información financiera <span class="etiqueta">Plus</span></h2>
                     <p>La sección financiera resume cómo está la cuenta con el contacto —lo que te debe, lo que le debes, lo que queda por facturar— sin abrir la contabilidad en Odoo.</p>
                     <p>Las cifras son de la empresa, no de la persona: cuando el contacto tiene una empresa madre en Odoo, la sección muestra los totales de esa empresa.</p>
-
                     <h3>Requisitos</h3>
                     <ul>
                         <li>Plan PLUS. Con el plan gratuito la sección no aparece.</li>
                         <li>Tener Facturación o Contabilidad instalado en Odoo y permiso de lectura sobre las facturas. Sin ese permiso la sección se oculta en lugar de mostrar un error.</li>
                     </ul>
-
                     <h3>Qué muestra</h3>
                     <ul>
                         <li><strong>Vencido</strong>: <span>el importe vencido y cuántas facturas lo componen. En Enterprise con el seguimiento de pagos activado, muestra además la fecha del próximo recordatorio y el nivel de seguimiento. El bloque informa: no lleva ninguna acción asociada.</span></li>
@@ -730,17 +448,11 @@
                         <li><strong>DSO (días)</strong>: <span>cuántos días tardan de media en pagarse las facturas.</span></li>
                     </ul>
                     <p>Una cifra a cero se omite en lugar de mostrarse como cero, así que la sección solo enumera lo que de verdad tiene valor. Cuando nada tiene valor y no hay nada vencido, la sección entera no se pinta en el panel: es el caso normal de un contacto sin histórico de facturación.</p>
-
-                    <div class="info-box">
-                        <span>¿No necesitas las cifras en el correo? Oculta la sección desde Configuración → Panel.</span>
-                    </div>
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p>¿No necesitas las cifras en el correo? Oculta la sección desde Configuración → Panel.</p></div></div>
                 </section>
-
-                <!-- Notification Organization Section -->
-                <section id="notifications" class="guide-section">
-                    <h2><span class="material-symbols-outlined">notifications</span> <span>Avisos de Odoo</span> <span class="feature-badge badge-plus">Plus</span></h2>
+                <section id="notifications">
+                    <h2>Avisos de Odoo <span class="etiqueta">Plus</span></h2>
                     <p>Organiza los correos de aviso de Odoo directamente en tu bandeja de entrada de Gmail. La extensión reconoce los avisos de Odoo y les pone una etiqueta, para que veas al instante a qué módulo pertenecen y si te han mencionado.</p>
-
                     <h3>Prerrequisito: Activar Notificaciones por Email en Odoo</h3>
                     <p>Para que esta función funcione, tu usuario de Odoo debe estar configurado para recibir notificaciones por email (no en la bandeja de Odoo):</p>
                     <ol>
@@ -748,20 +460,14 @@
                         <li>En Preferencias, busca la configuración de &quot;Notificación&quot;</li>
                         <li>Selecciona &quot;Gestionar por correo&quot; (en lugar de &quot;Gestionar en Odoo&quot;)</li>
                     </ol>
-                    <div class="info-box">
-                        <span>Esto asegura que Odoo envíe emails de notificación a tu Gmail, donde la extensión puede identificarlos y organizarlos.</span>
-                    </div>
-
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p>Esto asegura que Odoo envíe emails de notificación a tu Gmail, donde la extensión puede identificarlos y organizarlos.</p></div></div>
                     <h3>Configuración</h3>
-                    <ol class="steps-list">
-                        <li><strong>Encuentra tu email de notificación en Odoo</strong><br><span>Revisa un email de notificación reciente de Odoo en Gmail y mira la dirección del remitente (ej: notifications@tuempresa.com). Alternativamente, pregunta a tu administrador de Odoo por el email de notificación saliente.</span></li>
-                        <li><strong>Abre la Configuración de la extensión</strong><br><span>En la cabecera del panel, haz clic en el botón de menú (tres puntos verticales) y elige Configuración.</span></li>
-                        <li><strong>Introduce el email de notificación</strong><br><span>Abre la sección Avisos de Odoo, pega la dirección en Remitente de los avisos y pulsa Guardar. La extensión empieza a reconocer los avisos al momento.</span></li>
+                    <ol class="pasos">
+                        <li><strong>Encuentra tu email de notificación en Odoo</strong><span>Revisa un email de notificación reciente de Odoo en Gmail y mira la dirección del remitente (ej: notifications@tuempresa.com). Alternativamente, pregunta a tu administrador de Odoo por el email de notificación saliente.</span></li>
+                        <li><strong>Abre la Configuración de la extensión</strong><span>En la cabecera del panel, haz clic en el botón de menú (tres puntos verticales) y elige Configuración.</span></li>
+                        <li><strong>Introduce el email de notificación</strong><span>Abre la sección Avisos de Odoo, pega la dirección en Remitente de los avisos y pulsa Guardar. La extensión empieza a reconocer los avisos al momento.</span></li>
                     </ol>
-                    <div class="info-box">
-                        <strong>Consejo:</strong> <span>Si no estás seguro de qué email usa Odoo para las notificaciones, revisa un email de notificación reciente en Gmail y mira la dirección del remitente.</span>
-                    </div>
-
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Consejo:</strong></p> <span>Si no estás seguro de qué email usa Odoo para las notificaciones, revisa un email de notificación reciente en Gmail y mira la dirección del remitente.</span></div></div>
                     <h3>Etiquetas de módulo</h3>
                     <p>Junto a cada aviso de tu bandeja aparece una etiqueta con el módulo de Odoo que lo envió, cada módulo con su color:</p>
                     <ul>
@@ -771,32 +477,24 @@
                         <li>Factura (Facturación)</li>
                         <li>Y más: Pedido, Compra, Ausencia, Evento, Mailing…</li>
                     </ul>
-
                     <h3>Etiqueta de mención</h3>
                     <p>Cuando alguien te menciona en un registro de Odoo (con @ o por tu nombre), el aviso lleva la etiqueta Mención:</p>
                     <ul>
                         <li><strong>Etiqueta Mención en rojo</strong>: <span>Tienes una mención sin leer — no has abierto este hilo en Gmail desde la mención</span></li>
                         <li><strong>Etiqueta Mención en gris</strong>: <span>Ya has visto esta mención — abriste el hilo en Gmail después de ser mencionado</span></li>
                     </ul>
-                    <div class="info-box">
-                        <strong>Cómo funciona:</strong> <span>La detección de menciones se basa en los mensajes almacenados en el registro de Odoo, no en el email en sí. La extensión revisa el chatter del registro buscando @menciones o referencias a tu nombre. Esto significa:</span>
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Cómo funciona:</strong></p> <span>La detección de menciones se basa en los mensajes almacenados en el registro de Odoo, no en el email en sí. La extensión revisa el chatter del registro buscando @menciones o referencias a tu nombre. Esto significa:</span>
                         <ul style="margin-top: 0.5rem;">
                             <li>Si hace poco cambiaste de &quot;Gestionar en Odoo&quot; a &quot;Gestionar por correo&quot;, hilos antiguos pueden mostrar la etiqueta Mención por menciones de antes de empezar a recibir correos, aunque la mención no aparezca en ningún correo de Gmail.</li>
                             <li>El estado leído/no leído depende de si abriste el hilo en Gmail después de la mención. En cuanto lo abres, la etiqueta se vuelve gris.</li>
-                        </ul>
-                    </div>
-
+                        </ul></div></div>
                     <h3>Acceso Rápido</h3>
                     <p>En la barra lateral izquierda de Gmail, debajo de tus etiquetas, aparece el acceso «Avisos de Odoo». Haz clic para filtrar tu bandeja y ver solo los avisos de Odoo.</p>
-                    <div class="info-box">
-                        <strong>Nota:</strong> <span>El acceso solo aparece después de indicar el remitente de los avisos en Configuración → Avisos de Odoo.</span>
-                    </div>
-
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Nota:</strong></p> <span>El acceso solo aparece después de indicar el remitente de los avisos en Configuración → Avisos de Odoo.</span></div></div>
                     <h3>Navegar por módulo</h3>
                     <p>El acceso «Avisos de Odoo» se despliega en subentradas —Oportunidades, Tareas, Tickets, Facturas y demás—, cada una con su propio contador de no leídos, para ir directo a los avisos de un módulo.</p>
                     <p>Las notificaciones que vienen de modelos fuera de ese catálogo se agrupan en una entrada genérica «Odoo» en lugar de quedarse fuera.</p>
                     <p>Solo aparecen las categorías de los módulos de los que realmente recibes notificaciones.</p>
-
                     <h3>Personalización</h3>
                     <p>Cada parte se puede activar o desactivar en Configuración → Avisos de Odoo:</p>
                     <ul>
@@ -805,18 +503,14 @@
                         <li>Acceso en la barra lateral de Gmail — mostrar u ocultar «Avisos de Odoo» en la barra lateral de Gmail</li>
                     </ul>
                 </section>
-
-                <!-- Multi-Company Section -->
-                <section id="multi-company" class="guide-section">
-                    <h2><span class="material-symbols-outlined">business</span> <span>Soporte multi-compañía</span> <span class="feature-badge badge-plus">Plus</span></h2>
+                <section id="multi-company">
+                    <h2>Soporte multi-compañía <span class="etiqueta">Plus</span></h2>
                     <p>Si tu usuario de Odoo tiene acceso a varias compañías, la extensión te permite elegir cuál está activa. La compañía activa decide qué registros muestra la barra lateral y en qué compañía se crea cada nuevo lead, tarea, ticket o contacto.</p>
-
                     <h3>Requisitos</h3>
                     <ul>
                         <li>Plan PLUS</li>
                         <li>Un usuario de Odoo con acceso a dos o más compañías (en Odoo: Ajustes &gt; Usuarios &gt; Compañías permitidas)</li>
                     </ul>
-
                     <h3>El Selector de Compañía</h3>
                     <p>Cuando tienes acceso a más de una compañía, aparece un icono de edificio en la cabecera del panel, junto al botón de menú (⋮):</p>
                     <ul>
@@ -825,10 +519,7 @@
                         <li>Elige una compañía. El menú se cierra y la barra lateral se refresca con los datos de la nueva compañía</li>
                         <li>Si solo tienes acceso a una compañía, el icono no se muestra</li>
                     </ul>
-                    <div class="info-box">
-                        <strong>Persistencia:</strong> <span>Tu selección se guarda por instancia de Odoo, así que al volver a abrir Gmail recuperas la compañía en la que estabas trabajando. Cerrar sesión limpia la selección guardada.</span>
-                    </div>
-
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Persistencia:</strong></p> <span>Tu selección se guarda por instancia de Odoo, así que al volver a abrir Gmail recuperas la compañía en la que estabas trabajando. Cerrar sesión limpia la selección guardada.</span></div></div>
                     <h3>Qué afecta la Compañía Activa</h3>
                     <p>Una vez eliges una compañía, todas las operaciones de la barra lateral se restringen a ella:</p>
                     <ul>
@@ -836,7 +527,6 @@
                         <li><strong>Registros que creas</strong>: <span>Los nuevos leads, tareas, tickets y contactos creados desde la barra lateral se asignan a la compañía activa</span></li>
                         <li><strong>Correos registrados automáticamente</strong>: <span>Los correos que registra el registro automático se publican en la compañía a la que pertenece el registro vinculado (mira «El registro automático con varias compañías», más abajo)</span></li>
                     </ul>
-
                     <h3>Búsqueda Cross-Company de Contactos</h3>
                     <p>Si abres un email de alguien que no está en la compañía activa pero sí en otra de tu instancia de Odoo, la barra lateral te lo indica y te ofrece acciones en lugar de dejarte un estado vacío.</p>
                     <h4>El contacto existe en otra compañía</h4>
@@ -851,16 +541,11 @@
                         <li><strong>Compartir compañía entre todas las compañías</strong>: <span>Hace visible la compañía padre para todas las compañías a las que tienes acceso, y luego te permite crear el contacto bajo ella</span></li>
                         <li><strong>Crear compañía aquí</strong>: <span>Crea un registro de compañía independiente en la compañía activa y el contacto bajo ella</span></li>
                     </ul>
-                    <div class="info-box warning">
-                        <strong>Importante:</strong> <span>Compartir un contacto o compañía entre todas tus compañías cambia su visibilidad para todos los usuarios con acceso a esas compañías. La extensión pide confirmación antes de guardar.</span>
-                    </div>
-
+                    <div class="nota" role="note" aria-label="Atención"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2L22 20.5H2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9.5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.1" fill="currentColor"/></svg><div><p><strong>Importante:</strong></p> <span>Compartir un contacto o compañía entre todas tus compañías cambia su visibilidad para todos los usuarios con acceso a esas compañías. La extensión pide confirmación antes de guardar.</span></div></div>
                     <h3>El registro automático con varias compañías</h3>
                     <p>Al activar el registro automático en un registro, la extensión recuerda a qué compañía pertenece. Los correos nuevos del hilo siempre se registran en la compañía correcta, aunque después cambies de compañía activa en la barra lateral.</p>
-
                     <h3>Comportamiento en el Plan GRATIS</h3>
                     <p>Si tienes acceso a varias compañías en el plan GRATIS, la extensión usa tu compañía por defecto en Odoo para todas las operaciones. El icono del selector no aparece y no se ofrece búsqueda cross-company. Pasar a PLUS desbloquea las dos.</p>
-
                     <h3>Limitaciones Conocidas</h3>
                     <ul>
                         <li><strong>No sincroniza con el selector de Odoo del navegador</strong>: <span>La extensión mantiene su propia compañía activa y la envía en cada petición, mientras que el selector de compañía de Odoo usa la sesión de tu navegador. Son independientes — cambiar de compañía en tu pestaña de Odoo no cambia la compañía activa en Gmail, y viceversa.</span></li>
@@ -869,10 +554,8 @@
                         <li><strong>Error de acceso al abrir un registro recién creado</strong>: <span>Al crear una oportunidad, tarea, ticket o contacto desde la barra lateral (o pulsar &quot;Ver en Odoo&quot; sobre uno), la extensión abre el registro en una pestaña nueva. Odoo lo carga bajo la compañía que esté activa en ese momento en tu sesión de Odoo del navegador (la sesión por cookie — ver arriba). Si esa compañía no coincide con aquella en la que se creó el registro, Odoo puede mostrar un error de acceso. En el plan GRATIS, la extensión siempre crea los registros en tu compañía por defecto de Odoo — para verlos, cambia la pestaña de Odoo del navegador a esa misma compañía por defecto. En el plan PLUS, mantén seleccionada la misma compañía tanto en el selector de la barra lateral como en tu pestaña de Odoo. Odoo 18 y posteriores cambian automáticamente tu compañía activa al abrir un registro que pertenece a otra de tus compañías permitidas, así que este problema se ve sobre todo en Odoo 17 y anteriores.</span></li>
                     </ul>
                 </section>
-
-                <!-- Troubleshooting Section -->
-                <section id="troubleshooting" class="guide-section">
-                    <h2><span class="material-symbols-outlined">help</span> <span>Solución de Problemas</span></h2>
+                <section id="troubleshooting">
+                    <h2>Solución de Problemas</h2>
                     <h3>La Extensión No Aparece en Gmail</h3>
                     <ol>
                         <li><strong>Verificar que la extensión está habilitada</strong>: <span>Ve a chrome://extensions/ y asegúrate de que el toggle está ON</span></li>
@@ -894,16 +577,14 @@
                     <h3>La barra lateral está vacía o no carga nada tras conectar</h3>
                     <p>Casi siempre es la sesión de inicio, no una API key. Revisa, en orden:</p>
                     <ol>
-                        <li><strong>¿Iniciaste sesión en Odoo en el mismo navegador?</strong><br><span>Abre tu URL de Odoo en otra pestaña — si te pide iniciar sesión, inicia sesión y luego recarga Gmail. La extensión usa esa sesión.</span></li>
-                        <li><strong>¿La URL es exacta?</strong><br><span>Usa https://, la URL real de tu instancia y sin barra final. Self-hosted: usa tu dominio personalizado.</span></li>
-                        <li><strong>Abre un email real, no la lista de la bandeja de entrada</strong><br><span>La tarjeta del contacto solo carga dentro de un email abierto. Luego recarga Gmail (Cmd/Ctrl+Shift+R).</span></li>
+                        <li><strong>¿Iniciaste sesión en Odoo en el mismo navegador?</strong><span>Abre tu URL de Odoo en otra pestaña — si te pide iniciar sesión, inicia sesión y luego recarga Gmail. La extensión usa esa sesión.</span></li>
+                        <li><strong>¿La URL es exacta?</strong><span>Usa https://, la URL real de tu instancia y sin barra final. Self-hosted: usa tu dominio personalizado.</span></li>
+                        <li><strong>Abre un email real, no la lista de la bandeja de entrada</strong><span>La tarjeta del contacto solo carga dentro de un email abierto. Luego recarga Gmail (Cmd/Ctrl+Shift+R).</span></li>
                     </ol>
                     <p><span>¿Sigues atascado? Responde a tu email de bienvenida o envíanos una captura de pantalla — respondemos rápido:</span> <a href="mailto:odoointegrations.team@gmail.com">odoointegrations.team@gmail.com</a></p>
                     <h3>“Sesión expirada” o te pide reconectar</h3>
                     <p>Tu sesión de Odoo expiró. Solo abre Odoo, inicia sesión de nuevo y la extensión se reconecta — nada más que gestionar.</p>
-                    <div class="info-box">
-                        <span>Puedes añadir una clave API opcional como respaldo, para que las funciones en segundo plano sigan funcionando cuando la sesión caduque: Configuración → Conexión.</span>
-                    </div>
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p>Puedes añadir una clave API opcional como respaldo, para que las funciones en segundo plano sigan funcionando cuando la sesión caduque: Configuración → Conexión.</p></div></div>
                     <h3>El Popup de Permisos No Aparece (Odoo Self-Hosted)</h3>
                     <p>Al conectar a una instancia de Odoo self-hosted (URL personalizada), Chrome requiere permisos adicionales. Si el popup de permisos no aparece:</p>
                     <ol>
@@ -911,58 +592,34 @@
                         <li><strong>Otras extensiones pueden bloquear popups</strong>: <span>Los bloqueadores de anuncios, extensiones de privacidad o bloqueadores de popups pueden impedir que aparezca el diálogo de permisos de Chrome</span></li>
                         <li><strong>Solución</strong>: <span>Desactiva temporalmente otras extensiones (especialmente bloqueadores de anuncios) e intenta conectar de nuevo. Reactívalas después de conceder el permiso</span></li>
                     </ol>
-                    <div class="info-box">
-                        <strong>Nota:</strong> <span>Este permiso solo se requiere una vez por URL de Odoo. Después de concederlo, la extensión funcionará normalmente con tu instancia self-hosted.</span>
-                    </div>
+                    <div class="nota" role="note" aria-label="Nota"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Nota:</strong></p> <span>Este permiso solo se requiere una vez por URL de Odoo. Después de concederlo, la extensión funcionará normalmente con tu instancia self-hosted.</span></div></div>
                 </section>
-
-                <!-- FAQ Section -->
-                <section id="faq" class="guide-section">
-                    <h2><span class="material-symbols-outlined">quiz</span> <span>Preguntas Frecuentes</span></h2>
+                <section id="faq">
+                    <h2>Preguntas Frecuentes</h2>
                     <h3>General</h3>
-                    <div class="faq-item">
                         <h4>P: ¿Qué versiones de Odoo son compatibles?</h4>
                         <p>Odoo 14.0 y superiores son compatibles. Compatible con instalaciones on-premise (Community/Enterprise), Odoo.sh y Odoo Online (solo plan Custom, ya que los planes Standard y Free no tienen acceso a la API externa).</p>
-                    </div>
-                    <div class="faq-item">
                         <h4>P: ¿Funciona con otros navegadores?</h4>
                         <p>Actualmente, la extensión solo soporta Google Chrome. El soporte para otros navegadores puede añadirse en el futuro.</p>
-                    </div>
-                    <div class="faq-item">
                         <h4>P: ¿Necesito una API key?</h4>
                         <p>No. Solo tu URL de Odoo y una sesión activa de Odoo en el mismo navegador. La clave API es opcional: solo para el registro automático (PLUS) o como respaldo si tu sesión caduca.</p>
-                    </div>
-                    <div class="faq-item">
                         <h4>P: ¿Mis datos están seguros?</h4>
                         <p>Sí. La extensión se comunica con tu instancia de Odoo por HTTPS, usando tu propia sesión de Odoo. Lee los correos que abres y, solo si los activas, los avisos de Odoo y los hilos que vinculas para el registro automático. Si añades una clave API opcional, se guarda en el almacenamiento de Chrome; con la sincronización de Chrome activada, Chrome la guarda también en tu cuenta de Google.</p>
-                    </div>
                     <h3>Suscripción</h3>
-                    <div class="faq-item">
                         <h4>P: ¿Cuál es la diferencia entre GRATIS y PLUS?</h4>
                         <p>GRATIS incluye ver contactos, registrar correos, crear registros y los 5 primeros registros de cada sección. PLUS añade todos los registros con búsqueda y agrupación, presupuestos y pedidos, Mensajes en Odoo, información financiera, contactos relacionados, avisos de Odoo, varias compañías y personalización.</p>
-                    </div>
-                    <div class="faq-item">
                         <h4>P: ¿Puedo cancelar mi suscripción PLUS en cualquier momento?</h4>
                         <p>Sí, puedes cancelar en cualquier momento sin penalización. Tu suscripción permanecerá activa hasta el final de tu período de facturación.</p>
-                    </div>
                     <h3>Privacidad</h3>
-                    <div class="faq-item">
                         <h4>P: ¿La extensión lee todos mis emails?</h4>
                         <p>No. La extensión lee los correos que abres. Con PLUS, dos funciones trabajan en segundo plano, solo si las activas: los avisos de Odoo (los correos que te envía tu Odoo) y el registro automático (los correos nuevos de los hilos que vinculas). Nunca lee el contenido del resto de tu buzón.</p>
-                    </div>
-                    <div class="faq-item">
                         <h4>P: ¿Mi API key se almacena de forma segura?</h4>
                         <p>La clave API es opcional: la mayoría de los usuarios se conectan con su sesión de Odoo y nunca crean una. Si añades una, se guarda en el almacenamiento de Chrome (chrome.storage.sync): con la sincronización de Chrome activada, Chrome la copia a tu cuenta de Google y a tus otros equipos.</p>
-                    </div>
-                    <div class="faq-item">
                         <h4>P: ¿Qué envía la extensión cuando algo falla?</h4>
                         <p>El mensaje de error y sus detalles técnicos, las versiones de la extensión y de Odoo, y un identificador aleatorio de instalación; nunca el contenido de tus correos ni tus credenciales. Si el error lo devuelve tu Odoo, incluye su mensaje de error, que puede contener la dirección de tu instancia. Estos informes de fallo se envían aunque desactives la analítica de uso, porque describen el estado de la aplicación y no lo que haces con ella. Es lo que permite detectar y corregir un fallo sin que tengas que avisar. Si tienes o tuviste PLUS, puedes oponerte en cualquier momento escribiéndonos desde el correo de tu licencia; los detalles están en la política de privacidad.</p>
-                    </div>
                 </section>
-
-                <!-- Getting Help Section -->
-                <section class="guide-section">
-                    <h2><span class="material-symbols-outlined">support</span> <span>Obtener Ayuda</span></h2>
+                <section>
+                    <h2>Obtener Ayuda</h2>
                     <h3>Contactar Soporte</h3>
                     <p>Si tienes preguntas o problemas no cubiertos en esta guía:</p>
                     <ul>
@@ -970,159 +627,16 @@
                         <li>Incluye tu versión de Odoo y versión de la extensión</li>
                         <li>Describe el problema con capturas de pantalla si es posible</li>
                     </ul>
-                </section>
-                </div>
-            </div>
-        </div>
-    </section>
+                </section></div>
+</div></div>
 
-    <!-- Footer -->
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Integración de Odoo para Gmail</h4>
-                    <p><span>Desarrollado por</span> <strong>OdooIntegrations Team</strong></p>
-                </div>
-                <div class="footer-section">
-                    <h4>Recursos</h4>
-                    <ul>
-                        <li><a href="./">Inicio</a></li>
-                        <li><a href="pricing.html">Precios</a></li>
-                        <li><a href="user-guide.html">Guía de Usuario</a></li>
-                        <li><a href="changelog.html">Historial de Cambios</a></li>
-                        <li><a href="comparison.html">Comparación</a></li>
-                        <li><a href="blog.html">Blog</a></li>
-                        <li><a href="privacy.html">Política de Privacidad</a></li>
-                        <li><a href="mailto:odoointegrations.team@gmail.com">Soporte</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Más integraciones</h4>
-                    <ul>
-                        <li><a href="https://integrationnode.com/gmail-odoo/">Integración con Gmail</a></li>
-                        <li><a href="https://integrationnode.com/shopify-odoo/">Integración con Shopify</a></li>
-                        <li><a href="https://integrationnode.com/">IntegrationNode</a></li>
-                        <li><a href="https://integrationnode.com/services/?src=gmail">Servicios de consultoría</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Legal</h4>
-                    <p class="small-text">No afiliado con Odoo S.A. ni Google LLC.</p>
-                    <p class="small-text">Odoo es una marca registrada de Odoo S.A.</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>2025 IntegrationNode. Todos los derechos reservados.</p>
-            </div>
-        </div>
-    </footer>
-
-
-    
-    <script>
-    (function() {
-        var dropdown = document.getElementById('lang-dropdown');
-        if (!dropdown) return;
-
-        var toggle = dropdown.querySelector('.lang-toggle');
-
-        // Toggle dropdown
-        toggle.addEventListener('click', function(e) {
-            e.preventDefault();
-            var expanded = toggle.getAttribute('aria-expanded') === 'true';
-            toggle.setAttribute('aria-expanded', !expanded);
-            dropdown.classList.toggle('open');
-        });
-
-        // Close on click outside
-        document.addEventListener('click', function(e) {
-            if (!dropdown.contains(e.target)) {
-                toggle.setAttribute('aria-expanded', 'false');
-                dropdown.classList.remove('open');
-            }
-        });
-    })();
-    </script>
-
-    <!-- Vuelta del pago de Team (spec 080, research R4): Polar vuelve siempre a la Guía en inglés
-         (user-guide.html?from=checkout#team-invite). Desde la raíz, si el navegador está en otro idioma del
-         sitio, se va a esa carpeta y se conserva el ancla. -->
-    <script>
-    (function() {
-        var SITE_LANGS = ['es', 'fr', 'de', 'it', 'pt', 'nl', 'pl'];
-        var params = new URLSearchParams(window.location.search);
-        if (params.get('from') !== 'checkout') return;
-        var parts = window.location.pathname.split('/');
-        for (var i = 0; i < parts.length; i++) {
-            if (SITE_LANGS.indexOf(parts[i]) >= 0) return; // ya está en una carpeta de idioma
-        }
-        var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
-        for (var j = 0; j < langs.length; j++) {
-            var code = String(langs[j]).toLowerCase().split('-')[0];
-            if (code === 'en') return;
-            if (SITE_LANGS.indexOf(code) >= 0) {
-                window.location.replace(code + '/user-guide.html' + (window.location.hash || '#team-invite'));
-                return;
-            }
-        }
-    })();
-    </script>
-
-    <!-- Section highlight on scroll -->
-    <script>
-    (function() {
-        var sections = document.querySelectorAll('.guide-section[id]');
-        var navLinks = document.querySelectorAll('.guide-nav a[href^="#"]');
-        if (!sections.length || !navLinks.length) return;
-
-        var ticking = false;
-        var offset = 120; // header height + margin
-
-        function highlightCurrentSection() {
-            var current = null;
-            var scrollY = window.scrollY;
-
-            // Find the section closest to the top of the viewport
-            sections.forEach(function(section) {
-                var rect = section.getBoundingClientRect();
-                var sectionTop = rect.top + scrollY - offset;
-                if (scrollY >= sectionTop) {
-                    current = section;
-                }
-            });
-
-            if (current) {
-                var id = current.getAttribute('id');
-                navLinks.forEach(function(link) {
-                    link.classList.remove('active');
-                    if (link.getAttribute('href') === '#' + id) {
-                        link.classList.add('active');
-                    }
-                });
-            }
-        }
-
-        window.addEventListener('scroll', function() {
-            if (!ticking) {
-                window.requestAnimationFrame(function() {
-                    highlightCurrentSection();
-                    ticking = false;
-                });
-                ticking = true;
-            }
-        });
-
-        // Initial highlight
-        highlightCurrentSection();
-    })();
-    </script>
-    
-    
-
+</main>
+<footer class="pie"><div class="pie__in">
+<div class="pie__marca"><div class="pie__nombre">IntegrationNode</div><p>No afiliado con Odoo S.A. ni Google LLC. Odoo es una marca registrada de Odoo S.A.</p></div>
+<div class="pie__col"><span class="pie__titulo">Productos</span>
+<a href="/gmail-odoo/es/">Integración con Gmail</a><a href="https://integrationnode.com/shopify-odoo/es/">Integración con Shopify</a><a href="https://integrationnode.com/outlook-odoo/?src=home">Outlook (lista de espera)</a></div><div class="pie__col"><span class="pie__titulo">Gmail</span>
+<a href="/gmail-odoo/es/pricing.html">Precios</a><a href="/gmail-odoo/es/user-guide.html">Guía de Usuario</a><a href="/gmail-odoo/es/changelog.html">Historial de Cambios</a></div><div class="pie__col"><span class="pie__titulo">IntegrationNode</span>
+<a href="/gmail-odoo/es/comparison.html">Comparación</a><a href="/gmail-odoo/es/blog.html">Blog</a><a href="/gmail-odoo/es/privacy.html">Política de Privacidad</a></div>
+</div><p class="pie__copy">2025 IntegrationNode. Todos los derechos reservados.</p></footer>
 </body>
 </html>
