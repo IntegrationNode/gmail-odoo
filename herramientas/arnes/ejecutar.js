@@ -7,6 +7,7 @@
 //   npm run check:design -- aprobar <ruta> [--idioma xx] [--ancho n]   sustituye esas referencias visuales
 //   npm run check:design -- aprobar --todas               las 144 (al subir Playwright o la imagen)
 //   npm run check:design -- --deuda                       propone entradas de deuda para lo no cubierto
+//   npm run check:design -- inventario                    graba la capa de contratos sobre main (spec 123, research R8)
 //
 // Primera línea: PASA (0), FALLA (<n> fallos: <capas>) (1) o ERROR DEL ARNÉS: <causa> (2) (research R14).
 //
@@ -20,14 +21,14 @@ import { fileURLToPath } from 'node:url';
 const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const ARNES = join(RAIZ, '.arnes');
 const INFORME = join(ARNES, 'informe');
-const CAPAS = ['visual', 'sistema', 'solidez', 'rendimiento'];
+const CAPAS = ['visual', 'sistema', 'solidez', 'contratos', 'rendimiento'];
 
 // ---------------------------------------------------------------------------------------------------------------
 // Argumentos
 // ---------------------------------------------------------------------------------------------------------------
 
 export function leerArgumentos(argv) {
-  const a = { capas: [], solo: null, aprobar: null, todas: false, idioma: null, ancho: null, deuda: false };
+  const a = { capas: [], solo: null, aprobar: null, todas: false, idioma: null, ancho: null, deuda: false, inventario: false };
   for (let i = 0; i < argv.length; i++) {
     const x = argv[i];
     if (x === '--capa') a.capas.push(argv[++i]);
@@ -36,6 +37,7 @@ export function leerArgumentos(argv) {
     else if (x === '--ancho') a.ancho = argv[++i];
     else if (x === '--deuda') a.deuda = true;
     else if (x === '--todas') a.todas = true;
+    else if (x === 'inventario') a.inventario = true;
     else if (x === 'aprobar') a.aprobar = argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[++i] : true;
     else throw new Error(`argumento desconocido: ${x}`);
   }
@@ -289,6 +291,16 @@ async function dentro(a) {
   if (raiz.error || raiz.distintos.length) {
     const { texto, codigo } = resumir({ raiz, tandas: [] });
     console.log(texto); writeFileSync(join(INFORME, 'resumen.txt'), `${texto}\n`); process.exit(codigo);
+  }
+
+  // Inventario: la capa de contratos sobre main (la misma referencia que el rendimiento), grabando lo que ve en
+  // test/inventario/contratos/ en lugar de comparar (spec 123, research R8). Se pasa una vez, antes de migrar.
+  if (a.inventario) {
+    const ref = prepararReferencia();
+    if (ref.error) errorArnes(`inventario: ${ref.error}`);
+    const codigo = playwright('capas', ['--project=contratos'], { ARNES_RAIZ: ref.dir, ARNES_GRABAR: '1', ...(a.solo ? { ARNES_SOLO: a.solo } : {}) });
+    console.log(codigo === 0 ? `Inventario de contratos grabado sobre ${ref.ref.slice(0, 7)} (revisa \`git status test/inventario\`).` : 'ERROR DEL ARNÉS: la grabación del inventario falló (mira el informe)');
+    process.exit(codigo === 0 ? 0 : 2);
   }
 
   // Aprobar: solo la capa visual de lo indicado, escribiendo las referencias (research R10).

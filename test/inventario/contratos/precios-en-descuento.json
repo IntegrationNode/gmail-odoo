@@ -1,0 +1,15 @@
+{
+  "franja": false,
+  "eventos": [
+    {
+      "nombre": "pricing_viewed",
+      "parametros": {
+        "country": "Prueba",
+        "country_code": "XX",
+        "discount_percentage": 40,
+        "is_vpn": false,
+        "pd_resolved": true
+      }
+    }
+  ]
+}

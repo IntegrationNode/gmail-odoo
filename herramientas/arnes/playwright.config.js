@@ -48,6 +48,7 @@ export default defineConfig({
     { name: 'visual', testMatch: 'visual.spec.js' },
     { name: 'sistema', testMatch: 'sistema.spec.js', use: { reducedMotion: 'no-preference' } },
     { name: 'solidez', testMatch: 'solidez.spec.js' },
+    { name: 'contratos', testMatch: 'contratos.spec.js' },
     { name: 'rendimiento', testMatch: 'rendimiento.spec.js' },
   ],
 });

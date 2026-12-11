@@ -1,0 +1,22 @@
+{
+  "franja": false,
+  "hrefTeam": "https://buy.polar.sh/polar_cl_UdW7crmQsOzyE3pN1aKbRDrgK0gbKrUoMTBje1YQca0?discount_code=PRUEBA40&locale=es&utm_source=web&utm_medium=team_page&utm_campaign=team",
+  "eventos": [
+    {
+      "nombre": "pricing_viewed",
+      "parametros": {
+        "country": "Prueba",
+        "country_code": "XX",
+        "discount_percentage": 40,
+        "is_vpn": false,
+        "pd_resolved": true
+      }
+    },
+    {
+      "nombre": "team_checkout_clicked",
+      "parametros": {
+        "discount_code_applied": true
+      }
+    }
+  ]
+}

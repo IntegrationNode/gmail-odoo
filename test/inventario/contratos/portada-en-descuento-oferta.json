@@ -1,0 +1,22 @@
+{
+  "franja": true,
+  "eventos": [
+    {
+      "nombre": "offer_banner_clicked",
+      "parametros": {
+        "offer_id": "black-friday-2026",
+        "page": "home"
+      }
+    },
+    {
+      "nombre": "pricing_viewed",
+      "parametros": {
+        "country": "Prueba",
+        "country_code": "XX",
+        "discount_percentage": 40,
+        "is_vpn": false,
+        "pd_resolved": true
+      }
+    }
+  ]
+}
