@@ -62,11 +62,17 @@
      * Fetch discount information from ParityDeals API
      * @returns {Promise<Object|null>} Discount data or null on error
      */
+    // Sin respuesta en 3 s se sigue con el precio de lista: los importes están ocultos hasta entonces (spec 123).
+    const PARITY_DEALS_TIMEOUT_MS = 3000;
+
     async function fetchParityDealsDiscount() {
+        const controller = typeof AbortController === 'function' ? new AbortController() : null;
+        const timer = controller ? setTimeout(() => controller.abort(), PARITY_DEALS_TIMEOUT_MS) : null;
         try {
             const response = await fetch(PARITY_DEALS_API, {
                 method: 'GET',
-                headers: { 'Accept': 'application/json' }
+                headers: { 'Accept': 'application/json' },
+                signal: controller ? controller.signal : undefined
             });
 
             if (!response.ok) {
@@ -78,6 +84,8 @@
         } catch (error) {
             console.warn('[RegionalPricing] Failed to fetch from ParityDeals:', error.message);
             return null;
+        } finally {
+            if (timer) clearTimeout(timer);
         }
     }
 

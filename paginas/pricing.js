@@ -154,6 +154,7 @@ export function cuerpo(ctx) {
   const plus = P('pricing.plus.price');
   const team = html`<span>${T('team.badge')}. ${T('team.feature3')}. ${T('taxNote')}.</span>`;
   const franja = franjaTeam({
+    nivel: 2, // junto a los planes, que aquí son <h2> (bajo el <h1> de la página)
     nombre: T('team.name'), texto: T('comparison.teamNote'),
     precio: { importe: plus, per: T('team.perSeatMonth'), anterior: T('previousPrice') },
     nota: team,

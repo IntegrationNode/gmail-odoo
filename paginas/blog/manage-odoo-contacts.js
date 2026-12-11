@@ -104,7 +104,7 @@ export function cuerpo(ctx) {
                 ${figura('23-chatter.png', t("blogManageContacts.s4.imgAltChatter"))}
                 <p>
                     <span>${t("blogManageContacts.s4.mentionText")}</span>
-                    <a target="_blank" href="${t("blogManageContacts.mention.url")}">${t("blogManageContacts.s4.mentionLink")}</a>
+                    <a target="_blank" rel="noopener" href="${t("blogManageContacts.mention.url")}">${t("blogManageContacts.s4.mentionLink")}</a>
                 </p>
                 <h2>${t("blogManageContacts.s5.title")}</h2>
                 <p>${t("blogManageContacts.s5.p1")}</p>

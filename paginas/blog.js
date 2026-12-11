@@ -30,7 +30,7 @@ export function cuerpo(ctx) {
   return html`${cabeceraGmail(ctx, { activa: 'blog', utm: UTM, boton: 'navbar' })}
 ${lecturaIndice({
     titulo: t('blog.title'), subtitulo: t('blog.subtitle'), leer: t('blog.readMore'),
-    destacado: { ...art(ARTICULOS[0]), imagen: imagen({ src: '18-contacts-liste.png', ancho: 560, alt: t('blogManageContacts.introImgAlt') }) },
+    destacado: { ...art(ARTICULOS[0]), imagen: imagen({ src: '18-contacts-liste.png', ancho: 560, alt: t('blogManageContacts.introImgAlt'), prioridad: true }) },
     articulos: ARTICULOS.slice(1).map(art),
     salida: { titulo: t('blog.cta.title'), texto: t('blog.cta.subtitle'), accion: { texto: t('blog.cta.button'), href: tienda(UTM, 'footer_cta') } },
   })}

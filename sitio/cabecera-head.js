@@ -16,6 +16,7 @@ const MEDICION = raw(`<script async src="https://www.googletagmanager.com/gtag/j
 export function cabeceraSitio({ ctx, mod }) {
   const propia = typeof mod.cabecera === 'function' ? mod.cabecera(ctx) : mod.cabecera || '';
   return String(html`${mod.medicion === false ? '' : MEDICION}
+<meta name="color-scheme" content="light">
 <link rel="icon" type="image/png" href="${prefijo(ctx)}favicon.png">
 ${raw(String(propia))}`);
 }

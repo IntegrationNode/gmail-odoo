@@ -40,7 +40,7 @@ export function cuerpo(ctx) {
       },
       { tipo: 'area', id: 'improve', nombre: 'improve', etiqueta: E.improve, obligatorio: true, error: E.errImprove, maxlength: 2000 },
       // Solo se preguntan si no llegan de la extensión: encuesta.js los enseña (spec 034, FR-007).
-      { tipo: 'texto', id: 'odoo-version', nombre: 'odoo-version', etiqueta: E.odooVersion, placeholder: E.odooPlaceholder, maxlength: 40, corto: true, oculto: true },
+      { tipo: 'texto', id: 'odoo-version', nombre: 'odoo-version', etiqueta: E.odooVersion, placeholder: E.odooPlaceholder, maxlength: 40, corto: true, oculto: true, autocompletar: 'off' },
       { tipo: 'pildoras', id: 'usage', nombre: 'usage', etiqueta: E.usage, opciones: datos.uso.map((valor, i) => ({ valor, texto: E.usageOptions[i] })), oculto: true },
     ],
     enviar: { texto: E.send, enviando: E.sending },
@@ -49,15 +49,17 @@ export function cuerpo(ctx) {
   });
   // El diccionario, para encuesta.js: `<` escapado para que ningún texto cierre el <script>.
   const json = raw(JSON.stringify(datos).replace(/</g, '\\u003c'));
-  return html`${cabeceraGmail(ctx, { producto: false })}
+  // La barra y el pie se quedan en inglés aunque encuesta.js cambie el idioma del <html>: lang="en" en los dos.
+  const enIngles = (h, etiqueta) => raw(String(h).replace(`<${etiqueta} `, `<${etiqueta} lang="en" `));
+  return html`${enIngles(cabeceraGmail(ctx, { producto: false }), 'header')}
 ${paginaEncuesta({
     titulo: E.heading, aviso: E.reloadNote,
     formulario: html`<noscript><p class="formulario__nota">JavaScript is off — <a href="${FORMULARIO_GOOGLE}">you can answer the survey here</a>.</p></noscript>
 ${encuesta}`,
   })}
-${pieMinimo({
+${enIngles(pieMinimo({
     marca: t('nav.brandHome'), legal: `${t('footer.notAffiliated')} ${t('footer.odooTrademark')}`,
     enlaces: [{ texto: t('footer.privacy'), href: ctx.enlace('privacy.html') }], copia: t('footer.copyright'),
-  })}
+  }), 'footer')}
 <script type="application/json" id="encuesta-datos">${json}</script>`;
 }
