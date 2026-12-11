@@ -20,6 +20,6 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@integrationnode/ui": "file:../../integrationnode-ui-tgz/integrationnode-ui-1.2.0.tgz"
+    "@integrationnode/ui": "file:.paquete/integrationnode-ui-1.2.0.tgz"
   }
 }
