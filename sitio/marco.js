@@ -60,7 +60,7 @@ export function cabeceraGmail(ctx, { activa = null, utm = UTM_SITIO, boton, flot
   const arriba = flotante ? barraFlotante({
     nombre: t('nav.productGmail'), href: ctx.enlace('index.html'),
     secundario: { texto: t('nav.pricing'), href: ctx.enlace('pricing.html') },
-    accion: { texto: t('nav.install'), href: tienda(utm, flotante.boton) },
+    accion: { texto: t('nav.install'), corto: t('nav.installShort'), href: tienda(utm, flotante.boton) },
   }) : '';
   return cabecera({ global, producto: barra, flotante: arriba });
 }

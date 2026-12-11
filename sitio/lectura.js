@@ -43,4 +43,4 @@ export const rutaDe = () => (texto) => {
  */
 export const tablaProsa = ({ cabeceras, filas }) => html`<table class="tabla"><thead><tr>${cabeceras.map((c) => html`<th scope="col">${c}</th>`)}</tr></thead>
 <tbody>${filas.map(([nombre, ...resto]) => html`<tr><td>${nombre}</td>${resto.map((v) => html`<td>${v}</td>`)}</tr>`)}</tbody></table>
-<div class="fichas">${filas.map(([nombre, ...resto]) => html`<div class="ficha"><h4>${nombre}</h4><dl>${resto.map((v, i) => html`<dt>${cabeceras[i + 1]}</dt><dd>${v}</dd>`)}</dl></div>`)}</div>`;
+<div class="fichas">${filas.map(([nombre, ...resto]) => html`<div class="ficha"><h3>${nombre}</h3><dl>${resto.map((v, i) => html`<dt>${cabeceras[i + 1]}</dt><dd>${v}</dd>`)}</dl></div>`)}</div>`;

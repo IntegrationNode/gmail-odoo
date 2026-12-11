@@ -361,7 +361,7 @@
         var annual = card.querySelector('.relevo__anual');
         if (!monthly || !annual) {
             // Portada (sin selector): la etiqueta bajo la línea del anual, con «Ver los precios ›» (PortadaOferta).
-            var block = card.querySelector('h3 + div');
+            var block = card.querySelector(':is(h2, h3) + div'); // h2 en Precios, h3 en la portada (ui 1.2.0)
             if (!block) return;
             var tag = tagFor(locale, texts, date);
             var lang = (document.documentElement.lang || 'en').toLowerCase().split('-')[0];
