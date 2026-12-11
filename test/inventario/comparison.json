@@ -1,0 +1,1039 @@
+{
+  "ruta": "comparison.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Odoo Gmail-Plugin für selbst gehostetes Odoo — ohne Code, ohne API-Schlüssel",
+        "descripcion": "Die Alternative zum Odoo Gmail-Plugin für selbst gehostetes und On-Premise-Odoo: ohne API-Schlüssel und ohne Code-Änderungen. Verbinden Sie sich nur mit Ihrer Odoo-URL.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/de/comparison.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/comparison.html",
+          "en": "https://integrationnode.com/gmail-odoo/comparison.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/comparison.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/comparison.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/comparison.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/comparison.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/comparison.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/comparison.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/comparison.html"
+        },
+        "og": {
+          "og:description": "Vergleichen Sie unsere Gmail-Erweiterung mit dem offiziellen Odoo-Plugin: ohne API-Schlüssel, mehr von Ihrem Odoo neben jeder E-Mail, und sie funktioniert bei selbst gehostetem Odoo ohne Code-Änderungen.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Odoo Gmail-Plugin für selbst gehostetes Odoo — ohne Code, ohne API-Schlüssel",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/de/comparison.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Gmail-Odoo-Integration für selbst gehostetes Odoo: ohne API-Schlüssel, ohne Code. Verbinden Sie sich nur mit Ihrer Odoo-URL.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Odoo Gmail-Plugin für selbst gehostetes Odoo — ohne Code, ohne API-Schlüssel"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://integrationnode.com/gmail-odoo/comparison.html#article",
+                "headline": "Odoo Gmail Integration Comparison: Chrome Extension vs Official Plugin",
+                "description": "Detailed comparison between Odoo Integration for Gmail Chrome extension and the official Odoo Gmail plugin. Compare speed, features, compatibility, and pricing.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/comparison.html"
+                },
+                "keywords": [
+                  "odoo gmail comparison",
+                  "odoo plugin vs extension",
+                  "odoo gmail integration review",
+                  "best odoo gmail tool"
+                ],
+                "articleSection": "Product Comparison",
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's the difference between this extension and the official Odoo Gmail Plugin?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Our extension is a Chrome extension that runs inside Gmail and connects to Odoo with your own Odoo session, so it needs no API key and no code on self-hosted Odoo. The official Odoo Gmail Plugin is a Google Workspace add-on built on Google Apps Script."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension work with self-hosted Odoo without code changes?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, unlike the official plugin which requires modifying your Odoo repository for self-hosted instances, our extension works with any Odoo instance (Odoo.sh or self-hosted) without any code modifications."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How do I switch from the official Odoo Gmail Plugin to this extension?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Switching takes less than 2 minutes: 1) Install the extension from Chrome Web Store, 2) Enter your Odoo URL — you're already signed in to Odoo, so no API key is needed, 3) Start using it. No data migration needed - your Odoo data stays exactly where it is."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does this extension have features the official plugin doesn't?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. The official plugin shows contacts, the first 5 opportunities, tasks and tickets, and logs emails. Our extension also brings quotations and confirmed sales orders, financial insights with outstanding and overdue amounts, messages in Odoo, related contacts by domain, multi-company support, real-time search with every record page by page, automatic logging of a thread's replies (private beta), and Odoo notifications organized inside Gmail. The one thing the official plugin has and we do not is IAP company enrichment."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Comparison",
+                    "item": "https://integrationnode.com/gmail-odoo/comparison.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "card",
+        "footer_cta"
+      ]
+    },
+    "en": {
+      "head": {
+        "titulo": "Odoo Gmail Plugin for Self-Hosted Odoo — No Code, No API Key",
+        "descripcion": "The Odoo Gmail Plugin alternative for self-hosted and on-premise Odoo: no API key and no code changes. Connect with just your Odoo URL.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/comparison.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/comparison.html",
+          "en": "https://integrationnode.com/gmail-odoo/comparison.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/comparison.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/comparison.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/comparison.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/comparison.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/comparison.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/comparison.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/comparison.html"
+        },
+        "og": {
+          "og:description": "Compare our Gmail extension with Odoo's official plugin: no API key, more of your Odoo next to each email, and it works on self-hosted Odoo with zero code changes.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Odoo Gmail Plugin for Self-Hosted Odoo — No Code, No API Key",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/comparison.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Odoo Gmail integration for self-hosted Odoo: no API key, no code. Connect with just your Odoo URL.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Odoo Gmail Plugin for Self-Hosted Odoo — No Code, No API Key"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://integrationnode.com/gmail-odoo/comparison.html#article",
+                "headline": "Odoo Gmail Integration Comparison: Chrome Extension vs Official Plugin",
+                "description": "Detailed comparison between Odoo Integration for Gmail Chrome extension and the official Odoo Gmail plugin. Compare speed, features, compatibility, and pricing.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/comparison.html"
+                },
+                "keywords": [
+                  "odoo gmail comparison",
+                  "odoo plugin vs extension",
+                  "odoo gmail integration review",
+                  "best odoo gmail tool"
+                ],
+                "articleSection": "Product Comparison",
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's the difference between this extension and the official Odoo Gmail Plugin?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Our extension is a Chrome extension that runs inside Gmail and connects to Odoo with your own Odoo session, so it needs no API key and no code on self-hosted Odoo. The official Odoo Gmail Plugin is a Google Workspace add-on built on Google Apps Script."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension work with self-hosted Odoo without code changes?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, unlike the official plugin which requires modifying your Odoo repository for self-hosted instances, our extension works with any Odoo instance (Odoo.sh or self-hosted) without any code modifications."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How do I switch from the official Odoo Gmail Plugin to this extension?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Switching takes less than 2 minutes: 1) Install the extension from Chrome Web Store, 2) Enter your Odoo URL — you're already signed in to Odoo, so no API key is needed, 3) Start using it. No data migration needed - your Odoo data stays exactly where it is."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does this extension have features the official plugin doesn't?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. The official plugin shows contacts, the first 5 opportunities, tasks and tickets, and logs emails. Our extension also brings quotations and confirmed sales orders, financial insights with outstanding and overdue amounts, messages in Odoo, related contacts by domain, multi-company support, real-time search with every record page by page, automatic logging of a thread's replies (private beta), and Odoo notifications organized inside Gmail. The one thing the official plugin has and we do not is IAP company enrichment."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Comparison",
+                    "item": "https://integrationnode.com/gmail-odoo/comparison.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "card",
+        "footer_cta"
+      ]
+    },
+    "es": {
+      "head": {
+        "titulo": "Plugin de Gmail de Odoo para Odoo self-hosted — sin código, sin clave API",
+        "descripcion": "La alternativa al plugin de Gmail de Odoo para Odoo self-hosted y on-premise: sin clave API y sin cambios de código. Conéctate solo con la URL de tu Odoo.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/es/comparison.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/comparison.html",
+          "en": "https://integrationnode.com/gmail-odoo/comparison.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/comparison.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/comparison.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/comparison.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/comparison.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/comparison.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/comparison.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/comparison.html"
+        },
+        "og": {
+          "og:description": "Compara nuestra extensión de Gmail con el plugin oficial de Odoo: sin clave API, más de tu Odoo junto a cada correo, y funciona en Odoo self-hosted sin cambios de código.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Plugin de Gmail de Odoo para Odoo self-hosted — sin código, sin clave API",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/es/comparison.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Integración de Gmail con Odoo para Odoo self-hosted: sin clave API, sin código. Conéctate solo con la URL de tu Odoo.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Plugin de Gmail de Odoo para Odoo self-hosted — sin código, sin clave API"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://integrationnode.com/gmail-odoo/comparison.html#article",
+                "headline": "Odoo Gmail Integration Comparison: Chrome Extension vs Official Plugin",
+                "description": "Detailed comparison between Odoo Integration for Gmail Chrome extension and the official Odoo Gmail plugin. Compare speed, features, compatibility, and pricing.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/comparison.html"
+                },
+                "keywords": [
+                  "odoo gmail comparison",
+                  "odoo plugin vs extension",
+                  "odoo gmail integration review",
+                  "best odoo gmail tool"
+                ],
+                "articleSection": "Product Comparison",
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's the difference between this extension and the official Odoo Gmail Plugin?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Our extension is a Chrome extension that runs inside Gmail and connects to Odoo with your own Odoo session, so it needs no API key and no code on self-hosted Odoo. The official Odoo Gmail Plugin is a Google Workspace add-on built on Google Apps Script."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension work with self-hosted Odoo without code changes?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, unlike the official plugin which requires modifying your Odoo repository for self-hosted instances, our extension works with any Odoo instance (Odoo.sh or self-hosted) without any code modifications."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How do I switch from the official Odoo Gmail Plugin to this extension?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Switching takes less than 2 minutes: 1) Install the extension from Chrome Web Store, 2) Enter your Odoo URL — you're already signed in to Odoo, so no API key is needed, 3) Start using it. No data migration needed - your Odoo data stays exactly where it is."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does this extension have features the official plugin doesn't?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. The official plugin shows contacts, the first 5 opportunities, tasks and tickets, and logs emails. Our extension also brings quotations and confirmed sales orders, financial insights with outstanding and overdue amounts, messages in Odoo, related contacts by domain, multi-company support, real-time search with every record page by page, automatic logging of a thread's replies (private beta), and Odoo notifications organized inside Gmail. The one thing the official plugin has and we do not is IAP company enrichment."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Comparison",
+                    "item": "https://integrationnode.com/gmail-odoo/comparison.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "card",
+        "footer_cta"
+      ]
+    },
+    "fr": {
+      "head": {
+        "titulo": "Plugin Gmail d'Odoo pour Odoo auto-hébergé — sans code, sans clé API",
+        "descripcion": "L'alternative au plugin Gmail d'Odoo pour Odoo auto-hébergé et on-premise : sans clé API et sans modification de code. Connectez-vous avec la seule URL de votre Odoo.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/fr/comparison.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/comparison.html",
+          "en": "https://integrationnode.com/gmail-odoo/comparison.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/comparison.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/comparison.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/comparison.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/comparison.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/comparison.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/comparison.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/comparison.html"
+        },
+        "og": {
+          "og:description": "Comparez notre extension Gmail au plugin officiel d'Odoo : sans clé API, davantage de votre Odoo à côté de chaque e-mail, et elle fonctionne sur Odoo auto-hébergé sans modification de code.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Plugin Gmail d'Odoo pour Odoo auto-hébergé — sans code, sans clé API",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/fr/comparison.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Intégration Gmail-Odoo pour Odoo auto-hébergé : sans clé API, sans code. Connectez-vous avec la seule URL de votre Odoo.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Plugin Gmail d'Odoo pour Odoo auto-hébergé — sans code, sans clé API"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://integrationnode.com/gmail-odoo/fr/comparison.html#article",
+                "headline": "Comparatif Intégration Gmail Odoo : Extension Chrome vs Plugin Officiel",
+                "description": "Comparaison détaillée entre l'extension Chrome Odoo Integration for Gmail et le plugin officiel Odoo Gmail. Comparez vitesse, fonctionnalités, compatibilité et prix.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/fr/comparison.html"
+                },
+                "keywords": [
+                  "comparaison odoo gmail",
+                  "plugin vs extension odoo",
+                  "intégration odoo gmail avis",
+                  "meilleur outil odoo gmail"
+                ],
+                "articleSection": "Comparaison de produits",
+                "inLanguage": "fr"
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Quelle est la différence entre cette extension et le plugin officiel Odoo Gmail ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Notre extension est une extension Chrome qui fonctionne dans Gmail et se connecte à Odoo avec votre propre session Odoo : elle ne demande ni clé API ni code sur Odoo auto-hébergé. Le plugin officiel Odoo Gmail est un module complémentaire Google Workspace basé sur Google Apps Script."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "L'extension fonctionne-t-elle avec Odoo auto-hébergé sans modification de code ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Oui, contrairement au plugin officiel qui nécessite de modifier votre dépôt Odoo pour les instances auto-hébergées, notre extension fonctionne avec toute instance Odoo (Odoo.sh ou auto-hébergé) sans aucune modification de code."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Comment passer du plugin officiel Odoo Gmail à cette extension ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "La migration prend moins de 2 minutes : 1) Installez l'extension depuis le Chrome Web Store, 2) Entrez l'URL de votre Odoo — vous êtes déjà connecté à Odoo, aucune clé API n'est nécessaire, 3) Commencez à l'utiliser. Aucune migration de données nécessaire."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Cette extension a-t-elle des fonctionnalités que le plugin officiel n'a pas ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Oui. Le plugin officiel affiche les contacts, les 5 premières opportunités, tâches et tickets, et enregistre les emails. Notre extension ajoute les devis et les commandes de vente confirmées, des aperçus financiers avec les montants en cours et échus, les messages dans Odoo, les contacts liés par domaine, le support multi-entreprises, la recherche en temps réel avec tous les enregistrements page par page, l'enregistrement automatique des réponses d'un fil (bêta privée), et les notifications Odoo organisées dans Gmail. La seule chose que le plugin officiel a et que nous n'avons pas est l'enrichissement d'entreprise par IAP."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Accueil",
+                    "item": "https://integrationnode.com/gmail-odoo/fr/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Comparaison",
+                    "item": "https://integrationnode.com/gmail-odoo/fr/comparison.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "card",
+        "footer_cta"
+      ]
+    },
+    "it": {
+      "head": {
+        "titulo": "Plugin Gmail di Odoo per Odoo self-hosted — senza codice, senza chiave API",
+        "descripcion": "L'alternativa al plugin Gmail di Odoo per Odoo self-hosted e on-premise: senza chiave API e senza modifiche al codice. Connettiti con il solo URL del tuo Odoo.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/it/comparison.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/comparison.html",
+          "en": "https://integrationnode.com/gmail-odoo/comparison.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/comparison.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/comparison.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/comparison.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/comparison.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/comparison.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/comparison.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/comparison.html"
+        },
+        "og": {
+          "og:description": "Confronta la nostra estensione Gmail con il plugin ufficiale di Odoo: senza chiave API, più del tuo Odoo accanto a ogni email, e funziona su Odoo self-hosted senza modifiche al codice.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Plugin Gmail di Odoo per Odoo self-hosted — senza codice, senza chiave API",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/it/comparison.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Integrazione Gmail-Odoo per Odoo self-hosted: senza chiave API, senza codice. Connettiti con il solo URL del tuo Odoo.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Plugin Gmail di Odoo per Odoo self-hosted — senza codice, senza chiave API"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://integrationnode.com/gmail-odoo/comparison.html#article",
+                "headline": "Odoo Gmail Integration Comparison: Chrome Extension vs Official Plugin",
+                "description": "Detailed comparison between Odoo Integration for Gmail Chrome extension and the official Odoo Gmail plugin. Compare speed, features, compatibility, and pricing.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/comparison.html"
+                },
+                "keywords": [
+                  "odoo gmail comparison",
+                  "odoo plugin vs extension",
+                  "odoo gmail integration review",
+                  "best odoo gmail tool"
+                ],
+                "articleSection": "Product Comparison",
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's the difference between this extension and the official Odoo Gmail Plugin?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Our extension is a Chrome extension that runs inside Gmail and connects to Odoo with your own Odoo session, so it needs no API key and no code on self-hosted Odoo. The official Odoo Gmail Plugin is a Google Workspace add-on built on Google Apps Script."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension work with self-hosted Odoo without code changes?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, unlike the official plugin which requires modifying your Odoo repository for self-hosted instances, our extension works with any Odoo instance (Odoo.sh or self-hosted) without any code modifications."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How do I switch from the official Odoo Gmail Plugin to this extension?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Switching takes less than 2 minutes: 1) Install the extension from Chrome Web Store, 2) Enter your Odoo URL — you're already signed in to Odoo, so no API key is needed, 3) Start using it. No data migration needed - your Odoo data stays exactly where it is."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does this extension have features the official plugin doesn't?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. The official plugin shows contacts, the first 5 opportunities, tasks and tickets, and logs emails. Our extension also brings quotations and confirmed sales orders, financial insights with outstanding and overdue amounts, messages in Odoo, related contacts by domain, multi-company support, real-time search with every record page by page, automatic logging of a thread's replies (private beta), and Odoo notifications organized inside Gmail. The one thing the official plugin has and we do not is IAP company enrichment."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Comparison",
+                    "item": "https://integrationnode.com/gmail-odoo/comparison.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "card",
+        "footer_cta"
+      ]
+    },
+    "nl": {
+      "head": {
+        "titulo": "Odoo Gmail-plugin voor self-hosted Odoo — geen code, geen API-sleutel",
+        "descripcion": "Het alternatief voor de Odoo Gmail-plugin voor self-hosted en on-premise Odoo: geen API-sleutel en geen codewijzigingen. Verbind met alleen je Odoo-URL.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/nl/comparison.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/comparison.html",
+          "en": "https://integrationnode.com/gmail-odoo/comparison.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/comparison.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/comparison.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/comparison.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/comparison.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/comparison.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/comparison.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/comparison.html"
+        },
+        "og": {
+          "og:description": "Vergelijk onze Gmail-extensie met de officiële plugin van Odoo: geen API-sleutel, meer van je Odoo naast elke e-mail, en werkt op self-hosted Odoo zonder codewijzigingen.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Odoo Gmail-plugin voor self-hosted Odoo — geen code, geen API-sleutel",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/nl/comparison.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Gmail-Odoo-integratie voor self-hosted Odoo: geen API-sleutel, geen code. Verbind met alleen je Odoo-URL.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Odoo Gmail-plugin voor self-hosted Odoo — geen code, geen API-sleutel"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://integrationnode.com/gmail-odoo/comparison.html#article",
+                "headline": "Odoo Gmail Integration Comparison: Chrome Extension vs Official Plugin",
+                "description": "Detailed comparison between Odoo Integration for Gmail Chrome extension and the official Odoo Gmail plugin. Compare speed, features, compatibility, and pricing.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/comparison.html"
+                },
+                "keywords": [
+                  "odoo gmail comparison",
+                  "odoo plugin vs extension",
+                  "odoo gmail integration review",
+                  "best odoo gmail tool"
+                ],
+                "articleSection": "Product Comparison",
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's the difference between this extension and the official Odoo Gmail Plugin?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Our extension is a Chrome extension that runs inside Gmail and connects to Odoo with your own Odoo session, so it needs no API key and no code on self-hosted Odoo. The official Odoo Gmail Plugin is a Google Workspace add-on built on Google Apps Script."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension work with self-hosted Odoo without code changes?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, unlike the official plugin which requires modifying your Odoo repository for self-hosted instances, our extension works with any Odoo instance (Odoo.sh or self-hosted) without any code modifications."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How do I switch from the official Odoo Gmail Plugin to this extension?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Switching takes less than 2 minutes: 1) Install the extension from Chrome Web Store, 2) Enter your Odoo URL — you're already signed in to Odoo, so no API key is needed, 3) Start using it. No data migration needed - your Odoo data stays exactly where it is."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does this extension have features the official plugin doesn't?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. The official plugin shows contacts, the first 5 opportunities, tasks and tickets, and logs emails. Our extension also brings quotations and confirmed sales orders, financial insights with outstanding and overdue amounts, messages in Odoo, related contacts by domain, multi-company support, real-time search with every record page by page, automatic logging of a thread's replies (private beta), and Odoo notifications organized inside Gmail. The one thing the official plugin has and we do not is IAP company enrichment."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Comparison",
+                    "item": "https://integrationnode.com/gmail-odoo/comparison.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "card",
+        "footer_cta"
+      ]
+    },
+    "pl": {
+      "head": {
+        "titulo": "Wtyczka Gmail Odoo dla Odoo na własnym hostingu — bez kodu, bez klucza API",
+        "descripcion": "Alternatywa dla wtyczki Gmail Odoo dla Odoo na własnym hostingu i on-premise: bez klucza API i bez zmian w kodzie. Połącz się przy użyciu samego adresu URL Odoo.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pl/comparison.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/comparison.html",
+          "en": "https://integrationnode.com/gmail-odoo/comparison.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/comparison.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/comparison.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/comparison.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/comparison.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/comparison.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/comparison.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/comparison.html"
+        },
+        "og": {
+          "og:description": "Porównaj nasze rozszerzenie Gmail z oficjalną wtyczką Odoo: bez klucza API, więcej Twojego Odoo obok każdego e-maila i działa na Odoo na własnym hostingu bez zmian w kodzie.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Wtyczka Gmail Odoo dla Odoo na własnym hostingu — bez kodu, bez klucza API",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/pl/comparison.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Integracja Gmail-Odoo dla Odoo na własnym hostingu: bez klucza API, bez kodu. Połącz się przy użyciu samego adresu URL Odoo.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Wtyczka Gmail Odoo dla Odoo na własnym hostingu — bez kodu, bez klucza API"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://integrationnode.com/gmail-odoo/comparison.html#article",
+                "headline": "Odoo Gmail Integration Comparison: Chrome Extension vs Official Plugin",
+                "description": "Detailed comparison between Odoo Integration for Gmail Chrome extension and the official Odoo Gmail plugin. Compare speed, features, compatibility, and pricing.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/comparison.html"
+                },
+                "keywords": [
+                  "odoo gmail comparison",
+                  "odoo plugin vs extension",
+                  "odoo gmail integration review",
+                  "best odoo gmail tool"
+                ],
+                "articleSection": "Product Comparison",
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's the difference between this extension and the official Odoo Gmail Plugin?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Our extension is a Chrome extension that runs inside Gmail and connects to Odoo with your own Odoo session, so it needs no API key and no code on self-hosted Odoo. The official Odoo Gmail Plugin is a Google Workspace add-on built on Google Apps Script."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension work with self-hosted Odoo without code changes?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, unlike the official plugin which requires modifying your Odoo repository for self-hosted instances, our extension works with any Odoo instance (Odoo.sh or self-hosted) without any code modifications."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How do I switch from the official Odoo Gmail Plugin to this extension?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Switching takes less than 2 minutes: 1) Install the extension from Chrome Web Store, 2) Enter your Odoo URL — you're already signed in to Odoo, so no API key is needed, 3) Start using it. No data migration needed - your Odoo data stays exactly where it is."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does this extension have features the official plugin doesn't?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. The official plugin shows contacts, the first 5 opportunities, tasks and tickets, and logs emails. Our extension also brings quotations and confirmed sales orders, financial insights with outstanding and overdue amounts, messages in Odoo, related contacts by domain, multi-company support, real-time search with every record page by page, automatic logging of a thread's replies (private beta), and Odoo notifications organized inside Gmail. The one thing the official plugin has and we do not is IAP company enrichment."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Comparison",
+                    "item": "https://integrationnode.com/gmail-odoo/comparison.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "card",
+        "footer_cta"
+      ]
+    },
+    "pt": {
+      "head": {
+        "titulo": "Plugin Gmail do Odoo para Odoo self-hosted — sem código, sem chave API",
+        "descripcion": "A alternativa ao plugin Gmail do Odoo para Odoo self-hosted e on-premise: sem chave API e sem alterações de código. Conecte-se apenas com a URL do seu Odoo.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pt/comparison.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/comparison.html",
+          "en": "https://integrationnode.com/gmail-odoo/comparison.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/comparison.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/comparison.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/comparison.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/comparison.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/comparison.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/comparison.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/comparison.html"
+        },
+        "og": {
+          "og:description": "Compare a nossa extensão do Gmail com o plugin oficial do Odoo: sem chave API, mais do seu Odoo ao lado de cada e-mail, e funciona em Odoo self-hosted sem alterações de código.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Plugin Gmail do Odoo para Odoo self-hosted — sem código, sem chave API",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/pt/comparison.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Integração Gmail-Odoo para Odoo self-hosted: sem chave API, sem código. Conecte-se apenas com a URL do seu Odoo.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Plugin Gmail do Odoo para Odoo self-hosted — sem código, sem chave API"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://integrationnode.com/gmail-odoo/comparison.html#article",
+                "headline": "Odoo Gmail Integration Comparison: Chrome Extension vs Official Plugin",
+                "description": "Detailed comparison between Odoo Integration for Gmail Chrome extension and the official Odoo Gmail plugin. Compare speed, features, compatibility, and pricing.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/comparison.html"
+                },
+                "keywords": [
+                  "odoo gmail comparison",
+                  "odoo plugin vs extension",
+                  "odoo gmail integration review",
+                  "best odoo gmail tool"
+                ],
+                "articleSection": "Product Comparison",
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's the difference between this extension and the official Odoo Gmail Plugin?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Our extension is a Chrome extension that runs inside Gmail and connects to Odoo with your own Odoo session, so it needs no API key and no code on self-hosted Odoo. The official Odoo Gmail Plugin is a Google Workspace add-on built on Google Apps Script."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension work with self-hosted Odoo without code changes?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, unlike the official plugin which requires modifying your Odoo repository for self-hosted instances, our extension works with any Odoo instance (Odoo.sh or self-hosted) without any code modifications."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How do I switch from the official Odoo Gmail Plugin to this extension?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Switching takes less than 2 minutes: 1) Install the extension from Chrome Web Store, 2) Enter your Odoo URL — you're already signed in to Odoo, so no API key is needed, 3) Start using it. No data migration needed - your Odoo data stays exactly where it is."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does this extension have features the official plugin doesn't?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. The official plugin shows contacts, the first 5 opportunities, tasks and tickets, and logs emails. Our extension also brings quotations and confirmed sales orders, financial insights with outstanding and overdue amounts, messages in Odoo, related contacts by domain, multi-company support, real-time search with every record page by page, automatic logging of a thread's replies (private beta), and Odoo notifications organized inside Gmail. The one thing the official plugin has and we do not is IAP company enrichment."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Comparison",
+                    "item": "https://integrationnode.com/gmail-odoo/comparison.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "card",
+        "footer_cta"
+      ]
+    }
+  },
+  "instalarNuevos": [],
+  "cambiosBuscados": {}
+}

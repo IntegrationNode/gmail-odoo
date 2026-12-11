@@ -1,0 +1,343 @@
+{
+  "ruta": "changelog.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Versionshistorie - Odoo Integration für Gmail",
+        "descripcion": "Versionshistorie und Updates der Odoo Integration für Gmail-Erweiterung. Verfolgen Sie neue Funktionen, Verbesserungen und Fehlerbehebungen.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/de/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/gmail-odoo/changelog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Versionshistorie und Updates. Verfolgen Sie neue Funktionen, Verbesserungen und Fehlerbehebungen.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Versionshistorie - Odoo Integration für Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/de/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Versionshistorie und Updates. Verfolgen Sie neue Funktionen, Verbesserungen und Fehlerbehebungen.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Versionshistorie - Odoo Integration für Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "changelog_navbar",
+        "changelog_cta"
+      ]
+    },
+    "en": {
+      "head": {
+        "titulo": "Changelog - Odoo Integration for Gmail",
+        "descripcion": "Release history and updates for Odoo Integration for Gmail extension. Track new features, improvements, and bug fixes.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/gmail-odoo/changelog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Release history and updates. Track new features, improvements, and bug fixes.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Changelog - Odoo Integration for Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Release history and updates. Track new features, improvements, and bug fixes.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Changelog - Odoo Integration for Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "changelog_navbar",
+        "changelog_cta"
+      ]
+    },
+    "es": {
+      "head": {
+        "titulo": "Historial de Cambios - Integración de Odoo para Gmail",
+        "descripcion": "Historial de versiones y actualizaciones de la extensión Integración de Odoo para Gmail. Sigue las nuevas funciones, mejoras y correcciones.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/es/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/gmail-odoo/changelog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Historial de versiones y actualizaciones. Sigue las nuevas funciones, mejoras y correcciones.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Historial de Cambios - Integración de Odoo para Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/es/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Historial de versiones y actualizaciones. Sigue las nuevas funciones, mejoras y correcciones.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Historial de Cambios - Integración de Odoo para Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "changelog_navbar",
+        "changelog_cta"
+      ]
+    },
+    "fr": {
+      "head": {
+        "titulo": "Historique des versions - Intégration Odoo pour Gmail",
+        "descripcion": "Historique des versions et mises à jour de l'extension Intégration Odoo pour Gmail. Suivez les nouvelles fonctionnalités, améliorations et corrections.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/fr/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/gmail-odoo/changelog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Historique des versions et mises à jour. Suivez les nouvelles fonctionnalités, améliorations et corrections.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Historique des versions - Intégration Odoo pour Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/fr/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Historique des versions et mises à jour. Suivez les nouvelles fonctionnalités, améliorations et corrections.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Historique des versions - Intégration Odoo pour Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "changelog_navbar",
+        "changelog_cta"
+      ]
+    },
+    "it": {
+      "head": {
+        "titulo": "Changelog - Integrazione Odoo per Gmail",
+        "descripcion": "Cronologia rilasci e aggiornamenti per l'estensione Integrazione Odoo per Gmail. Segui nuove funzionalità, miglioramenti e correzioni bug.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/it/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/gmail-odoo/changelog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Cronologia rilasci e aggiornamenti. Segui nuove funzionalità, miglioramenti e correzioni bug.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Changelog - Integrazione Odoo per Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/it/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Cronologia rilasci e aggiornamenti. Segui nuove funzionalità, miglioramenti e correzioni bug.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Changelog - Integrazione Odoo per Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "changelog_navbar",
+        "changelog_cta"
+      ]
+    },
+    "nl": {
+      "head": {
+        "titulo": "Wijzigingslogboek - Odoo Integratie voor Gmail",
+        "descripcion": "Releasegeschiedenis en updates voor Odoo Integratie voor Gmail extensie. Volg nieuwe functies, verbeteringen en bugfixes.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/nl/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/gmail-odoo/changelog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Releasegeschiedenis en updates. Volg nieuwe functies, verbeteringen en bugfixes.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Wijzigingslogboek - Odoo Integratie voor Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/nl/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Releasegeschiedenis en updates. Volg nieuwe functies, verbeteringen en bugfixes.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Wijzigingslogboek - Odoo Integratie voor Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "changelog_navbar",
+        "changelog_cta"
+      ]
+    },
+    "pl": {
+      "head": {
+        "titulo": "Historia zmian - Integracja Odoo dla Gmail",
+        "descripcion": "Historia wydań i aktualizacji rozszerzenia Integracja Odoo dla Gmail. Śledź nowe funkcje, ulepszenia i poprawki błędów.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pl/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/gmail-odoo/changelog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Historia wydań i aktualizacji. Śledź nowe funkcje, ulepszenia i poprawki błędów.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Historia zmian - Integracja Odoo dla Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/pl/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Historia wydań i aktualizacji. Śledź nowe funkcje, ulepszenia i poprawki błędów.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Historia zmian - Integracja Odoo dla Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "changelog_navbar",
+        "changelog_cta"
+      ]
+    },
+    "pt": {
+      "head": {
+        "titulo": "Changelog - Integração Odoo para Gmail",
+        "descripcion": "Histórico de lançamentos e atualizações da extensão Integração Odoo para Gmail. Acompanhe novos recursos, melhorias e correções de bugs.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pt/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/gmail-odoo/changelog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Histórico de lançamentos e atualizações. Acompanhe novos recursos, melhorias e correções de bugs.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Changelog - Integração Odoo para Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/pt/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Histórico de lançamentos e atualizações. Acompanhe novos recursos, melhorias e correções de bugs.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Changelog - Integração Odoo para Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "changelog_navbar",
+        "changelog_cta"
+      ]
+    }
+  },
+  "instalarNuevos": [],
+  "cambiosBuscados": {}
+}

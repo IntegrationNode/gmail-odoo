@@ -1,0 +1,1327 @@
+{
+  "ruta": "pricing.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Preise - Odoo Integration für Gmail",
+        "descripcion": "Preise für Odoo Integration für Gmail - Kostenlose und PLUS-Pläne. Starten Sie kostenlos, upgraden Sie für erweiterte Suche und mehr.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/de/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/gmail-odoo/pricing.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "Kostenlose und PLUS-Pläne verfügbar. Starten Sie kostenlos, upgraden Sie für erweiterte Funktionen.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Preise - Odoo Integration für Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/de/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Kostenlose und PLUS-Pläne verfügbar. Starten Sie kostenlos, upgraden Sie für erweiterte Funktionen.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Preise - Odoo Integration für Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail",
+                "description": "Chrome extension for Gmail-Odoo CRM integration. View contacts, create opportunities, tasks, and tickets directly in Gmail.",
+                "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Free Plan",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "5 records per section, basic email logging, unlimited contacts"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support. Save 20% vs monthly."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Per seat per month, 3-4 seats: 19 USD; 15.20 USD from 5 seats and 13.68 USD from 10. Centralized billing and seat management. Minimum 3 seats."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's included in the free plan?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "The free plan includes viewing contacts and company info, creating opportunities, tasks and tickets, logging emails to Odoo, viewing up to 5 records per section, and smart contact detection."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "What additional features does PLUS offer?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "PLUS adds real-time search across all lists, every record in each section page by page (vs the first 5 in Free), multi-company support, financial insights for your contacts, customizable email quote depth, Contact/Company tabs, related contacts by domain, customizable sections, group records by stage, the other contacts in the thread, messages in Odoo (emails and notes), Odoo notifications organized in Gmail and automatic logging of Gmail threads (private beta)."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial for PLUS?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can try the PLUS features free for 14 days. The trial asks for a card; cancel before it ends and you won't be charged."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel my subscription anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can cancel your PLUS subscription at any time. You'll continue to have access until the end of your billing period, then your account will revert to the free plan."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do you offer team or enterprise pricing?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, the Team plan: every PLUS feature for each person, on a single invoice, with seat management. Per-seat volume pricing from 3 seats: 20% less from 5 seats and 28% less from 10."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "pricing_free",
+        "pricing_plus",
+        "pricing_cta_free",
+        "pricing_cta_plus"
+      ]
+    },
+    "en": {
+      "head": {
+        "titulo": "Pricing - Odoo Integration for Gmail",
+        "descripcion": "Odoo Integration for Gmail pricing - Free and PLUS plans. Start free, upgrade when you need advanced search, financial insights, and more.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/gmail-odoo/pricing.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "Free and PLUS plans available. Start free, upgrade when you need advanced features.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Pricing - Odoo Integration for Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Free and PLUS plans available. Start free, upgrade when you need advanced features.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Pricing - Odoo Integration for Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail",
+                "description": "Chrome extension for Gmail-Odoo CRM integration. View contacts, create opportunities, tasks, and tickets directly in Gmail.",
+                "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Free Plan",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "5 records per section, basic email logging, unlimited contacts"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support. Save 20% vs monthly."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Per seat per month, 3-4 seats: 19 USD; 15.20 USD from 5 seats and 13.68 USD from 10. Centralized billing and seat management. Minimum 3 seats."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's included in the free plan?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "The free plan includes viewing contacts and company info, creating opportunities, tasks and tickets, logging emails to Odoo, viewing up to 5 records per section, and smart contact detection."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "What additional features does PLUS offer?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "PLUS adds real-time search across all lists, every record in each section page by page (vs the first 5 in Free), multi-company support, financial insights for your contacts, customizable email quote depth, Contact/Company tabs, related contacts by domain, customizable sections, group records by stage, the other contacts in the thread, messages in Odoo (emails and notes), Odoo notifications organized in Gmail and automatic logging of Gmail threads (private beta)."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial for PLUS?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can try the PLUS features free for 14 days. The trial asks for a card; cancel before it ends and you won't be charged."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel my subscription anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can cancel your PLUS subscription at any time. You'll continue to have access until the end of your billing period, then your account will revert to the free plan."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do you offer team or enterprise pricing?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, the Team plan: every PLUS feature for each person, on a single invoice, with seat management. Per-seat volume pricing from 3 seats: 20% less from 5 seats and 28% less from 10."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "pricing_free",
+        "pricing_plus",
+        "pricing_cta_free",
+        "pricing_cta_plus"
+      ]
+    },
+    "es": {
+      "head": {
+        "titulo": "Precios - Integración de Odoo para Gmail",
+        "descripcion": "Precios de Integración de Odoo para Gmail - Planes Gratis y PLUS. Empieza gratis, actualiza cuando necesites búsqueda avanzada y más.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/es/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/gmail-odoo/pricing.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "Planes Gratis y PLUS disponibles. Empieza gratis, actualiza cuando necesites funciones avanzadas.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Precios - Integración de Odoo para Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/es/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Planes Gratis y PLUS disponibles. Empieza gratis, actualiza cuando necesites funciones avanzadas.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Precios - Integración de Odoo para Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail",
+                "description": "Chrome extension for Gmail-Odoo CRM integration. View contacts, create opportunities, tasks, and tickets directly in Gmail.",
+                "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Free Plan",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "5 records per section, basic email logging, unlimited contacts"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support. Save 20% vs monthly."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Per seat per month, 3-4 seats: 19 USD; 15.20 USD from 5 seats and 13.68 USD from 10. Centralized billing and seat management. Minimum 3 seats."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's included in the free plan?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "The free plan includes viewing contacts and company info, creating opportunities, tasks and tickets, logging emails to Odoo, viewing up to 5 records per section, and smart contact detection."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "What additional features does PLUS offer?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "PLUS adds real-time search across all lists, every record in each section page by page (vs the first 5 in Free), multi-company support, financial insights for your contacts, customizable email quote depth, Contact/Company tabs, related contacts by domain, customizable sections, group records by stage, the other contacts in the thread, messages in Odoo (emails and notes), Odoo notifications organized in Gmail and automatic logging of Gmail threads (private beta)."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial for PLUS?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can try the PLUS features free for 14 days. The trial asks for a card; cancel before it ends and you won't be charged."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel my subscription anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can cancel your PLUS subscription at any time. You'll continue to have access until the end of your billing period, then your account will revert to the free plan."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do you offer team or enterprise pricing?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, the Team plan: every PLUS feature for each person, on a single invoice, with seat management. Per-seat volume pricing from 3 seats: 20% less from 5 seats and 28% less from 10."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "pricing_free",
+        "pricing_plus",
+        "pricing_cta_free",
+        "pricing_cta_plus"
+      ]
+    },
+    "fr": {
+      "head": {
+        "titulo": "Tarifs - Intégration Odoo pour Gmail",
+        "descripcion": "Tarifs de l'intégration Odoo pour Gmail - Plans Gratuit et PLUS. Commencez gratuitement, passez à la version supérieure pour la recherche avancée et plus.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/fr/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/gmail-odoo/pricing.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "Plans Gratuit et PLUS disponibles. Commencez gratuitement, passez à la version supérieure pour les fonctionnalités avancées.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Tarifs - Intégration Odoo pour Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/fr/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Plans Gratuit et PLUS disponibles. Commencez gratuitement, passez à la version supérieure pour les fonctionnalités avancées.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Tarifs - Intégration Odoo pour Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail",
+                "description": "Chrome extension for Gmail-Odoo CRM integration. View contacts, create opportunities, tasks, and tickets directly in Gmail.",
+                "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Free Plan",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "5 records per section, basic email logging, unlimited contacts"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support. Save 20% vs monthly."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Per seat per month, 3-4 seats: 19 USD; 15.20 USD from 5 seats and 13.68 USD from 10. Centralized billing and seat management. Minimum 3 seats."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's included in the free plan?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "The free plan includes viewing contacts and company info, creating opportunities, tasks and tickets, logging emails to Odoo, viewing up to 5 records per section, and smart contact detection."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "What additional features does PLUS offer?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "PLUS adds real-time search across all lists, every record in each section page by page (vs the first 5 in Free), multi-company support, financial insights for your contacts, customizable email quote depth, Contact/Company tabs, related contacts by domain, customizable sections, group records by stage, the other contacts in the thread, messages in Odoo (emails and notes), Odoo notifications organized in Gmail and automatic logging of Gmail threads (private beta)."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial for PLUS?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can try the PLUS features free for 14 days. The trial asks for a card; cancel before it ends and you won't be charged."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel my subscription anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can cancel your PLUS subscription at any time. You'll continue to have access until the end of your billing period, then your account will revert to the free plan."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do you offer team or enterprise pricing?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, the Team plan: every PLUS feature for each person, on a single invoice, with seat management. Per-seat volume pricing from 3 seats: 20% less from 5 seats and 28% less from 10."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "pricing_free",
+        "pricing_plus",
+        "pricing_cta_free",
+        "pricing_cta_plus"
+      ]
+    },
+    "it": {
+      "head": {
+        "titulo": "Prezzi - Integrazione Odoo per Gmail",
+        "descripcion": "Prezzi Integrazione Odoo per Gmail - Piani Free e PLUS. Inizia gratis, aggiorna quando hai bisogno di ricerca avanzata, approfondimenti finanziari e altro.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/it/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/gmail-odoo/pricing.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "Piani Free e PLUS disponibili. Inizia gratis, aggiorna quando hai bisogno di funzionalità avanzate.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Prezzi - Integrazione Odoo per Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/it/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Piani Free e PLUS disponibili. Inizia gratis, aggiorna quando hai bisogno di funzionalità avanzate.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Prezzi - Integrazione Odoo per Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail",
+                "description": "Chrome extension for Gmail-Odoo CRM integration. View contacts, create opportunities, tasks, and tickets directly in Gmail.",
+                "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Free Plan",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "5 records per section, basic email logging, unlimited contacts"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support. Save 20% vs monthly."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Per seat per month, 3-4 seats: 19 USD; 15.20 USD from 5 seats and 13.68 USD from 10. Centralized billing and seat management. Minimum 3 seats."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's included in the free plan?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "The free plan includes viewing contacts and company info, creating opportunities, tasks and tickets, logging emails to Odoo, viewing up to 5 records per section, and smart contact detection."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "What additional features does PLUS offer?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "PLUS adds real-time search across all lists, every record in each section page by page (vs the first 5 in Free), multi-company support, financial insights for your contacts, customizable email quote depth, Contact/Company tabs, related contacts by domain, customizable sections, group records by stage, the other contacts in the thread, messages in Odoo (emails and notes), Odoo notifications organized in Gmail and automatic logging of Gmail threads (private beta)."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial for PLUS?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can try the PLUS features free for 14 days. The trial asks for a card; cancel before it ends and you won't be charged."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel my subscription anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can cancel your PLUS subscription at any time. You'll continue to have access until the end of your billing period, then your account will revert to the free plan."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do you offer team or enterprise pricing?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, the Team plan: every PLUS feature for each person, on a single invoice, with seat management. Per-seat volume pricing from 3 seats: 20% less from 5 seats and 28% less from 10."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "pricing_free",
+        "pricing_plus",
+        "pricing_cta_free",
+        "pricing_cta_plus"
+      ]
+    },
+    "nl": {
+      "head": {
+        "titulo": "Prijzen - Odoo Integratie voor Gmail",
+        "descripcion": "Odoo Integratie voor Gmail prijzen - Gratis en PLUS abonnementen. Begin gratis, upgrade wanneer u geavanceerd zoeken, financiële inzichten en meer nodig heeft.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/nl/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/gmail-odoo/pricing.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "Gratis en PLUS abonnementen beschikbaar. Begin gratis, upgrade wanneer u geavanceerde functies nodig heeft.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Prijzen - Odoo Integratie voor Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/nl/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Gratis en PLUS abonnementen beschikbaar. Begin gratis, upgrade wanneer u geavanceerde functies nodig heeft.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Prijzen - Odoo Integratie voor Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail",
+                "description": "Chrome extension for Gmail-Odoo CRM integration. View contacts, create opportunities, tasks, and tickets directly in Gmail.",
+                "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Free Plan",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "5 records per section, basic email logging, unlimited contacts"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support. Save 20% vs monthly."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Per seat per month, 3-4 seats: 19 USD; 15.20 USD from 5 seats and 13.68 USD from 10. Centralized billing and seat management. Minimum 3 seats."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's included in the free plan?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "The free plan includes viewing contacts and company info, creating opportunities, tasks and tickets, logging emails to Odoo, viewing up to 5 records per section, and smart contact detection."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "What additional features does PLUS offer?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "PLUS adds real-time search across all lists, every record in each section page by page (vs the first 5 in Free), multi-company support, financial insights for your contacts, customizable email quote depth, Contact/Company tabs, related contacts by domain, customizable sections, group records by stage, the other contacts in the thread, messages in Odoo (emails and notes), Odoo notifications organized in Gmail and automatic logging of Gmail threads (private beta)."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial for PLUS?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can try the PLUS features free for 14 days. The trial asks for a card; cancel before it ends and you won't be charged."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel my subscription anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can cancel your PLUS subscription at any time. You'll continue to have access until the end of your billing period, then your account will revert to the free plan."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do you offer team or enterprise pricing?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, the Team plan: every PLUS feature for each person, on a single invoice, with seat management. Per-seat volume pricing from 3 seats: 20% less from 5 seats and 28% less from 10."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "pricing_free",
+        "pricing_plus",
+        "pricing_cta_free",
+        "pricing_cta_plus"
+      ]
+    },
+    "pl": {
+      "head": {
+        "titulo": "Cennik - Integracja Odoo dla Gmail",
+        "descripcion": "Cennik Integracji Odoo dla Gmail - Plany Free i PLUS. Zacznij za darmo, ulepsz gdy potrzebujesz zaawansowanego wyszukiwania, informacji finansowych i więcej.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pl/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/gmail-odoo/pricing.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "Dostępne plany Free i PLUS. Zacznij za darmo, ulepsz gdy potrzebujesz zaawansowanych funkcji.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Cennik - Integracja Odoo dla Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/pl/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Dostępne plany Free i PLUS. Zacznij za darmo, ulepsz gdy potrzebujesz zaawansowanych funkcji.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Cennik - Integracja Odoo dla Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail",
+                "description": "Chrome extension for Gmail-Odoo CRM integration. View contacts, create opportunities, tasks, and tickets directly in Gmail.",
+                "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Free Plan",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "5 records per section, basic email logging, unlimited contacts"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support. Save 20% vs monthly."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Per seat per month, 3-4 seats: 19 USD; 15.20 USD from 5 seats and 13.68 USD from 10. Centralized billing and seat management. Minimum 3 seats."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's included in the free plan?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "The free plan includes viewing contacts and company info, creating opportunities, tasks and tickets, logging emails to Odoo, viewing up to 5 records per section, and smart contact detection."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "What additional features does PLUS offer?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "PLUS adds real-time search across all lists, every record in each section page by page (vs the first 5 in Free), multi-company support, financial insights for your contacts, customizable email quote depth, Contact/Company tabs, related contacts by domain, customizable sections, group records by stage, the other contacts in the thread, messages in Odoo (emails and notes), Odoo notifications organized in Gmail and automatic logging of Gmail threads (private beta)."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial for PLUS?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can try the PLUS features free for 14 days. The trial asks for a card; cancel before it ends and you won't be charged."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel my subscription anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can cancel your PLUS subscription at any time. You'll continue to have access until the end of your billing period, then your account will revert to the free plan."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do you offer team or enterprise pricing?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, the Team plan: every PLUS feature for each person, on a single invoice, with seat management. Per-seat volume pricing from 3 seats: 20% less from 5 seats and 28% less from 10."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "pricing_free",
+        "pricing_plus",
+        "pricing_cta_free",
+        "pricing_cta_plus"
+      ]
+    },
+    "pt": {
+      "head": {
+        "titulo": "Preços - Integração Odoo para Gmail",
+        "descripcion": "Preços da Integração Odoo para Gmail - Planos Free e PLUS. Comece grátis, atualize quando precisar de pesquisa avançada, insights financeiros e mais.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pt/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/gmail-odoo/pricing.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "Planos Free e PLUS disponíveis. Comece grátis, atualize quando precisar de recursos avançados.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Preços - Integração Odoo para Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/pt/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Planos Free e PLUS disponíveis. Comece grátis, atualize quando precisar de recursos avançados.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Preços - Integração Odoo para Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail",
+                "description": "Chrome extension for Gmail-Odoo CRM integration. View contacts, create opportunities, tasks, and tickets directly in Gmail.",
+                "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Free Plan",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "5 records per section, basic email logging, unlimited contacts"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "PLUS Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support. Save 20% vs monthly."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "priceValidUntil": "2027-12-31",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Per seat per month, 3-4 seats: 19 USD; 15.20 USD from 5 seats and 13.68 USD from 10. Centralized billing and seat management. Minimum 3 seats."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What's included in the free plan?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "The free plan includes viewing contacts and company info, creating opportunities, tasks and tickets, logging emails to Odoo, viewing up to 5 records per section, and smart contact detection."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "What additional features does PLUS offer?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "PLUS adds real-time search across all lists, every record in each section page by page (vs the first 5 in Free), multi-company support, financial insights for your contacts, customizable email quote depth, Contact/Company tabs, related contacts by domain, customizable sections, group records by stage, the other contacts in the thread, messages in Odoo (emails and notes), Odoo notifications organized in Gmail and automatic logging of Gmail threads (private beta)."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial for PLUS?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can try the PLUS features free for 14 days. The trial asks for a card; cancel before it ends and you won't be charged."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel my subscription anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, you can cancel your PLUS subscription at any time. You'll continue to have access until the end of your billing period, then your account will revert to the free plan."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do you offer team or enterprise pricing?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, the Team plan: every PLUS feature for each person, on a single invoice, with seat management. Per-seat volume pricing from 3 seats: 20% less from 5 seats and 28% less from 10."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "pricing_free",
+        "pricing_plus",
+        "pricing_cta_free",
+        "pricing_cta_plus"
+      ]
+    }
+  },
+  "instalarNuevos": [],
+  "cambiosBuscados": {}
+}

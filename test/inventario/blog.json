@@ -1,0 +1,343 @@
+{
+  "ruta": "blog.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Blog - Odoo Integration für Gmail",
+        "descripcion": "Tipps und Tutorials zur Integration von Odoo mit Gmail. Erfahren Sie Best Practices für E-Mail-Konfiguration, CRM-Integration und Produktivitäts-Workflows.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/de/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Erfahren Sie Best Practices für die Integration von Odoo mit Gmail. Tipps, Tutorials und Produktivitätsstrategien.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Blog - Odoo & Gmail Integrations-Tipps",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/de/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Tipps und Tutorials für Odoo-Gmail-Integration. Best Practices und Workflows.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Odoo & Gmail Integration"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "en": {
+      "head": {
+        "titulo": "Blog - Odoo Integration for Gmail",
+        "descripcion": "Tips and tutorials for integrating Odoo with Gmail. Learn best practices for email configuration, CRM integration, and productivity workflows.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Learn best practices for integrating Odoo with Gmail. Tips, tutorials, and productivity strategies.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Blog - Odoo & Gmail Integration Tips",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Tips and tutorials for Odoo-Gmail integration. Best practices and workflows.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Odoo & Gmail Integration"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "es": {
+      "head": {
+        "titulo": "Blog - Integración de Odoo para Gmail",
+        "descripcion": "Consejos y tutoriales para integrar Odoo con Gmail. Aprende las mejores prácticas para configuración de email, integración CRM y flujos de productividad.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/es/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Aprende las mejores prácticas para integrar Odoo con Gmail. Consejos, tutoriales y estrategias de productividad.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Blog - Consejos de Integración Odoo y Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/es/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Consejos y tutoriales para integración Odoo-Gmail. Mejores prácticas y flujos de trabajo.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Integración Odoo y Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "fr": {
+      "head": {
+        "titulo": "Blog - Intégration Odoo pour Gmail",
+        "descripcion": "Conseils et tutoriels pour intégrer Odoo avec Gmail. Découvrez les meilleures pratiques pour la configuration des emails, l'intégration CRM et les workflows de productivité.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/fr/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Découvrez les meilleures pratiques pour intégrer Odoo avec Gmail. Conseils, tutoriels et stratégies de productivité.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Blog - Conseils d'Intégration Odoo et Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/fr/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Conseils et tutoriels pour l'intégration Odoo-Gmail. Meilleures pratiques et workflows.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Intégration Odoo et Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "it": {
+      "head": {
+        "titulo": "Blog - Integrazione Odoo per Gmail",
+        "descripcion": "Consigli e tutorial per integrare Odoo con Gmail. Scopri le migliori pratiche per la configurazione email, integrazione CRM e workflow di produttività.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/it/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Scopri le migliori pratiche per integrare Odoo con Gmail. Consigli, tutorial e strategie di produttività.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Blog - Consigli per l'Integrazione Odoo e Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/it/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Consigli e tutorial per l'integrazione Odoo-Gmail. Migliori pratiche e workflow.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Integrazione Odoo e Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "nl": {
+      "head": {
+        "titulo": "Blog - Odoo Integratie voor Gmail",
+        "descripcion": "Tips en tutorials voor het integreren van Odoo met Gmail. Leer best practices voor e-mailconfiguratie, CRM-integratie en productiviteitsworkflows.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/nl/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Leer best practices voor het integreren van Odoo met Gmail. Tips, tutorials en productiviteitsstrategieën.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Blog - Odoo & Gmail Integratietips",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/nl/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Tips en tutorials voor Odoo-Gmail integratie. Best practices en workflows.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Odoo & Gmail Integratie"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "pl": {
+      "head": {
+        "titulo": "Blog - Integracja Odoo dla Gmail",
+        "descripcion": "Porady i poradniki dotyczące integracji Odoo z Gmail. Poznaj najlepsze praktyki konfiguracji e-maili, integracji CRM i przepływów pracy zwiększających produktywność.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pl/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Poznaj najlepsze praktyki integracji Odoo z Gmail. Porady, poradniki i strategie produktywności.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Blog - Porady dotyczące integracji Odoo i Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/pl/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Porady i poradniki dotyczące integracji Odoo-Gmail. Najlepsze praktyki i przepływy pracy.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Integracja Odoo i Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "pt": {
+      "head": {
+        "titulo": "Blog - Integração Odoo para Gmail",
+        "descripcion": "Dicas e tutoriais para integrar Odoo com Gmail. Aprenda as melhores práticas para configuração de email, integração CRM e workflows de produtividade.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pt/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Aprenda as melhores práticas para integrar Odoo com Gmail. Dicas, tutoriais e estratégias de produtividade.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Blog - Dicas de Integração Odoo e Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/pt/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Dicas e tutoriais para integração Odoo-Gmail. Melhores práticas e workflows.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Integração Odoo e Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    }
+  },
+  "instalarNuevos": [],
+  "cambiosBuscados": {}
+}

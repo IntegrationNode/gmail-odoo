@@ -1,0 +1,831 @@
+{
+  "ruta": "team.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Team-Tarif - Odoo-Integration für Gmail",
+        "descripcion": "Plus für Ihr ganzes Team mit einer Rechnung, und Sie entscheiden, wer Zugriff hat. Preis pro Platz ab 3 Personen, 14 Tage kostenlos testen.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/de/team.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/team.html",
+          "en": "https://integrationnode.com/gmail-odoo/team.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/team.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/team.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/team.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/team.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/team.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/team.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/team.html"
+        },
+        "og": {
+          "og:description": "Plus für Ihr ganzes Team mit einer Rechnung, und Sie entscheiden, wer Zugriff hat. Preis pro Platz ab 3 Personen, 14 Tage kostenlos testen.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Team-Tarif - Odoo-Integration für Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/de/team.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Plus für Ihr ganzes Team mit einer Rechnung, und Sie entscheiden, wer Zugriff hat. Preis pro Platz ab 3 Personen, 14 Tage kostenlos testen.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Team-Tarif - Odoo-Integration für Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail · Team",
+                "description": "Plus for the whole team on a single invoice, with per-seat volume pricing. Minimum 3 seats; 20% less from 5 seats and 28% less from 10.",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per month, 3-4 seats. 15.20 USD from 5 seats and 13.68 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per year, 3-4 seats. 145.92 USD from 5 seats and 131.33 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Team",
+                    "item": "https://integrationnode.com/gmail-odoo/team.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "team_page",
+        "team_page"
+      ]
+    },
+    "en": {
+      "head": {
+        "titulo": "Team plan - Odoo Integration for Gmail",
+        "descripcion": "Plus for your whole team on a single invoice, and you decide who has access. Per-seat pricing from 3 people, with a 14-day free trial.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/team.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/team.html",
+          "en": "https://integrationnode.com/gmail-odoo/team.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/team.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/team.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/team.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/team.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/team.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/team.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/team.html"
+        },
+        "og": {
+          "og:description": "Plus for your whole team on a single invoice, and you decide who has access. Per-seat pricing from 3 people, with a 14-day free trial.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Team plan - Odoo Integration for Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/team.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Plus for your whole team on a single invoice, and you decide who has access. Per-seat pricing from 3 people, with a 14-day free trial.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Team plan - Odoo Integration for Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail · Team",
+                "description": "Plus for the whole team on a single invoice, with per-seat volume pricing. Minimum 3 seats; 20% less from 5 seats and 28% less from 10.",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per month, 3-4 seats. 15.20 USD from 5 seats and 13.68 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per year, 3-4 seats. 145.92 USD from 5 seats and 131.33 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Team",
+                    "item": "https://integrationnode.com/gmail-odoo/team.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "team_page",
+        "team_page"
+      ]
+    },
+    "es": {
+      "head": {
+        "titulo": "Plan de equipo - Integración de Odoo para Gmail",
+        "descripcion": "Plus para todo tu equipo con una sola factura: tú decides quién tiene acceso. Precio por asiento desde 3 personas y 14 días de prueba gratis.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/es/team.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/team.html",
+          "en": "https://integrationnode.com/gmail-odoo/team.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/team.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/team.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/team.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/team.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/team.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/team.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/team.html"
+        },
+        "og": {
+          "og:description": "Plus para todo tu equipo con una sola factura: tú decides quién tiene acceso. Precio por asiento desde 3 personas y 14 días de prueba gratis.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Plan de equipo - Integración de Odoo para Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/es/team.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Plus para todo tu equipo con una sola factura: tú decides quién tiene acceso. Precio por asiento desde 3 personas y 14 días de prueba gratis.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Plan de equipo - Integración de Odoo para Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail · Team",
+                "description": "Plus for the whole team on a single invoice, with per-seat volume pricing. Minimum 3 seats; 20% less from 5 seats and 28% less from 10.",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per month, 3-4 seats. 15.20 USD from 5 seats and 13.68 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per year, 3-4 seats. 145.92 USD from 5 seats and 131.33 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Team",
+                    "item": "https://integrationnode.com/gmail-odoo/team.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "team_page",
+        "team_page"
+      ]
+    },
+    "fr": {
+      "head": {
+        "titulo": "Offre équipe - Intégration Odoo pour Gmail",
+        "descripcion": "Plus pour toute votre équipe sur une seule facture, et vous décidez qui a accès. Prix par siège dès 3 personnes et 14 jours d’essai gratuit.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/fr/team.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/team.html",
+          "en": "https://integrationnode.com/gmail-odoo/team.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/team.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/team.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/team.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/team.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/team.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/team.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/team.html"
+        },
+        "og": {
+          "og:description": "Plus pour toute votre équipe sur une seule facture, et vous décidez qui a accès. Prix par siège dès 3 personnes et 14 jours d’essai gratuit.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Offre équipe - Intégration Odoo pour Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/fr/team.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Plus pour toute votre équipe sur une seule facture, et vous décidez qui a accès. Prix par siège dès 3 personnes et 14 jours d’essai gratuit.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Offre équipe - Intégration Odoo pour Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail · Team",
+                "description": "Plus for the whole team on a single invoice, with per-seat volume pricing. Minimum 3 seats; 20% less from 5 seats and 28% less from 10.",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per month, 3-4 seats. 15.20 USD from 5 seats and 13.68 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per year, 3-4 seats. 145.92 USD from 5 seats and 131.33 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Team",
+                    "item": "https://integrationnode.com/gmail-odoo/team.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "team_page",
+        "team_page"
+      ]
+    },
+    "it": {
+      "head": {
+        "titulo": "Piano team - Integrazione Odoo per Gmail",
+        "descripcion": "Plus per tutto il team con un’unica fattura, e decidi tu chi ha accesso. Prezzo per posto da 3 persone e 14 giorni di prova gratuita.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/it/team.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/team.html",
+          "en": "https://integrationnode.com/gmail-odoo/team.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/team.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/team.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/team.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/team.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/team.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/team.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/team.html"
+        },
+        "og": {
+          "og:description": "Plus per tutto il team con un’unica fattura, e decidi tu chi ha accesso. Prezzo per posto da 3 persone e 14 giorni di prova gratuita.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Piano team - Integrazione Odoo per Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/it/team.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Plus per tutto il team con un’unica fattura, e decidi tu chi ha accesso. Prezzo per posto da 3 persone e 14 giorni di prova gratuita.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Piano team - Integrazione Odoo per Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail · Team",
+                "description": "Plus for the whole team on a single invoice, with per-seat volume pricing. Minimum 3 seats; 20% less from 5 seats and 28% less from 10.",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per month, 3-4 seats. 15.20 USD from 5 seats and 13.68 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per year, 3-4 seats. 145.92 USD from 5 seats and 131.33 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Team",
+                    "item": "https://integrationnode.com/gmail-odoo/team.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "team_page",
+        "team_page"
+      ]
+    },
+    "nl": {
+      "head": {
+        "titulo": "Teamabonnement - Odoo-integratie voor Gmail",
+        "descripcion": "Plus voor uw hele team op één factuur, en u bepaalt wie toegang heeft. Prijs per plek vanaf 3 personen, 14 dagen gratis proberen.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/nl/team.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/team.html",
+          "en": "https://integrationnode.com/gmail-odoo/team.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/team.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/team.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/team.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/team.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/team.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/team.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/team.html"
+        },
+        "og": {
+          "og:description": "Plus voor uw hele team op één factuur, en u bepaalt wie toegang heeft. Prijs per plek vanaf 3 personen, 14 dagen gratis proberen.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Teamabonnement - Odoo-integratie voor Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/nl/team.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Plus voor uw hele team op één factuur, en u bepaalt wie toegang heeft. Prijs per plek vanaf 3 personen, 14 dagen gratis proberen.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Teamabonnement - Odoo-integratie voor Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail · Team",
+                "description": "Plus for the whole team on a single invoice, with per-seat volume pricing. Minimum 3 seats; 20% less from 5 seats and 28% less from 10.",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per month, 3-4 seats. 15.20 USD from 5 seats and 13.68 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per year, 3-4 seats. 145.92 USD from 5 seats and 131.33 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Team",
+                    "item": "https://integrationnode.com/gmail-odoo/team.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "team_page",
+        "team_page"
+      ]
+    },
+    "pl": {
+      "head": {
+        "titulo": "Plan zespołowy - Integracja Odoo dla Gmaila",
+        "descripcion": "Plus dla całego zespołu na jednej fakturze, a Ty decydujesz, kto ma dostęp. Cena za miejsce od 3 osób i 14 dni próby za darmo.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pl/team.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/team.html",
+          "en": "https://integrationnode.com/gmail-odoo/team.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/team.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/team.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/team.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/team.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/team.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/team.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/team.html"
+        },
+        "og": {
+          "og:description": "Plus dla całego zespołu na jednej fakturze, a Ty decydujesz, kto ma dostęp. Cena za miejsce od 3 osób i 14 dni próby za darmo.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Plan zespołowy - Integracja Odoo dla Gmaila",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/pl/team.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Plus dla całego zespołu na jednej fakturze, a Ty decydujesz, kto ma dostęp. Cena za miejsce od 3 osób i 14 dni próby za darmo.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Plan zespołowy - Integracja Odoo dla Gmaila"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail · Team",
+                "description": "Plus for the whole team on a single invoice, with per-seat volume pricing. Minimum 3 seats; 20% less from 5 seats and 28% less from 10.",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per month, 3-4 seats. 15.20 USD from 5 seats and 13.68 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per year, 3-4 seats. 145.92 USD from 5 seats and 131.33 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Team",
+                    "item": "https://integrationnode.com/gmail-odoo/team.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "team_page",
+        "team_page"
+      ]
+    },
+    "pt": {
+      "head": {
+        "titulo": "Plano de equipe - Integração Odoo para Gmail",
+        "descripcion": "Plus para toda a sua equipe em uma só fatura, e você decide quem tem acesso. Preço por assento a partir de 3 pessoas e 14 dias de teste grátis.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pt/team.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/team.html",
+          "en": "https://integrationnode.com/gmail-odoo/team.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/team.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/team.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/team.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/team.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/team.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/team.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/team.html"
+        },
+        "og": {
+          "og:description": "Plus para toda a sua equipe em uma só fatura, e você decide quem tem acesso. Preço por assento a partir de 3 pessoas e 14 dias de teste grátis.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Plano de equipe - Integração Odoo para Gmail",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/gmail-odoo/pt/team.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Plus para toda a sua equipe em uma só fatura, e você decide quem tem acesso. Preço por assento a partir de 3 pessoas e 14 dias de teste grátis.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Plano de equipe - Integração Odoo para Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo Integration for Gmail · Team",
+                "description": "Plus for the whole team on a single invoice, with per-seat volume pricing. Minimum 3 seats; 20% less from 5 seats and 28% less from 10.",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "Team Monthly",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per month, 3-4 seats. 15.20 USD from 5 seats and 13.68 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Team Yearly",
+                    "price": "182.40",
+                    "priceCurrency": "USD",
+                    "priceValidUntil": "2027-12-31",
+                    "description": "Per seat per year, 3-4 seats. 145.92 USD from 5 seats and 131.33 USD from 10.",
+                    "url": "https://integrationnode.com/gmail-odoo/team.html",
+                    "availability": "https://schema.org/InStock"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/gmail-odoo/pricing.html"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Team",
+                    "item": "https://integrationnode.com/gmail-odoo/team.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "pricing_navbar",
+        "team_page",
+        "team_page"
+      ]
+    }
+  },
+  "instalarNuevos": [],
+  "cambiosBuscados": {}
+}

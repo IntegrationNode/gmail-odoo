@@ -1,0 +1,1039 @@
+{
+  "ruta": "user-guide.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Benutzerhandbuch - Odoo Integration für Gmail",
+        "descripcion": "Vollständiges Benutzerhandbuch für Odoo Integration für Gmail - Erfahren Sie, wie Sie alle Funktionen installieren, konfigurieren und nutzen, einschließlich E-Mail-Protokollierung, CRM-Chancen, Aufgaben und Tickets.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/de/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/gmail-odoo/user-guide.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Vollständige Anleitung zur Installation, Konfiguration und Nutzung von Odoo Integration für Gmail. E-Mail-Protokollierung, CRM, Aufgaben und mehr.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Benutzerhandbuch - Odoo Integration für Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/de/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Vollständige Anleitung zur Installation, Konfiguration und Nutzung von Odoo Integration für Gmail.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Benutzerhandbuch - Odoo Integration für Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/gmail-odoo/user-guide.html#article",
+                "headline": "Odoo Integration for Gmail - Complete User Guide",
+                "description": "Step-by-step guide to install, configure, and use Odoo Integration for Gmail. Learn about email logging, CRM features, tasks, tickets, and troubleshooting.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo gmail setup",
+                  "odoo gmail configuration",
+                  "odoo gmail tutorial",
+                  "odoo extension guide"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to Set Up Odoo Integration for Gmail",
+                "description": "Quick setup guide for the Odoo Gmail Chrome extension",
+                "totalTime": "PT2M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install Extension",
+                    "text": "Visit Chrome Web Store and click 'Add to Chrome' to install Odoo Integration for Gmail.",
+                    "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Enter Odoo URL",
+                    "text": "Open Gmail, click the extension icon, and enter your Odoo instance URL (e.g., https://yourcompany.odoo.com)."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension connects using your active Odoo session."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Connect",
+                    "text": "Click Connect and the extension verifies your active session — no API key required. You're ready to use Odoo from Gmail!"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "userguide_navbar"
+      ]
+    },
+    "en": {
+      "head": {
+        "titulo": "User Guide - Odoo Integration for Gmail",
+        "descripcion": "Complete user guide for Odoo Integration for Gmail - Learn how to install, configure, and use all features including email logging, CRM opportunities, tasks, and tickets.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/gmail-odoo/user-guide.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Complete guide to install, configure, and use Odoo Integration for Gmail. Learn about email logging, CRM, tasks, and more.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "User Guide - Odoo Integration for Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Complete guide to install, configure, and use Odoo Integration for Gmail.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "User Guide - Odoo Integration for Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/gmail-odoo/user-guide.html#article",
+                "headline": "Odoo Integration for Gmail - Complete User Guide",
+                "description": "Step-by-step guide to install, configure, and use Odoo Integration for Gmail. Learn about email logging, CRM features, tasks, tickets, and troubleshooting.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo gmail setup",
+                  "odoo gmail configuration",
+                  "odoo gmail tutorial",
+                  "odoo extension guide"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to Set Up Odoo Integration for Gmail",
+                "description": "Quick setup guide for the Odoo Gmail Chrome extension",
+                "totalTime": "PT2M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install Extension",
+                    "text": "Visit Chrome Web Store and click 'Add to Chrome' to install Odoo Integration for Gmail.",
+                    "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Enter Odoo URL",
+                    "text": "Open Gmail, click the extension icon, and enter your Odoo instance URL (e.g., https://yourcompany.odoo.com)."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension connects using your active Odoo session."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Connect",
+                    "text": "Click Connect and the extension verifies your active session — no API key required. You're ready to use Odoo from Gmail!"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "userguide_navbar"
+      ]
+    },
+    "es": {
+      "head": {
+        "titulo": "Guía de Usuario - Integración de Odoo para Gmail",
+        "descripcion": "Guía completa de Integración de Odoo para Gmail - Aprende a instalar, configurar y usar todas las funciones incluyendo registro de emails, oportunidades CRM, tareas y tickets.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/es/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/gmail-odoo/user-guide.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Guía completa para instalar, configurar y usar Integración de Odoo para Gmail. Aprende sobre registro de emails, CRM, tareas y más.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Guía de Usuario - Integración de Odoo para Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/es/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guía completa para instalar, configurar y usar Integración de Odoo para Gmail.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Guía de Usuario - Integración de Odoo para Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/gmail-odoo/user-guide.html#article",
+                "headline": "Odoo Integration for Gmail - Complete User Guide",
+                "description": "Step-by-step guide to install, configure, and use Odoo Integration for Gmail. Learn about email logging, CRM features, tasks, tickets, and troubleshooting.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo gmail setup",
+                  "odoo gmail configuration",
+                  "odoo gmail tutorial",
+                  "odoo extension guide"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to Set Up Odoo Integration for Gmail",
+                "description": "Quick setup guide for the Odoo Gmail Chrome extension",
+                "totalTime": "PT2M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install Extension",
+                    "text": "Visit Chrome Web Store and click 'Add to Chrome' to install Odoo Integration for Gmail.",
+                    "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Enter Odoo URL",
+                    "text": "Open Gmail, click the extension icon, and enter your Odoo instance URL (e.g., https://yourcompany.odoo.com)."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension connects using your active Odoo session."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Connect",
+                    "text": "Click Connect and the extension verifies your active session — no API key required. You're ready to use Odoo from Gmail!"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "userguide_navbar"
+      ]
+    },
+    "fr": {
+      "head": {
+        "titulo": "Guide d'utilisation - Intégration Odoo pour Gmail",
+        "descripcion": "Guide complet pour l'intégration Odoo pour Gmail - Apprenez à installer, configurer et utiliser toutes les fonctionnalités, y compris l'enregistrement d'emails, les opportunités CRM, les tâches et les tickets.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/gmail-odoo/user-guide.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Guide complet pour installer, configurer et utiliser l'intégration Odoo pour Gmail. Découvrez l'enregistrement d'emails, le CRM, les tâches et plus.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Guide d'utilisation - Intégration Odoo pour Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/fr/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guide complet pour installer, configurer et utiliser l'intégration Odoo pour Gmail.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Guide d'utilisation - Intégration Odoo pour Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/gmail-odoo/user-guide.html#article",
+                "headline": "Odoo Integration for Gmail - Complete User Guide",
+                "description": "Step-by-step guide to install, configure, and use Odoo Integration for Gmail. Learn about email logging, CRM features, tasks, tickets, and troubleshooting.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo gmail setup",
+                  "odoo gmail configuration",
+                  "odoo gmail tutorial",
+                  "odoo extension guide"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to Set Up Odoo Integration for Gmail",
+                "description": "Quick setup guide for the Odoo Gmail Chrome extension",
+                "totalTime": "PT2M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install Extension",
+                    "text": "Visit Chrome Web Store and click 'Add to Chrome' to install Odoo Integration for Gmail.",
+                    "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Enter Odoo URL",
+                    "text": "Open Gmail, click the extension icon, and enter your Odoo instance URL (e.g., https://yourcompany.odoo.com)."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension connects using your active Odoo session."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Connect",
+                    "text": "Click Connect and the extension verifies your active session — no API key required. You're ready to use Odoo from Gmail!"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "userguide_navbar"
+      ]
+    },
+    "it": {
+      "head": {
+        "titulo": "Guida Utente - Integrazione Odoo per Gmail",
+        "descripcion": "Guida utente completa per Integrazione Odoo per Gmail - Scopri come installare, configurare e utilizzare tutte le funzionalità incluso il logging email, opportunità CRM, attività e ticket.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/it/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/gmail-odoo/user-guide.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Guida completa per installare, configurare e utilizzare Integrazione Odoo per Gmail. Scopri il logging email, CRM, attività e altro.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Guida Utente - Integrazione Odoo per Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/it/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guida completa per installare, configurare e utilizzare Integrazione Odoo per Gmail.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Guida Utente - Integrazione Odoo per Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/gmail-odoo/user-guide.html#article",
+                "headline": "Odoo Integration for Gmail - Complete User Guide",
+                "description": "Step-by-step guide to install, configure, and use Odoo Integration for Gmail. Learn about email logging, CRM features, tasks, tickets, and troubleshooting.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo gmail setup",
+                  "odoo gmail configuration",
+                  "odoo gmail tutorial",
+                  "odoo extension guide"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to Set Up Odoo Integration for Gmail",
+                "description": "Quick setup guide for the Odoo Gmail Chrome extension",
+                "totalTime": "PT2M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install Extension",
+                    "text": "Visit Chrome Web Store and click 'Add to Chrome' to install Odoo Integration for Gmail.",
+                    "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Enter Odoo URL",
+                    "text": "Open Gmail, click the extension icon, and enter your Odoo instance URL (e.g., https://yourcompany.odoo.com)."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension connects using your active Odoo session."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Connect",
+                    "text": "Click Connect and the extension verifies your active session — no API key required. You're ready to use Odoo from Gmail!"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "userguide_navbar"
+      ]
+    },
+    "nl": {
+      "head": {
+        "titulo": "Gebruikershandleiding - Odoo Integratie voor Gmail",
+        "descripcion": "Volledige gebruikershandleiding voor Odoo Integratie voor Gmail - Leer hoe u alle functies installeert, configureert en gebruikt, inclusief e-mail loggen, CRM-kansen, taken en tickets.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/gmail-odoo/user-guide.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Volledige handleiding om Odoo Integratie voor Gmail te installeren, configureren en gebruiken. Leer over e-mail loggen, CRM, taken en meer.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Gebruikershandleiding - Odoo Integratie voor Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/nl/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Volledige handleiding om Odoo Integratie voor Gmail te installeren, configureren en gebruiken.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Gebruikershandleiding - Odoo Integratie voor Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/gmail-odoo/user-guide.html#article",
+                "headline": "Odoo Integration for Gmail - Complete User Guide",
+                "description": "Step-by-step guide to install, configure, and use Odoo Integration for Gmail. Learn about email logging, CRM features, tasks, tickets, and troubleshooting.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo gmail setup",
+                  "odoo gmail configuration",
+                  "odoo gmail tutorial",
+                  "odoo extension guide"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to Set Up Odoo Integration for Gmail",
+                "description": "Quick setup guide for the Odoo Gmail Chrome extension",
+                "totalTime": "PT2M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install Extension",
+                    "text": "Visit Chrome Web Store and click 'Add to Chrome' to install Odoo Integration for Gmail.",
+                    "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Enter Odoo URL",
+                    "text": "Open Gmail, click the extension icon, and enter your Odoo instance URL (e.g., https://yourcompany.odoo.com)."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension connects using your active Odoo session."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Connect",
+                    "text": "Click Connect and the extension verifies your active session — no API key required. You're ready to use Odoo from Gmail!"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "userguide_navbar"
+      ]
+    },
+    "pl": {
+      "head": {
+        "titulo": "Przewodnik użytkownika - Integracja Odoo dla Gmail",
+        "descripcion": "Kompletny przewodnik użytkownika Integracji Odoo dla Gmail - Dowiedz się jak zainstalować, skonfigurować i używać wszystkich funkcji w tym logowania e-maili, szans sprzedaży CRM, zadań i zgłoszeń.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/gmail-odoo/user-guide.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Kompletny przewodnik instalacji, konfiguracji i używania Integracji Odoo dla Gmail. Dowiedz się o logowaniu e-maili, CRM, zadaniach i więcej.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Przewodnik użytkownika - Integracja Odoo dla Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/pl/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Kompletny przewodnik instalacji, konfiguracji i używania Integracji Odoo dla Gmail.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Przewodnik użytkownika - Integracja Odoo dla Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/gmail-odoo/user-guide.html#article",
+                "headline": "Odoo Integration for Gmail - Complete User Guide",
+                "description": "Step-by-step guide to install, configure, and use Odoo Integration for Gmail. Learn about email logging, CRM features, tasks, tickets, and troubleshooting.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo gmail setup",
+                  "odoo gmail configuration",
+                  "odoo gmail tutorial",
+                  "odoo extension guide"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to Set Up Odoo Integration for Gmail",
+                "description": "Quick setup guide for the Odoo Gmail Chrome extension",
+                "totalTime": "PT2M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install Extension",
+                    "text": "Visit Chrome Web Store and click 'Add to Chrome' to install Odoo Integration for Gmail.",
+                    "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Enter Odoo URL",
+                    "text": "Open Gmail, click the extension icon, and enter your Odoo instance URL (e.g., https://yourcompany.odoo.com)."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension connects using your active Odoo session."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Connect",
+                    "text": "Click Connect and the extension verifies your active session — no API key required. You're ready to use Odoo from Gmail!"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "userguide_navbar"
+      ]
+    },
+    "pt": {
+      "head": {
+        "titulo": "Guia do Usuário - Integração Odoo para Gmail",
+        "descripcion": "Guia completo do usuário para Integração Odoo para Gmail - Aprenda como instalar, configurar e usar todos os recursos incluindo registro de e-mail, oportunidades CRM, tarefas e tickets.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/gmail-odoo/user-guide.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Guia completo para instalar, configurar e usar Integração Odoo para Gmail. Aprenda sobre registro de e-mail, CRM, tarefas e mais.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Guia do Usuário - Integração Odoo para Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/pt/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guia completo para instalar, configurar e usar Integração Odoo para Gmail.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Guia do Usuário - Integração Odoo para Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/gmail-odoo/user-guide.html#article",
+                "headline": "Odoo Integration for Gmail - Complete User Guide",
+                "description": "Step-by-step guide to install, configure, and use Odoo Integration for Gmail. Learn about email logging, CRM features, tasks, tickets, and troubleshooting.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-08-23T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/gmail-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo gmail setup",
+                  "odoo gmail configuration",
+                  "odoo gmail tutorial",
+                  "odoo extension guide"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to Set Up Odoo Integration for Gmail",
+                "description": "Quick setup guide for the Odoo Gmail Chrome extension",
+                "totalTime": "PT2M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install Extension",
+                    "text": "Visit Chrome Web Store and click 'Add to Chrome' to install Odoo Integration for Gmail.",
+                    "url": "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Enter Odoo URL",
+                    "text": "Open Gmail, click the extension icon, and enter your Odoo instance URL (e.g., https://yourcompany.odoo.com)."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension connects using your active Odoo session."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Connect",
+                    "text": "Click Connect and the extension verifies your active session — no API key required. You're ready to use Odoo from Gmail!"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/gmail-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/gmail-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "userguide_navbar"
+      ]
+    }
+  },
+  "instalarNuevos": [],
+  "cambiosBuscados": {}
+}

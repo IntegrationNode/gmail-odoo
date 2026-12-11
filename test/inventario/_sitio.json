@@ -1,0 +1,1470 @@
+{
+  "rutas": {
+    "blog.html": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt"
+    ],
+    "blog/manage-odoo-contacts.html": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt"
+    ],
+    "blog/odoo-api-key-setup.html": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt"
+    ],
+    "blog/odoo-gmail-domain-configuration.html": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt"
+    ],
+    "changelog.html": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt"
+    ],
+    "comparison.html": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt"
+    ],
+    "index.html": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt"
+    ],
+    "odoo-gmail-plugin-alternative.html": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt"
+    ],
+    "pricing.html": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt"
+    ],
+    "privacy.html": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt"
+    ],
+    "team.html": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt"
+    ],
+    "user-guide.html": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt"
+    ]
+  },
+  "sitemap": [
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/",
+        "en https://integrationnode.com/gmail-odoo/",
+        "es https://integrationnode.com/gmail-odoo/es/",
+        "fr https://integrationnode.com/gmail-odoo/fr/",
+        "it https://integrationnode.com/gmail-odoo/it/",
+        "nl https://integrationnode.com/gmail-odoo/nl/",
+        "pl https://integrationnode.com/gmail-odoo/pl/",
+        "pt https://integrationnode.com/gmail-odoo/pt/",
+        "x-default https://integrationnode.com/gmail-odoo/"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog.html",
+        "en https://integrationnode.com/gmail-odoo/blog.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+        "en https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/changelog.html",
+        "en https://integrationnode.com/gmail-odoo/changelog.html",
+        "es https://integrationnode.com/gmail-odoo/es/changelog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/changelog.html",
+        "it https://integrationnode.com/gmail-odoo/it/changelog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/gmail-odoo/changelog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/comparison.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/comparison.html",
+        "en https://integrationnode.com/gmail-odoo/comparison.html",
+        "es https://integrationnode.com/gmail-odoo/es/comparison.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/comparison.html",
+        "it https://integrationnode.com/gmail-odoo/it/comparison.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/comparison.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/comparison.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/comparison.html",
+        "x-default https://integrationnode.com/gmail-odoo/comparison.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/de/",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/",
+        "en https://integrationnode.com/gmail-odoo/",
+        "es https://integrationnode.com/gmail-odoo/es/",
+        "fr https://integrationnode.com/gmail-odoo/fr/",
+        "it https://integrationnode.com/gmail-odoo/it/",
+        "nl https://integrationnode.com/gmail-odoo/nl/",
+        "pl https://integrationnode.com/gmail-odoo/pl/",
+        "pt https://integrationnode.com/gmail-odoo/pt/",
+        "x-default https://integrationnode.com/gmail-odoo/"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/de/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog.html",
+        "en https://integrationnode.com/gmail-odoo/blog.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+        "en https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/de/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/changelog.html",
+        "en https://integrationnode.com/gmail-odoo/changelog.html",
+        "es https://integrationnode.com/gmail-odoo/es/changelog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/changelog.html",
+        "it https://integrationnode.com/gmail-odoo/it/changelog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/gmail-odoo/changelog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/de/comparison.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/comparison.html",
+        "en https://integrationnode.com/gmail-odoo/comparison.html",
+        "es https://integrationnode.com/gmail-odoo/es/comparison.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/comparison.html",
+        "it https://integrationnode.com/gmail-odoo/it/comparison.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/comparison.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/comparison.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/comparison.html",
+        "x-default https://integrationnode.com/gmail-odoo/comparison.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/de/odoo-gmail-plugin-alternative.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/odoo-gmail-plugin-alternative.html",
+        "en https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html",
+        "es https://integrationnode.com/gmail-odoo/es/odoo-gmail-plugin-alternative.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/odoo-gmail-plugin-alternative.html",
+        "it https://integrationnode.com/gmail-odoo/it/odoo-gmail-plugin-alternative.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/odoo-gmail-plugin-alternative.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/odoo-gmail-plugin-alternative.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/odoo-gmail-plugin-alternative.html",
+        "x-default https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/de/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/pricing.html",
+        "en https://integrationnode.com/gmail-odoo/pricing.html",
+        "es https://integrationnode.com/gmail-odoo/es/pricing.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/pricing.html",
+        "it https://integrationnode.com/gmail-odoo/it/pricing.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/gmail-odoo/pricing.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/de/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/privacy.html",
+        "en https://integrationnode.com/gmail-odoo/privacy.html",
+        "es https://integrationnode.com/gmail-odoo/es/privacy.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/privacy.html",
+        "it https://integrationnode.com/gmail-odoo/it/privacy.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/gmail-odoo/privacy.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/de/team.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/team.html",
+        "en https://integrationnode.com/gmail-odoo/team.html",
+        "es https://integrationnode.com/gmail-odoo/es/team.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/team.html",
+        "it https://integrationnode.com/gmail-odoo/it/team.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/team.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/team.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/team.html",
+        "x-default https://integrationnode.com/gmail-odoo/team.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/de/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/user-guide.html",
+        "en https://integrationnode.com/gmail-odoo/user-guide.html",
+        "es https://integrationnode.com/gmail-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/gmail-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/gmail-odoo/user-guide.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/es/",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/",
+        "en https://integrationnode.com/gmail-odoo/",
+        "es https://integrationnode.com/gmail-odoo/es/",
+        "fr https://integrationnode.com/gmail-odoo/fr/",
+        "it https://integrationnode.com/gmail-odoo/it/",
+        "nl https://integrationnode.com/gmail-odoo/nl/",
+        "pl https://integrationnode.com/gmail-odoo/pl/",
+        "pt https://integrationnode.com/gmail-odoo/pt/",
+        "x-default https://integrationnode.com/gmail-odoo/"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/es/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog.html",
+        "en https://integrationnode.com/gmail-odoo/blog.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+        "en https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/es/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/changelog.html",
+        "en https://integrationnode.com/gmail-odoo/changelog.html",
+        "es https://integrationnode.com/gmail-odoo/es/changelog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/changelog.html",
+        "it https://integrationnode.com/gmail-odoo/it/changelog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/gmail-odoo/changelog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/es/comparison.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/comparison.html",
+        "en https://integrationnode.com/gmail-odoo/comparison.html",
+        "es https://integrationnode.com/gmail-odoo/es/comparison.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/comparison.html",
+        "it https://integrationnode.com/gmail-odoo/it/comparison.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/comparison.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/comparison.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/comparison.html",
+        "x-default https://integrationnode.com/gmail-odoo/comparison.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/es/odoo-gmail-plugin-alternative.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/odoo-gmail-plugin-alternative.html",
+        "en https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html",
+        "es https://integrationnode.com/gmail-odoo/es/odoo-gmail-plugin-alternative.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/odoo-gmail-plugin-alternative.html",
+        "it https://integrationnode.com/gmail-odoo/it/odoo-gmail-plugin-alternative.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/odoo-gmail-plugin-alternative.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/odoo-gmail-plugin-alternative.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/odoo-gmail-plugin-alternative.html",
+        "x-default https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/es/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/pricing.html",
+        "en https://integrationnode.com/gmail-odoo/pricing.html",
+        "es https://integrationnode.com/gmail-odoo/es/pricing.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/pricing.html",
+        "it https://integrationnode.com/gmail-odoo/it/pricing.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/gmail-odoo/pricing.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/es/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/privacy.html",
+        "en https://integrationnode.com/gmail-odoo/privacy.html",
+        "es https://integrationnode.com/gmail-odoo/es/privacy.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/privacy.html",
+        "it https://integrationnode.com/gmail-odoo/it/privacy.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/gmail-odoo/privacy.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/es/team.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/team.html",
+        "en https://integrationnode.com/gmail-odoo/team.html",
+        "es https://integrationnode.com/gmail-odoo/es/team.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/team.html",
+        "it https://integrationnode.com/gmail-odoo/it/team.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/team.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/team.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/team.html",
+        "x-default https://integrationnode.com/gmail-odoo/team.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/es/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/user-guide.html",
+        "en https://integrationnode.com/gmail-odoo/user-guide.html",
+        "es https://integrationnode.com/gmail-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/gmail-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/gmail-odoo/user-guide.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/fr/",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/",
+        "en https://integrationnode.com/gmail-odoo/",
+        "es https://integrationnode.com/gmail-odoo/es/",
+        "fr https://integrationnode.com/gmail-odoo/fr/",
+        "it https://integrationnode.com/gmail-odoo/it/",
+        "nl https://integrationnode.com/gmail-odoo/nl/",
+        "pl https://integrationnode.com/gmail-odoo/pl/",
+        "pt https://integrationnode.com/gmail-odoo/pt/",
+        "x-default https://integrationnode.com/gmail-odoo/"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/fr/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog.html",
+        "en https://integrationnode.com/gmail-odoo/blog.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+        "en https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/fr/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/changelog.html",
+        "en https://integrationnode.com/gmail-odoo/changelog.html",
+        "es https://integrationnode.com/gmail-odoo/es/changelog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/changelog.html",
+        "it https://integrationnode.com/gmail-odoo/it/changelog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/gmail-odoo/changelog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/fr/comparison.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/comparison.html",
+        "en https://integrationnode.com/gmail-odoo/comparison.html",
+        "es https://integrationnode.com/gmail-odoo/es/comparison.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/comparison.html",
+        "it https://integrationnode.com/gmail-odoo/it/comparison.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/comparison.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/comparison.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/comparison.html",
+        "x-default https://integrationnode.com/gmail-odoo/comparison.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/fr/odoo-gmail-plugin-alternative.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/odoo-gmail-plugin-alternative.html",
+        "en https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html",
+        "es https://integrationnode.com/gmail-odoo/es/odoo-gmail-plugin-alternative.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/odoo-gmail-plugin-alternative.html",
+        "it https://integrationnode.com/gmail-odoo/it/odoo-gmail-plugin-alternative.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/odoo-gmail-plugin-alternative.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/odoo-gmail-plugin-alternative.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/odoo-gmail-plugin-alternative.html",
+        "x-default https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/fr/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/pricing.html",
+        "en https://integrationnode.com/gmail-odoo/pricing.html",
+        "es https://integrationnode.com/gmail-odoo/es/pricing.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/pricing.html",
+        "it https://integrationnode.com/gmail-odoo/it/pricing.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/gmail-odoo/pricing.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/fr/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/privacy.html",
+        "en https://integrationnode.com/gmail-odoo/privacy.html",
+        "es https://integrationnode.com/gmail-odoo/es/privacy.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/privacy.html",
+        "it https://integrationnode.com/gmail-odoo/it/privacy.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/gmail-odoo/privacy.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/fr/team.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/team.html",
+        "en https://integrationnode.com/gmail-odoo/team.html",
+        "es https://integrationnode.com/gmail-odoo/es/team.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/team.html",
+        "it https://integrationnode.com/gmail-odoo/it/team.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/team.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/team.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/team.html",
+        "x-default https://integrationnode.com/gmail-odoo/team.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/user-guide.html",
+        "en https://integrationnode.com/gmail-odoo/user-guide.html",
+        "es https://integrationnode.com/gmail-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/gmail-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/gmail-odoo/user-guide.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/it/",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/",
+        "en https://integrationnode.com/gmail-odoo/",
+        "es https://integrationnode.com/gmail-odoo/es/",
+        "fr https://integrationnode.com/gmail-odoo/fr/",
+        "it https://integrationnode.com/gmail-odoo/it/",
+        "nl https://integrationnode.com/gmail-odoo/nl/",
+        "pl https://integrationnode.com/gmail-odoo/pl/",
+        "pt https://integrationnode.com/gmail-odoo/pt/",
+        "x-default https://integrationnode.com/gmail-odoo/"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/it/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog.html",
+        "en https://integrationnode.com/gmail-odoo/blog.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+        "en https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/it/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/changelog.html",
+        "en https://integrationnode.com/gmail-odoo/changelog.html",
+        "es https://integrationnode.com/gmail-odoo/es/changelog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/changelog.html",
+        "it https://integrationnode.com/gmail-odoo/it/changelog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/gmail-odoo/changelog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/it/comparison.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/comparison.html",
+        "en https://integrationnode.com/gmail-odoo/comparison.html",
+        "es https://integrationnode.com/gmail-odoo/es/comparison.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/comparison.html",
+        "it https://integrationnode.com/gmail-odoo/it/comparison.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/comparison.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/comparison.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/comparison.html",
+        "x-default https://integrationnode.com/gmail-odoo/comparison.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/it/odoo-gmail-plugin-alternative.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/odoo-gmail-plugin-alternative.html",
+        "en https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html",
+        "es https://integrationnode.com/gmail-odoo/es/odoo-gmail-plugin-alternative.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/odoo-gmail-plugin-alternative.html",
+        "it https://integrationnode.com/gmail-odoo/it/odoo-gmail-plugin-alternative.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/odoo-gmail-plugin-alternative.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/odoo-gmail-plugin-alternative.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/odoo-gmail-plugin-alternative.html",
+        "x-default https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/it/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/pricing.html",
+        "en https://integrationnode.com/gmail-odoo/pricing.html",
+        "es https://integrationnode.com/gmail-odoo/es/pricing.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/pricing.html",
+        "it https://integrationnode.com/gmail-odoo/it/pricing.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/gmail-odoo/pricing.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/it/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/privacy.html",
+        "en https://integrationnode.com/gmail-odoo/privacy.html",
+        "es https://integrationnode.com/gmail-odoo/es/privacy.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/privacy.html",
+        "it https://integrationnode.com/gmail-odoo/it/privacy.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/gmail-odoo/privacy.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/it/team.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/team.html",
+        "en https://integrationnode.com/gmail-odoo/team.html",
+        "es https://integrationnode.com/gmail-odoo/es/team.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/team.html",
+        "it https://integrationnode.com/gmail-odoo/it/team.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/team.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/team.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/team.html",
+        "x-default https://integrationnode.com/gmail-odoo/team.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/it/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/user-guide.html",
+        "en https://integrationnode.com/gmail-odoo/user-guide.html",
+        "es https://integrationnode.com/gmail-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/gmail-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/gmail-odoo/user-guide.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/nl/",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/",
+        "en https://integrationnode.com/gmail-odoo/",
+        "es https://integrationnode.com/gmail-odoo/es/",
+        "fr https://integrationnode.com/gmail-odoo/fr/",
+        "it https://integrationnode.com/gmail-odoo/it/",
+        "nl https://integrationnode.com/gmail-odoo/nl/",
+        "pl https://integrationnode.com/gmail-odoo/pl/",
+        "pt https://integrationnode.com/gmail-odoo/pt/",
+        "x-default https://integrationnode.com/gmail-odoo/"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/nl/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog.html",
+        "en https://integrationnode.com/gmail-odoo/blog.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+        "en https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/nl/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/changelog.html",
+        "en https://integrationnode.com/gmail-odoo/changelog.html",
+        "es https://integrationnode.com/gmail-odoo/es/changelog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/changelog.html",
+        "it https://integrationnode.com/gmail-odoo/it/changelog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/gmail-odoo/changelog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/nl/comparison.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/comparison.html",
+        "en https://integrationnode.com/gmail-odoo/comparison.html",
+        "es https://integrationnode.com/gmail-odoo/es/comparison.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/comparison.html",
+        "it https://integrationnode.com/gmail-odoo/it/comparison.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/comparison.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/comparison.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/comparison.html",
+        "x-default https://integrationnode.com/gmail-odoo/comparison.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/nl/odoo-gmail-plugin-alternative.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/odoo-gmail-plugin-alternative.html",
+        "en https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html",
+        "es https://integrationnode.com/gmail-odoo/es/odoo-gmail-plugin-alternative.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/odoo-gmail-plugin-alternative.html",
+        "it https://integrationnode.com/gmail-odoo/it/odoo-gmail-plugin-alternative.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/odoo-gmail-plugin-alternative.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/odoo-gmail-plugin-alternative.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/odoo-gmail-plugin-alternative.html",
+        "x-default https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/nl/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/pricing.html",
+        "en https://integrationnode.com/gmail-odoo/pricing.html",
+        "es https://integrationnode.com/gmail-odoo/es/pricing.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/pricing.html",
+        "it https://integrationnode.com/gmail-odoo/it/pricing.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/gmail-odoo/pricing.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/nl/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/privacy.html",
+        "en https://integrationnode.com/gmail-odoo/privacy.html",
+        "es https://integrationnode.com/gmail-odoo/es/privacy.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/privacy.html",
+        "it https://integrationnode.com/gmail-odoo/it/privacy.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/gmail-odoo/privacy.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/nl/team.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/team.html",
+        "en https://integrationnode.com/gmail-odoo/team.html",
+        "es https://integrationnode.com/gmail-odoo/es/team.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/team.html",
+        "it https://integrationnode.com/gmail-odoo/it/team.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/team.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/team.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/team.html",
+        "x-default https://integrationnode.com/gmail-odoo/team.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/user-guide.html",
+        "en https://integrationnode.com/gmail-odoo/user-guide.html",
+        "es https://integrationnode.com/gmail-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/gmail-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/gmail-odoo/user-guide.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/odoo-gmail-plugin-alternative.html",
+        "en https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html",
+        "es https://integrationnode.com/gmail-odoo/es/odoo-gmail-plugin-alternative.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/odoo-gmail-plugin-alternative.html",
+        "it https://integrationnode.com/gmail-odoo/it/odoo-gmail-plugin-alternative.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/odoo-gmail-plugin-alternative.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/odoo-gmail-plugin-alternative.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/odoo-gmail-plugin-alternative.html",
+        "x-default https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pl/",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/",
+        "en https://integrationnode.com/gmail-odoo/",
+        "es https://integrationnode.com/gmail-odoo/es/",
+        "fr https://integrationnode.com/gmail-odoo/fr/",
+        "it https://integrationnode.com/gmail-odoo/it/",
+        "nl https://integrationnode.com/gmail-odoo/nl/",
+        "pl https://integrationnode.com/gmail-odoo/pl/",
+        "pt https://integrationnode.com/gmail-odoo/pt/",
+        "x-default https://integrationnode.com/gmail-odoo/"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pl/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog.html",
+        "en https://integrationnode.com/gmail-odoo/blog.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+        "en https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pl/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/changelog.html",
+        "en https://integrationnode.com/gmail-odoo/changelog.html",
+        "es https://integrationnode.com/gmail-odoo/es/changelog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/changelog.html",
+        "it https://integrationnode.com/gmail-odoo/it/changelog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/gmail-odoo/changelog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pl/comparison.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/comparison.html",
+        "en https://integrationnode.com/gmail-odoo/comparison.html",
+        "es https://integrationnode.com/gmail-odoo/es/comparison.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/comparison.html",
+        "it https://integrationnode.com/gmail-odoo/it/comparison.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/comparison.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/comparison.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/comparison.html",
+        "x-default https://integrationnode.com/gmail-odoo/comparison.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pl/odoo-gmail-plugin-alternative.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/odoo-gmail-plugin-alternative.html",
+        "en https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html",
+        "es https://integrationnode.com/gmail-odoo/es/odoo-gmail-plugin-alternative.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/odoo-gmail-plugin-alternative.html",
+        "it https://integrationnode.com/gmail-odoo/it/odoo-gmail-plugin-alternative.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/odoo-gmail-plugin-alternative.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/odoo-gmail-plugin-alternative.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/odoo-gmail-plugin-alternative.html",
+        "x-default https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pl/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/pricing.html",
+        "en https://integrationnode.com/gmail-odoo/pricing.html",
+        "es https://integrationnode.com/gmail-odoo/es/pricing.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/pricing.html",
+        "it https://integrationnode.com/gmail-odoo/it/pricing.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/gmail-odoo/pricing.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pl/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/privacy.html",
+        "en https://integrationnode.com/gmail-odoo/privacy.html",
+        "es https://integrationnode.com/gmail-odoo/es/privacy.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/privacy.html",
+        "it https://integrationnode.com/gmail-odoo/it/privacy.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/gmail-odoo/privacy.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pl/team.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/team.html",
+        "en https://integrationnode.com/gmail-odoo/team.html",
+        "es https://integrationnode.com/gmail-odoo/es/team.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/team.html",
+        "it https://integrationnode.com/gmail-odoo/it/team.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/team.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/team.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/team.html",
+        "x-default https://integrationnode.com/gmail-odoo/team.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/user-guide.html",
+        "en https://integrationnode.com/gmail-odoo/user-guide.html",
+        "es https://integrationnode.com/gmail-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/gmail-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/gmail-odoo/user-guide.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/pricing.html",
+        "en https://integrationnode.com/gmail-odoo/pricing.html",
+        "es https://integrationnode.com/gmail-odoo/es/pricing.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/pricing.html",
+        "it https://integrationnode.com/gmail-odoo/it/pricing.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/gmail-odoo/pricing.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/privacy.html",
+        "en https://integrationnode.com/gmail-odoo/privacy.html",
+        "es https://integrationnode.com/gmail-odoo/es/privacy.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/privacy.html",
+        "it https://integrationnode.com/gmail-odoo/it/privacy.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/gmail-odoo/privacy.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pt/",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/",
+        "en https://integrationnode.com/gmail-odoo/",
+        "es https://integrationnode.com/gmail-odoo/es/",
+        "fr https://integrationnode.com/gmail-odoo/fr/",
+        "it https://integrationnode.com/gmail-odoo/it/",
+        "nl https://integrationnode.com/gmail-odoo/nl/",
+        "pl https://integrationnode.com/gmail-odoo/pl/",
+        "pt https://integrationnode.com/gmail-odoo/pt/",
+        "x-default https://integrationnode.com/gmail-odoo/"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pt/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog.html",
+        "en https://integrationnode.com/gmail-odoo/blog.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+        "en https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+        "en https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+        "es https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+        "it https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+        "x-default https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pt/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/changelog.html",
+        "en https://integrationnode.com/gmail-odoo/changelog.html",
+        "es https://integrationnode.com/gmail-odoo/es/changelog.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/changelog.html",
+        "it https://integrationnode.com/gmail-odoo/it/changelog.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/gmail-odoo/changelog.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pt/comparison.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/comparison.html",
+        "en https://integrationnode.com/gmail-odoo/comparison.html",
+        "es https://integrationnode.com/gmail-odoo/es/comparison.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/comparison.html",
+        "it https://integrationnode.com/gmail-odoo/it/comparison.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/comparison.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/comparison.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/comparison.html",
+        "x-default https://integrationnode.com/gmail-odoo/comparison.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pt/odoo-gmail-plugin-alternative.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/odoo-gmail-plugin-alternative.html",
+        "en https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html",
+        "es https://integrationnode.com/gmail-odoo/es/odoo-gmail-plugin-alternative.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/odoo-gmail-plugin-alternative.html",
+        "it https://integrationnode.com/gmail-odoo/it/odoo-gmail-plugin-alternative.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/odoo-gmail-plugin-alternative.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/odoo-gmail-plugin-alternative.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/odoo-gmail-plugin-alternative.html",
+        "x-default https://integrationnode.com/gmail-odoo/odoo-gmail-plugin-alternative.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pt/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/pricing.html",
+        "en https://integrationnode.com/gmail-odoo/pricing.html",
+        "es https://integrationnode.com/gmail-odoo/es/pricing.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/pricing.html",
+        "it https://integrationnode.com/gmail-odoo/it/pricing.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/gmail-odoo/pricing.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pt/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/privacy.html",
+        "en https://integrationnode.com/gmail-odoo/privacy.html",
+        "es https://integrationnode.com/gmail-odoo/es/privacy.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/privacy.html",
+        "it https://integrationnode.com/gmail-odoo/it/privacy.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/gmail-odoo/privacy.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pt/team.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/team.html",
+        "en https://integrationnode.com/gmail-odoo/team.html",
+        "es https://integrationnode.com/gmail-odoo/es/team.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/team.html",
+        "it https://integrationnode.com/gmail-odoo/it/team.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/team.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/team.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/team.html",
+        "x-default https://integrationnode.com/gmail-odoo/team.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/user-guide.html",
+        "en https://integrationnode.com/gmail-odoo/user-guide.html",
+        "es https://integrationnode.com/gmail-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/gmail-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/gmail-odoo/user-guide.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/team.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/team.html",
+        "en https://integrationnode.com/gmail-odoo/team.html",
+        "es https://integrationnode.com/gmail-odoo/es/team.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/team.html",
+        "it https://integrationnode.com/gmail-odoo/it/team.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/team.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/team.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/team.html",
+        "x-default https://integrationnode.com/gmail-odoo/team.html"
+      ]
+    },
+    {
+      "loc": "https://integrationnode.com/gmail-odoo/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/gmail-odoo/de/user-guide.html",
+        "en https://integrationnode.com/gmail-odoo/user-guide.html",
+        "es https://integrationnode.com/gmail-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/gmail-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/gmail-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/gmail-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/gmail-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/gmail-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/gmail-odoo/user-guide.html"
+      ]
+    }
+  ]
+}

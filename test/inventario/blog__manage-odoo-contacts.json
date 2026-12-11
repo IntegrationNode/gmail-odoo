@@ -1,0 +1,959 @@
+{
+  "ruta": "blog/manage-odoo-contacts.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Kontakte in Odoo verwalten: Der Praxis-Leitfaden",
+        "descripcion": "Kontakte in Odoo anlegen, ordnen und bereinigen: Unternehmen vs. Einzelpersonen, Dubletten zusammenführen, Stichwörter und Tipps. Für Odoo 14 bis 19.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+        },
+        "og": {
+          "og:description": "Unternehmen vs. Einzelpersonen, Dubletten zusammenführen, Stichwörter und Best Practices für saubere, nützliche Odoo-Kontakte.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Kontakte in Odoo verwalten: Der Praxis-Leitfaden",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Der komplette Leitfaden zum Strukturieren, Bereinigen und Nutzen Ihrer Odoo-Kontakte (v14 bis 19).",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Kontakte in Odoo verwalten: Der Praxis-Leitfaden"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-06-16"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Kontakte in Odoo verwalten: Der Praxis-Leitfaden",
+            "description": "Kontakte in Odoo anlegen, ordnen und bereinigen: Unternehmen vs. Einzelpersonen, Dubletten zusammenführen, Stichwörter und Tipps. Für Odoo 14 bis 19.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-06-16T00:00:00+00:00",
+            "dateModified": "2026-06-16T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "@id": "https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Unternehmen oder Einzelperson: was sollte ich in Odoo wählen?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo 19 hat keinen expliziten Schalter Einzelperson/Unternehmen mehr im Datensatz (in den Versionen 14–18 gab es ihn als Optionsfeld). In der Praxis modellieren Sie eine Organisation als übergeordneten Kontakt und eine Person, indem Sie sie mit ihrem Unternehmen verknüpfen: Legen Sie zuerst das Unternehmen an und fügen Sie dann Personen als untergeordnete Kontakte über den Reiter Kontakte des Unternehmens hinzu, damit jede Person ihrer Organisation zugeordnet ist."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie führe ich doppelte Kontakte in Odoo zusammen?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Öffnen Sie die Kontakte-App in der Listenansicht, haken Sie die zusammenzuführenden Kontakte an, öffnen Sie dann das Aktionen-Menü und wählen Sie Zusammenführen. Wählen Sie den zu erhaltenden Zielkontakt, prüfen Sie die Liste und klicken Sie auf Kontakte zusammenführen. Alle verknüpften Dokumente werden dem erhaltenen Kontakt neu zugeordnet. Die Schritte sind von v14 bis v19 dieselben."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie speichere ich eine E-Mail im Datensatz eines Kontakts?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo bewahrt E-Mails im Chatter des Datensatzes auf, sofern sie dort protokolliert werden. Innerhalb von Odoo können Sie über den Chatter eine Nachricht senden oder protokollieren. Um E-Mails zu erfassen, die in Gmail liegen, installieren Sie Odoo Integration for Gmail: Die Erweiterung zeigt den Odoo-Datensatz neben Ihrem Postfach an und speichert die E-Mail mit einem Klick beim Kontakt, ohne Gmail zu verlassen."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Was ist der Unterschied zwischen einem Kontakt und einem Lead/einer Verkaufschance?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ein Kontakt (res.partner) ist ein stabiler Datensatz für eine Person oder ein Unternehmen, mit dem Sie zusammenarbeiten. Ein Lead oder eine Verkaufschance (im CRM) ist ein potenzielles Geschäft, das sich durch Ihre Pipeline bewegt und meist mit einem Kontakt verknüpft ist. Ein Kontakt kann mehrere Verkaufschancen erzeugen: Der Kontakt ist das beständige Datum, die Verkaufschance der vorübergehende Verkaufsprozess."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie importiere ich Kontakte, ohne Dubletten zu erzeugen?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Laden Sie die Importvorlage von Odoo herunter, ordnen Sie die E-Mail-Spalte korrekt zu und nutzen Sie beim erneuten Import die Spalte externe ID, um bestehende Datensätze zu aktualisieren, statt sie zu duplizieren. Odoo hat kein einzelnes Anti-Dubletten-Kontrollkästchen: Lassen Sie nach einem großen Import das Zusammenführen-Werkzeug aus der Kontaktliste laufen, um zu bereinigen, was durchgerutscht ist."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "inline_mention",
+        "footer_cta"
+      ]
+    },
+    "en": {
+      "head": {
+        "titulo": "Managing Contacts in Odoo: The Practical Guide",
+        "descripcion": "Create, organize and clean up your contacts in Odoo: companies vs individuals, merging duplicates, tags and best practices. Works in Odoo 14 to 19.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+        },
+        "og": {
+          "og:description": "Companies vs individuals, merging duplicates, tags and best practices for clean, useful Odoo contacts.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Managing Contacts in Odoo: The Practical Guide",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "The complete guide to structuring, cleaning and using your Odoo contacts (v14 to 19).",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Managing Contacts in Odoo: The Practical Guide"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-06-16"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Managing Contacts in Odoo: The Practical Guide (v14–19)",
+            "description": "Create, organize and clean up your contacts in Odoo: companies vs individuals, merging duplicates, tags and best practices. Works in Odoo 14 through 19.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-06-16T00:00:00+00:00",
+            "dateModified": "2026-06-16T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "@id": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Company or individual: which should I choose in Odoo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo 19 no longer has an explicit Individual/Company switch on the form (it existed as a radio button in versions 14–18). In practice, model an organization as a top-level contact and a person by linking them to their company: create the company first, then add people as child contacts from the company's Contacts tab, so each person is attached to their organization."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I merge duplicate contacts in Odoo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Open the Contacts app in list view, tick the contacts to merge, then open the Actions menu and choose Merge. Pick the destination contact to keep, review the list and click Merge Contacts. All linked documents are reassigned to the kept contact. The steps are the same from v14 to v19."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I save an email to a contact's record?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo keeps emails in the record's chatter, as long as they're logged there. Inside Odoo, the chatter lets you send or log a message. To capture emails that live in Gmail, install Odoo Integration for Gmail: the extension shows the Odoo record next to your inbox and logs the email to the contact in one click, without leaving Gmail."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between a contact and a lead/opportunity?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A contact (res.partner) is a stable record for a person or company you work with. A lead or opportunity (in CRM) is a potential deal moving through your pipeline, usually linked to a contact. One contact can generate several opportunities: the contact is the durable data, the opportunity the transient sales process."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I import contacts without creating duplicates?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Download Odoo's import template, map the email column correctly, and use the External ID column on re-import to update existing records instead of duplicating them. Odoo has no single anti-duplicate checkbox: after a large import, run the Merge tool from the contacts list to clean up whatever slipped through."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "inline_mention",
+        "footer_cta"
+      ]
+    },
+    "es": {
+      "head": {
+        "titulo": "Gestionar contactos en Odoo: la guía práctica",
+        "descripcion": "Crea, organiza y depura tus contactos en Odoo: empresas vs. individuos, fusionar duplicados, etiquetas y buenas prácticas. Funciona de Odoo 14 a 19.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+        },
+        "og": {
+          "og:description": "Empresas vs. individuos, fusión de duplicados, etiquetas y buenas prácticas para tener contactos de Odoo limpios y útiles.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Gestionar contactos en Odoo: la guía práctica",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "La guía completa para estructurar, depurar y aprovechar tus contactos de Odoo (v14 a 19).",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Gestionar contactos en Odoo: la guía práctica"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-06-16"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Gestionar contactos en Odoo: la guía práctica",
+            "description": "Crea, organiza y depura tus contactos en Odoo: empresas vs. individuos, fusionar duplicados, etiquetas y buenas prácticas. Funciona de Odoo 14 a 19.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-06-16T00:00:00+00:00",
+            "dateModified": "2026-06-16T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "@id": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Empresa o individuo: ¿qué debo elegir en Odoo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo 19 ya no tiene un selector explícito Individuo/Empresa en la ficha (existía como botón de opción en las versiones 14–18). En la práctica, modela una organización como un contacto de primer nivel y una persona vinculándola a su empresa: crea primero la empresa y luego añade a las personas como contactos hijos desde la pestaña Contactos de la empresa, para que cada persona quede asociada a su organización."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo fusiono contactos duplicados en Odoo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Abre la app Contactos en vista de lista, marca los contactos que quieres fusionar, luego abre el menú Acciones y elige Fusionar. Elige el contacto de destino que se conservará, revisa la lista y haz clic en Fusionar contactos. Todos los documentos vinculados se reasignan al contacto conservado. Los pasos son los mismos de la v14 a la v19."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo guardo un correo en la ficha de un contacto?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo conserva los correos en el chatter de la ficha, siempre que estén registrados ahí. Dentro de Odoo, el chatter te permite enviar o registrar un mensaje. Para capturar los correos que viven en Gmail, instala Odoo Integration for Gmail: la extensión muestra la ficha de Odoo junto a tu bandeja de entrada y registra el correo en el contacto en un clic, sin salir de Gmail."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuál es la diferencia entre un contacto y una iniciativa/oportunidad?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Un contacto (res.partner) es una ficha estable para una persona o empresa con la que trabajas. Una iniciativa u oportunidad (en CRM) es un negocio potencial que avanza por tu pipeline, normalmente vinculado a un contacto. Un mismo contacto puede generar varias oportunidades: el contacto es el dato duradero, la oportunidad el proceso comercial pasajero."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo importo contactos sin crear duplicados?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Descarga la plantilla de importación de Odoo, mapea correctamente la columna del correo y usa la columna del ID externo al reimportar para actualizar las fichas existentes en vez de duplicarlas. Odoo no tiene una única casilla antiduplicados: tras una importación grande, ejecuta la herramienta Fusionar desde la lista de contactos para limpiar lo que se haya colado."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "inline_mention",
+        "footer_cta"
+      ]
+    },
+    "fr": {
+      "head": {
+        "titulo": "Gérer les contacts dans Odoo : le guide pratique",
+        "descripcion": "Créer, organiser et nettoyer vos contacts dans Odoo : entreprises vs particuliers, fusionner les doublons, étiquettes et bonnes pratiques.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+        },
+        "og": {
+          "og:description": "Entreprises vs particuliers, fusion des doublons, étiquettes et bonnes pratiques pour des contacts Odoo propres et utiles.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Gérer les contacts dans Odoo : le guide pratique",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Le guide complet pour structurer, nettoyer et exploiter vos contacts Odoo (v14 à 19).",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Gérer les contacts dans Odoo : le guide pratique"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-06-16"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Gérer les contacts dans Odoo : le guide pratique",
+            "description": "Créer, organiser et nettoyer vos contacts dans Odoo : entreprises vs particuliers, fusionner les doublons, étiquettes et bonnes pratiques.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-06-16T00:00:00+00:00",
+            "dateModified": "2026-06-16T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "@id": "https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Entreprise ou particulier : que choisir dans Odoo ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo 19 n'a plus de sélecteur explicite Particulier/Entreprise sur la fiche (il existait sous forme de bouton radio dans les versions 14 à 18). En pratique, modélisez une organisation comme un contact de premier niveau et une personne en la reliant à son entreprise : créez d'abord l'entreprise, puis ajoutez les personnes comme contacts liés depuis l'onglet Contacts de l'entreprise, pour que chacune soit rattachée à son organisation."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Comment fusionner des contacts en double dans Odoo ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ouvrez l'application Contacts en vue liste, cochez les contacts à fusionner, puis ouvrez le menu Actions et choisissez Fusionner. Sélectionnez le contact de destination à conserver, vérifiez la liste et cliquez sur Fusionner les contacts. Tous les documents liés sont rattachés au contact conservé. La marche à suivre est identique de la v14 à la v19."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Comment enregistrer un e-mail sur la fiche d'un contact ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo conserve les e-mails dans le chatter de la fiche, à condition qu'ils y soient enregistrés. Depuis Odoo, le chatter permet d'envoyer ou de consigner un message. Pour capturer les e-mails qui vivent dans Gmail, installez Odoo Integration for Gmail : l'extension affiche la fiche Odoo à côté de votre boîte et enregistre l'e-mail sur le contact en un clic, sans quitter Gmail."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quelle différence entre un contact et un lead / une piste ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Un contact (res.partner) est une fiche stable pour une personne ou une entreprise avec qui vous travaillez. Une piste ou opportunité (dans le CRM) est une affaire potentielle qui avance dans votre pipeline, généralement reliée à un contact. Un même contact peut générer plusieurs opportunités : le contact est la donnée durable, l'opportunité le processus commercial temporaire."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Comment importer des contacts sans créer de doublons ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Téléchargez le modèle d'import d'Odoo, mappez correctement la colonne e-mail et utilisez la colonne ID externe lors d'un ré-import pour mettre à jour les fiches existantes au lieu de les dupliquer. Odoo n'a pas de case « anti-doublon » unique : après un gros import, passez l'outil Fusionner depuis la liste des contacts pour nettoyer ce qui aurait échappé."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "inline_mention",
+        "footer_cta"
+      ]
+    },
+    "it": {
+      "head": {
+        "titulo": "Gestire i contatti in Odoo: la guida pratica",
+        "descripcion": "Crea, organizza e ripulisci i tuoi contatti in Odoo: aziende vs individui, unione dei duplicati, etichette e buone pratiche. Funziona da Odoo 14 a 19.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+        },
+        "og": {
+          "og:description": "Aziende vs individui, unione dei duplicati, etichette e buone pratiche per contatti Odoo puliti e utili.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Gestire i contatti in Odoo: la guida pratica",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "La guida completa per strutturare, ripulire e sfruttare i tuoi contatti Odoo (v14-19).",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Gestire i contatti in Odoo: la guida pratica"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-06-16"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Gestire i contatti in Odoo: la guida pratica",
+            "description": "Crea, organizza e ripulisci i tuoi contatti in Odoo: aziende vs individui, unione dei duplicati, etichette e buone pratiche. Funziona da Odoo 14 a 19.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-06-16T00:00:00+00:00",
+            "dateModified": "2026-06-16T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "@id": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Azienda o individuo: quale scegliere in Odoo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo 19 non ha più un selettore esplicito Individuo/Azienda sulla scheda (esisteva come pulsante di opzione nelle versioni 14–18). In pratica, modella un'organizzazione come un contatto di primo livello e una persona collegandola alla sua azienda: crea prima l'azienda, poi aggiungi le persone come contatti figli dalla scheda Contatti dell'azienda, così ogni persona è collegata alla sua organizzazione."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Come si uniscono i contatti duplicati in Odoo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Apri l'app Contatti in vista elenco, seleziona i contatti da unire, poi apri il menu Azioni e scegli Unisci. Scegli il contatto di destinazione da conservare, controlla l'elenco e clicca su Unisci contatti. Tutti i documenti collegati vengono riassegnati al contatto conservato. I passaggi sono gli stessi dalla v14 alla v19."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Come si salva un'email sulla scheda di un contatto?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo conserva le email nel chatter della scheda, a patto che vi siano registrate. All'interno di Odoo, il chatter ti permette di inviare o registrare un messaggio. Per catturare le email che vivono in Gmail, installa Odoo Integration for Gmail: l'estensione mostra la scheda Odoo accanto alla tua casella di posta e registra l'email sul contatto con un clic, senza uscire da Gmail."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Qual è la differenza tra un contatto e un lead/opportunità?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Un contatto (res.partner) è una scheda stabile per una persona o un'azienda con cui lavori. Un lead o un'opportunità (nel CRM) è un affare potenziale che avanza nella tua pipeline, di solito collegato a un contatto. Un contatto può generare più opportunità: il contatto è il dato duraturo, l'opportunità il processo commerciale temporaneo."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Come si importano i contatti senza creare duplicati?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Scarica il modello di importazione di Odoo, mappa correttamente la colonna email e usa la colonna ID esterno alla reimportazione per aggiornare le schede esistenti invece di duplicarle. Odoo non ha un'unica casella anti-duplicato: dopo una grande importazione, esegui lo strumento Unisci dall'elenco dei contatti per ripulire ciò che è sfuggito."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "inline_mention",
+        "footer_cta"
+      ]
+    },
+    "nl": {
+      "head": {
+        "titulo": "Contacten beheren in Odoo: de praktische gids",
+        "descripcion": "Maak, organiseer en schoon uw contacten op in Odoo: bedrijven vs individuen, dubbele records samenvoegen, labels en best practices. Voor Odoo 14 t/m 19.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+        },
+        "og": {
+          "og:description": "Bedrijven vs individuen, dubbele records samenvoegen, labels en best practices voor schone, bruikbare Odoo-contacten.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Contacten beheren in Odoo: de praktische gids",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "De complete gids om uw Odoo-contacten te structureren, op te schonen en te benutten (v14 t/m 19).",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Contacten beheren in Odoo: de praktische gids"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-06-16"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Contacten beheren in Odoo: de praktische gids",
+            "description": "Maak, organiseer en schoon uw contacten op in Odoo: bedrijven vs individuen, dubbele records samenvoegen, labels en best practices. Voor Odoo 14 t/m 19.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-06-16T00:00:00+00:00",
+            "dateModified": "2026-06-16T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "@id": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Bedrijf of individu: wat moet ik kiezen in Odoo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo 19 heeft geen expliciete schakelaar Individu/Bedrijf meer op het record (in versies 14–18 bestond die als keuzerondje). In de praktijk modelleert u een organisatie als een contact op het hoogste niveau en een persoon door deze aan zijn bedrijf te koppelen: maak eerst het bedrijf aan en voeg daarna personen toe als onderliggende contacten via het tabblad Contacten van het bedrijf, zodat elke persoon gekoppeld is aan zijn organisatie."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Hoe voeg ik dubbele contacten samen in Odoo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Open de Contacten-app in lijstweergave, vink de samen te voegen contacten aan en open vervolgens het Acties-menu en kies Samenvoegen. Kies het te behouden doelcontact, controleer de lijst en klik op Contacten samenvoegen. Alle gekoppelde documenten worden opnieuw toegewezen aan het behouden contact. De stappen zijn hetzelfde van v14 t/m v19."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Hoe sla ik een e-mail op bij het record van een contact?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo bewaart e-mails in de chatter van het record, zolang ze daar zijn vastgelegd. Binnen Odoo laat de chatter u een bericht versturen of vastleggen. Om e-mails vast te leggen die in Gmail leven, installeert u Odoo Integration for Gmail: de extensie toont het Odoo-record naast uw inbox en legt de e-mail in één klik vast bij het contact, zonder Gmail te verlaten."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wat is het verschil tussen een contact en een lead/kans?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Een contact (res.partner) is een stabiel record voor een persoon of bedrijf waarmee u werkt. Een lead of kans (in CRM) is een potentiële deal die door uw pijplijn beweegt, meestal gekoppeld aan een contact. Eén contact kan meerdere kansen genereren: het contact zijn de duurzame gegevens, de kans is het tijdelijke verkoopproces."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Hoe importeer ik contacten zonder dubbele records aan te maken?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Download het importsjabloon van Odoo, wijs de e-mailkolom correct toe en gebruik de kolom externe ID bij een herimport om bestaande records bij te werken in plaats van ze te dupliceren. Odoo heeft geen enkel anti-dubbel-vinkje: voer na een grote import de tool Samenvoegen uit vanuit de contactenlijst om op te ruimen wat erdoorheen is geglipt."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "inline_mention",
+        "footer_cta"
+      ]
+    },
+    "pl": {
+      "head": {
+        "titulo": "Zarządzanie kontaktami w Odoo: praktyczny przewodnik",
+        "descripcion": "Twórz, porządkuj i czyść kontakty w Odoo: firmy a osoby fizyczne, scalanie duplikatów, tagi i dobre praktyki. Działa w Odoo 14 do 19.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+        },
+        "og": {
+          "og:description": "Firmy a osoby fizyczne, scalanie duplikatów, tagi i dobre praktyki dla czystych, użytecznych kontaktów Odoo.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Zarządzanie kontaktami w Odoo: praktyczny przewodnik",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Kompletny przewodnik po porządkowaniu, czyszczeniu i wykorzystywaniu kontaktów Odoo (v14 do 19).",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Zarządzanie kontaktami w Odoo: praktyczny przewodnik"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-06-16"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Zarządzanie kontaktami w Odoo: praktyczny przewodnik",
+            "description": "Twórz, porządkuj i czyść kontakty w Odoo: firmy a osoby fizyczne, scalanie duplikatów, tagi i dobre praktyki. Działa w Odoo 14 do 19.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-06-16T00:00:00+00:00",
+            "dateModified": "2026-06-16T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "@id": "https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Firma czy osoba fizyczna: co wybrać w Odoo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo 19 nie ma już jawnego przełącznika Osoba fizyczna/Firma na rekordzie (w wersjach 14–18 istniał jako przycisk opcji). W praktyce modeluj organizację jako kontakt najwyższego poziomu, a osobę powiązując ją z jej firmą: najpierw utwórz firmę, a potem dodaj osoby jako kontakty podrzędne z poziomu zakładki Kontakty firmy, aby każda osoba była powiązana ze swoją organizacją."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Jak scalić zdublowane kontakty w Odoo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Otwórz aplikację Kontakty w widoku listy, zaznacz kontakty do scalenia, a następnie otwórz menu Akcje i wybierz Scal. Wybierz kontakt docelowy do zachowania, sprawdź listę i kliknij Scal kontakty. Wszystkie powiązane dokumenty są przepisywane na zachowany kontakt. Kroki są takie same od v14 do v19."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Jak zapisać e-mail na rekordzie kontaktu?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Odoo przechowuje e-maile w chatterze rekordu, o ile zostaną tam zapisane. Wewnątrz Odoo chatter pozwala wysłać lub zalogować wiadomość. Aby przechwycić e-maile, które żyją w Gmailu, zainstaluj Odoo Integration for Gmail: rozszerzenie pokazuje rekord Odoo obok skrzynki odbiorczej i zapisuje e-mail na kontakcie jednym kliknięciem, bez opuszczania Gmaila."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Jaka jest różnica między kontaktem a sygnałem/szansą?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Kontakt (res.partner) to stabilny rekord osoby lub firmy, z którą współpracujesz. Sygnał lub szansa (w CRM) to potencjalna transakcja przesuwająca się przez Twój lejek sprzedaży, zazwyczaj powiązana z kontaktem. Jeden kontakt może wygenerować kilka szans: kontakt to trwałe dane, a szansa to przejściowy proces sprzedaży."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Jak importować kontakty bez tworzenia duplikatów?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Pobierz szablon importu Odoo, poprawnie zmapuj kolumnę e-mail i użyj kolumny identyfikator zewnętrzny (External ID) przy ponownym imporcie, aby aktualizować istniejące rekordy zamiast je dublować. Odoo nie ma jednego pola wyboru anty-duplikat: po dużym imporcie uruchom narzędzie Scal z listy kontaktów, aby oczyścić to, co się prześlizgnęło."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "inline_mention",
+        "footer_cta"
+      ]
+    },
+    "pt": {
+      "head": {
+        "titulo": "Gerir contactos no Odoo: o guia prático",
+        "descripcion": "Crie, organize e limpe os seus contactos no Odoo: empresas vs indivíduos, combinar duplicados, etiquetas e boas práticas. Funciona do Odoo 14 ao 19.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/manage-odoo-contacts.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/manage-odoo-contacts.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/manage-odoo-contacts.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/manage-odoo-contacts.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/manage-odoo-contacts.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/manage-odoo-contacts.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/manage-odoo-contacts.html"
+        },
+        "og": {
+          "og:description": "Empresas vs indivíduos, combinar duplicados, etiquetas e boas práticas para contactos Odoo limpos e úteis.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Gerir contactos no Odoo: o guia prático",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "O guia completo para estruturar, limpar e usar os seus contactos Odoo (v14 a 19).",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Gerir contactos no Odoo: o guia prático"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-06-16"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Gerir contactos no Odoo: o guia prático",
+            "description": "Crie, organize e limpe os seus contactos no Odoo: empresas vs indivíduos, combinar duplicados, etiquetas e boas práticas. Funciona do Odoo 14 ao 19.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-06-16T00:00:00+00:00",
+            "dateModified": "2026-06-16T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "@id": "https://integrationnode.com/gmail-odoo/pt/blog/manage-odoo-contacts.html#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Empresa ou indivíduo: o que devo escolher no Odoo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "O Odoo 19 já não tem um seletor explícito Indivíduo/Empresa na ficha (existia como botão de opção nas versões 14–18). Na prática, modele uma organização como um contacto de nível superior e uma pessoa ligando-a à sua empresa: crie primeiro a empresa e depois adicione as pessoas como contactos filhos a partir do separador Contactos da empresa, para que cada pessoa fique associada à sua organização."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Como combino contactos duplicados no Odoo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Abra a aplicação Contactos na vista de lista, marque os contactos a combinar e depois abra o menu Ações e escolha Combinar. Escolha o contacto de destino a manter, reveja a lista e clique em Combinar contactos. Todos os documentos associados são reatribuídos ao contacto mantido. Os passos são os mesmos da v14 à v19."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Como guardo um email no registo de um contacto?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "O Odoo mantém os emails no chatter do registo, desde que aí sejam registados. Dentro do Odoo, o chatter permite-lhe enviar ou registar uma mensagem. Para capturar emails que vivem no Gmail, instale a Odoo Integration for Gmail: a extensão mostra o registo Odoo ao lado da sua caixa de entrada e regista o email no contacto com um clique, sem sair do Gmail."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Qual é a diferença entre um contacto e uma pista/oportunidade?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Um contacto (res.partner) é um registo estável de uma pessoa ou empresa com quem trabalha. Uma pista ou oportunidade (no CRM) é um potencial negócio a avançar pelo seu pipeline, normalmente ligado a um contacto. Um contacto pode gerar várias oportunidades: o contacto são os dados duradouros, a oportunidade o processo de vendas transitório."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Como importo contactos sem criar duplicados?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Descarregue o modelo de importação do Odoo, mapeie corretamente a coluna do email e use a coluna ID externo na reimportação para atualizar os registos existentes em vez de os duplicar. O Odoo não tem uma única caixa anti-duplicados: depois de uma importação grande, execute a ferramenta Combinar a partir da lista de contactos para limpar o que tenha escapado."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "inline_mention",
+        "footer_cta"
+      ]
+    }
+  },
+  "instalarNuevos": [],
+  "cambiosBuscados": {}
+}

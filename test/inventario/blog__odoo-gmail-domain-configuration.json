@@ -1,0 +1,575 @@
+{
+  "ruta": "blog/odoo-gmail-domain-configuration.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Odoo Gmail Integration: Ihre persönliche Domain nutzen ohne Chaos im Posteingang",
+        "descripcion": "Erfahren Sie, wie Sie OAuth konfigurieren, um E-Mails von Odoo mit Ihrer Domain zu senden, und warum Sie nicht Ihr gesamtes Gmail mit Odoo synchronisieren sollten.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+        },
+        "og": {
+          "og:description": "Konfigurieren Sie OAuth für den E-Mail-Versand von Odoo mit Ihrer Domain. Lernen Sie die Hybrid-Strategie für persönliche vs. Team-Postfächer.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Odoo Gmail Integration: Persönliche Domain-Konfiguration",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "So senden Sie E-Mails von Odoo mit Ihrer Domain ohne Chaos im Posteingang.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Odoo Gmail: Persönliche Domain-Konfiguration"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2025-01-18"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo Gmail Integration: How to Use Your Personal Domain Without Creating Inbox Chaos",
+            "description": "Learn how to configure OAuth for sending emails from Odoo with your domain, and why you shouldn't sync your entire Gmail with Odoo.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2025-01-18T00:00:00+00:00",
+            "dateModified": "2025-01-18T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "en": {
+      "head": {
+        "titulo": "Odoo Gmail Integration: Using Your Personal Domain Without Inbox Chaos",
+        "descripcion": "Learn how to configure OAuth for sending emails from Odoo with your domain, and why you shouldn't sync your entire Gmail with Odoo.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+        },
+        "og": {
+          "og:description": "Configure OAuth for Odoo email sending with your domain. Learn the hybrid strategy for personal vs team inboxes.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Odoo Gmail Integration: Personal Domain Setup Guide",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "How to send emails from Odoo with your domain without creating inbox chaos.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Odoo Gmail: Personal Domain Configuration"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2025-01-18"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo Gmail Integration: How to Use Your Personal Domain Without Creating Inbox Chaos",
+            "description": "Learn how to configure OAuth for sending emails from Odoo with your domain, and why you shouldn't sync your entire Gmail with Odoo.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2025-01-18T00:00:00+00:00",
+            "dateModified": "2025-01-18T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "es": {
+      "head": {
+        "titulo": "Integración Odoo y Gmail: Cómo usar tu dominio personal sin crear caos en tu bandeja",
+        "descripcion": "Aprende a configurar OAuth para enviar emails desde Odoo con tu dominio, y por qué no deberías sincronizar todo tu Gmail con Odoo.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+        },
+        "og": {
+          "og:description": "Configura OAuth para enviar emails desde Odoo con tu dominio. Aprende la estrategia híbrida para bandejas personales vs equipos.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Integración Odoo Gmail: Guía de Configuración de Dominio Personal",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Cómo enviar emails desde Odoo con tu dominio sin crear caos en tu bandeja.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Odoo Gmail: Configuración de Dominio Personal"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2025-01-18"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo Gmail Integration: How to Use Your Personal Domain Without Creating Inbox Chaos",
+            "description": "Learn how to configure OAuth for sending emails from Odoo with your domain, and why you shouldn't sync your entire Gmail with Odoo.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2025-01-18T00:00:00+00:00",
+            "dateModified": "2025-01-18T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "fr": {
+      "head": {
+        "titulo": "Intégration Odoo Gmail : Utiliser votre domaine personnel sans chaos dans votre boîte de réception",
+        "descripcion": "Apprenez à configurer OAuth pour envoyer des emails depuis Odoo avec votre domaine, et pourquoi vous ne devriez pas synchroniser tout votre Gmail avec Odoo.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+        },
+        "og": {
+          "og:description": "Configurez OAuth pour l'envoi d'emails depuis Odoo avec votre domaine. Apprenez la stratégie hybride pour les boîtes personnelles vs équipes.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Intégration Odoo Gmail : Guide de Configuration du Domaine Personnel",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Comment envoyer des emails depuis Odoo avec votre domaine sans créer le chaos dans votre boîte de réception.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Odoo Gmail : Configuration du Domaine Personnel"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2025-01-18"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Intégration Odoo Gmail : Utiliser votre domaine personnel sans chaos dans votre boîte de réception",
+            "description": "Apprenez à configurer OAuth pour envoyer des emails depuis Odoo avec votre domaine, et pourquoi vous ne devriez pas synchroniser tout votre Gmail avec Odoo.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2025-01-18T00:00:00+00:00",
+            "dateModified": "2025-01-18T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "it": {
+      "head": {
+        "titulo": "Integrazione Odoo Gmail: Usare il tuo dominio personale senza caos nella posta in arrivo",
+        "descripcion": "Impara a configurare OAuth per inviare email da Odoo con il tuo dominio, e perché non dovresti sincronizzare tutto il tuo Gmail con Odoo.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+        },
+        "og": {
+          "og:description": "Configura OAuth per l'invio di email da Odoo con il tuo dominio. Impara la strategia ibrida per caselle personali vs team.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Integrazione Odoo Gmail: Guida alla Configurazione del Dominio Personale",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Come inviare email da Odoo con il tuo dominio senza creare caos nella posta in arrivo.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Odoo Gmail: Configurazione Dominio Personale"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2025-01-18"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo Gmail Integration: How to Use Your Personal Domain Without Creating Inbox Chaos",
+            "description": "Learn how to configure OAuth for sending emails from Odoo with your domain, and why you shouldn't sync your entire Gmail with Odoo.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2025-01-18T00:00:00+00:00",
+            "dateModified": "2025-01-18T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "nl": {
+      "head": {
+        "titulo": "Odoo Gmail Integratie: Uw Persoonlijke Domein Gebruiken Zonder Inbox-chaos",
+        "descripcion": "Leer hoe u OAuth configureert voor het verzenden van e-mails vanuit Odoo met uw domein, en waarom u niet uw hele Gmail met Odoo moet synchroniseren.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+        },
+        "og": {
+          "og:description": "Configureer OAuth voor Odoo e-mailverzending met uw domein. Leer de hybride strategie voor persoonlijke versus team-inboxen.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Odoo Gmail Integratie: Handleiding voor Persoonlijk Domein",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Hoe u e-mails verzendt vanuit Odoo met uw domein zonder inbox-chaos te creëren.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Odoo Gmail: Persoonlijke Domeinconfiguratie"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2025-01-18"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo Gmail Integration: How to Use Your Personal Domain Without Creating Inbox Chaos",
+            "description": "Learn how to configure OAuth for sending emails from Odoo with your domain, and why you shouldn't sync your entire Gmail with Odoo.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2025-01-18T00:00:00+00:00",
+            "dateModified": "2025-01-18T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "pl": {
+      "head": {
+        "titulo": "Integracja Odoo Gmail: Używanie własnej domeny bez chaosu w skrzynce",
+        "descripcion": "Dowiedz się jak skonfigurować OAuth do wysyłania e-maili z Odoo z Twojej domeny i dlaczego nie powinieneś synchronizować całego Gmail z Odoo.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+        },
+        "og": {
+          "og:description": "Skonfiguruj OAuth do wysyłania e-maili z Odoo z Twojej domeny. Poznaj strategię hybrydową dla osobistych i zespołowych skrzynek.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Integracja Odoo Gmail: Przewodnik konfiguracji własnej domeny",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Jak wysyłać e-maile z Odoo z Twojej domeny bez tworzenia chaosu w skrzynce.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Odoo Gmail: Konfiguracja własnej domeny"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2025-01-18"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo Gmail Integration: How to Use Your Personal Domain Without Creating Inbox Chaos",
+            "description": "Learn how to configure OAuth for sending emails from Odoo with your domain, and why you shouldn't sync your entire Gmail with Odoo.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2025-01-18T00:00:00+00:00",
+            "dateModified": "2025-01-18T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "pt": {
+      "head": {
+        "titulo": "Integração Odoo Gmail: Usando seu domínio pessoal sem caos na caixa de entrada",
+        "descripcion": "Aprenda a configurar OAuth para enviar emails do Odoo com seu domínio, e por que você não deve sincronizar todo seu Gmail com o Odoo.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-gmail-domain-configuration.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-gmail-domain-configuration.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-gmail-domain-configuration.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-gmail-domain-configuration.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-gmail-domain-configuration.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-gmail-domain-configuration.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+        },
+        "og": {
+          "og:description": "Configure OAuth para envio de emails do Odoo com seu domínio. Aprenda a estratégia híbrida para caixas pessoais vs equipes.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Integração Odoo Gmail: Guia de Configuração de Domínio Pessoal",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-gmail-domain-configuration.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Como enviar emails do Odoo com seu domínio sem criar caos na caixa de entrada.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Odoo Gmail: Configuração de Domínio Pessoal"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2025-01-18"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo Gmail Integration: How to Use Your Personal Domain Without Creating Inbox Chaos",
+            "description": "Learn how to configure OAuth for sending emails from Odoo with your domain, and why you shouldn't sync your entire Gmail with Odoo.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2025-01-18T00:00:00+00:00",
+            "dateModified": "2025-01-18T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-gmail-domain-configuration.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    }
+  },
+  "instalarNuevos": [],
+  "cambiosBuscados": {}
+}

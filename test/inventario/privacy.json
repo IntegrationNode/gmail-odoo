@@ -1,0 +1,335 @@
+{
+  "ruta": "privacy.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Datenschutzrichtlinie - Odoo Integration für Gmail",
+        "descripcion": "Datenschutzrichtlinie für Odoo Integration für Gmail. Erfahren Sie, wie wir mit Ihren Daten umgehen, welche Berechtigungen wir anfordern und Ihre Datenschutzrechte.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/de/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/gmail-odoo/privacy.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Erfahren Sie, wie wir mit Ihren Daten umgehen, welche Berechtigungen wir anfordern und Ihre Datenschutzrechte.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Datenschutzrichtlinie - Odoo Integration für Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/de/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Erfahren Sie, wie wir mit Ihren Daten umgehen und Ihre Datenschutzrechte.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Datenschutzrichtlinie - Odoo Integration für Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "privacy_navbar"
+      ]
+    },
+    "en": {
+      "head": {
+        "titulo": "Privacy Policy - Odoo Integration for Gmail",
+        "descripcion": "Privacy Policy for Odoo Integration for Gmail. Learn how we handle your data, what permissions we request, and your privacy rights.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/gmail-odoo/privacy.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Learn how we handle your data, what permissions we request, and your privacy rights.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Privacy Policy - Odoo Integration for Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Learn how we handle your data and your privacy rights.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Privacy Policy - Odoo Integration for Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "privacy_navbar"
+      ]
+    },
+    "es": {
+      "head": {
+        "titulo": "Política de Privacidad - Integración de Odoo para Gmail",
+        "descripcion": "Política de Privacidad de Integración de Odoo para Gmail. Conoce cómo manejamos tus datos, qué permisos solicitamos y tus derechos de privacidad.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/es/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/gmail-odoo/privacy.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Conoce cómo manejamos tus datos, qué permisos solicitamos y tus derechos de privacidad.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Política de Privacidad - Integración de Odoo para Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/es/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Conoce cómo manejamos tus datos y tus derechos de privacidad.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Política de Privacidad - Integración de Odoo para Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "privacy_navbar"
+      ]
+    },
+    "fr": {
+      "head": {
+        "titulo": "Politique de confidentialité - Intégration Odoo pour Gmail",
+        "descripcion": "Politique de confidentialité de l'intégration Odoo pour Gmail. Découvrez comment nous traitons vos données, les autorisations demandées et vos droits.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/fr/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/gmail-odoo/privacy.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Découvrez comment nous traitons vos données, les autorisations demandées et vos droits en matière de confidentialité.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Politique de confidentialité - Intégration Odoo pour Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/fr/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Découvrez comment nous traitons vos données et vos droits en matière de confidentialité.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Politique de confidentialité - Intégration Odoo pour Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "privacy_navbar"
+      ]
+    },
+    "it": {
+      "head": {
+        "titulo": "Informativa sulla Privacy - Integrazione Odoo per Gmail",
+        "descripcion": "Informativa sulla Privacy per Integrazione Odoo per Gmail. Scopri come gestiamo i tuoi dati, quali permessi richiediamo e i tuoi diritti sulla privacy.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/it/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/gmail-odoo/privacy.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Scopri come gestiamo i tuoi dati, quali permessi richiediamo e i tuoi diritti sulla privacy.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Informativa sulla Privacy - Integrazione Odoo per Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/it/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Scopri come gestiamo i tuoi dati e i tuoi diritti sulla privacy.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Informativa sulla Privacy - Integrazione Odoo per Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "privacy_navbar"
+      ]
+    },
+    "nl": {
+      "head": {
+        "titulo": "Privacybeleid - Odoo Integratie voor Gmail",
+        "descripcion": "Privacybeleid voor Odoo Integratie voor Gmail. Leer hoe wij met uw gegevens omgaan, welke machtigingen wij vragen en wat uw privacyrechten zijn.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/nl/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/gmail-odoo/privacy.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Leer hoe wij met uw gegevens omgaan, welke machtigingen wij vragen en wat uw privacyrechten zijn.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Privacybeleid - Odoo Integratie voor Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/nl/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Leer hoe wij met uw gegevens omgaan en wat uw privacyrechten zijn.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Privacybeleid - Odoo Integratie voor Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "privacy_navbar"
+      ]
+    },
+    "pl": {
+      "head": {
+        "titulo": "Polityka prywatności - Integracja Odoo dla Gmail",
+        "descripcion": "Polityka prywatności Integracji Odoo dla Gmail. Dowiedz się jak przetwarzamy Twoje dane, jakie uprawnienia wymagamy i jakie masz prawa do prywatności.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pl/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/gmail-odoo/privacy.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Dowiedz się jak przetwarzamy Twoje dane, jakie uprawnienia wymagamy i jakie masz prawa do prywatności.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Polityka prywatności - Integracja Odoo dla Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/pl/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Dowiedz się jak przetwarzamy Twoje dane i jakie masz prawa do prywatności.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Polityka prywatności - Integracja Odoo dla Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "privacy_navbar"
+      ]
+    },
+    "pt": {
+      "head": {
+        "titulo": "Política de Privacidade - Integração Odoo para Gmail",
+        "descripcion": "Política de Privacidade da Integração Odoo para Gmail. Saiba como tratamos seus dados, quais permissões solicitamos e seus direitos de privacidade.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pt/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/gmail-odoo/privacy.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Saiba como tratamos seus dados, quais permissões solicitamos e seus direitos de privacidade.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Política de Privacidade - Integração Odoo para Gmail",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/pt/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Saiba como tratamos seus dados e seus direitos de privacidade.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Política de Privacidade - Integração Odoo para Gmail"
+        },
+        "article": {},
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": []
+      },
+      "instalar": [
+        "privacy_navbar"
+      ]
+    }
+  },
+  "instalarNuevos": [],
+  "cambiosBuscados": {}
+}

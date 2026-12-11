@@ -1,0 +1,575 @@
+{
+  "ruta": "blog/odoo-api-key-setup.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "So erstellen Sie einen API Key in Odoo (Alle Versionen) | Odoo Integration für Gmail",
+        "descripcion": "Schritt-für-Schritt-Anleitung zum Erstellen von API Keys in Odoo 14 bis 19. Erfahren Sie die Unterschiede zwischen den Versionen und wie Sie einen persistenten Schlüssel für externe Integrationen einrichten.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+        },
+        "og": {
+          "og:description": "Schritt-für-Schritt-Anleitung zum Erstellen von API Keys in Odoo 14 bis 19, mit Screenshots für jede Version.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "So erstellen Sie einen API Key in Odoo (Alle Versionen)",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Schritt-für-Schritt-Anleitung zum Erstellen von API Keys in Odoo 14 bis 19, mit Screenshots für jede Version.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "So erstellen Sie einen API Key in Odoo (Alle Versionen)"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-03-21"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "How to Create an Odoo API Key: Step-by-Step Guide for Every Version",
+            "description": "Learn how to generate an API key in Odoo 14 through 19+ to connect external tools like browser extensions, scripts, and integrations.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-03-21T00:00:00+00:00",
+            "dateModified": "2026-03-21T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "en": {
+      "head": {
+        "titulo": "How to Create an API Key in Odoo (All Versions) | Odoo Integration for Gmail",
+        "descripcion": "Step-by-step guide to creating API keys in Odoo 14 through 19. Learn the differences between versions and how to set up a persistent key for external integrations.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+        },
+        "og": {
+          "og:description": "Step-by-step guide to creating API keys in Odoo 14 through 19, with screenshots for every version.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "How to Create an API Key in Odoo (All Versions)",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Step-by-step guide to creating API keys in Odoo 14 through 19, with screenshots for every version.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "How to Create an API Key in Odoo (All Versions)"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-03-21"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "How to Create an Odoo API Key: Step-by-Step Guide for Every Version",
+            "description": "Learn how to generate an API key in Odoo 14 through 19+ to connect external tools like browser extensions, scripts, and integrations.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-03-21T00:00:00+00:00",
+            "dateModified": "2026-03-21T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "es": {
+      "head": {
+        "titulo": "Cómo crear una API Key en Odoo (Todas las versiones) | Integración de Odoo para Gmail",
+        "descripcion": "Guía paso a paso para crear API keys en Odoo 14 a 19. Conoce las diferencias entre versiones y cómo configurar una clave persistente para integraciones externas.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+        },
+        "og": {
+          "og:description": "Guía paso a paso para crear API keys en Odoo 14 a 19, con capturas de pantalla para cada versión.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Cómo crear una API Key en Odoo (Todas las versiones)",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guía paso a paso para crear API keys en Odoo 14 a 19, con capturas de pantalla para cada versión.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Cómo crear una API Key en Odoo (Todas las versiones)"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-03-21"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "How to Create an Odoo API Key: Step-by-Step Guide for Every Version",
+            "description": "Learn how to generate an API key in Odoo 14 through 19+ to connect external tools like browser extensions, scripts, and integrations.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-03-21T00:00:00+00:00",
+            "dateModified": "2026-03-21T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "fr": {
+      "head": {
+        "titulo": "Comment créer une API Key dans Odoo (Toutes les versions) | Intégration Odoo pour Gmail",
+        "descripcion": "Guide étape par étape pour créer des API keys dans Odoo 14 à 19. Découvrez les différences entre les versions et comment configurer une clé persistante pour les intégrations externes.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+        },
+        "og": {
+          "og:description": "Guide étape par étape pour créer des API keys dans Odoo 14 à 19, avec des captures d'écran pour chaque version.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Comment créer une API Key dans Odoo (Toutes les versions)",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guide étape par étape pour créer des API keys dans Odoo 14 à 19, avec des captures d'écran pour chaque version.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Comment créer une API Key dans Odoo (Toutes les versions)"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-03-21"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "How to Create an Odoo API Key: Step-by-Step Guide for Every Version",
+            "description": "Learn how to generate an API key in Odoo 14 through 19+ to connect external tools like browser extensions, scripts, and integrations.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-03-21T00:00:00+00:00",
+            "dateModified": "2026-03-21T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "it": {
+      "head": {
+        "titulo": "Come creare un API Key in Odoo (Tutte le versioni) | Integrazione Odoo per Gmail",
+        "descripcion": "Guida passo passo per creare API keys in Odoo dalla versione 14 alla 19. Scopri le differenze tra le versioni e come configurare una chiave persistente per le integrazioni esterne.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+        },
+        "og": {
+          "og:description": "Guida passo passo per creare API keys in Odoo dalla versione 14 alla 19, con screenshot per ogni versione.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Come creare un API Key in Odoo (Tutte le versioni)",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guida passo passo per creare API keys in Odoo dalla versione 14 alla 19, con screenshot per ogni versione.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Come creare un API Key in Odoo (Tutte le versioni)"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-03-21"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "How to Create an Odoo API Key: Step-by-Step Guide for Every Version",
+            "description": "Learn how to generate an API key in Odoo 14 through 19+ to connect external tools like browser extensions, scripts, and integrations.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-03-21T00:00:00+00:00",
+            "dateModified": "2026-03-21T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "nl": {
+      "head": {
+        "titulo": "Een API-sleutel Aanmaken in Odoo (Alle Versies) | Odoo Integratie voor Gmail",
+        "descripcion": "Stapsgewijze handleiding voor het aanmaken van API-sleutels in Odoo 14 tot en met 19. Leer de verschillen tussen versies en hoe u een persistente sleutel instelt voor externe integraties.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+        },
+        "og": {
+          "og:description": "Stapsgewijze handleiding voor het aanmaken van API-sleutels in Odoo 14 tot en met 19, met screenshots voor elke versie.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Een API-sleutel Aanmaken in Odoo (Alle Versies)",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Stapsgewijze handleiding voor het aanmaken van API-sleutels in Odoo 14 tot en met 19, met screenshots voor elke versie.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Een API-sleutel Aanmaken in Odoo (Alle Versies)"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-03-21"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "How to Create an Odoo API Key: Step-by-Step Guide for Every Version",
+            "description": "Learn how to generate an API key in Odoo 14 through 19+ to connect external tools like browser extensions, scripts, and integrations.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-03-21T00:00:00+00:00",
+            "dateModified": "2026-03-21T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "pl": {
+      "head": {
+        "titulo": "Jak Utworzyć Klucz API w Odoo (Wszystkie Wersje) | Integracja Odoo dla Gmail",
+        "descripcion": "Przewodnik krok po kroku tworzenia kluczy API w Odoo od wersji 14 do 19. Poznaj różnice między wersjami i dowiedz się jak skonfigurować klucz trwały dla integracji zewnętrznych.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+        },
+        "og": {
+          "og:description": "Przewodnik krok po kroku tworzenia kluczy API w Odoo od wersji 14 do 19, ze zrzutami ekranu dla każdej wersji.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Jak Utworzyć Klucz API w Odoo (Wszystkie Wersje)",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Przewodnik krok po kroku tworzenia kluczy API w Odoo od wersji 14 do 19, ze zrzutami ekranu dla każdej wersji.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Jak Utworzyć Klucz API w Odoo (Wszystkie Wersje)"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-03-21"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "How to Create an Odoo API Key: Step-by-Step Guide for Every Version",
+            "description": "Learn how to generate an API key in Odoo 14 through 19+ to connect external tools like browser extensions, scripts, and integrations.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-03-21T00:00:00+00:00",
+            "dateModified": "2026-03-21T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    },
+    "pt": {
+      "head": {
+        "titulo": "Como Criar uma Chave de API no Odoo (Todas as Versões) | Integração Odoo para Gmail",
+        "descripcion": "Guia passo a passo para criar chaves de API no Odoo 14 a 19. Conheça as diferenças entre versões e como configurar uma chave persistente para integrações externas.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/gmail-odoo/de/blog/odoo-api-key-setup.html",
+          "en": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
+          "es": "https://integrationnode.com/gmail-odoo/es/blog/odoo-api-key-setup.html",
+          "fr": "https://integrationnode.com/gmail-odoo/fr/blog/odoo-api-key-setup.html",
+          "it": "https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
+          "nl": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
+          "pl": "https://integrationnode.com/gmail-odoo/pl/blog/odoo-api-key-setup.html",
+          "pt": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html",
+          "x-default": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+        },
+        "og": {
+          "og:description": "Guia passo a passo para criar chaves de API no Odoo 14 a 19, com capturas de tela para cada versão.",
+          "og:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "og:site_name": "Odoo Integration for Gmail",
+          "og:title": "Como Criar uma Chave de API no Odoo (Todas as Versões)",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/gmail-odoo/pt/blog/odoo-api-key-setup.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guia passo a passo para criar chaves de API no Odoo 14 a 19, com capturas de tela para cada versão.",
+          "twitter:image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+          "twitter:title": "Como Criar uma Chave de API no Odoo (Todas as Versões)"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-03-21"
+        },
+        "ga4": "G-0YPS5MV3D6",
+        "ahrefs": "nVghWS1eMCEwMEz5xTbG+Q",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "How to Create an Odoo API Key: Step-by-Step Guide for Every Version",
+            "description": "Learn how to generate an API key in Odoo 14 through 19+ to connect external tools like browser extensions, scripts, and integrations.",
+            "image": "https://integrationnode.com/gmail-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "OdooIntegrations",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/gmail-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-03-21T00:00:00+00:00",
+            "dateModified": "2026-03-21T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
+            }
+          }
+        ]
+      },
+      "instalar": [
+        "navbar",
+        "footer_cta"
+      ]
+    }
+  },
+  "instalarNuevos": [],
+  "cambiosBuscados": {}
+}
