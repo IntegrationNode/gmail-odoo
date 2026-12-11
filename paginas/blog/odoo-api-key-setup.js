@@ -3,7 +3,6 @@
 import { html } from '@integrationnode/ui/html';
 import { metaDe } from '../../sitio/cabecera-head.js';
 import { articulo, notaDe, figuraDe, rutaDe, tablaProsa } from '../../sitio/lectura.js';
-import { prefijo } from '../../sitio/prefijo.js';
 
 export const ruta = 'blog/odoo-api-key-setup.html';
 export const sistema = true;
@@ -55,7 +54,6 @@ export const jsonld = [
 
 export function cuerpo(ctx) {
   const { t } = ctx;
-  const p = prefijo(ctx);
   const nota = notaDe(ctx);
   const figura = figuraDe(ctx);
   const ruta = rutaDe(ctx);

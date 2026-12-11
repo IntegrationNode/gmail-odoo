@@ -7,7 +7,6 @@ import { lecturaGuia } from '@integrationnode/ui/piezas';
 import { cabeceraGmail, pieGmail } from '../sitio/marco.js';
 import { metaDe } from '../sitio/cabecera-head.js';
 import { notaDe } from '../sitio/lectura.js';
-import { prefijo } from '../sitio/prefijo.js';
 
 export const ruta = 'user-guide.html';
 export const sistema = true;
@@ -163,7 +162,6 @@ const VUELTA_DEL_PAGO = raw(`<script>
 
 export function cuerpo(ctx) {
   const { t } = ctx;
-  const p = prefijo(ctx);
   const nota = notaDe(ctx);
   return html`${VUELTA_DEL_PAGO}
 ${cabeceraGmail(ctx, { activa: 'guide', boton: 'userguide_navbar' })}

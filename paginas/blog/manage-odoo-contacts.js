@@ -3,7 +3,6 @@
 import { html } from '@integrationnode/ui/html';
 import { metaDe } from '../../sitio/cabecera-head.js';
 import { articulo, notaDe, figuraDe } from '../../sitio/lectura.js';
-import { prefijo } from '../../sitio/prefijo.js';
 import { conFaqPage } from '../../sitio/preguntas.js';
 import { preguntasArticulo } from '../../sitio/preguntas.js';
 
@@ -57,7 +56,6 @@ export const jsonld = [
 
 export function cuerpo(ctx) {
   const { t } = ctx;
-  const p = prefijo(ctx);
   const nota = notaDe(ctx);
   const figura = figuraDe(ctx);
   return articulo(ctx, {
