@@ -713,7 +713,7 @@
     "installShort": "Installer",
     "menu": "Menu",
     "menuBack": "Retour au menu",
-    "langLabel": "Langue : {lang}",
+    "langLabel": "Langue : {lang}",
     "sections": "Sections de l'intégration Gmail",
     "outlook": "Outlook",
     "services": "Services",
@@ -936,7 +936,7 @@
     },
     "monthly": "Mensuel",
     "annualToggle": "Annuel · 20 % de moins",
-    "faqTrialQ": "Y a-t-il un essai gratuit de Plus ?"
+    "faqTrialQ": "Y a-t-il un essai gratuit de Plus ?"
   },
   "teamPage": {
     "hero": {
@@ -2237,7 +2237,7 @@
   "portada": {
     "hero": {
       "title": "Votre Odoo, à côté de chaque e-mail.",
-      "subtitle": "Intégration d'Odoo pour Gmail. Se connecte en 30 secondes avec l'URL de votre Odoo : sans clé API, sans code.",
+      "subtitle": "Intégration d'Odoo pour Gmail. Se connecte en 30 secondes avec l'URL de votre Odoo : sans clé API, sans code.",
       "how": "Voir comment ça marche",
       "compat": [
         "Odoo 14 à 20 · Community et Enterprise",
@@ -2248,7 +2248,7 @@
         "Pour Chrome sur ordinateur"
       ],
       "featured": "Mise en avant sur le Chrome Web Store",
-      "imgAlt": "Gmail avec le panneau Odoo à droite de l'e-mail : contact, opportunités et tâches"
+      "imgAlt": "Gmail avec le panneau Odoo à droite de l'e-mail : contact, opportunités et tâches"
     },
     "features": {
       "title": "Ce que sait Odoo, sans quitter votre messagerie.",
@@ -2284,11 +2284,11 @@
           "Ouvrez un e-mail : le panneau affiche le contact et tout ce qu’il a dans Odoo."
         ]
       ],
-      "alt": "Le formulaire de connexion de l'extension : il ne demande que l'URL de votre Odoo"
+      "alt": "Le formulaire de connexion de l'extension : il ne demande que l'URL de votre Odoo"
     },
     "privacy": {
       "title": "Vos e-mails et votre Odoo ne passent pas par nous.",
-      "body": "L'extension parle directement à votre Odoo, avec votre propre utilisateur : vous voyez et modifiez seulement ce qu'Odoo vous permet déjà.",
+      "body": "L'extension parle directement à votre Odoo, avec votre propre utilisateur : vous voyez et modifiez seulement ce qu'Odoo vous permet déjà.",
       "link": "Comment nous traitons vos données"
     },
     "reviews": {
@@ -2323,7 +2323,7 @@
           "Prise en charge multi-société",
           "Notifications Odoo organisées dans Gmail"
         ],
-        "trial": "Vous lancez l'essai depuis le panneau dans Gmail. Une carte est demandée : si vous annulez avant les 14 jours, rien n'est facturé.",
+        "trial": "Vous lancez l'essai depuis le panneau dans Gmail. Une carte est demandée : si vous annulez avant les 14 jours, rien n'est facturé.",
         "price": "19 $",
         "annualPrice": "182,40 $"
       },
