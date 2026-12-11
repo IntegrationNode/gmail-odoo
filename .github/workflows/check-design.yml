@@ -40,6 +40,10 @@ jobs:
         with:
           fetch-depth: 0
       - run: npm ci --no-audit --no-fund
+      # Las invariantes de la web (spec 123): el inventario de main, OFFER_PCT de cada oferta vigente, las claves.
+      - name: Pruebas de la web
+        if: github.event_name != 'workflow_dispatch'
+        run: npm test
       - name: Comprobar el diseño
         if: github.event_name != 'workflow_dispatch'
         run: npm run check:design

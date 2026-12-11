@@ -18,7 +18,8 @@ const PUBLICADAS = IDIOMAS.flatMap((l) => RUTAS.map((r) => (l === 'en' ? r : `${
 
 function copia() {
   const dir = mkdtempSync(join(tmpdir(), 'web-gmail-'));
-  for (const f of ['paginas', 'sitio', 'locales', 'schemas', 'style.css', 'datos']) {
+  // Lo que lee el build: las páginas y sus partes, los datos, las imágenes y los scripts del sitio que copia.
+  for (const f of ['paginas', 'sitio', 'locales', 'schemas', 'style.css', 'datos', 'imagenes', '.cache', 'regional-pricing.js', 'offers-web.js', 'social-proof.js', 'uninstall/encuesta.js']) {
     if (existsSync(join(RAIZ, f))) cpSync(join(RAIZ, f), join(dir, f), { recursive: true });
   }
   symlinkSync(join(RAIZ, 'node_modules'), join(dir, 'node_modules'), 'dir');
@@ -36,9 +37,12 @@ test('el build sale con las 96 rutas y el sitemap, y el manifiesto los lista', a
     const r = await callado(() => construir(dir));
     assert.equal(r.paginas, 12);
     for (const f of PUBLICADAS) assert.ok(existsSync(join(dir, f)), `falta ${f} publicada`);
-    assert.deepEqual(leerManifiesto(dir), [...PUBLICADAS, 'sitemap.xml'].sort());
+    const manifiesto = leerManifiesto(dir);
+    for (const f of [...PUBLICADAS, 'sitemap.xml']) assert.ok(manifiesto.includes(f), `el manifiesto no lista ${f}`);
+    // Además de las páginas: los recursos del sistema, las imágenes, los scripts del sitio y la encuesta (spec 123).
+    const otros = manifiesto.filter((f) => !PUBLICADAS.includes(f) && f !== 'sitemap.xml');
+    assert.deepEqual(otros.filter((f) => !/^(assets\/ui\/|img\/|uninstall\/|[\w-]+\.js$)/.test(f)), []);
     assert.equal((readFileSync(join(dir, 'sitemap.xml'), 'utf8').match(/<loc>/g) || []).length, 96);
-    assert.ok(!existsSync(join(dir, 'dist', 'assets')), 'sin recursos del sistema de diseño');
   } finally { borrar(); }
 });
 
