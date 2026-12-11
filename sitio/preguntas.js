@@ -7,13 +7,6 @@ import { texto } from './jsonld.js';
 
 export const leerPreguntas = (raiz, nombre) => JSON.parse(readFileSync(join(raiz, 'datos', `preguntas-${nombre}.json`), 'utf8'));
 
-// Team: cada pregunta en su .team-faq__item.
-export function preguntasTeam(ctx) {
-  const { t } = ctx;
-  return leerPreguntas(ctx.config.raiz, 'team').preguntas.map((p) => html`
-                <div class="team-faq__item"><h3>${t(p.q)}</h3><p>${t(p.a)}</p></div>`);
-}
-
 // Artículo: <h3> y <p> seguidos, dentro del texto.
 export function preguntasArticulo(ctx, nombre) {
   const { t } = ctx;

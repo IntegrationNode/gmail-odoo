@@ -2,41 +2,10 @@
 // lleva los textos en inglés en todas las páginas salvo la francesa, que lleva los suyos (como hasta ahora).
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { html } from '@integrationnode/ui/html';
 import { texto } from './jsonld.js';
 
 export const leerResenas = (raiz) => JSON.parse(readFileSync(join(raiz, 'datos', 'resenas.json'), 'utf8'));
 const ID_APP = 'https://integrationnode.com/gmail-odoo/#software';
-
-const estrellas = (n) => Array.from({ length: n }, () => html`
-                        <span class="material-symbols-outlined">star</span>`);
-
-export function resenas(ctx) {
-  const { t } = ctx;
-  return leerResenas(ctx.config.raiz).resenas.map((r) => {
-    const k = `testimonials.items.${r.clave}`;
-    return html`
-                <figure class="testimonial-card">
-                    <div class="testimonial-rating" aria-label="${r.valoracion} out of 5 stars">${estrellas(r.valoracion)}
-                    </div>
-                    <blockquote class="testimonial-quote">
-                        <p>${t(`${k}.quote`)}</p>
-                    </blockquote>
-                    <button class="testimonial-readmore" type="button" aria-expanded="false" hidden>
-                        <span class="readmore-more">${t('testimonials.readMore')}</span>
-                        <span class="readmore-less">${t('testimonials.readLess')}</span>
-                    </button>
-                    <figcaption class="testimonial-meta">
-                        <span class="testimonial-author">${t(`${k}.author`)}</span>
-                        <span class="testimonial-source">
-                            <span class="material-symbols-outlined">verified</span>
-                            <span>${t(`${k}.source`)}</span>
-                        </span>
-                        <time class="testimonial-date">${t(`${k}.date`)}</time>
-                    </figcaption>
-                </figure>`;
-  });
-}
 
 // Pone aggregateRating y review en el nodo de la aplicación del @graph (después de schemas/<idioma>/).
 export function conResenas(ctx, bloques) {

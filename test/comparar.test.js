@@ -3,16 +3,18 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { dirname, resolve } from 'node:path';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import {
-  compararTodo, compararPagina, compararSitemap, deRef, informe, NOMBRES, IDIOMAS, huellaCss,
+  compararTodo, compararPagina, compararSitemap, deRef, informe, NOMBRES, IDIOMAS,
 } from '../herramientas/comparar/comparar.js';
 
 const raiz = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 // Lo publicado antes del build propio (spec 122, diff de aceptación del 10-dic): desde que main es el build propio,
 // main ya no sirve de referencia.
 const REF = 'dc3d028f5db596807cb923fd6c760c0745b4aadf';
-const huella = huellaCss(raiz);
+// La huella del style.css de la referencia (desde la spec 123 la web ya no tiene style.css).
+const huella = createHash('sha1').update(deRef(raiz, REF, 'style.css')).digest('hex').slice(0, 8);
 
 test('la referencia contra sí misma: 0 diferencias en las 96 páginas y el sitemap', () => {
   const r = compararTodo({ raiz, ref: REF, reglas: false, leerNuevo: (f) => deRef(raiz, REF, f) });

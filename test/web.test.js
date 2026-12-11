@@ -19,7 +19,7 @@ const PUBLICADAS = IDIOMAS.flatMap((l) => RUTAS.map((r) => (l === 'en' ? r : `${
 function copia() {
   const dir = mkdtempSync(join(tmpdir(), 'web-gmail-'));
   // Lo que lee el build: las páginas y sus partes, los datos, las imágenes y los scripts del sitio que copia.
-  for (const f of ['paginas', 'sitio', 'locales', 'schemas', 'style.css', 'datos', 'imagenes', '.cache', 'regional-pricing.js', 'offers-web.js', 'social-proof.js', 'uninstall/encuesta.js']) {
+  for (const f of ['paginas', 'sitio', 'locales', 'schemas', 'datos', 'imagenes', '.cache', 'regional-pricing.js', 'offers-web.js', 'social-proof.js', 'uninstall/encuesta.js']) {
     if (existsSync(join(RAIZ, f))) cpSync(join(RAIZ, f), join(dir, f), { recursive: true });
   }
   symlinkSync(join(RAIZ, 'node_modules'), join(dir, 'node_modules'), 'dir');
@@ -80,7 +80,7 @@ test('una clave que falta detiene el build con la página, el idioma y la clave 
 test('el modo de desarrollo ignora lo que publica el build', () => {
   const ignorar = ignorarPublicado(RAIZ);
   for (const f of ['.salida.json', 'es/pricing.html', 'blog/odoo-api-key-setup.html', 'es', 'es/blog', 'sitemap.xml', '.arnes', '.arnes/informe/resumen.txt']) assert.ok(ignorar(f), f);
-  for (const f of ['paginas/pricing.js', 'locales/es.json', 'sitio/cabecera.js', 'style.css', 'paginas/blog']) assert.ok(!ignorar(f), f);
+  for (const f of ['paginas/pricing.js', 'locales/es.json', 'sitio/marco.js', 'construir.js', 'paginas/blog']) assert.ok(!ignorar(f), f);
 });
 
 test('publicar no borra nada fuera del repo aunque el manifiesto lo pida', async () => {

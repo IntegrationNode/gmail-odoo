@@ -3,12 +3,11 @@
 //
 // Publicar (research R9): copia a la raíz lo que genera el build (las páginas y el sitemap), borra lo que
 // estaba en el manifiesto anterior (.salida.json) y ya no se genera, y no toca nada que no esté en él
-// (uninstall/, assets/, offers/, los .js y el style.css de la raíz son fuente, no salida).
+// (assets/, offers/, uninstall/encuesta.js y los .js de la raíz son fuente, no salida).
 import { readFileSync, writeFileSync, existsSync, readdirSync, statSync, mkdirSync, copyFileSync, rmSync, rmdirSync, renameSync } from 'node:fs';
 import { join, dirname, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { construirSitio, vigilar } from '@integrationnode/ui/build';
-import documento from './sitio/documento.js';
 import { cabeceraSitio } from './sitio/cabecera-head.js';
 import { IDIOMAS, IDIOMA_POR_DEFECTO, BASE } from './sitio/prefijo.js';
 
@@ -19,7 +18,7 @@ const MANIFIESTO = '.salida.json';
 export const SCRIPTS = ['regional-pricing.js', 'offers-web.js', 'social-proof.js', 'uninstall/encuesta.js'];
 
 export const config = (raiz = RAIZ) => ({
-  raiz, baseUrl: BASE, idiomas: IDIOMAS, idiomaPorDefecto: IDIOMA_POR_DEFECTO, documento, comunes: ['sitio/'],
+  raiz, baseUrl: BASE, idiomas: IDIOMAS, idiomaPorDefecto: IDIOMA_POR_DEFECTO, comunes: ['sitio/'],
   scripts: SCRIPTS, cabecera: cabeceraSitio,
 });
 
