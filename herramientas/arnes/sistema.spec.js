@@ -5,7 +5,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { test, expect, abrir, preparar } from './sitio.js';
-import { RAIZ, RUTAS, IDIOMAS, ANCHOS, urlDe, tituloCaso } from './paginas.js';
+import { RAIZ, RUTAS, ANCHOS, casosDe, tituloCaso } from './paginas.js';
 import { leerExcepciones } from './deuda.js';
 
 const solo = process.env.ARNES_SOLO;
@@ -126,15 +126,18 @@ if (!MIGRADAS.length) {
 
 for (const ruta of MIGRADAS) {
   const excepciones = leerExcepciones().filter((e) => e.ruta === ruta);
-  for (const idioma of IDIOMAS) {
-    for (const ancho of ANCHOS.sistema) {
+  for (const { idioma, url, locale } of casosDe(ruta)) {
+    test.describe(() => {
+      test.use({ locale });
+      for (const ancho of ANCHOS.sistema) {
       test(tituloCaso('sistema', ruta, idioma, ancho), async ({ page }) => {
         await page.setViewportSize({ width: ancho, height: ancho === 1440 ? 900 : 844 });
-        await abrir(page, urlDe(ruta, idioma));
+        await abrir(page, url);
         await preparar(page);
         const fuera = await page.evaluate(valoresFuera, { excepciones });
         expect(fuera, 'valores que no son del sistema de diseño (ni excepciones de .arnes/excepciones-sistema.json)').toEqual([]);
       });
-    }
+      }
+    });
   }
 }

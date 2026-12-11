@@ -331,8 +331,8 @@ async function dentro(a) {
   // Referencias huérfanas: solo con la capa visual entera (R10).
   let huerfanas = [];
   if (primeras.includes('visual') && !a.solo) {
-    const { RUTAS, IDIOMAS, ANCHOS, nombreCaptura } = await import('./paginas.js');
-    const esperadas = new Set(RUTAS.flatMap((r) => IDIOMAS.flatMap((l) => ANCHOS.visual.map((w) => nombreCaptura(r, l, w)))));
+    const { RUTAS, ANCHOS, casosDe, nombreCaptura } = await import('./paginas.js');
+    const esperadas = new Set(RUTAS.flatMap((r) => casosDe(r).flatMap(({ idioma }) => ANCHOS.visual.map((w) => nombreCaptura(r, idioma, w)))));
     const dir = join(ARNES, 'referencias');
     huerfanas = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.png') && !esperadas.has(f)) : [];
   }

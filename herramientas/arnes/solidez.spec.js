@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { createRequire } from 'node:module';
 import { test, expect, abrir, preparar, ErrorArnes } from './sitio.js';
-import { REPO, RUTAS, IDIOMAS, urlDe, tituloCaso } from './paginas.js';
+import { REPO, RUTAS, casosDe, tituloCaso } from './paginas.js';
 import { leerDeuda, entradasDelCaso } from './deuda.js';
 
 const AXE = createRequire(import.meta.url).resolve('axe-core/axe.min.js');
@@ -129,11 +129,13 @@ function cubrir({ fallos, entradas }) {
 const deuda = leerDeuda();
 
 for (const ruta of RUTAS.filter((r) => !solo || r === solo)) {
-  for (const idioma of IDIOMAS) {
-    for (const { ancho, comprobaciones } of CASOS) {
+  for (const { idioma, url, locale } of casosDe(ruta)) {
+    test.describe(() => {
+      test.use({ locale });
+      for (const { ancho, comprobaciones } of CASOS) {
       test(tituloCaso('solidez', ruta, idioma, ancho), async ({ page }) => {
         await page.setViewportSize({ width: ancho, height: ancho === 1440 ? 900 : 844 });
-        await abrir(page, urlDe(ruta, idioma));
+        await abrir(page, url);
         await preparar(page);
         const fallos = await page.evaluate(buscarFallos, comprobaciones);
         if (comprobaciones.includes('axe')) {
@@ -161,6 +163,7 @@ for (const ruta of RUTAS.filter((r) => !solo || r === solo)) {
         if (proponiendo) return;
         expect(sinCubrir.map((f) => `${f.comprobacion}: ${f.propuesta} — ${f.detalle}`), 'fallos que no cubre .arnes/deuda.json').toEqual([]);
       });
-    }
+      }
+    });
   }
 }

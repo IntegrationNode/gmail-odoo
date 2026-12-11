@@ -28,6 +28,21 @@ export const ANCHOS = {
 };
 
 export const urlDe = (ruta, idioma) => `${ORIGEN}${BASE}${idioma === 'en' ? '' : `${idioma}/`}${ruta}`;
+
+// La encuesta de desinstalación (spec 123, research R9) tiene una sola URL y elige el idioma con el fragmento que
+// pone la extensión (#l=) y, si no viene, con el del navegador: sus casos son la URL en inglés con un fragmento de
+// prueba como el de la extensión (uninstall-url.ts) y el navegador a juego.
+export const ENCUESTA = 'uninstall/index.html';
+export const fragmentoEncuesta = (l) => `#v=1.0.3.0&p=free&s=connected&i=2026-11-20&ov=18&oe=c&h=demo.odoo.com&l=${l}&a=prueba-arnes`;
+const LOCALES = { en: 'en-US', es: 'es-ES', de: 'de-DE', pl: 'pl-PL' };
+
+/** Los casos de una ruta: idioma (el que va en el nombre y el título), URL y locale del navegador. */
+export function casosDe(ruta) {
+  if (ruta === ENCUESTA) {
+    return ['en', 'es'].map((idioma) => ({ idioma, url: `${urlDe(ruta, 'en')}${fragmentoEncuesta(idioma)}`, locale: LOCALES[idioma] }));
+  }
+  return IDIOMAS.map((idioma) => ({ idioma, url: urlDe(ruta, idioma), locale: 'en-US' }));
+}
 export const nombreCaptura = (ruta, idioma, ancho) => `${ruta.replace(/\.html$/, '').replace(/\//g, '-')}-${idioma}-${ancho}.png`;
 export const tituloCaso = (capa, ruta, idioma, ancho) => `${capa} ${ruta} ${idioma} ${ancho}`;
 

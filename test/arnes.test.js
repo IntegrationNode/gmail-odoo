@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os';
 import { join, dirname, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { filtroExacto, filtroAprobar, nombreCaptura, RUTAS } from '../herramientas/arnes/paginas.js';
+import { filtroExacto, filtroAprobar, nombreCaptura, RUTAS, casosDe, tituloCaso, ENCUESTA } from '../herramientas/arnes/paginas.js';
 import { entradasDelCaso, casaComprobacion } from '../herramientas/arnes/deuda.js';
 import { elegirReferencia, sobrantes, propuestas, resumir, explicar, leerArgumentos, versionPlaywright } from '../herramientas/arnes/ejecutar.js';
 
@@ -33,6 +33,19 @@ test('las páginas salen del manifiesto y las capturas tienen nombre de fichero'
   assert.equal(RUTAS.length, 12);
   assert.ok(RUTAS.includes('blog/manage-odoo-contacts.html'));
   assert.equal(nombreCaptura('blog/odoo-api-key-setup.html', 'de', 768), 'blog-odoo-api-key-setup-de-768.png');
+});
+
+test('los casos de cada ruta: los cuatro idiomas, y la encuesta en en y es con su fragmento (spec 123)', () => {
+  const portada = casosDe('index.html');
+  assert.deepEqual(portada.map((c) => c.idioma), ['es', 'en', 'de', 'pl']);
+  assert.ok(portada.every((c) => c.locale === 'en-US' && !c.url.includes('#')));
+  const encuesta = casosDe(ENCUESTA);
+  assert.deepEqual(encuesta.map((c) => [c.idioma, c.locale]), [['en', 'en-US'], ['es', 'es-ES']]);
+  assert.ok(encuesta.every((c) => c.url.startsWith('http://sitio.test/gmail-odoo/uninstall/index.html#') && c.url.includes(`l=${c.idioma}`) && c.url.includes('a=')));
+  const titulos = encuesta.map((c) => tituloCaso('visual', ENCUESTA, c.idioma, 390));
+  assert.equal(new Set(titulos).size, 2);
+  assert.match(titulos[1], new RegExp(filtroAprobar('visual', ENCUESTA, { idioma: 'es' })));
+  assert.notEqual(nombreCaptura(ENCUESTA, 'en', 390), nombreCaptura(ENCUESTA, 'es', 390));
 });
 
 test('la deuda: límites, comprobación, sobrantes y propuestas', () => {
