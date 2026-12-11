@@ -225,5 +225,13 @@
       "uninstall/index.html"
     ],
     "motivo": "casillas y píldoras de la encuesta: el input va oculto bajo su caja dibujada (1×1) y el objetivo es la <label> entera, de 54 px de alto o más (DesInicial, spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.formulario__campo label.formulario__etiqueta",
+    "rutas": [
+      "uninstall/index.html"
+    ],
+    "motivo": "la etiqueta de «¿Qué podríamos mejorar?» (25 px de alto) es el título del campo: el objetivo es el área de texto de debajo, de más de 44 px; WCAG 2.2 AA 2.5.8 (24 px) se cumple (DesInicial, spec 123)"
   }
 ]
