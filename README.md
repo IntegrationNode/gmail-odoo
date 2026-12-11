@@ -22,7 +22,7 @@ nvm use
 npm install
 npm run build      # builds into dist/ and publishes the pages and sitemap.xml to the repo root
 npm run dev        # the same on every save (serve the root with any static server, e.g. python3 -m http.server)
-npm test           # the site builds, its routes and manifest, valid JSON-LD
+npm test           # the site builds, its routes and manifest, valid JSON-LD, the invariants against test/inventario/ (head, install links, sitemap) and the changelog texts
 npm run comparar   # acceptance diff of dist/ against the published site (spec 122)
 ```
 
@@ -30,32 +30,60 @@ Where things are:
 
 | Path | What it is |
 |---|---|
-| `paginas/` | one JS module per page (`paginas/blog/` for the articles): its route, `<head>` data and body as an ``html`…` `` template, with every text as `${t('key')}` |
-| `sitio/` | what every page shares: the document (`<head>`), header, footer, language menu, JSON-LD, reviews and FAQ |
+| `paginas/` | one JS module per page (`paginas/blog/` for the articles, `paginas/uninstall/` for the uninstall survey): its route, `meta()` and `cuerpo()`, built from the system's pieces, with every text as `t('key')` |
+| `sitio/` | what the pages share: the Gmail header and footer (`marco.js`), what goes in the `<head>` (`cabecera-head.js`: GA4, Ahrefs, favicon, og/twitter/robots/JSON-LD), the reading helpers (`lectura.js`: notes, 920 px screenshots, menu paths, tables that become cards), JSON-LD, reviews and FAQ |
 | `locales/<lang>.json` | the texts, in 8 languages; a missing key stops the build with the page, the language and the key |
-| `datos/` | the reviews on the home page and the FAQs; their cards and JSON-LD come from here |
+| `datos/` | the reviews and FAQs, the changelog (`historial.json`) and the uninstall survey's 7-language texts (`encuesta.json`) |
+| `imagenes/` | the source images; the build makes the WebP/PNG sizes each page asks for (`ctx.imagen()`) into `img/` |
 | `schemas/<lang>/` | translated JSON-LD that replaces a page's English blocks by `@graph` or `@type` |
 | `construir.js` | the build: `construirSitio()` and the publish step |
 | `.salida.json` | the manifest of what the build published; the next build deletes what it no longer generates and never touches anything else |
 | `herramientas/` | the acceptance diff against the published site (`comparar/`), the browser smoke tests (`humo/`) and the design harness (`arnes/`) |
 | `.arnes/` | the harness's approved references, known debt and exceptions (not published: GitHub Pages skips dot folders) |
 
-Everything else in the root (`style.css` and the `.js` files, `assets/`, `fonts/`, `offers/`, `uninstall/`, `robots.txt`) is
+Everything else in the root (the site scripts below, `assets/`, `offers/`, `uninstall/encuesta.js`, `robots.txt`) is
 source, not build output: edit it in place.
+
+### A page
+
+A page exports `ruta`, `sistema = true`, `meta(t, ctx)` (usually through `metaDe()`, which keeps today's og, twitter,
+robots and JSON-LD) and `cuerpo(ctx)`, which returns the pieces of `@integrationnode/ui/piezas` (hero, tarjetas,
+precios, lecturaArticulo, formulario…) with the texts already translated, wrapped in `cabeceraGmail()` and
+`pieGmail()`. Optional: `scripts` (site scripts it loads), `precios = true` (the regional price markers),
+`comunes` (data files whose last commit also counts for the page's `lastmod`), `medicion = false` (no GA4/Ahrefs),
+`precargarFuente = false`, `idiomas` and `indexar`. The design each page follows is its approved board in the
+design canvas (spec 121); if something doesn't fit, it goes back to the canvas, not into the code.
+
+### The changelog is data
+
+`datos/historial.json` lists the versions, newest first: number, date as written today, the key of its texts in
+`changelogPage` and, per section, the keys of each change (`nombre`, `descripcion`, `plus`, `sub`). A new version is a
+new object at the top plus its texts in the 8 `locales/`. The test checks every key exists in all 8 languages.
+
+### Site scripts
+
+`regional-pricing.js` (country prices; marks `<html data-precios="listos">` and fires `precios:listos`),
+`offers-web.js` (`offers/v1.json`: the strip and the card's first-year offer; `OFFER_PCT` maps an offer id to its
+extra discount on the yearly plan, e.g. `{ 'black-friday-2026': 25 }`: a new offer with a first-year price needs its
+entry here), `social-proof.js` (the user counter) and `uninstall/encuesta.js` (the survey: its texts, the Google Form
+and PostHog). They are listed in `SCRIPTS` (`construir.js`) and each page names the ones it loads in `scripts`.
+**Removing one from a page's `scripts` breaks it silently**: the prices stay as written in the HTML, the offer never
+shows, the counter stays empty or the survey doesn't send. The `contratos` layer of the harness is what catches it.
 
 ## 🔍 Checking the design
 
-`npm run check:design` (spec 125) runs four checks on what is about to be published (the repo root). It always runs
+`npm run check:design` (spec 125) runs five checks on what is about to be published (the repo root). It always runs
 inside the Playwright Docker image (`mcr.microsoft.com/playwright:v<@playwright/test version>-noble`), locally and on
 GitHub, so screenshots don't depend on each machine's fonts. Requirements: Node and Docker. On the shared work machine,
 run it with `turno`.
 
 | Layer | Fails when |
 |---|---|
-| `visual` | a page (12 pages × es, en, de, pl × 390, 768, 1440 px) differs from its approved reference in `.arnes/referencias/`, or has none |
+| `visual` | a page (12 pages × es, en, de, pl × 390, 768, 1440 px, and the survey in en and es) differs from its approved reference in `.arnes/referencias/`, or has none |
 | `sistema` | a page that already uses the design system shows a colour, font size, radius, shadow or duration that isn't a system value |
 | `solidez` | horizontal overflow at 320 px, tap targets under 44 px, heading order, or serious/critical axe issues that `.arnes/deuda.json` doesn't cover |
 | `rendimiento` | mobile LCP (median of 5) of the home page or Pricing gets worse by more than 10 % or 50 ms, or CLS grows, against the published version |
+| `contratos` | what a screenshot can't see changes against `test/inventario/contratos/` (recorded on `main`): gtag events and their parameters, the Team checkout link, the user counter, the offer strip, and the survey's Google Form fields, PostHog events and states |
 
 ```bash
 turno npm run check:design                                   # everything; first line: PASA, FALLA (…) or ERROR DEL ARNÉS
