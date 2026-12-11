@@ -1,30 +1,27 @@
-// Página team.html de la web (spec 122: convertida una vez desde static-i18n). Se edita aquí: el HTML en las
-// plantillas html``, los textos como ${t('clave')} en locales/<idioma>.json.
-import { html, raw } from '@integrationnode/ui/html';
-import { prefijo } from '../sitio/prefijo.js';
-import { idiomaScript } from '../sitio/idioma.js';
-import { preguntasTeam } from '../sitio/preguntas.js';
+// Planes para equipos (team.html) con el sistema de diseño (spec 123): «Equipos» de la spec 121, con los textos de hoy
+// (`teamPage.*`) sin las etiquetas sobre los títulos, que el diseño prohíbe. El JSON-LD es el de antes.
+import { html } from '@integrationnode/ui/html';
+import { hero, ilustracionEquipo, columnas, listaConCaptura, tablaTramos, preguntas, cierre } from '@integrationnode/ui/piezas';
+import { cabeceraGmail, pieGmail, tienda, UTM_SITIO, importeEn } from '../sitio/marco.js';
+import { metaDe } from '../sitio/cabecera-head.js';
+import { itemsPreguntas } from '../sitio/preguntas.js';
 
-export const ruta = "team.html";
-export const prioridad = "0.8";
-export const frecuencia = "monthly";
-export const activa = null;
-export const urlBoton = "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&utm_medium=web&utm_campaign=site&utm_content=pricing_navbar";
-export const pieConServicios = true;
+export const ruta = 'team.html';
+export const sistema = true;
+export const prioridad = '0.8';
+export const frecuencia = 'monthly';
 export const precios = true;
-export const ogTipo = "website";
-export const scripts = ["regional-pricing.js","nav-menu.js"];
-export const comunes = ["datos/preguntas-team.json"];
+export const ogTipo = 'website';
+export const scripts = ['regional-pricing.js'];
+export const comunes = ['datos/preguntas-team.json'];
 
-export const meta = (t) => ({
-  descripcion: t("meta.team.description"),
-  ogTitulo: t("meta.team.ogTitle"),
-  ogDescripcion: t("meta.team.ogDescription"),
-  twitterTitulo: t("meta.team.twitterTitle"),
-  twitterDescripcion: t("meta.team.twitterDescription"),
-  titulo: t("meta.team.title"),
-});
-
+export function meta(t, ctx) {
+  return metaDe(ctx, { ogTipo, jsonld }, {
+    titulo: t('meta.team.title'), descripcion: t('meta.team.description'),
+    ogTitulo: t('meta.team.ogTitle'), ogDescripcion: t('meta.team.ogDescription'),
+    twitterTitulo: t('meta.team.twitterTitle'), twitterDescripcion: t('meta.team.twitterDescription'),
+  });
+}
 
 export const jsonld = [
   {
@@ -88,140 +85,48 @@ export const jsonld = [
   }
 ];
 
-export const cuerpo = (ctx) => {
-  const { t } = ctx;
-  const p = prefijo(ctx);
-  return html`
+// Los precios de cada tramo (los de PLANS en regional-pricing.js; el script los cambia con el descuento del país).
+const TRAMOS = [['tier1', null, 't1', 19, 182.4], ['tier2', 'tier2badge', 't2', 15.2, 145.92], ['tier3', 'tier3badge', 't3', 13.68, 131.33]];
+const PERSONAS = [['A', 'Ana López', 'ana', true], ['L', 'Luis Martín', 'luis', true], ['M', 'Marta Gil', 'marta', true], ['J', 'Jorge Ruiz', 'jorge', false]];
 
-    <main class="team-page">
-    <!-- Hero: lo que da Team a quien paga (tablero Spec080-team-pagina) -->
-    <section class="team-hero">
-        <div class="container team-hero__grid">
-            <div class="team-hero__text">
-                <span class="team-eyebrow-pill">${t("teamPage.hero.eyebrow")}</span>
-                <h1><span>${t("teamPage.hero.title1")}</span><br><span>${t("teamPage.hero.title2")}</span></h1>
-                <p class="team-lead">${t("teamPage.hero.subtitle")}</p>
-                <div class="team-actions">
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=team_page" target="_blank" rel="noopener" class="btn btn-primary btn-lg" data-team-checkout>${t("teamPage.hero.cta")}</a>
-                    <a href="#team-pricing" class="btn btn-outline btn-lg">${t("teamPage.hero.seePrices")}</a>
-                </div>
-                <ul class="team-chips">
-                    <li><span class="material-symbols-outlined team-tick" aria-hidden="true">check</span><span>${t("teamPage.hero.chip1")}</span></li>
-                    <li><span class="material-symbols-outlined team-tick" aria-hidden="true">check</span><span>${t("teamPage.hero.chip2")}</span></li>
-                    <li><span class="material-symbols-outlined team-tick" aria-hidden="true">check</span><span>${t("teamPage.hero.chip3")}</span></li>
-                </ul>
-                <p class="team-note">${t("teamPage.hero.trialNote")}</p>
-            </div>
-            <!-- Ilustración del control: no es una captura de Polar -->
-            <figure class="team-illus">
-                <div class="team-illus__head"><b>${t("teamPage.illus.team")}</b>
-                    <span class="team-illus__seats"><span>${t("teamPage.illus.seats")}</span><span class="team-stepper" aria-hidden="true">−</span><b>5</b><span class="team-stepper" aria-hidden="true">+</span></span></div>
-                <ul class="team-people">
-                    <li class="team-person"><span class="team-person__avatar" aria-hidden="true">A</span><span class="team-person__who"><b>Ana López</b><span>ana@<span>${t("teamPage.illus.domain")}</span></span></span><span class="team-person__state is-active">${t("teamPage.illus.active")}</span><span class="team-person__remove">${t("teamPage.illus.remove")}</span></li>
-                    <li class="team-person"><span class="team-person__avatar" aria-hidden="true">L</span><span class="team-person__who"><b>Luis Martín</b><span>luis@<span>${t("teamPage.illus.domain")}</span></span></span><span class="team-person__state is-active">${t("teamPage.illus.active")}</span><span class="team-person__remove">${t("teamPage.illus.remove")}</span></li>
-                    <li class="team-person"><span class="team-person__avatar" aria-hidden="true">M</span><span class="team-person__who"><b>Marta Gil</b><span>marta@<span>${t("teamPage.illus.domain")}</span></span></span><span class="team-person__state is-active">${t("teamPage.illus.active")}</span><span class="team-person__remove">${t("teamPage.illus.remove")}</span></li>
-                    <li class="team-person"><span class="team-person__avatar" aria-hidden="true">J</span><span class="team-person__who"><b>Jorge Ruiz</b><span>jorge@<span>${t("teamPage.illus.domain")}</span></span></span><span class="team-person__state is-invited">${t("teamPage.illus.invited")}</span><span class="team-person__remove">${t("teamPage.illus.remove")}</span></li>
-                </ul>
-                <div class="team-illus__invite"><span class="team-illus__input">${t("teamPage.illus.placeholder")}</span><span class="team-illus__btn">${t("teamPage.illus.invite")}</span></div>
-                <div class="team-illus__invoice"><span>${t("teamPage.illus.invoice")}</span><b>$<span data-plan="team" data-price="illus">76</span></b></div>
-                <figcaption>${t("teamPage.illus.caption")}</figcaption>
-            </figure>
-        </div>
-    </section>
-
-    <!-- Por qué Team -->
-    <section class="team-section">
-        <div class="container">
-            <div class="team-heading">
-                <span class="team-eyebrow">${t("teamPage.why.eyebrow")}</span>
-                <h2>${t("teamPage.why.title")}</h2>
-                <p>${t("teamPage.why.subtitle")}</p>
-            </div>
-            <div class="team-cards">
-                <div class="team-card"><span class="material-symbols-outlined team-card__icon" aria-hidden="true">receipt_long</span><h3>${t("teamPage.why.c1t")}</h3><p>${t("teamPage.why.c1x")}</p></div>
-                <div class="team-card"><span class="material-symbols-outlined team-card__icon" aria-hidden="true">person_add</span><h3>${t("teamPage.why.c2t")}</h3><p>${t("teamPage.why.c2x")}</p></div>
-                <div class="team-card"><span class="material-symbols-outlined team-card__icon" aria-hidden="true">rocket_launch</span><h3>${t("teamPage.why.c3t")}</h3><p>${t("teamPage.why.c3x")}</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Precio por asiento -->
-    <section class="team-section team-section--soft" id="team-pricing">
-        <div class="container">
-            <div class="team-heading">
-                <span class="team-eyebrow">${t("teamPage.price.eyebrow")}</span>
-                <h2>${t("teamPage.price.title")}</h2>
-                <p>${t("teamPage.price.subtitle")}</p>
-            </div>
-            <div class="team-table" role="table">
-                <div class="team-tier team-tier--head" role="row">
-                    <span role="columnheader">${t("teamPage.price.colSize")}</span>
-                    <span role="columnheader">${t("teamPage.price.colMonthly")}</span>
-                    <span role="columnheader"><span>${t("teamPage.price.colAnnual")}</span> <span class="team-accent">${t("teamPage.price.annualSave")}</span></span>
-                </div>
-                <div class="team-tier" role="row"><span class="team-tier__size" role="rowheader"><span>${t("teamPage.price.tier1")}</span></span><span class="team-tier__cell" role="cell"><span class="team-price"><s class="price-anchor" hidden><span class="sr-only">${t("teamPage.price.previous")}</span><span class="anchor-currency">$</span><span data-plan="team" data-anchor="t1m">19</span></s> <b class="team-price__value">$<span data-plan="team" data-price="t1m">19</span></b><span class="team-price__unit">${t("teamPage.price.perMonth")}</span></span></span><span class="team-tier__cell" role="cell"><span class="team-price"><s class="price-anchor" hidden><span class="sr-only">${t("teamPage.price.previous")}</span><span class="anchor-currency">$</span><span data-plan="team" data-anchor="t1a">182.40</span></s> <b class="team-price__value">$<span data-plan="team" data-price="t1a">182.40</span></b><span class="team-price__unit">${t("teamPage.price.perYear")}</span></span></span></div>
-                <div class="team-tier" role="row"><span class="team-tier__size" role="rowheader"><span>${t("teamPage.price.tier2")}</span> <span class="team-badge">${t("teamPage.price.tier2badge")}</span></span><span class="team-tier__cell" role="cell"><span class="team-price"><s class="price-anchor" hidden><span class="sr-only">${t("teamPage.price.previous")}</span><span class="anchor-currency">$</span><span data-plan="team" data-anchor="t2m">15.20</span></s> <b class="team-price__value">$<span data-plan="team" data-price="t2m">15.20</span></b><span class="team-price__unit">${t("teamPage.price.perMonth")}</span></span></span><span class="team-tier__cell" role="cell"><span class="team-price"><s class="price-anchor" hidden><span class="sr-only">${t("teamPage.price.previous")}</span><span class="anchor-currency">$</span><span data-plan="team" data-anchor="t2a">145.92</span></s> <b class="team-price__value">$<span data-plan="team" data-price="t2a">145.92</span></b><span class="team-price__unit">${t("teamPage.price.perYear")}</span></span></span></div>
-                <div class="team-tier" role="row"><span class="team-tier__size" role="rowheader"><span>${t("teamPage.price.tier3")}</span> <span class="team-badge">${t("teamPage.price.tier3badge")}</span></span><span class="team-tier__cell" role="cell"><span class="team-price"><s class="price-anchor" hidden><span class="sr-only">${t("teamPage.price.previous")}</span><span class="anchor-currency">$</span><span data-plan="team" data-anchor="t3m">13.68</span></s> <b class="team-price__value">$<span data-plan="team" data-price="t3m">13.68</span></b><span class="team-price__unit">${t("teamPage.price.perMonth")}</span></span></span><span class="team-tier__cell" role="cell"><span class="team-price"><s class="price-anchor" hidden><span class="sr-only">${t("teamPage.price.previous")}</span><span class="anchor-currency">$</span><span data-plan="team" data-anchor="t3a">131.33</span></s> <b class="team-price__value">$<span data-plan="team" data-price="t3a">131.33</span></b><span class="team-price__unit">${t("teamPage.price.perYear")}</span></span></span></div>
-                <p class="team-table__foot">${t("teamPage.price.footnote")}</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Cada asiento, con Plus completo -->
-    <section class="team-section">
-        <div class="container team-plus">
-            <img src="${p}assets/team/panel-plus.webp" width="320" height="720" loading="lazy" alt="${t("teamPage.plus.imgAlt")}">
-            <div class="team-plus__text">
-                <span class="team-eyebrow">${t("teamPage.plus.eyebrow")}</span>
-                <h2>${t("teamPage.plus.title")}</h2>
-                <ul>
-                    <li><span class="material-symbols-outlined team-tick" aria-hidden="true">check</span><span>${t("teamPage.plus.p1")}</span></li>
-                    <li><span class="material-symbols-outlined team-tick" aria-hidden="true">check</span><span>${t("teamPage.plus.p2")}</span></li>
-                    <li><span class="material-symbols-outlined team-tick" aria-hidden="true">check</span><span>${t("teamPage.plus.p3")}</span></li>
-                    <li><span class="material-symbols-outlined team-tick" aria-hidden="true">check</span><span>${t("teamPage.plus.p4")}</span></li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Preguntas -->
-    <section class="team-section team-section--soft">
-        <div class="container">
-            <div class="team-heading">
-                <span class="team-eyebrow">${t("teamPage.faq.eyebrow")}</span>
-                <h2>${t("teamPage.faq.title")}</h2>
-            </div>
-            <div class="team-faq">
-                ${preguntasTeam(ctx)}
-            </div>
-        </div>
-    </section>
-
-    <!-- Cierre -->
-    <section class="team-final">
-        <div class="container">
-            <h2>${t("teamPage.final.title")}</h2>
-            <p>${t("teamPage.final.subtitle")}</p>
-            <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=team_page" target="_blank" rel="noopener" class="btn btn-lg team-final__btn" data-team-checkout>${t("teamPage.final.cta")}</a>
-            <a href="user-guide.html#team" class="team-final__guide">${t("teamPage.final.guide")}</a>
-        </div>
-    </section>
-    </main>
-
-    <!-- Footer -->
-    `;
-};
-
-export const final = (ctx) => {
-  const { t } = ctx;
-  const p = prefijo(ctx);
-  return html`
-
-    
-    ${idiomaScript()}
-    
-    
-    
-    
-`;
-};
+export function cuerpo(ctx) {
+  const { t, imagen } = ctx;
+  const T = (k) => t(`teamPage.${k}`);
+  const pago = { texto: T('hero.cta'), href: tienda(UTM_SITIO, 'team_page'), extra: { 'data-team-checkout': true } };
+  const conPrecio = (n, plan, clave) => {
+    const texto = importeEn(ctx, n);
+    const [, pre, num, post] = texto.match(/^(\D*?)(\d[\d.,]*)(\D*)$/);
+    return html`${pre}<span data-plan="${plan}" data-price="${clave}">${num}</span>${post}`;
+  };
+  const sinFlecha = (s) => s.replace(/\s*[→›]\s*$/, '');
+  return html`${cabeceraGmail(ctx, { activa: null, boton: 'pricing_navbar' })}
+<main>
+${hero({
+    titulo: `${T('hero.title1')} ${T('hero.title2')}`, subtitulo: T('hero.subtitle'),
+    accion: pago, secundario: { texto: sinFlecha(T('hero.seePrices')), href: '#team-pricing' },
+    lineas: [[T('hero.eyebrow'), T('hero.chip1'), T('hero.chip2'), T('hero.chip3')], [T('hero.trialNote')]],
+    claseEscenario: 'escenario--figura',
+    escenario: ilustracionEquipo({
+      titulo: T('illus.team'), asientos: { etiqueta: T('illus.seats'), valor: '5' },
+      personas: PERSONAS.map(([inicial, nombre, usuario, activo]) => ({ inicial, nombre, correo: `${usuario}@${T('illus.domain')}`, estado: T(activo ? 'illus.active' : 'illus.invited'), activo })),
+      quitar: T('illus.remove'), invitar: { placeholder: T('illus.placeholder'), boton: T('illus.invite') },
+      factura: { texto: T('illus.invoice'), importe: conPrecio(76, 'team', 'illus') }, pie: T('illus.caption'),
+    }),
+  })}
+${columnas({ titulo: T('why.title'), subtitulo: T('why.subtitle'), items: [1, 2, 3].map((n) => [T(`why.c${n}t`), T(`why.c${n}x`)]) })}
+${listaConCaptura({ titulo: T('plus.title'), items: [1, 2, 3, 4].map((n) => T(`plus.p${n}`)), imagen: imagen({ src: 'panel-plus.png', ancho: 340, alt: T('plus.imgAlt'), claseImg: 'mv-c' }) })}
+${tablaTramos({
+    id: 'team-pricing', titulo: T('price.title'), subtitulo: T('price.subtitle'), etiqueta: T('price.title'),
+    columnas: [T('price.colSize'), T('price.colMonthly'), `${T('price.colAnnual')} ${T('price.annualSave')}`],
+    tramos: TRAMOS.map(([k, nota, clave, m, a]) => ({
+      nombre: T(`price.${k}`), nota: nota ? T(`price.${nota}`) : '',
+      mensual: { importe: importeEn(ctx, m), per: T('price.perMonth'), plan: 'team', clave: `${clave}m`, anterior: T('price.previous') },
+      anual: { importe: importeEn(ctx, a), per: T('price.perYear'), plan: 'team', clave: `${clave}a`, anterior: T('price.previous') },
+    })),
+    lineas: T('price.footnote').split(' · '), accion: pago,
+  })}
+${preguntas({ titulo: T('faq.title'), items: itemsPreguntas(ctx, 'team') })}
+${cierre({ titulo: T('final.title'), accion: pago, secundario: { texto: sinFlecha(T('final.guide')), href: `${ctx.enlace('user-guide.html')}#team` }, linea: T('final.subtitle').split(' · ') })}
+</main>
+${pieGmail(ctx)}`;
+}

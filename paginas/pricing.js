@@ -13,6 +13,7 @@ export const frecuencia = 'monthly';
 export const precios = true;
 export const ogTipo = 'website';
 export const scripts = ['regional-pricing.js', 'offers-web.js'];
+export const precargarFuente = false;
 
 export function meta(t, ctx) {
   return metaDe(ctx, { ogTipo, jsonld }, {

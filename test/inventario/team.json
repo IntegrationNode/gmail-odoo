@@ -826,6 +826,8 @@
       ]
     }
   },
-  "instalarNuevos": [],
+  "instalarNuevos": [
+    "landing/web/site/team_page"
+  ],
   "cambiosBuscados": {}
 }

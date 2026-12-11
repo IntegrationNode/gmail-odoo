@@ -1,7 +1,8 @@
 // Servir la web al navegador del arnés sin servidor ni red (spec 125, research R3 y R4): la raíz del repo (o la
 // referencia de rendimiento) bajo /gmail-odoo/, como en producción, con los datos que cambian solos fijados.
 import { readFile } from 'node:fs/promises';
-import { statSync } from 'node:fs';
+import { statSync, readFileSync } from 'node:fs';
+import { gzipSync } from 'node:zlib';
 import { join, extname, normalize } from 'node:path';
 import { test as base, expect } from '@playwright/test';
 import { RAIZ, ORIGEN, BASE } from './paginas.js';
@@ -58,7 +59,7 @@ export async function servir(context, { raiz = RAIZ, latencia = 0, bajada = 0, v
     // El turno en el enlace se reserva al pedir (con el tamaño del fichero), no al terminar de leerlo del disco: si no,
     // el orden de las descargas cambia de una carga a otra y el LCP con él.
     let bytes;
-    try { bytes = statSync(fichero).size; } catch { return ruta.fulfill({ status: 404, body: 'no existe' }); }
+    try { bytes = bajada ? bytesTransferidos(fichero, ext) : statSync(fichero).size; } catch { return ruta.fulfill({ status: 404, body: 'no existe' }); }
     const [cuerpo] = await Promise.all([readFile(fichero), transferir(bytes)]);
     try {
       return ruta.fulfill({ body: cuerpo, contentType: TIPOS[ext] || 'application/octet-stream' });
@@ -67,6 +68,18 @@ export async function servir(context, { raiz = RAIZ, latencia = 0, bajada = 0, v
     }
   });
   return { fuera };
+}
+
+// Lo que viaja por la red (spec 123): GitHub Pages sirve comprimidos con gzip el HTML, el CSS, el JS y el JSON, así
+// que el ancho de banda simulado se gasta en su tamaño comprimido, no en el del disco; las imágenes y las fuentes ya
+// van comprimidas y cuentan tal cual. Sin esto, la simulación castigaba de más una hoja de estilos más grande.
+const COMPRIMIDOS = new Set(['.html', '.css', '.js', '.json', '.svg', '.xml']);
+const comprimidos = new Map();
+function bytesTransferidos(fichero, ext) {
+  if (!COMPRIMIDOS.has(ext)) return statSync(fichero).size;
+  const clave = `${fichero}:${statSync(fichero).mtimeMs}`;
+  if (!comprimidos.has(clave)) comprimidos.set(clave, gzipSync(readFileSync(fichero), { level: 9 }).length);
+  return comprimidos.get(clave);
 }
 
 /** abrir(page, url): navega y falla como error del arnés si la página no carga. */

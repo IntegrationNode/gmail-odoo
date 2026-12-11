@@ -39,7 +39,8 @@ export function cabeceraGmail(ctx, { activa = null, utm = UTM_SITIO, boton, flot
     ],
     servicios: { texto: t('nav.services'), href: urlDe('hub', 'services/', idioma, { src: 'gmail' }) },
     idioma: {
-      texto: t('nav.currentLang'), etiqueta: t('nav.langLabel', { lang: nombre }), nombre,
+      // El nombre accesible empieza por lo que se ve («ES»), como pide axe (label-content-name-mismatch).
+      texto: t('nav.currentLang'), etiqueta: `${t('nav.currentLang')} · ${t('nav.langLabel', { lang: nombre })}`, nombre,
       opciones: ctx.idiomas.map((l) => ({ idioma: l, texto: NOMBRES[l], href: ctx.enlaceIdioma(l), actual: l === idioma })),
     },
     menu: { abrir: t('nav.menuOpen'), cerrar: t('nav.menuClose'), volver: t('nav.menuBack'), etiqueta: t('nav.menu') },
@@ -89,4 +90,16 @@ export function pieGmail(ctx) {
     ],
     copia: t('footer.copyright'),
   });
+}
+
+/**
+ * Un importe en el formato de la página (spec 123): la moneda donde la pone cada idioma (la de `portada.pricing.plus.price`)
+ * y los decimales del idioma. importeEn(ctx, 15.2) → «$15,20» en es, «15,20 $» en de.
+ */
+export function importeEn(ctx, numero) {
+  const modelo = ctx.t('portada.pricing.plus.price');
+  const [, pre, , post] = modelo.match(/^(\D*?)(\d[\d.,]*)(\D*)$/) || ['', '$', '', ''];
+  const entero = Number.isInteger(numero);
+  const n = entero ? String(numero) : new Intl.NumberFormat(ctx.idioma, { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: false }).format(numero);
+  return `${pre}${n}${post}`;
 }
