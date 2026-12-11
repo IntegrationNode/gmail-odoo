@@ -1,28 +1,25 @@
-// Página odoo-gmail-plugin-alternative.html de la web (spec 122: convertida una vez desde static-i18n). Se edita aquí: el HTML en las
-// plantillas html``, los textos como ${t('clave')} en locales/<idioma>.json.
-import { html, raw } from '@integrationnode/ui/html';
-import { prefijo } from '../sitio/prefijo.js';
-import { idiomaScript } from '../sitio/idioma.js';
+// Alternativa al plugin oficial (odoo-gmail-plugin-alternative.html) con el sistema de diseño (spec 123):
+// «Alternativa» de la spec 121, con los textos de hoy (`alternative.*`). El JSON-LD es el de antes.
+import { html } from '@integrationnode/ui/html';
+import { hero, escenarioGmail, tarjetasComparacion, tablaComparativa, negroDosColumnas, columnas, pasos, cierre } from '@integrationnode/ui/piezas';
+import { urlDe } from '@integrationnode/ui/sitios';
+import { cabeceraGmail, pieGmail, tienda } from '../sitio/marco.js';
+import { metaDe } from '../sitio/cabecera-head.js';
 
-export const ruta = "odoo-gmail-plugin-alternative.html";
-export const prioridad = "0.9";
-export const frecuencia = "monthly";
-export const activa = null;
-export const urlBoton = "https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=alternative&utm_medium=content&utm_campaign=odoo_plugin_alternative&utm_content=navbar";
-export const pieConServicios = true;
-export const precios = false;
-export const ogTipo = "website";
-export const scripts = ["nav-menu.js"];
+export const ruta = 'odoo-gmail-plugin-alternative.html';
+export const sistema = true;
+export const prioridad = '0.8';
+export const frecuencia = 'monthly';
+export const ogTipo = 'website';
+const UTM = { source: 'alternative', medium: 'content', campaign: 'odoo_plugin_alternative' };
 
-export const meta = (t) => ({
-  descripcion: t("meta.alternative.description"),
-  ogTitulo: t("meta.alternative.ogTitle"),
-  ogDescripcion: t("meta.alternative.ogDescription"),
-  twitterTitulo: t("meta.alternative.twitterTitle"),
-  twitterDescripcion: t("meta.alternative.twitterDescription"),
-  titulo: t("meta.alternative.title"),
-});
-
+export function meta(t, ctx) {
+  return metaDe(ctx, { ogTipo, jsonld }, {
+    titulo: t('meta.alternative.title'), descripcion: t('meta.alternative.description'),
+    ogTitulo: t('meta.alternative.ogTitle'), ogDescripcion: t('meta.alternative.ogDescription'),
+    twitterTitulo: t('meta.alternative.twitterTitle'), twitterDescripcion: t('meta.alternative.twitterDescription'),
+  });
+}
 
 export const jsonld = [
   {
@@ -89,144 +86,41 @@ export const jsonld = [
   }
 ];
 
-export const cuerpo = (ctx) => {
+/** Lo común de las dos comparativas: el bloque negro, la migración y la nota de Outlook del cierre. */
+function negro(ctx, k) {
   const { t } = ctx;
-  const p = prefijo(ctx);
-  return html`
-    <main>
+  const P = (x) => t(`${k}.onPremise.${x}`);
+  return negroDosColumnas({
+    titulo: P('title'), texto: P('intro'),
+    izquierda: { titulo: P('officialTitle'), pasos: [1, 2, 3, 4, 5].map((n) => P(`step${n}`)) },
+    derecha: { titulo: P('oursTitle'), frase: P('oursBody') }, nota: P('footnote'),
+  });
+}
+function migracion(ctx, k) {
+  const { t, imagen } = ctx;
+  const M = (x) => t(`${k}.migration.${x}`);
+  return pasos({
+    titulo: M('title'), subtitulo: M('subtitle'), pasos: [1, 2, 3].map((n) => [M(`step${n}.title`), M(`step${n}.description`)]),
+    nota: { titulo: M('noDataMigration.title'), texto: M('noDataMigration.description') },
+    imagen: imagen({ src: 'form-conectar.png', ancho: 320, alt: t('portada.steps.alt'), claseImg: 'captura mv-c mv-d2' }),
+  });
+}
+const notaOutlook = (ctx) => ({ texto: ctx.t('outlookWaitlist.text'), enlace: { texto: ctx.t('outlookWaitlist.cta'), href: urlDe('outlook', '', ctx.idioma, { src: 'comparison' }) } });
 
-    <!-- Hero Section -->
-    <section class="pricing-hero">
-        <div class="container">
-            <h1>${t("alternative.hero.title")}</h1>
-            <p class="subtitle">${t("alternative.hero.subtitle")}</p>
-            <div class="cta-buttons" style="margin-top: 2rem;">
-                <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=alternative&amp;utm_medium=content&amp;utm_campaign=odoo_plugin_alternative&amp;utm_content=hero" target="_blank" class="btn btn-primary btn-lg">${t("alternative.hero.cta")}</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Switch Section -->
-    <section class="pricing-plans">
-        <div class="container">
-            <h2>${t("alternative.whySwitch.title")}</h2>
-            <p class="section-subtitle">${t("alternative.whySwitch.subtitle")}</p>
-
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">link</span>
-                    </div>
-                    <h3>${t("alternative.whySwitch.session.title")}</h3>
-                    <p>${t("alternative.whySwitch.session.description")}</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">dns</span>
-                    </div>
-                    <h3>${t("alternative.whySwitch.compatibility.title")}</h3>
-                    <p>${t("alternative.whySwitch.compatibility.description")}</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">search</span>
-                    </div>
-                    <h3>${t("alternative.whySwitch.features.title")}</h3>
-                    <p>${t("alternative.whySwitch.features.description")}</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Self-hosted / On-Premise Section -->
-    <section class="pricing-plans">
-        <div class="container">
-            <h2>${t("alternative.onPremise.title")}</h2>
-            <p class="section-subtitle">${t("alternative.onPremise.intro")}</p>
-
-            <div class="info-box" style="max-width: 760px; margin: 0 auto 1.5rem;">
-                <strong>${t("alternative.onPremise.officialTitle")}</strong>
-                <ol style="margin: 0.75rem 0 0; padding-left: 1.25rem;">
-                    <li>${t("alternative.onPremise.step1")}</li>
-                    <li>${t("alternative.onPremise.step2")}</li>
-                    <li>${t("alternative.onPremise.step3")}</li>
-                    <li>${t("alternative.onPremise.step4")}</li>
-                    <li>${t("alternative.onPremise.step5")}</li>
-                </ol>
-            </div>
-
-            <div class="info-box" style="max-width: 760px; margin: 0 auto;">
-                <strong>${t("alternative.onPremise.oursTitle")}</strong>
-                <p>${t("alternative.onPremise.oursBody")}</p>
-            </div>
-
-            <p class="small-text" style="max-width: 760px; margin: 1rem auto 0; text-align: center;">${t("alternative.onPremise.footnote")}</p>
-        </div>
-    </section>
-
-    <!-- Quick Migration Section -->
-    <section class="pricing-plans" style="background: var(--color-bg);">
-        <div class="container">
-            <h2>${t("alternative.migration.title")}</h2>
-            <p class="section-subtitle">${t("alternative.migration.subtitle")}</p>
-
-            <div class="migration-steps">
-                <div class="migration-step">
-                    <div class="step-number">1</div>
-                    <h3>${t("alternative.migration.step1.title")}</h3>
-                    <p>${t("alternative.migration.step1.description")}</p>
-                </div>
-                <div class="migration-step">
-                    <div class="step-number">2</div>
-                    <h3>${t("alternative.migration.step2.title")}</h3>
-                    <p>${t("alternative.migration.step2.description")}</p>
-                </div>
-                <div class="migration-step">
-                    <div class="step-number">3</div>
-                    <h3>${t("alternative.migration.step3.title")}</h3>
-                    <p>${t("alternative.migration.step3.description")}</p>
-                </div>
-            </div>
-
-            <div class="info-box" style="max-width: 700px; margin: 2rem auto 0;">
-                <strong>${t("alternative.migration.noDataMigration.title")}</strong>
-                <p>${t("alternative.migration.noDataMigration.description")}</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="outlook-callout-section">
-        <div class="container">
-            <p class="outlook-callout"><span>${t("outlookWaitlist.text")}</span>
-            <a href="https://integrationnode.com/outlook-odoo/?src=comparison"><strong>${t("outlookWaitlist.cta")}</strong></a></p>
-        </div>
-    </section>
-
-    <section class="pricing-cta">
-        <div class="container">
-            <h2>${t("alternative.cta.title")}</h2>
-            <p>${t("alternative.cta.subtitle")}</p>
-            <div class="cta-buttons">
-                <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=alternative&amp;utm_medium=content&amp;utm_campaign=odoo_plugin_alternative&amp;utm_content=footer_cta" target="_blank" class="btn btn-primary btn-lg">${t("alternative.cta.tryFree")}</a>
-                <a href="comparison.html" class="btn btn-secondary btn-lg">${t("alternative.cta.seeComparison")}</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    </main>
-`;
-};
-
-export const final = (ctx) => {
-  const { t } = ctx;
-  const p = prefijo(ctx);
-  return html`
-
-    
-    ${idiomaScript()}
-    
-    
-`;
-};
+export function cuerpo(ctx) {
+  const { t, imagen } = ctx;
+  const A = (k) => t(`alternative.${k}`);
+  return html`${cabeceraGmail(ctx, { activa: null, utm: UTM, boton: 'navbar' })}
+<main>
+${hero({
+    titulo: A('hero.title'), subtitulo: A('hero.subtitle'),
+    accion: { texto: A('hero.cta'), href: tienda(UTM, 'hero') }, secundario: { texto: A('cta.seeComparison'), href: ctx.enlace('comparison.html') },
+    escenario: escenarioGmail({ imagen, src: 'hero-screenshot.png', alt: t('portada.hero.imgAlt') }),
+  })}
+${columnas({ titulo: A('whySwitch.title'), subtitulo: A('whySwitch.subtitle'), items: ['session', 'compatibility', 'features'].map((k) => [A(`whySwitch.${k}.title`), A(`whySwitch.${k}.description`)]) })}
+${negro(ctx, 'alternative')}
+${migracion(ctx, 'alternative')}
+${cierre({ titulo: A('cta.title'), subtitulo: A('cta.subtitle'), accion: { texto: A('cta.tryFree'), href: tienda(UTM, 'footer_cta') }, secundario: { texto: A('cta.seeComparison'), href: ctx.enlace('comparison.html') }, nota: notaOutlook(ctx) })}
+</main>
+${pieGmail(ctx)}`;
+}

@@ -1,556 +1,143 @@
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plugin Gmail do Odoo para Odoo self-hosted — sem código, sem chave API</title>
+<meta name="description" content="A alternativa ao plugin Gmail do Odoo para Odoo self-hosted e on-premise: sem chave API e sem alterações de código. Conecte-se apenas com a URL do seu Odoo.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://integrationnode.com/gmail-odoo/pt/comparison.html">
+<link rel="alternate" hreflang="en" href="https://integrationnode.com/gmail-odoo/comparison.html"><link rel="alternate" hreflang="es" href="https://integrationnode.com/gmail-odoo/es/comparison.html"><link rel="alternate" hreflang="fr" href="https://integrationnode.com/gmail-odoo/fr/comparison.html"><link rel="alternate" hreflang="de" href="https://integrationnode.com/gmail-odoo/de/comparison.html"><link rel="alternate" hreflang="it" href="https://integrationnode.com/gmail-odoo/it/comparison.html"><link rel="alternate" hreflang="pt" href="https://integrationnode.com/gmail-odoo/pt/comparison.html"><link rel="alternate" hreflang="nl" href="https://integrationnode.com/gmail-odoo/nl/comparison.html"><link rel="alternate" hreflang="pl" href="https://integrationnode.com/gmail-odoo/pl/comparison.html">
+<link rel="alternate" hreflang="x-default" href="https://integrationnode.com/gmail-odoo/comparison.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://integrationnode.com/gmail-odoo/pt/comparison.html"><meta property="og:title" content="Plugin Gmail do Odoo para Odoo self-hosted — sem código, sem chave API"><meta property="og:description" content="Compare a nossa extensão do Gmail com o plugin oficial do Odoo: sem chave API, mais do seu Odoo ao lado de cada e-mail, e funciona em Odoo self-hosted sem alterações de código."><meta property="og:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png"><meta property="og:site_name" content="Odoo Integration for Gmail">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Plugin Gmail do Odoo para Odoo self-hosted — sem código, sem chave API"><meta name="twitter:description" content="Integração Gmail-Odoo para Odoo self-hosted: sem chave API, sem código. Conecte-se apenas com a URL do seu Odoo."><meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
 
-      gtag('config', 'G-0YPS5MV3D6');
-    </script>
-    <!-- Ahrefs Analytics -->
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="nVghWS1eMCEwMEz5xTbG+Q" async></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://integrationnode.com/gmail-odoo/comparison.html#article","headline":"Odoo Gmail Integration Comparison: Chrome Extension vs Official Plugin","description":"Detailed comparison between Odoo Integration for Gmail Chrome extension and the official Odoo Gmail plugin. Compare speed, features, compatibility, and pricing.","datePublished":"2025-11-22T00:00:00+00:00","dateModified":"2026-08-23T00:00:00+00:00","author":{"@id":"https://integrationnode.com/gmail-odoo/#organization"},"publisher":{"@id":"https://integrationnode.com/gmail-odoo/#organization"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://integrationnode.com/gmail-odoo/comparison.html"},"keywords":["odoo gmail comparison","odoo plugin vs extension","odoo gmail integration review","best odoo gmail tool"],"articleSection":"Product Comparison","inLanguage":"en"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What's the difference between this extension and the official Odoo Gmail Plugin?","acceptedAnswer":{"@type":"Answer","text":"Our extension is a Chrome extension that runs inside Gmail and connects to Odoo with your own Odoo session, so it needs no API key and no code on self-hosted Odoo. The official Odoo Gmail Plugin is a Google Workspace add-on built on Google Apps Script."}},{"@type":"Question","name":"Does the extension work with self-hosted Odoo without code changes?","acceptedAnswer":{"@type":"Answer","text":"Yes, unlike the official plugin which requires modifying your Odoo repository for self-hosted instances, our extension works with any Odoo instance (Odoo.sh or self-hosted) without any code modifications."}},{"@type":"Question","name":"How do I switch from the official Odoo Gmail Plugin to this extension?","acceptedAnswer":{"@type":"Answer","text":"Switching takes less than 2 minutes: 1) Install the extension from Chrome Web Store, 2) Enter your Odoo URL — you're already signed in to Odoo, so no API key is needed, 3) Start using it. No data migration needed - your Odoo data stays exactly where it is."}},{"@type":"Question","name":"Does this extension have features the official plugin doesn't?","acceptedAnswer":{"@type":"Answer","text":"Yes. The official plugin shows contacts, the first 5 opportunities, tasks and tickets, and logs emails. Our extension also brings quotations and confirmed sales orders, financial insights with outstanding and overdue amounts, messages in Odoo, related contacts by domain, multi-company support, real-time search with every record page by page, automatic logging of a thread's replies (private beta), and Odoo notifications organized inside Gmail. The one thing the official plugin has and we do not is IAP company enrichment."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://integrationnode.com/gmail-odoo/"},{"@type":"ListItem","position":2,"name":"Comparison","item":"https://integrationnode.com/gmail-odoo/comparison.html"}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-0YPS5MV3D6');</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="nVghWS1eMCEwMEz5xTbG+Q" async></script>
+<link rel="icon" type="image/png" href="../favicon.png">
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A alternativa ao plugin Gmail do Odoo para Odoo self-hosted e on-premise: sem chave API e sem alterações de código. Conecte-se apenas com a URL do seu Odoo.">
-    <meta name="robots" content="index, follow">
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://integrationnode.com/gmail-odoo/pt/comparison.html">
+<link rel="stylesheet" href="/gmail-odoo/assets/ui/sitio.e7ea13cc.css">
+<link rel="preload" href="/gmail-odoo/assets/ui/inter-latin.88a44ee5.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!(window.CSS&&CSS.supports('animation-trigger: --t play-forwards')&&CSS.supports('timeline-trigger: --t view()'))){var s=document.createElement('script');s.src="/gmail-odoo/assets/ui/movimiento.502fb3da.js";document.head.appendChild(s)}</script>
+<script defer src="/gmail-odoo/assets/ui/interaccion.2e07cf50.js"></script>
 
-    <!-- Hreflang -->
-    <link rel="alternate" hreflang="en" href="https://integrationnode.com/gmail-odoo/comparison.html">
-    <link rel="alternate" hreflang="es" href="https://integrationnode.com/gmail-odoo/es/comparison.html">
-    <link rel="alternate" hreflang="fr" href="https://integrationnode.com/gmail-odoo/fr/comparison.html">
-    <link rel="alternate" hreflang="de" href="https://integrationnode.com/gmail-odoo/de/comparison.html">
-    <link rel="alternate" hreflang="it" href="https://integrationnode.com/gmail-odoo/it/comparison.html">
-    <link rel="alternate" hreflang="pt" href="https://integrationnode.com/gmail-odoo/pt/comparison.html">
-    <link rel="alternate" hreflang="nl" href="https://integrationnode.com/gmail-odoo/nl/comparison.html">
-    <link rel="alternate" hreflang="pl" href="https://integrationnode.com/gmail-odoo/pl/comparison.html">
-    <link rel="alternate" hreflang="x-default" href="https://integrationnode.com/gmail-odoo/comparison.html">
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://integrationnode.com/gmail-odoo/pt/comparison.html">
-    <meta property="og:title" content="Plugin Gmail do Odoo para Odoo self-hosted — sem código, sem chave API">
-    <meta property="og:description" content="Compare a nossa extensão do Gmail com o plugin oficial do Odoo: sem chave API, mais do seu Odoo ao lado de cada e-mail, e funciona em Odoo self-hosted sem alterações de código.">
-    <meta property="og:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
-    <meta property="og:site_name" content="Odoo Integration for Gmail">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Plugin Gmail do Odoo para Odoo self-hosted — sem código, sem chave API">
-    <meta name="twitter:description" content="Integração Gmail-Odoo para Odoo self-hosted: sem chave API, sem código. Conecte-se apenas com a URL do seu Odoo.">
-    <meta name="twitter:image" content="https://integrationnode.com/gmail-odoo/assets/og-image.png">
-
-    <title>Plugin Gmail do Odoo para Odoo self-hosted — sem código, sem chave API</title>
-    <link rel="icon" type="image/png" href="../favicon.png">
-    <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css?v=5874035b">
-
-    <script type="application/ld+json">
-    {
-    "@context": "https://schema.org",
-    "@graph": [
-        {
-            "@type": "Article",
-            "@id": "https://integrationnode.com/gmail-odoo/comparison.html#article",
-            "headline": "Odoo Gmail Integration Comparison: Chrome Extension vs Official Plugin",
-            "description": "Detailed comparison between Odoo Integration for Gmail Chrome extension and the official Odoo Gmail plugin. Compare speed, features, compatibility, and pricing.",
-            "datePublished": "2025-11-22T00:00:00+00:00",
-            "dateModified": "2026-08-23T00:00:00+00:00",
-            "author": {
-                "@id": "https://integrationnode.com/gmail-odoo/#organization"
-            },
-            "publisher": {
-                "@id": "https://integrationnode.com/gmail-odoo/#organization"
-            },
-            "mainEntityOfPage": {
-                "@type": "WebPage",
-                "@id": "https://integrationnode.com/gmail-odoo/comparison.html"
-            },
-            "keywords": [
-                "odoo gmail comparison",
-                "odoo plugin vs extension",
-                "odoo gmail integration review",
-                "best odoo gmail tool"
-            ],
-            "articleSection": "Product Comparison",
-            "inLanguage": "en"
-        },
-        {
-            "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "What's the difference between this extension and the official Odoo Gmail Plugin?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Our extension is a Chrome extension that runs inside Gmail and connects to Odoo with your own Odoo session, so it needs no API key and no code on self-hosted Odoo. The official Odoo Gmail Plugin is a Google Workspace add-on built on Google Apps Script."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Does the extension work with self-hosted Odoo without code changes?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes, unlike the official plugin which requires modifying your Odoo repository for self-hosted instances, our extension works with any Odoo instance (Odoo.sh or self-hosted) without any code modifications."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How do I switch from the official Odoo Gmail Plugin to this extension?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Switching takes less than 2 minutes: 1) Install the extension from Chrome Web Store, 2) Enter your Odoo URL — you're already signed in to Odoo, so no API key is needed, 3) Start using it. No data migration needed - your Odoo data stays exactly where it is."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Does this extension have features the official plugin doesn't?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. The official plugin shows contacts, the first 5 opportunities, tasks and tickets, and logs emails. Our extension also brings quotations and confirmed sales orders, financial insights with outstanding and overdue amounts, messages in Odoo, related contacts by domain, multi-company support, real-time search with every record page by page, automatic logging of a thread's replies (private beta), and Odoo notifications organized inside Gmail. The one thing the official plugin has and we do not is IAP company enrichment."
-                    }
-                }
-            ]
-        },
-        {
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Home",
-                    "item": "https://integrationnode.com/gmail-odoo/"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Comparison",
-                    "item": "https://integrationnode.com/gmail-odoo/comparison.html"
-                }
-            ]
-        }
-    ]
-}
-    </script>
-    <script defer src="../nav-menu.js"></script>
 </head>
-<body>
-    <!-- Header with Navigation -->
-    <header class="pricing-header">
-        <div class="container">
-            <nav class="nav">
-                <a href="https://integrationnode.com/" class="logo">IntegrationNode</a>
-                <div class="nav-links">
-                    <a href="./#features">Recursos</a>
-                    <a href="pricing.html">Preços</a>
-                    <a href="user-guide.html">Guia do Usuário</a>
-                    <a href="blog.html">Blog</a>
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=comparison&amp;utm_medium=content&amp;utm_campaign=vs_appsscript&amp;utm_content=navbar" target="_blank" class="btn btn-sm btn-primary">Obter Extensão</a>
-                    <div class="product-dropdown" id="product-dropdown">
-                        <button class="product-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">swap_horiz</span>
-                            <span>Produtos</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="product-menu" role="menu">
-                            <a class="product-item is-current" aria-current="true" href="./">Integração com o Gmail</a>
-                            <a class="product-item" role="menuitem" href="https://integrationnode.com/shopify-odoo/">Integração com a Shopify</a>
-                        </div>
-                    </div>
-                    <div class="lang-dropdown" id="lang-dropdown">
-                        <button class="lang-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">language</span>
-                            <span class="lang-current">PT</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="lang-menu" role="menu">
-                            <a href="../comparison.html" role="menuitem" data-lang="en">English</a>
-                            <a href="../es/comparison.html" role="menuitem" data-lang="es">Español</a>
-                            <a href="../fr/comparison.html" role="menuitem" data-lang="fr">Français</a>
-                            <a href="../de/comparison.html" role="menuitem" data-lang="de">Deutsch</a>
-                            <a href="../it/comparison.html" role="menuitem" data-lang="it">Italiano</a>
-                            <a href="../nl/comparison.html" role="menuitem" data-lang="nl">Nederlands</a>
-                            <a href="../pl/comparison.html" role="menuitem" data-lang="pl">Polski</a>
-                        </div>
-                    </div>
-                    <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-controls="nav-menu-panel"
-                            aria-label="Abrir menu" data-label-close="Fechar menu">
-                        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
-                    </button>
-                </div>
-            </nav>
-        </div>
-    </header>
+<body data-pagina="comparison">
+<header class="cabecera">
+<nav class="nav-global" aria-label="IntegrationNode"><div class="nav-global__in">
+<a class="nav-global__marca" href="https://integrationnode.com/pt/">IntegrationNode</a>
+<a class="nav-global__enlace solo-escritorio" href="/gmail-odoo/pt/" aria-current="page">Gmail</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/shopify-odoo/pt/">Shopify</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/pt/services/?src=gmail">Serviços</a>
+<button type="button" class="nav-global__enlace nav-global__idioma solo-escritorio" popovertarget="ui-idiomas" aria-label="PT · Idioma: Português" data-interaccion>PT<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-idiomas" class="menu-idioma" popover><ul class="menu-idioma__lista"><li><a href="/gmail-odoo/comparison.html" hreflang="en" lang="en">English</a></li><li><a href="/gmail-odoo/es/comparison.html" hreflang="es" lang="es">Español</a></li><li><a href="/gmail-odoo/fr/comparison.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/gmail-odoo/de/comparison.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/gmail-odoo/it/comparison.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/gmail-odoo/pt/comparison.html" hreflang="pt" lang="pt" aria-current="true">Português<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/gmail-odoo/nl/comparison.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/gmail-odoo/pl/comparison.html" hreflang="pl" lang="pl">Polski</a></li></ul></div>
+<button type="button" class="nav-global__menu solo-movil" commandfor="ui-menu" command="show-modal" aria-label="Abrir menu" data-interaccion><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<dialog id="ui-menu" class="menu-global" aria-label="Menu">
+<div class="menu-global__capa" data-panel-contenido="menu">
+<div class="menu-global__cabeza"><a class="menu-global__marca" href="https://integrationnode.com/pt/">IntegrationNode</a><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Fechar menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista"><li><a href="/gmail-odoo/pt/" aria-current="page">Gmail</a></li><li><a href="https://integrationnode.com/shopify-odoo/pt/">Shopify</a></li><li><a href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a></li><li><a href="https://integrationnode.com/pt/services/?src=gmail">Serviços</a></li></ul>
+<div class="menu-global__idioma"><button type="button" data-panel="idiomas" aria-label="PT · Idioma: Português"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2 10h16M10 2c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>Português</span><svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+</div>
+<div class="menu-global__capa" data-panel-contenido="idiomas" hidden>
+<div class="menu-global__cabeza"><button type="button" class="menu-global__boton menu-global__volver" data-panel="menu" aria-label="Voltar ao menu"><svg width="12" height="18" viewBox="0 0 12 18" aria-hidden="true"><path d="M9 2.5L2.5 9 9 15.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Fechar menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista menu-global__lista--idiomas"><li><a href="/gmail-odoo/comparison.html" hreflang="en" lang="en">English</a></li><li><a href="/gmail-odoo/es/comparison.html" hreflang="es" lang="es">Español</a></li><li><a href="/gmail-odoo/fr/comparison.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/gmail-odoo/de/comparison.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/gmail-odoo/it/comparison.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/gmail-odoo/pt/comparison.html" hreflang="pt" lang="pt" aria-current="true">Português<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/gmail-odoo/nl/comparison.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/gmail-odoo/pl/comparison.html" hreflang="pl" lang="pl">Polski</a></li></ul>
+</div>
+</dialog>
+</div></nav><nav class="nav-producto" aria-label="Integração com o Gmail"><div class="nav-producto__in nav-links">
+<a class="nav-producto__nombre" href="/gmail-odoo/pt/">Integração com o Gmail</a>
+<a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/pt/#features">Recursos</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/pt/pricing.html">Preços</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/pt/user-guide.html">Guia do Usuário</a><a class="nav-producto__enlace solo-escritorio" href="/gmail-odoo/pt/blog.html">Blog</a>
+<button type="button" class="nav-producto__secciones solo-movil" popovertarget="ui-secciones" aria-label="Seções da integração com o Gmail" data-interaccion><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-secciones" class="menu-secciones" popover><ul><li><a href="/gmail-odoo/pt/#features">Recursos</a></li><li><a href="/gmail-odoo/pt/pricing.html">Preços</a></li><li><a href="/gmail-odoo/pt/user-guide.html">Guia do Usuário</a></li><li><a href="/gmail-odoo/pt/blog.html">Blog</a></li></ul></div>
+<a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=comparison&amp;utm_medium=content&amp;utm_campaign=vs_appsscript&amp;utm_content=navbar" class="boton boton--relleno boton--pequeno boton--nowrap btn-primary boton--corto" data-corto="Instalar"><span class="boton__largo">Instalar grátis</span></a>
+</div></nav>
+</header>
+<main>
+<section class="hero">
+<h1 class="hero__titulo">Extensão vs Plugin Gmail Odoo</h1>
+<p class="hero__sub">Sem chave API e sem código em Odoo self-hosted — veja como nos comparamos com o plugin oficial do Gmail.</p>
 
-    
-    <main>
-
-    <!-- Comparison Hero -->
-    <section class="pricing-hero">
-        <div class="container">
-            <h1>Extensão vs Plugin Gmail Odoo</h1>
-            <p class="subtitle">Sem chave API e sem código em Odoo self-hosted — veja como nos comparamos com o plugin oficial do Gmail.</p>
-        </div>
-    </section>
-
-    <!-- Quick Comparison Cards -->
-    <section class="pricing-plans">
-        <div class="container">
-            <div class="pricing-grid-extended">
-                <!-- Our Extension (Featured) -->
-                <div class="pricing-card-extended featured">
-                    <div class="plan-header">
-                        <h3>Nossa Extensão</h3>
-                        <p class="plan-description">Extensão Chrome que funciona dentro do Gmail e se conecta ao Odoo com a sua própria sessão do Odoo.</p>
-                    </div>
-                    <div class="plan-features">
-                        <h4>Principais Vantagens</h4>
-                        <ul>
-                            <li><span class="check">✓</span> <span>Pesquisa em tempo real em todos os registros</span></li>
-                            <li><span class="check">✓</span> <span>Funciona em Odoo self-hosted sem alterações de código</span></li>
-                            <li><span class="check">✓</span> <span>Oculte as seções que você não usa (PLUS)</span></li>
-                            <li><span class="check">✓</span> <span>Registro de e-mail aprimorado com anexos</span></li>
-                            <li><span class="check">✓</span> <span>Configure apenas com a URL do seu Odoo — sem chave API, sem código</span></li>
-                            <li><span class="check">✓</span> <span>Orçamentos, pedidos de venda e dados financeiros na barra lateral</span></li>
-                            <li><span class="check">✓</span> <span>Registro automático (beta privada): vincule uma conversa uma vez e as novas respostas chegam ao Odoo</span></li>
-                        </ul>
-                    </div>
-                    <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=comparison&amp;utm_medium=content&amp;utm_campaign=vs_appsscript&amp;utm_content=card" target="_blank" class="btn btn-primary btn-block">Experimente Grátis</a>
-                </div>
-
-                <!-- Odoo Gmail Plugin -->
-                <div class="pricing-card-extended">
-                    <div class="plan-header">
-                        <h3>Plugin Gmail Odoo</h3>
-                        <p class="plan-description">Add-on oficial construído em Google Apps Script.</p>
-                    </div>
-                    <div class="plan-features">
-                        <h4>Recursos</h4>
-                        <ul>
-                            <li><span class="check">✓</span> <span>Visualizar contatos e info da empresa</span></li>
-                            <li><span class="check">✓</span> <span>Criar leads e registrar e-mails</span></li>
-                            <li><span class="check">✓</span> <span>Suporte oficial Odoo</span></li>
-                            <li><span class="cross-red">✗</span> <span>Requer alterações no código para auto-hospedado</span></li>
-                            <li><span class="cross-red">✗</span> <span>Sem orçamentos, pedidos de venda ou dados financeiros</span></li>
-                        </ul>
-                    </div>
-                    <a href="https://www.odoo.com/documentation/18.0/applications/general/integrations/mail_plugins/gmail.html" target="_blank" class="btn btn-outline btn-block">Ver Plugin Oficial</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Detailed Comparison Table -->
-    <section class="comparison-table-section">
-        <div class="container">
-            <h2>Comparação Detalhada</h2>
-            <div class="table-wrapper">
-                <table class="comparison-table">
-                    <thead>
-                        <tr>
-                            <th>Recurso</th>
-                            <th class="featured-col">Nossa Extensão</th>
-                            <th>Plugin Gmail Odoo</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <!-- Setup Section -->
-                        <tr class="section-header">
-                            <td colspan="3"><strong>Configuração</strong></td>
-                        </tr>
-                        <tr>
-                            <td>Conexão</td>
-                            <td><span class="check-green">✓</span> <span>Apenas URL do Odoo</span></td>
-                            <td><span>Instalação no Marketplace / implantação manual</span></td>
-                        </tr>
-                        <tr>
-                            <td>Chave API necessária</td>
-                            <td><span>Não (opcional)</span></td>
-                            <td><span>Depende da configuração</span></td>
-                        </tr>
-                        <tr>
-                            <td>Loja</td>
-                            <td>Chrome Web Store</td>
-                            <td>Google Workspace Marketplace</td>
-                        </tr>
-
-                        <tr>
-                            <td>Tecnologia</td>
-                            <td>APIs Chrome</td>
-                            <td>Apps Script</td>
-                        </tr>
-
-                        <!-- User Experience Section -->
-                        <tr class="section-header">
-                            <td colspan="3"><strong>Experiência do Usuário</strong></td>
-                        </tr>
-                        <tr>
-                            <td>Pesquisa em Tempo Real</td>
-                            <td><span class="check-green">✓</span> (PLUS)</td>
-                            <td><span class="cross-red">✗</span></td>
-                        </tr>
-                        <tr>
-                            <td>Paginação</td>
-                            <td><span class="check-green">✓</span> (PLUS)</td>
-                            <td><span class="cross-red">✗</span></td>
-                        </tr>
-                        <tr>
-                            <td>Ocultar Seções</td>
-                            <td><span class="check-green">✓</span> (PLUS)</td>
-                            <td><span class="cross-red">✗</span></td>
-                        </tr>
-                        <tr>
-                            <td>Registro de E-mail</td>
-                            <td><span>Aprimorado</span></td>
-                            <td><span>Básico</span></td>
-                        </tr>
-
-                        <!-- Odoo Data Section -->
-                        <tr class="section-header">
-                            <td colspan="3"><strong>Dados do Odoo na barra lateral</strong></td>
-                        </tr>
-                        <tr>
-                            <td>Contatos e informações da empresa</td>
-                            <td><span class="check-green">✓</span></td>
-                            <td><span class="check-green">✓</span></td>
-                        </tr>
-                        <tr>
-                            <td>Oportunidades, tarefas e tickets</td>
-                            <td><span class="check-green">✓</span> <span>5 no Free, todos com PLUS (página a página)</span></td>
-                            <td><span>Apenas os 5 primeiros</span></td>
-                        </tr>
-                        <tr>
-                            <td>Orçamentos e pedidos de venda</td>
-                            <td><span class="check-green">✓</span> (PLUS)</td>
-                            <td><span class="cross-red">✗</span></td>
-                        </tr>
-                        <tr>
-                            <td>Insights financeiros (em aberto e vencido)</td>
-                            <td><span class="check-green">✓</span> (PLUS)</td>
-                            <td><span class="cross-red">✗</span></td>
-                        </tr>
-                        <tr>
-                            <td>Mensagens no Odoo</td>
-                            <td><span class="check-green">✓</span> (PLUS)</td>
-                            <td><span class="cross-red">✗</span></td>
-                        </tr>
-                        <tr>
-                            <td>Contatos relacionados por domínio</td>
-                            <td><span class="check-green">✓</span> (PLUS)</td>
-                            <td><span class="cross-red">✗</span></td>
-                        </tr>
-                        <tr>
-                            <td>Suporte multi-empresa</td>
-                            <td><span class="check-green">✓</span> (PLUS)</td>
-                            <td><span class="cross-red">✗</span></td>
-                        </tr>
-                        <tr>
-                            <td>Enriquecimento de empresa (IAP)</td>
-                            <td><span class="cross-red">✗</span></td>
-                            <td><span class="check-green">✓</span> <span>Requer créditos IAP</span></td>
-                        </tr>
-
-                        <!-- Automation Section -->
-                        <tr class="section-header">
-                            <td colspan="3"><strong>Automação</strong></td>
-                        </tr>
-                        <tr>
-                            <td>Registro automático das respostas de uma conversa (beta privada)</td>
-                            <td><span class="check-green">✓</span> (PLUS)</td>
-                            <td><span class="cross-red">✗</span></td>
-                        </tr>
-                        <tr>
-                            <td>Avisos do Odoo organizados no Gmail</td>
-                            <td><span class="check-green">✓</span> (PLUS)</td>
-                            <td><span class="cross-red">✗</span></td>
-                        </tr>
-                        <tr>
-                            <td>Menu de ações em cada registro</td>
-                            <td><span class="check-green">✓</span></td>
-                            <td><span class="cross-red">✗</span></td>
-                        </tr>
-
-                        <!-- Compatibility Section -->
-                        <tr class="section-header">
-                            <td colspan="3"><strong>Compatibilidade</strong></td>
-                        </tr>
-                        <tr>
-                            <td>Odoo.sh</td>
-                            <td><span class="check-green">✓</span></td>
-                            <td><span class="check-green">✓</span></td>
-                        </tr>
-                        <tr>
-                            <td>Odoo Auto-hospedado</td>
-                            <td><span class="check-green">✓</span> <span>(sem alterações no código)</span></td>
-                            <td><span>Editar código + implantar Apps Script</span></td>
-                        </tr>
-                        <tr>
-                            <td>Versões Odoo</td>
-                            <td>14+</td>
-                            <td>14+</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </section>
-
-    <!-- Self-hosted / On-Premise Section -->
-    <section class="comparison-table-section" style="background: var(--color-bg);">
-        <div class="container">
-            <h2>O plugin Gmail do Odoo funciona em Odoo self-hosted / on-premise?</h2>
-            <p class="section-subtitle">Resposta curta: apenas se você editar o código-fonte e implantá-lo por conta própria. Essa é a verdadeira diferença.</p>
-
-            <div class="info-box" style="max-width: 760px; margin: 0 auto 1.5rem;">
-                <strong>Para usar o plugin OFICIAL em Odoo self-hosted (domínio personalizado), a própria documentação do Odoo exige que você:</strong>
-                <ol style="margin: 0.75rem 0 0; padding-left: 1.25rem;">
-                    <li>Baixe o repositório mail-client-extensions do GitHub</li>
-                    <li>Edite login.ts para remover a verificação do domínio odoo.com</li>
-                    <li>Edite appsscript.json para autorizar o domínio do seu servidor</li>
-                    <li>Implante-o como seu próprio projeto do Google Apps Script</li>
-                    <li>Publique a partir do manifest e instale o complemento</li>
-                </ol>
-            </div>
-
-            <div class="info-box" style="max-width: 760px; margin: 0 auto;">
-                <strong>Com a nossa extensão:</strong>
-                <p>Insira a URL do seu Odoo. Pronto. Sem código, sem implantação. Funciona no Community e Enterprise, qualquer domínio, Odoo 14–20.</p>
-            </div>
-
-            <p class="small-text" style="max-width: 760px; margin: 1rem auto 0; text-align: center;">Estes são os passos da própria documentação do Odoo (mail_plugins/gmail) — estamos descrevendo o processo deles, não o inventando.</p>
-        </div>
-    </section>
-
-    <!-- Migration Section -->
-    <section class="pricing-plans" style="background: var(--color-bg);">
-        <div class="container">
-            <h2>Migrando do Plugin Gmail Odoo?</h2>
-            <p class="section-subtitle">A migração leva menos de 2 minutos</p>
-
-            <div class="migration-steps">
-                <div class="migration-step">
-                    <div class="step-number">1</div>
-                    <h3>Instale a Extensão</h3>
-                    <p>Obtenha na Chrome Web Store com um clique</p>
-                </div>
-                <div class="migration-step">
-                    <div class="step-number">2</div>
-                    <h3>Insira Suas Credenciais</h3>
-                    <p>Apenas a URL do seu Odoo — você já está conectado ao Odoo. Nenhuma chave API necessária. (Uma chave API opcional a mantém funcionando se a sessão do Odoo expirar, e o registro automático precisa dela.)</p>
-                </div>
-                <div class="migration-step">
-                    <div class="step-number">3</div>
-                    <h3>Comece a Usar</h3>
-                    <p>Seus contatos, oportunidades e tarefas já estão lá</p>
-                </div>
-            </div>
-
-            <div class="info-box" style="max-width: 700px; margin: 2rem auto 0;">
-                <strong>Sem necessidade de migração de dados</strong>
-                <p>A extensão se conecta diretamente à sua instância Odoo. Todos os seus dados CRM, contatos e histórico permanecem no Odoo exatamente como estão.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="outlook-callout-section">
-        <div class="container">
-            <p class="outlook-callout"><span>Usa o Outlook em vez do Gmail? Estamos avaliando uma versão para Outlook.</span>
-            <a href="https://integrationnode.com/outlook-odoo/?src=comparison"><strong>Entre na lista de espera</strong></a></p>
-        </div>
-    </section>
-
-    <section class="pricing-cta">
-        <div class="container">
-            <h2>Pronto para experimentar a diferença?</h2>
-            <p>Experimente nossa extensão grátis e veja a melhoria de desempenho por si mesmo.</p>
-            <div class="cta-buttons">
-                <a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=comparison&amp;utm_medium=content&amp;utm_campaign=vs_appsscript&amp;utm_content=footer_cta" target="_blank" class="btn btn-primary btn-lg">Experimente Grátis</a>
-                <a href="pricing.html" class="btn btn-secondary btn-lg">Ver Preços</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    </main>
+<div class="lineas lineas--apiladas hero__lineas">
 
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Integração Odoo para Gmail</h4>
-                    <p><span>Criado por</span> <strong>OdooIntegrations Team</strong></p>
-                </div>
-                <div class="footer-section">
-                    <h4>Recursos</h4>
-                    <ul>
-                        <li><a href="./">Início</a></li>
-                        <li><a href="pricing.html">Preços</a></li>
-                        <li><a href="user-guide.html">Guia do Usuário</a></li>
-                        <li><a href="changelog.html">Changelog</a></li>
-                        <li><a href="comparison.html">Comparação</a></li>
-                        <li><a href="blog.html">Blog</a></li>
-                        <li><a href="privacy.html">Política de Privacidade</a></li>
-                        <li><a href="mailto:odoointegrations.team@gmail.com">Suporte</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Mais integrações</h4>
-                    <ul>
-                        <li><a href="https://integrationnode.com/gmail-odoo/">Integração com o Gmail</a></li>
-                        <li><a href="https://integrationnode.com/shopify-odoo/">Integração com a Shopify</a></li>
-                        <li><a href="https://integrationnode.com/">IntegrationNode</a></li>
-                        <li><a href="https://integrationnode.com/services/?src=gmail">Serviços de consultoria</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Legal</h4>
-                    <p class="small-text">Não afiliado à Odoo S.A. ou Google LLC.</p>
-                    <p class="small-text">Odoo é uma marca registrada da Odoo S.A.</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>2025 IntegrationNode. Todos os direitos reservados.</p>
-            </div>
-        </div>
-    </footer>
+</div>
 
+</section>
+<section class="seccion seccion--arriba"><div class="contenedor contenedor--precios">
+<div class="comparacion"><div class="comparacion__tarjeta comparacion__tarjeta--destacada mv-b">
+<h2 class="comparacion__titulo">Nossa Extensão</h2>
+<p class="comparacion__texto">Extensão Chrome que funciona dentro do Gmail e se conecta ao Odoo com a sua própria sessão do Odoo.</p>
+<div><a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=comparison&amp;utm_medium=content&amp;utm_campaign=vs_appsscript&amp;utm_content=card" class="boton boton--relleno boton--normal">Experimente Grátis</a></div>
+<h3 class="comparacion__sub">Principais Vantagens</h3>
+<ul class="comparacion__lista"><li><svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído: </span><span>Pesquisa em tempo real em todos os registros</span></li><li><svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído: </span><span>Funciona em Odoo self-hosted sem alterações de código</span></li><li><svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído: </span><span>Oculte as seções que você não usa (PLUS)</span></li><li><svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído: </span><span>Registro de e-mail aprimorado com anexos</span></li><li><svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído: </span><span>Configure apenas com a URL do seu Odoo — sem chave API, sem código</span></li><li><svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído: </span><span>Orçamentos, pedidos de venda e dados financeiros na barra lateral</span></li><li><svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído: </span><span>Registro automático (beta privada): vincule uma conversa uma vez e as novas respostas chegam ao Odoo</span></li></ul>
+</div><div class="comparacion__tarjeta mv-b mv-d1">
+<h2 class="comparacion__titulo">Plugin Gmail Odoo</h2>
+<p class="comparacion__texto">Add-on oficial construído em Google Apps Script.</p>
+<div><a href="https://www.odoo.com/documentation/18.0/applications/general/integrations/mail_plugins/gmail.html" class="enlace comparacion__enlace">Ver Plugin Oficial<svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+<h3 class="comparacion__sub">Recursos</h3>
+<ul class="comparacion__lista"><li><svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído: </span><span>Visualizar contatos e info da empresa</span></li><li><svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído: </span><span>Criar leads e registrar e-mails</span></li><li><svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído: </span><span>Suporte oficial Odoo</span></li><li><svg class="i-no" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 5l8 8M13 5l-8 8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído: </span><span>Requer alterações no código para auto-hospedado</span></li><li><svg class="i-no" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 5l8 8M13 5l-8 8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído: </span><span>Sem orçamentos, pedidos de venda ou dados financeiros</span></li></ul>
+</div></div>
+</div></section>
+<section class="seccion comparativa" id="comparativa"><div class="contenedor">
+<h2 class="titulo-seccion titulo-seccion--izq mv-t">Comparação Detalhada</h2>
+<div class="comparativa__caja">
+<table class="comparativa__tabla">
+<colgroup><col class="comparativa__c1"><col><col></colgroup>
+<thead><tr><th class="comparativa__cab" scope="col"><div class="comparativa__cab-in"><span class="comparativa__pila"><span class="comparativa__car">Recurso</span><span class="comparativa__g g1" aria-hidden="true">Configuração</span><span class="comparativa__g g2" aria-hidden="true">Experiência do Usuário</span><span class="comparativa__g g3" aria-hidden="true">Dados do Odoo na barra lateral</span><span class="comparativa__g g4" aria-hidden="true">Automação</span><span class="comparativa__g g5" aria-hidden="true">Compatibilidade</span></span></div></th><th scope="col"><div class="comparativa__cab-in">Nossa Extensão</div></th><th scope="col"><div class="comparativa__cab-in">Plugin Gmail Odoo</div></th></tr></thead>
+<tbody class="g1">
+<tr class="comparativa__grupo"><th colspan="3" scope="colgroup">Configuração</th></tr>
+<tr class="comparativa__fila"><th scope="row">Conexão</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Apenas URL do Odoo</span></span></td><td>Instalação no Marketplace / implantação manual</td></tr><tr class="comparativa__fila"><th scope="row">Chave API necessária</th><td>Não (opcional)</td><td>Depende da configuração</td></tr><tr class="comparativa__fila"><th scope="row">Loja</th><td>Chrome Web Store</td><td>Google Workspace Marketplace</td></tr><tr class="comparativa__fila"><th scope="row">Tecnologia</th><td>APIs Chrome</td><td>Apps Script</td></tr>
+</tbody><tbody class="g2">
+<tr class="comparativa__grupo"><th colspan="3" scope="colgroup">Experiência do Usuário</th></tr>
+<tr class="comparativa__fila"><th scope="row">Pesquisa em Tempo Real</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td><td><span class="comparativa__v"><svg class="comparativa__no" width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 9.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído</span></span></td></tr><tr class="comparativa__fila"><th scope="row">Paginação</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td><td><span class="comparativa__v"><svg class="comparativa__no" width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 9.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído</span></span></td></tr><tr class="comparativa__fila"><th scope="row">Ocultar Seções</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td><td><span class="comparativa__v"><svg class="comparativa__no" width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 9.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído</span></span></td></tr><tr class="comparativa__fila"><th scope="row">Registro de E-mail</th><td>Aprimorado</td><td>Básico</td></tr>
+</tbody><tbody class="g3">
+<tr class="comparativa__grupo"><th colspan="3" scope="colgroup">Dados do Odoo na barra lateral</th></tr>
+<tr class="comparativa__fila"><th scope="row">Contatos e informações da empresa</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td></tr><tr class="comparativa__fila"><th scope="row">Oportunidades, tarefas e tickets</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>5 no Free, todos com PLUS (página a página)</span></span></td><td>Apenas os 5 primeiros</td></tr><tr class="comparativa__fila"><th scope="row">Orçamentos e pedidos de venda</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td><td><span class="comparativa__v"><svg class="comparativa__no" width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 9.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído</span></span></td></tr><tr class="comparativa__fila"><th scope="row">Insights financeiros (em aberto e vencido)</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td><td><span class="comparativa__v"><svg class="comparativa__no" width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 9.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído</span></span></td></tr><tr class="comparativa__fila"><th scope="row">Mensagens no Odoo</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td><td><span class="comparativa__v"><svg class="comparativa__no" width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 9.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído</span></span></td></tr><tr class="comparativa__fila"><th scope="row">Contatos relacionados por domínio</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td><td><span class="comparativa__v"><svg class="comparativa__no" width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 9.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído</span></span></td></tr><tr class="comparativa__fila"><th scope="row">Suporte multi-empresa</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td><td><span class="comparativa__v"><svg class="comparativa__no" width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 9.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído</span></span></td></tr><tr class="comparativa__fila"><th scope="row">Enriquecimento de empresa (IAP)</th><td><span class="comparativa__v"><svg class="comparativa__no" width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 9.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído</span></span></td><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Requer créditos IAP</span></span></td></tr>
+</tbody><tbody class="g4">
+<tr class="comparativa__grupo"><th colspan="3" scope="colgroup">Automação</th></tr>
+<tr class="comparativa__fila"><th scope="row">Registro automático das respostas de uma conversa (beta privada)</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td><td><span class="comparativa__v"><svg class="comparativa__no" width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 9.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído</span></span></td></tr><tr class="comparativa__fila"><th scope="row">Avisos do Odoo organizados no Gmail</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td><td><span class="comparativa__v"><svg class="comparativa__no" width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 9.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído</span></span></td></tr><tr class="comparativa__fila"><th scope="row">Menu de ações em cada registro</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td><td><span class="comparativa__v"><svg class="comparativa__no" width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 9.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only">Não incluído</span></span></td></tr>
+</tbody><tbody class="g5">
+<tr class="comparativa__grupo"><th colspan="3" scope="colgroup">Compatibilidade</th></tr>
+<tr class="comparativa__fila"><th scope="row">Odoo.sh</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="sr-only">Incluído</span></span></td></tr><tr class="comparativa__fila"><th scope="row">Odoo Auto-hospedado</th><td><span class="comparativa__v"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>(sem alterações no código)</span></span></td><td>Editar código + implantar Apps Script</td></tr><tr class="comparativa__fila"><th scope="row">Versões Odoo</th><td>14+</td><td>14+</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+<section class="seccion seccion--negra"><div class="contenedor contenedor--precios">
+<div class="contenedor--texto negro-dos__cabeza"><h2 class="titulo-seccion negro__titulo mv-t">O plugin Gmail do Odoo funciona em Odoo self-hosted / on-premise?</h2>
+<p class="texto-grande negro__texto mv-t mv-d1">Resposta curta: apenas se você editar o código-fonte e implantá-lo por conta própria. Essa é a verdadeira diferença.</p></div>
+<div class="negro-dos mv-b">
+<div class="negro-dos__col"><h3>Para usar o plugin OFICIAL em Odoo self-hosted (domínio personalizado), a própria documentação do Odoo exige que você:</h3><ol><li><span aria-hidden="true">1</span><span>Baixe o repositório mail-client-extensions do GitHub</span></li><li><span aria-hidden="true">2</span><span>Edite login.ts para remover a verificação do domínio odoo.com</span></li><li><span aria-hidden="true">3</span><span>Edite appsscript.json para autorizar o domínio do seu servidor</span></li><li><span aria-hidden="true">4</span><span>Implante-o como seu próprio projeto do Google Apps Script</span></li><li><span aria-hidden="true">5</span><span>Publique a partir do manifest e instale o complemento</span></li></ol></div>
+<div class="negro-dos__col"><h3>Com a nossa extensão:</h3><p class="negro-dos__frase">Insira a URL do seu Odoo. Pronto. Sem código, sem implantação. Funciona no Community e Enterprise, qualquer domínio, Odoo 14–20.</p></div>
+</div>
+<p class="negro-dos__nota">Estes são os passos da própria documentação do Odoo (mail_plugins/gmail) — estamos descrevendo o processo deles, não o inventando.</p>
+</div></section>
+<section class="seccion seccion--gris"><div class="contenedor">
+<h2 class="titulo-seccion titulo-seccion--izq mv-t">Migrando do Plugin Gmail Odoo?</h2>
+<p class="columnas__sub mv-t">A migração leva menos de 2 minutos</p>
+<div class="pasos">
+<div class="pasos__txt">
+<ol class="pasos__lista"><li class="mv-t"><span class="pasos__num" aria-hidden="true">1</span><div><h3>Instale a Extensão</h3><p>Obtenha na Chrome Web Store com um clique</p></div></li><li class="mv-t mv-d1"><span class="pasos__num" aria-hidden="true">2</span><div><h3>Insira Suas Credenciais</h3><p>Apenas a URL do seu Odoo — você já está conectado ao Odoo. Nenhuma chave API necessária. (Uma chave API opcional a mantém funcionando se a sessão do Odoo expirar, e o registro automático precisa dela.)</p></div></li><li class="mv-t mv-d2"><span class="pasos__num" aria-hidden="true">3</span><div><h3>Comece a Usar</h3><p>Seus contatos, oportunidades e tarefas já estão lá</p></div></li></ol>
 
-    
-    <script>
-    (function() {
-        var dropdown = document.getElementById('lang-dropdown');
-        if (!dropdown) return;
+<div class="pasos__nota mv-t mv-d3"><h3>Sem necessidade de migração de dados</h3><p>A extensão se conecta diretamente à sua instância Odoo. Todos os seus dados CRM, contatos e histórico permanecem no Odoo exatamente como estão.</p></div>
+</div>
+<div class="pasos__img"><picture><source type="image/avif" srcset="/gmail-odoo/img/form-conectar-320.8b3ad088.avif 320w, /gmail-odoo/img/form-conectar-640.8b3ad088.avif 640w" sizes="320px"><source type="image/webp" srcset="/gmail-odoo/img/form-conectar-320.8b3ad088.webp 320w, /gmail-odoo/img/form-conectar-640.8b3ad088.webp 640w" sizes="320px"><img class="captura mv-c mv-d2" src="/gmail-odoo/img/form-conectar-320.8b3ad088.png" srcset="/gmail-odoo/img/form-conectar-320.8b3ad088.png 320w, /gmail-odoo/img/form-conectar-640.8b3ad088.png 640w" sizes="320px" width="320" height="356" alt="O formulário de conexão da extensão: só pede a URL do seu Odoo" loading="lazy" decoding="async"></picture></div>
+</div>
+</div></section>
+<section class="seccion seccion--centrada">
+<h2 class="titulo-seccion mv-t">Pronto para experimentar a diferença?</h2>
+<p class="subtitulo-seccion mv-t">Experimente nossa extensão grátis e veja a melhoria de desempenho por si mesmo.</p>
+<div class="acciones cierre__acciones mv-t mv-d1"><a href="https://chromewebstore.google.com/detail/hfnfieecjinfkhbhpoigfnnddpfoeomm/?utm_source=comparison&amp;utm_medium=content&amp;utm_campaign=vs_appsscript&amp;utm_content=footer_cta" class="boton boton--relleno boton--normal">Experimente Grátis</a><a href="/gmail-odoo/pt/pricing.html" class="enlace acciones__enlace">Ver Preços<svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
 
-        var toggle = dropdown.querySelector('.lang-toggle');
-
-        // Toggle dropdown
-        toggle.addEventListener('click', function(e) {
-            e.preventDefault();
-            var expanded = toggle.getAttribute('aria-expanded') === 'true';
-            toggle.setAttribute('aria-expanded', !expanded);
-            dropdown.classList.toggle('open');
-        });
-
-        // Close on click outside
-        document.addEventListener('click', function(e) {
-            if (!dropdown.contains(e.target)) {
-                toggle.setAttribute('aria-expanded', 'false');
-                dropdown.classList.remove('open');
-            }
-        });
-    })();
-    </script>
-    
-    
-
+<p class="cierre__nota">Usa o Outlook em vez do Gmail? Estamos avaliando uma versão para Outlook. <a href="https://integrationnode.com/outlook-odoo/?src=comparison" class="enlace cierre__nota-enlace">Entre na lista de espera<svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></p>
+</section>
+</main>
+<footer class="pie"><div class="pie__in">
+<div class="pie__marca"><div class="pie__nombre">IntegrationNode</div><p>Não afiliado à Odoo S.A. ou Google LLC. Odoo é uma marca registrada da Odoo S.A.</p></div>
+<div class="pie__col"><span class="pie__titulo">Produtos</span>
+<a href="/gmail-odoo/pt/">Integração com o Gmail</a><a href="https://integrationnode.com/shopify-odoo/pt/">Integração com a Shopify</a><a href="https://integrationnode.com/outlook-odoo/?src=home">Outlook (lista de espera)</a></div><div class="pie__col"><span class="pie__titulo">Gmail</span>
+<a href="/gmail-odoo/pt/pricing.html">Preços</a><a href="/gmail-odoo/pt/user-guide.html">Guia do Usuário</a><a href="/gmail-odoo/pt/changelog.html">Changelog</a></div><div class="pie__col"><span class="pie__titulo">IntegrationNode</span>
+<a href="/gmail-odoo/pt/comparison.html">Comparação</a><a href="/gmail-odoo/pt/blog.html">Blog</a><a href="/gmail-odoo/pt/privacy.html">Política de Privacidade</a></div>
+</div><p class="pie__copy">2025 IntegrationNode. Todos os direitos reservados.</p></footer>
 </body>
 </html>
