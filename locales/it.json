@@ -150,7 +150,7 @@
       "chromeLabel": "Browser Chrome",
       "chromeVersion": "Versione 88 o superiore",
       "odooLabel": "Istanza Odoo",
-      "odooVersion": "Versione 14.0 o superiore (on-premise, Odoo.sh o Odoo Online piano Custom)",
+      "odooVersion": "Versione 14.0 o superiore (on-premise, Odoo.sh o Odoo Online con qualsiasi piano)",
       "stepsTitle": "Installazione Passo per Passo",
       "step1Title": "Visita Chrome Web Store",
       "step1Desc": "Vai a Integrazione Odoo per Gmail o cerca \"Odoo Integration for Gmail\" nel Chrome Web Store.",
@@ -600,7 +600,7 @@
       "title": "Domande Frequenti",
       "generalTitle": "Generale",
       "q1": "D: Quali versioni di Odoo sono supportate?",
-      "a1": "Sono supportate Odoo 14.0 e superiori. Compatibile con installazioni on-premise (Community/Enterprise), Odoo.sh e Odoo Online (solo piano Custom, poiché i piani Standard e Free non hanno accesso all'API esterna).",
+      "a1": "Sono supportate Odoo 14.0 e superiori. Compatibile con installazioni on-premise (Community/Enterprise), Odoo.sh e Odoo Online con qualsiasi piano. Su Odoo Online l'estensione usa la tua sessione di Odoo. L'accesso con chiave API, Odoo lo riserva al piano Custom.",
       "q2": "D: Funziona con altri browser?",
       "a2": "Attualmente, l'estensione supporta solo Google Chrome. Il supporto per altri browser potrebbe essere aggiunto in futuro.",
       "qApiKey": "D: Ho bisogno di una chiave API?",
@@ -737,7 +737,7 @@
     "community": "Community",
     "enterprise": "Enterprise",
     "online": "Online",
-    "onlineNote": "(Piano Custom)",
+    "onlineNote": "(qualsiasi piano)",
     "odooSh": "Odoo.sh",
     "selfHosted": "Self-Hosted"
   },
@@ -2242,7 +2242,7 @@
       "how": "Guarda come funziona",
       "compat": [
         "Odoo da 14 a 20 · Community ed Enterprise",
-        "Odoo.sh, server proprio o Odoo Online (piano Custom)"
+        "Odoo.sh, server proprio o Odoo Online, con qualsiasi piano"
       ],
       "price": [
         "Piano gratuito · Plus, {price} al mese",
@@ -2336,7 +2336,7 @@
       "items": [
         [
           "Funziona con Odoo Online?",
-          "Sì, con il piano Custom di Odoo Online, e anche con Odoo.sh e con server propri, dalla versione 14 alla 20, Community ed Enterprise."
+          "Sì, con qualsiasi piano di Odoo Online, e anche con Odoo.sh e con server propri, dalla versione 14 alla 20, Community ed Enterprise."
         ],
         [
           "In cosa si differenzia dal plugin ufficiale di Odoo?",

@@ -150,7 +150,7 @@
       "chromeLabel": "Chrome Browser",
       "chromeVersion": "Versie 88 of hoger",
       "odooLabel": "Odoo Instantie",
-      "odooVersion": "Versie 14.0 of hoger (on-premise, Odoo.sh of Odoo Online Custom-plan)",
+      "odooVersion": "Versie 14.0 of hoger (on-premise, Odoo.sh of Odoo Online met elk abonnement)",
       "stepsTitle": "Stapsgewijze Installatie",
       "step1Title": "Bezoek de Chrome Web Store",
       "step1Desc": "Ga naar Odoo Integratie voor Gmail of zoek naar \"Odoo Integration for Gmail\" in de Chrome Web Store.",
@@ -600,7 +600,7 @@
       "title": "Veelgestelde Vragen",
       "generalTitle": "Algemeen",
       "q1": "V: Welke Odoo versies worden ondersteund?",
-      "a1": "Odoo 14.0 en hoger worden ondersteund. Compatibel met on-premise installaties (Community/Enterprise), Odoo.sh en Odoo Online (alleen Custom-plan, aangezien Standard- en Free-plannen geen toegang hebben tot de externe API).",
+      "a1": "Odoo 14.0 en hoger worden ondersteund. Compatibel met on-premise installaties (Community/Enterprise), Odoo.sh en Odoo Online met elk abonnement. Bij Odoo Online gebruikt de extensie uw Odoo-sessie. Toegang met een API-sleutel reserveert Odoo voor het Custom-abonnement.",
       "q2": "V: Werkt het met andere browsers?",
       "a2": "Momenteel ondersteunt de extensie alleen Google Chrome. Ondersteuning voor andere browsers kan in de toekomst worden toegevoegd.",
       "qApiKey": "V: Heb ik een API-sleutel nodig?",
@@ -737,7 +737,7 @@
     "community": "Community",
     "enterprise": "Enterprise",
     "online": "Online",
-    "onlineNote": "(Custom-plan)",
+    "onlineNote": "(elk abonnement)",
     "odooSh": "Odoo.sh",
     "selfHosted": "Zelf gehost"
   },
@@ -2242,7 +2242,7 @@
       "how": "Bekijk hoe het werkt",
       "compat": [
         "Odoo 14 tot 20 · Community en Enterprise",
-        "Odoo.sh, eigen server of Odoo Online (Custom-abonnement)"
+        "Odoo.sh, eigen server of Odoo Online, met elk abonnement"
       ],
       "price": [
         "Gratis abonnement · Plus, {price} per maand",
@@ -2336,7 +2336,7 @@
       "items": [
         [
           "Werkt het met Odoo Online?",
-          "Ja, met het Custom-abonnement van Odoo Online, en ook met Odoo.sh en eigen servers, van versie 14 tot 20, Community en Enterprise."
+          "Ja, met elk abonnement van Odoo Online, en ook met Odoo.sh en eigen servers, van versie 14 tot 20, Community en Enterprise."
         ],
         [
           "Wat is het verschil met de officiële plug-in van Odoo?",

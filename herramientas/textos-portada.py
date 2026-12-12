@@ -17,7 +17,7 @@ T = {}
 
 T['es'] = dict(
     hero=dict(title='Tu Odoo, junto a cada correo.', subtitle='Integración de Odoo para Gmail. Se conecta en 30 segundos con la URL de tu Odoo: sin clave API, sin código.', how='Ver cómo funciona',
-              compat=['Odoo 14 a 20 · Community y Enterprise', 'Odoo.sh, servidor propio u Odoo Online (plan Custom)'], price=['Plan gratuito · Plus, {price} al mes', 'Para Chrome en ordenador'],
+              compat=['Odoo 14 a 20 · Community y Enterprise', 'Odoo.sh, servidor propio u Odoo Online, en cualquier plan'], price=['Plan gratuito · Plus, {price} al mes', 'Para Chrome en ordenador'],
               featured='Destacada en Chrome Web Store', imgAlt='Gmail con el panel de Odoo a la derecha del correo: contacto, oportunidades y tareas'),
     features=dict(title='Lo que sabe Odoo, sin salir del correo.',
                   who=dict(title='Sabes con quién hablas.', body='Al abrir un correo, el panel muestra el contacto y su empresa en Odoo. Lo registras en Odoo con un clic, con adjuntos e historial.', alt='Contacto de Odoo en el panel con el botón Registrar correo'),
@@ -34,7 +34,7 @@ T['es'] = dict(
                            trial='Activas la prueba desde el panel en Gmail. Pide tarjeta: si cancelas antes de los 14 días, no se cobra nada.'),
                  compare='Ver la comparación completa', teams='Ver los planes para equipos'),
     faq=dict(title='Preguntas frecuentes', items=[
-        ['¿Funciona con Odoo Online?', 'Sí, con el plan Custom de Odoo Online, y también con Odoo.sh y con servidores propios, de la versión 14 a la 20, Community y Enterprise.'],
+        ['¿Funciona con Odoo Online?', 'Sí, en cualquier plan de Odoo Online, y también con Odoo.sh y con servidores propios, de la versión 14 a la 20, Community y Enterprise.'],
         ['¿En qué se diferencia del plugin oficial de Odoo?', 'El plugin oficial es un complemento de Google Workspace. Hasta Odoo 19.1, en un Odoo propio exige cambiar su código; desde 19.2 acepta cualquier dominio si tu Odoo es accesible desde internet. La extensión trabaja desde tu navegador, también con un Odoo de tu red interna, y añade presupuestos, pedidos e información financiera al panel.'],
         ['¿Necesito una clave API?', 'No. Basta la URL de tu Odoo y tu sesión. La clave API solo hace falta para el registro automático de Plus, que está en beta privada.'],
         ['¿Por qué Chrome avisa de que puede leer mis datos?', 'Para mostrar el panel en Gmail y hablar con tu Odoo, la extensión necesita acceso a Gmail y a odoo.com, y Chrome lo avisa siempre que una extensión pide ese acceso. Si tu Odoo tiene dominio propio, al conectar te pide acceso solo a ese dominio.'],
@@ -46,7 +46,7 @@ T['es'] = dict(
 
 T['de'] = dict(
     hero=dict(title='Ihr Odoo, neben jeder E-Mail.', subtitle='Odoo-Integration für Gmail. In 30 Sekunden mit der URL Ihres Odoo verbunden: ohne API-Schlüssel, ohne Code.', how='So funktioniert es',
-              compat=['Odoo 14 bis 20 · Community und Enterprise', 'Odoo.sh, eigener Server oder Odoo Online (Custom-Tarif)'], price=['Kostenloser Tarif · Plus, {price} pro Monat', 'Für Chrome auf dem Computer'],
+              compat=['Odoo 14 bis 20 · Community und Enterprise', 'Odoo.sh, eigener Server oder Odoo Online, in jedem Tarif'], price=['Kostenloser Tarif · Plus, {price} pro Monat', 'Für Chrome auf dem Computer'],
               featured='Im Chrome Web Store empfohlen', imgAlt='Gmail mit dem Odoo-Panel rechts neben der E-Mail: Kontakt, Verkaufschancen und Aufgaben'),
     features=dict(title='Was Odoo weiß, ohne das Postfach zu verlassen.',
                   who=dict(title='Sie wissen, mit wem Sie sprechen.', body='Beim Öffnen einer E-Mail zeigt das Panel den Kontakt und sein Unternehmen in Odoo. Mit einem Klick speichern Sie sie in Odoo, mit Anhängen und Verlauf.', alt='Odoo-Kontakt im Panel mit der Schaltfläche E-Mail speichern'),
@@ -63,7 +63,7 @@ T['de'] = dict(
                            trial='Sie starten den Test im Panel in Gmail. Eine Karte ist nötig: Wenn Sie vor Ablauf der 14 Tage kündigen, wird nichts berechnet.'),
                  compare='Vollständigen Vergleich ansehen', teams='Tarife für Teams ansehen'),
     faq=dict(title='Häufige Fragen', items=[
-        ['Funktioniert es mit Odoo Online?', 'Ja, mit dem Custom-Tarif von Odoo Online, und auch mit Odoo.sh und eigenen Servern, von Version 14 bis 20, Community und Enterprise.'],
+        ['Funktioniert es mit Odoo Online?', 'Ja, mit jedem Tarif von Odoo Online, und auch mit Odoo.sh und eigenen Servern, von Version 14 bis 20, Community und Enterprise.'],
         ['Worin unterscheidet es sich vom offiziellen Odoo-Plugin?', 'Das offizielle Plugin ist ein Google-Workspace-Add-on. Bis Odoo 19.1 muss bei einem eigenen Odoo sein Code geändert werden; ab 19.2 akzeptiert es jede Domain, wenn Ihr Odoo aus dem Internet erreichbar ist. Die Erweiterung arbeitet in Ihrem Browser, auch mit einem Odoo in Ihrem internen Netz, und ergänzt das Panel um Angebote, Aufträge und Finanzinformationen.'],
         ['Brauche ich einen API-Schlüssel?', 'Nein. Die URL Ihres Odoo und Ihre Sitzung genügen. Der API-Schlüssel wird nur für die automatische Speicherung von Plus benötigt, die sich in der privaten Beta befindet.'],
         ['Warum warnt Chrome, dass sie meine Daten lesen kann?', 'Um das Panel in Gmail anzuzeigen und mit Ihrem Odoo zu sprechen, braucht die Erweiterung Zugriff auf Gmail und odoo.com, und Chrome warnt immer, wenn eine Erweiterung diesen Zugriff anfordert. Hat Ihr Odoo eine eigene Domain, fragt sie beim Verbinden nur nach dieser Domain.'],
@@ -75,7 +75,7 @@ T['de'] = dict(
 
 T['en'] = dict(
     hero=dict(title='Your Odoo, next to every email.', subtitle='Odoo integration for Gmail. Connects in 30 seconds with your Odoo URL: no API key, no code.', how='See how it works',
-              compat=['Odoo 14 to 20 · Community and Enterprise', 'Odoo.sh, self-hosted or Odoo Online (Custom plan)'], price=['Free plan · Plus, {price} a month', 'For Chrome on desktop'],
+              compat=['Odoo 14 to 20 · Community and Enterprise', 'Odoo.sh, self-hosted or Odoo Online, on any plan'], price=['Free plan · Plus, {price} a month', 'For Chrome on desktop'],
               featured='Featured on the Chrome Web Store', imgAlt='Gmail with the Odoo panel to the right of the email: contact, opportunities and tasks'),
     features=dict(title='What Odoo knows, without leaving your inbox.',
                   who=dict(title='You know who you are talking to.', body='When you open an email, the panel shows the contact and their company in Odoo. You log it to Odoo in one click, with attachments and history.', alt='Odoo contact in the panel with the Log email button'),
@@ -92,7 +92,7 @@ T['en'] = dict(
                            trial="You start the trial from the panel in Gmail. A card is required: if you cancel before the 14 days are up, you aren't charged."),
                  compare='See the full comparison', teams='See the plans for teams'),
     faq=dict(title='Frequently asked questions', items=[
-        ['Does it work with Odoo Online?', 'Yes, with the Odoo Online Custom plan, and also with Odoo.sh and self-hosted servers, from version 14 to 20, Community and Enterprise.'],
+        ['Does it work with Odoo Online?', 'Yes, on any Odoo Online plan, and also with Odoo.sh and self-hosted servers, from version 14 to 20, Community and Enterprise.'],
         ["How is it different from Odoo's official plugin?", 'The official plugin is a Google Workspace add-on. Up to Odoo 19.1, on a self-hosted Odoo it requires changing its code; from 19.2 it accepts any domain if your Odoo is reachable from the internet. The extension works from your browser, also with an Odoo on your internal network, and adds quotations, orders and financial information to the panel.'],
         ['Do I need an API key?', 'No. Your Odoo URL and your session are enough. The API key is only needed for Plus automatic logging, which is in private beta.'],
         ['Why does Chrome warn that it can read my data?', 'To show the panel in Gmail and talk to your Odoo, the extension needs access to Gmail and to odoo.com, and Chrome always warns when an extension asks for that access. If your Odoo has its own domain, it asks for access to that domain only when you connect.'],
@@ -104,7 +104,7 @@ T['en'] = dict(
 
 T['fr'] = dict(
     hero=dict(title='Votre Odoo, à côté de chaque e-mail.', subtitle="Intégration d'Odoo pour Gmail. Se connecte en 30 secondes avec l'URL de votre Odoo : sans clé API, sans code.", how='Voir comment ça marche',
-              compat=['Odoo 14 à 20 · Community et Enterprise', 'Odoo.sh, serveur propre ou Odoo Online (offre Custom)'], price=['Offre gratuite · Plus, {price} par mois', 'Pour Chrome sur ordinateur'],
+              compat=['Odoo 14 à 20 · Community et Enterprise', "Odoo.sh, serveur propre ou Odoo Online, quelle que soit l'offre"], price=['Offre gratuite · Plus, {price} par mois', 'Pour Chrome sur ordinateur'],
               featured='Mise en avant sur le Chrome Web Store', imgAlt="Gmail avec le panneau Odoo à droite de l'e-mail : contact, opportunités et tâches"),
     features=dict(title="Ce que sait Odoo, sans quitter votre messagerie.",
                   who=dict(title='Vous savez à qui vous parlez.', body="À l'ouverture d'un e-mail, le panneau affiche le contact et son entreprise dans Odoo. Vous l'enregistrez dans Odoo en un clic, avec pièces jointes et historique.", alt="Contact Odoo dans le panneau avec le bouton Enregistrer l'e-mail"),
@@ -121,7 +121,7 @@ T['fr'] = dict(
                            trial="Vous lancez l'essai depuis le panneau dans Gmail. Une carte est demandée : si vous annulez avant les 14 jours, rien n'est facturé."),
                  compare='Voir la comparaison complète', teams='Voir les offres pour les équipes'),
     faq=dict(title='Questions fréquentes', items=[
-        ['Fonctionne-t-elle avec Odoo Online ?', "Oui, avec l'offre Custom d'Odoo Online, ainsi qu'avec Odoo.sh et les serveurs propres, de la version 14 à la 20, Community et Enterprise."],
+        ['Fonctionne-t-elle avec Odoo Online ?', "Oui, avec toutes les offres d'Odoo Online, ainsi qu'avec Odoo.sh et les serveurs propres, de la version 14 à la 20, Community et Enterprise."],
         ["En quoi diffère-t-elle du plugin officiel d'Odoo ?", "Le plugin officiel est un module complémentaire de Google Workspace. Jusqu'à Odoo 19.1, sur un Odoo propre, il faut modifier son code ; depuis la 19.2, il accepte n'importe quel domaine si votre Odoo est accessible depuis internet. L'extension fonctionne depuis votre navigateur, y compris avec un Odoo de votre réseau interne, et ajoute devis, commandes et informations financières au panneau."],
         ["Ai-je besoin d'une clé API ?", "Non. L'URL de votre Odoo et votre session suffisent. La clé API n'est nécessaire que pour l'enregistrement automatique de Plus, en bêta privée."],
         ['Pourquoi Chrome prévient-il qu’elle peut lire mes données ?', "Pour afficher le panneau dans Gmail et parler à votre Odoo, l'extension a besoin d'accéder à Gmail et à odoo.com, et Chrome le signale chaque fois qu'une extension demande cet accès. Si votre Odoo a son propre domaine, elle ne demande l'accès qu'à ce domaine lors de la connexion."],
@@ -133,7 +133,7 @@ T['fr'] = dict(
 
 T['it'] = dict(
     hero=dict(title='Il tuo Odoo, accanto a ogni email.', subtitle="Integrazione di Odoo per Gmail. Si collega in 30 secondi con l'URL del tuo Odoo: senza chiave API, senza codice.", how='Guarda come funziona',
-              compat=['Odoo da 14 a 20 · Community ed Enterprise', 'Odoo.sh, server proprio o Odoo Online (piano Custom)'], price=['Piano gratuito · Plus, {price} al mese', 'Per Chrome su computer'],
+              compat=['Odoo da 14 a 20 · Community ed Enterprise', 'Odoo.sh, server proprio o Odoo Online, con qualsiasi piano'], price=['Piano gratuito · Plus, {price} al mese', 'Per Chrome su computer'],
               featured='In evidenza sul Chrome Web Store', imgAlt="Gmail con il pannello di Odoo a destra dell'email: contatto, opportunità e attività"),
     features=dict(title='Quello che sa Odoo, senza uscire dalla posta.',
                   who=dict(title='Sai con chi stai parlando.', body="Quando apri un'email, il pannello mostra il contatto e la sua azienda in Odoo. La registri in Odoo con un clic, con allegati e cronologia.", alt="Contatto di Odoo nel pannello con il pulsante Registra email"),
@@ -150,7 +150,7 @@ T['it'] = dict(
                            trial="Attivi la prova dal pannello in Gmail. Serve una carta: se annulli prima dei 14 giorni, non paghi nulla."),
                  compare='Vedi il confronto completo', teams='Vedi i piani per i team'),
     faq=dict(title='Domande frequenti', items=[
-        ['Funziona con Odoo Online?', 'Sì, con il piano Custom di Odoo Online, e anche con Odoo.sh e con server propri, dalla versione 14 alla 20, Community ed Enterprise.'],
+        ['Funziona con Odoo Online?', 'Sì, con qualsiasi piano di Odoo Online, e anche con Odoo.sh e con server propri, dalla versione 14 alla 20, Community ed Enterprise.'],
         ["In cosa si differenzia dal plugin ufficiale di Odoo?", "Il plugin ufficiale è un componente aggiuntivo di Google Workspace. Fino a Odoo 19.1, su un Odoo proprio richiede di modificarne il codice; dalla 19.2 accetta qualsiasi dominio se il tuo Odoo è raggiungibile da internet. L'estensione lavora dal tuo browser, anche con un Odoo della tua rete interna, e aggiunge al pannello preventivi, ordini e informazioni finanziarie."],
         ['Mi serve una chiave API?', "No. Bastano l'URL del tuo Odoo e la tua sessione. La chiave API serve solo per la registrazione automatica di Plus, in beta privata."],
         ['Perché Chrome avvisa che può leggere i miei dati?', "Per mostrare il pannello in Gmail e parlare con il tuo Odoo, l'estensione ha bisogno di accedere a Gmail e a odoo.com, e Chrome lo segnala ogni volta che un'estensione chiede quell'accesso. Se il tuo Odoo ha un dominio proprio, al collegamento chiede l'accesso solo a quel dominio."],
@@ -162,7 +162,7 @@ T['it'] = dict(
 
 T['pt'] = dict(
     hero=dict(title='Seu Odoo, ao lado de cada e-mail.', subtitle='Integração do Odoo para o Gmail. Conecta em 30 segundos com a URL do seu Odoo: sem chave de API, sem código.', how='Ver como funciona',
-              compat=['Odoo 14 a 20 · Community e Enterprise', 'Odoo.sh, servidor próprio ou Odoo Online (plano Custom)'], price=['Plano gratuito · Plus, {price} por mês', 'Para o Chrome no computador'],
+              compat=['Odoo 14 a 20 · Community e Enterprise', 'Odoo.sh, servidor próprio ou Odoo Online, em qualquer plano'], price=['Plano gratuito · Plus, {price} por mês', 'Para o Chrome no computador'],
               featured='Em destaque na Chrome Web Store', imgAlt='Gmail com o painel do Odoo à direita do e-mail: contato, oportunidades e tarefas'),
     features=dict(title='O que o Odoo sabe, sem sair do e-mail.',
                   who=dict(title='Você sabe com quem está falando.', body='Ao abrir um e-mail, o painel mostra o contato e a empresa dele no Odoo. Você registra no Odoo com um clique, com anexos e histórico.', alt='Contato do Odoo no painel com o botão Registrar e-mail'),
@@ -179,7 +179,7 @@ T['pt'] = dict(
                            trial='Você ativa o teste pelo painel no Gmail. É preciso cartão: se cancelar antes dos 14 dias, nada é cobrado.'),
                  compare='Ver a comparação completa', teams='Ver os planos para equipes'),
     faq=dict(title='Perguntas frequentes', items=[
-        ['Funciona com o Odoo Online?', 'Sim, com o plano Custom do Odoo Online, e também com o Odoo.sh e com servidores próprios, da versão 14 à 20, Community e Enterprise.'],
+        ['Funciona com o Odoo Online?', 'Sim, em qualquer plano do Odoo Online, e também com o Odoo.sh e com servidores próprios, da versão 14 à 20, Community e Enterprise.'],
         ['Qual é a diferença para o plugin oficial do Odoo?', 'O plugin oficial é um complemento do Google Workspace. Até o Odoo 19.1, num Odoo próprio é preciso alterar o código dele; a partir do 19.2 aceita qualquer domínio se o seu Odoo for acessível pela internet. A extensão funciona no seu navegador, também com um Odoo da sua rede interna, e adiciona orçamentos, pedidos e informações financeiras ao painel.'],
         ['Preciso de uma chave de API?', 'Não. Basta a URL do seu Odoo e a sua sessão. A chave de API só é necessária para o registro automático do Plus, que está em beta privado.'],
         ['Por que o Chrome avisa que ela pode ler meus dados?', 'Para mostrar o painel no Gmail e falar com o seu Odoo, a extensão precisa de acesso ao Gmail e ao odoo.com, e o Chrome avisa sempre que uma extensão pede esse acesso. Se o seu Odoo tem domínio próprio, ao conectar ela pede acesso só a esse domínio.'],
@@ -191,7 +191,7 @@ T['pt'] = dict(
 
 T['nl'] = dict(
     hero=dict(title='Uw Odoo, naast elke e-mail.', subtitle='Odoo-integratie voor Gmail. Verbindt in 30 seconden met de URL van uw Odoo: zonder API-sleutel, zonder code.', how='Bekijk hoe het werkt',
-              compat=['Odoo 14 tot 20 · Community en Enterprise', 'Odoo.sh, eigen server of Odoo Online (Custom-abonnement)'], price=['Gratis abonnement · Plus, {price} per maand', 'Voor Chrome op de computer'],
+              compat=['Odoo 14 tot 20 · Community en Enterprise', 'Odoo.sh, eigen server of Odoo Online, met elk abonnement'], price=['Gratis abonnement · Plus, {price} per maand', 'Voor Chrome op de computer'],
               featured='Uitgelicht in de Chrome Web Store', imgAlt='Gmail met het Odoo-paneel rechts van de e-mail: contact, verkoopkansen en taken'),
     features=dict(title='Wat Odoo weet, zonder uw inbox te verlaten.',
                   who=dict(title='U weet met wie u praat.', body='Als u een e-mail opent, toont het paneel het contact en zijn bedrijf in Odoo. U registreert hem met één klik in Odoo, met bijlagen en geschiedenis.', alt='Odoo-contact in het paneel met de knop E-mail registreren'),
@@ -208,7 +208,7 @@ T['nl'] = dict(
                            trial='U start de proef vanuit het paneel in Gmail. Er is een kaart nodig: als u vóór de 14 dagen opzegt, wordt er niets in rekening gebracht.'),
                  compare='Bekijk de volledige vergelijking', teams='Bekijk de abonnementen voor teams'),
     faq=dict(title='Veelgestelde vragen', items=[
-        ['Werkt het met Odoo Online?', 'Ja, met het Custom-abonnement van Odoo Online, en ook met Odoo.sh en eigen servers, van versie 14 tot 20, Community en Enterprise.'],
+        ['Werkt het met Odoo Online?', 'Ja, met elk abonnement van Odoo Online, en ook met Odoo.sh en eigen servers, van versie 14 tot 20, Community en Enterprise.'],
         ['Wat is het verschil met de officiële plug-in van Odoo?', 'De officiële plug-in is een add-on voor Google Workspace. Tot Odoo 19.1 moet u bij een eigen Odoo de code aanpassen; vanaf 19.2 accepteert hij elk domein als uw Odoo vanaf internet bereikbaar is. De extensie werkt vanuit uw browser, ook met een Odoo in uw interne netwerk, en voegt offertes, orders en financiële informatie toe aan het paneel.'],
         ['Heb ik een API-sleutel nodig?', 'Nee. De URL van uw Odoo en uw sessie zijn genoeg. De API-sleutel is alleen nodig voor de automatische registratie van Plus, die in private bèta is.'],
         ['Waarom waarschuwt Chrome dat ze mijn gegevens kan lezen?', 'Om het paneel in Gmail te tonen en met uw Odoo te praten, heeft de extensie toegang nodig tot Gmail en odoo.com, en Chrome waarschuwt altijd als een extensie om die toegang vraagt. Heeft uw Odoo een eigen domein, dan vraagt ze bij het verbinden alleen toegang tot dat domein.'],
@@ -220,7 +220,7 @@ T['nl'] = dict(
 
 T['pl'] = dict(
     hero=dict(title='Twoje Odoo obok każdego e-maila.', subtitle='Integracja Odoo z Gmailem. Łączy się w 30 sekund przez adres URL Twojego Odoo: bez klucza API, bez kodu.', how='Zobacz, jak działa',
-              compat=['Odoo od 14 do 20 · Community i Enterprise', 'Odoo.sh, własny serwer lub Odoo Online (plan Custom)'], price=['Plan darmowy · Plus, {price} miesięcznie', 'Dla Chrome na komputerze'],
+              compat=['Odoo od 14 do 20 · Community i Enterprise', 'Odoo.sh, własny serwer lub Odoo Online, w dowolnym planie'], price=['Plan darmowy · Plus, {price} miesięcznie', 'Dla Chrome na komputerze'],
               featured='Wyróżnione w Chrome Web Store', imgAlt='Gmail z panelem Odoo po prawej stronie e-maila: kontakt, szanse sprzedaży i zadania'),
     features=dict(title='To, co wie Odoo, bez wychodzenia ze skrzynki.',
                   who=dict(title='Wiesz, z kim rozmawiasz.', body='Po otwarciu e-maila panel pokazuje kontakt i jego firmę w Odoo. Zapisujesz go w Odoo jednym kliknięciem, z załącznikami i historią.', alt='Kontakt Odoo w panelu z przyciskiem Zapisz e-mail'),
@@ -237,7 +237,7 @@ T['pl'] = dict(
                            trial='Okres próbny włączasz z panelu w Gmailu. Wymagana jest karta: jeśli anulujesz przed upływem 14 dni, nic nie zapłacisz.'),
                  compare='Zobacz pełne porównanie', teams='Zobacz plany dla zespołów'),
     faq=dict(title='Najczęstsze pytania', items=[
-        ['Czy działa z Odoo Online?', 'Tak, z planem Custom Odoo Online, a także z Odoo.sh i własnymi serwerami, od wersji 14 do 20, Community i Enterprise.'],
+        ['Czy działa z Odoo Online?', 'Tak, w dowolnym planie Odoo Online, a także z Odoo.sh i własnymi serwerami, od wersji 14 do 20, Community i Enterprise.'],
         ['Czym różni się od oficjalnej wtyczki Odoo?', 'Oficjalna wtyczka to dodatek do Google Workspace. Do Odoo 19.1 przy własnym Odoo wymaga zmiany jej kodu; od 19.2 akceptuje każdą domenę, jeśli Twoje Odoo jest dostępne z internetu. Rozszerzenie działa w Twojej przeglądarce, także z Odoo w sieci wewnętrznej, i dodaje do panelu oferty, zamówienia i informacje finansowe.'],
         ['Czy potrzebuję klucza API?', 'Nie. Wystarczą adres URL Twojego Odoo i Twoja sesja. Klucz API jest potrzebny tylko do automatycznego zapisywania w Plus, które jest w prywatnej becie.'],
         ['Dlaczego Chrome ostrzega, że może czytać moje dane?', 'Aby pokazać panel w Gmailu i rozmawiać z Twoim Odoo, rozszerzenie potrzebuje dostępu do Gmaila i odoo.com, a Chrome ostrzega zawsze, gdy rozszerzenie prosi o taki dostęp. Jeśli Twoje Odoo ma własną domenę, przy łączeniu prosi o dostęp tylko do niej.'],
