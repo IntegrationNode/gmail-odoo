@@ -54,7 +54,7 @@ export const jsonld = [
           "Log emails to Odoo with attachments",
           "Create contacts, opportunities, tasks from Gmail",
           "Real-time search across records",
-          "Works with Odoo.sh and self-hosted"
+          "Works with Odoo Online, Odoo.sh and self-hosted"
         ],
         "offers": [
           {
@@ -116,7 +116,7 @@ export const jsonld = [
             "name": "Does it work with self-hosted Odoo instances?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, the extension works with both Odoo.sh and self-hosted Odoo instances without any code modifications. Just enter your Odoo URL to connect — you're already signed in to Odoo, so no API key is needed."
+              "text": "Yes, the extension works with Odoo Online on any plan, Odoo.sh and self-hosted Odoo instances without any code modifications. Just enter your Odoo URL to connect — you're already signed in to Odoo, so no API key is needed."
             }
           },
           {

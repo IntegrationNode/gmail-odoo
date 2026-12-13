@@ -67,7 +67,7 @@ export const jsonld = [
             "name": "Does the extension work with self-hosted Odoo without code changes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, unlike the official plugin which requires modifying your Odoo repository for self-hosted instances, our extension works with any Odoo instance (Odoo.sh or self-hosted) without any code modifications."
+              "text": "Yes, unlike the official plugin which requires modifying your Odoo repository for self-hosted instances, our extension works with any Odoo instance (Odoo Online on any plan, Odoo.sh or self-hosted) without any code modifications."
             }
           },
           {
@@ -156,7 +156,7 @@ ${tablaComparativa({
       { titulo: T('userExperience'), filas: [fila('realtimeSearch', true, false), fila('pagination', true, false), fila('hideSections', true, false), fila('emailLogging', T('enhanced'), T('basic'))] },
       { titulo: T('odooData'), filas: [fila('contactsRow', true, true), fila('recordsRow', si(T('recordsOurs')), T('recordsPlugin')), ...['quotationsRow', 'financialRow', 'activitiesRow', 'relatedContactsRow', 'multiCompanyRow'].map((k) => fila(k, true, false)), fila('enrichmentRow', false, si(T('enrichmentPlugin')))] },
       { titulo: T('automation'), filas: ['autoLogRow', 'notificationsRow', 'recordMenuRow'].map((k) => fila(k, true, false)) },
-      { titulo: T('compatibility'), filas: [{ texto: 'Odoo.sh', valores: [true, true] }, fila('selfHosted', si(T('noCodeChanges')), T('requiresRepoMod')), fila('odooVersions', '14+', '14+')] },
+      { titulo: T('compatibility'), filas: [{ texto: 'Odoo Online', valores: [true, true] }, { texto: 'Odoo.sh', valores: [true, true] }, fila('selfHosted', si(T('noCodeChanges')), T('requiresRepoMod')), fila('odooVersions', '14+', '14+')] },
     ],
   })}
 ${negro(ctx, 'comparison')}

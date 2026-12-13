@@ -1785,7 +1785,7 @@
       "subtitle": "Conçue comme une extension Chrome, elle se connecte directement à votre Odoo",
       "compatibility": {
         "title": "Compatibilité Universelle",
-        "description": "Fonctionne sur Odoo.sh et instances auto-hébergées sans modification de code."
+        "description": "Fonctionne sur Odoo Online, Odoo.sh et instances auto-hébergées sans modification de code."
       },
       "features": {
         "title": "Fonctionnalités Avancées",

@@ -1703,7 +1703,7 @@
       "subtitle": "É uma extensão do Chrome e se conecta diretamente ao seu Odoo",
       "compatibility": {
         "title": "Compatibilidade Universal",
-        "description": "Funciona em Odoo.sh e instâncias auto-hospedadas sem modificações no código."
+        "description": "Funciona em Odoo Online, Odoo.sh e instâncias auto-hospedadas sem modificações no código."
       },
       "features": {
         "title": "Recursos Avançados",

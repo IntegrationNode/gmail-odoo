@@ -1785,7 +1785,7 @@
       "subtitle": "Als Chrome-Erweiterung gebaut, verbindet sie sich direkt mit Ihrem Odoo",
       "compatibility": {
         "title": "Universelle Kompatibilität",
-        "description": "Funktioniert auf Odoo.sh und selbst gehosteten Instanzen ohne Code-Änderungen."
+        "description": "Funktioniert auf Odoo Online, Odoo.sh und selbst gehosteten Instanzen ohne Code-Änderungen."
       },
       "features": {
         "title": "Erweiterte Funktionen",

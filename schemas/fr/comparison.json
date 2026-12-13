@@ -34,7 +34,7 @@
                     "name": "L'extension fonctionne-t-elle avec Odoo auto-hébergé sans modification de code ?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Oui, contrairement au plugin officiel qui nécessite de modifier votre dépôt Odoo pour les instances auto-hébergées, notre extension fonctionne avec toute instance Odoo (Odoo.sh ou auto-hébergé) sans aucune modification de code."
+                        "text": "Oui, contrairement au plugin officiel qui nécessite de modifier votre dépôt Odoo pour les instances auto-hébergées, notre extension fonctionne avec toute instance Odoo (Odoo Online avec n'importe quel abonnement, Odoo.sh ou auto-hébergé) sans aucune modification de code."
                     }
                 },
                 {

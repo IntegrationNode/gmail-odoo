@@ -1703,7 +1703,7 @@
       "subtitle": "To rozszerzenie Chrome, które łączy się bezpośrednio z Twoim Odoo",
       "compatibility": {
         "title": "Uniwersalna kompatybilność",
-        "description": "Działa na Odoo.sh i samodzielnie hostowanych instancjach bez modyfikacji kodu."
+        "description": "Działa na Odoo Online, Odoo.sh i samodzielnie hostowanych instancjach bez modyfikacji kodu."
       },
       "features": {
         "title": "Zaawansowane funkcje",
