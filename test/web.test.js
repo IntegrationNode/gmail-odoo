@@ -132,7 +132,8 @@ test('el JSON-LD de las 96 páginas publicadas es válido para los resultados en
     }
   }
   assert.deepEqual(errores, []);
-  const antes = PUBLICADAS.reduce((n, f) => n + (deRef(RAIZ, 'main', f).match(/<script type="application\/ld\+json">/g) || []).length, 0);
+  // origin/main y no main: en la Action solo está la rama de origen (checkout con fetch-depth 0), no una main local.
+  const antes = PUBLICADAS.reduce((n, f) => n + (deRef(RAIZ, 'origin/main', f).match(/<script type="application\/ld\+json">/g) || []).length, 0);
   assert.equal(bloques, antes, 'los mismos bloques de JSON-LD que lo publicado con static-i18n');
 });
 
