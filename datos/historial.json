@@ -1,5 +1,38 @@
 [
   {
+    "version": "1.0.4.0",
+    "fecha": "December 12, 2026",
+    "clave": "v1040",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "fewerCalls",
+            "descripcion": "fewerCallsDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "overdue",
+            "descripcion": "overdueDesc"
+          },
+          {
+            "nombre": "companyKept",
+            "descripcion": "companyKeptDesc"
+          },
+          {
+            "nombre": "autologReliable",
+            "descripcion": "autologReliableDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "version": "1.0.3.0",
     "fecha": "December 5, 2026",
     "clave": "v1030",
