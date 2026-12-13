@@ -10,3 +10,5 @@ scripts/
 .arnes/resultados/
 .arnes/prueba/
 .paquete/
+# Un npm pack hecho por error en la raíz (151 MB) se coló en un commit de la spec 123
+/*.tgz
