@@ -1128,7 +1128,7 @@
       "posthog4": "A boolean flag indicating whether your Odoo user has access to more than one company (used to know whether multi-company features are relevant). The list of companies and their names are NOT sent.",
       "posthogPolicy": "PostHog Privacy Policy:",
       "optOut": "Opt-out:",
-      "optOutDesc": "You can disable usage analytics at any time in Settings > General (\"Share anonymous usage data\"). That setting covers most usage statistics; crash reports (described below) and a few service events, such as a change of plan, are sent regardless.",
+      "optOutDesc": "You can disable usage analytics at any time in Settings > General (\"Share anonymous usage data\"). That setting covers most usage statistics; crash reports (described below), a few service events, such as a change of plan, and the answers you choose to give to the Extension's questions, such as the survey, are sent regardless.",
       "errorReports": "Crash reports:",
       "errorReportsDesc": "Crash reports are sent regardless of the analytics setting, because they describe the state of the application rather than your activity. Each report contains the error message and its technical details, the versions of the Extension and of Odoo, and the random installation ID — never email content or credentials. If the error comes from your Odoo, the report includes Odoo's error message, which may contain the address of your instance. The legal basis is our legitimate interest in detecting and fixing faults. If you have or had PLUS, you can object at any time by writing from your license email to",
       "polar4": "The installation ID, when you activate a license, to tell your devices apart",
