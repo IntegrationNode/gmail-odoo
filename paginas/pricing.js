@@ -55,7 +55,7 @@ export const jsonld = [
             "availability": "https://schema.org/InStock",
             "priceValidUntil": "2027-12-31",
             "itemCondition": "https://schema.org/NewCondition",
-            "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support"
+            "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, internal notes in the chatter, automatic logging (private beta), priority support"
           },
           {
             "@type": "Offer",
@@ -65,7 +65,7 @@ export const jsonld = [
             "availability": "https://schema.org/InStock",
             "priceValidUntil": "2027-12-31",
             "itemCondition": "https://schema.org/NewCondition",
-            "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, automatic logging (private beta), priority support. Save 20% vs monthly."
+            "description": "Every record in each section, real-time search, multi-company, financial insights, messages in Odoo, internal notes in the chatter, automatic logging (private beta), priority support. Save 20% vs monthly."
           },
           {
             "@type": "Offer",
@@ -95,7 +95,7 @@ export const jsonld = [
             "name": "What additional features does PLUS offer?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "PLUS adds real-time search across all lists, every record in each section page by page (vs the first 5 in Free), multi-company support, financial insights for your contacts, customizable email quote depth, Contact/Company tabs, related contacts by domain, customizable sections, group records by stage, the other contacts in the thread, messages in Odoo (emails and notes), Odoo notifications organized in Gmail and automatic logging of Gmail threads (private beta)."
+              "text": "PLUS adds real-time search across all lists, every record in each section page by page (vs the first 5 in Free), multi-company support, financial insights for your contacts, customizable email quote depth, Contact/Company tabs, related contacts by domain, customizable sections, group records by stage, the other contacts in the thread, messages in Odoo (emails and notes), internal notes in a record's chatter with @mentions, Odoo notifications organized in Gmail and automatic logging of Gmail threads (private beta)."
             }
           },
           {
@@ -179,7 +179,7 @@ ${bloquePrecios({
       nombre: P('pricing.plus.name'), mensual: plus, anual: P('pricing.plus.annualPrice'), anclaAnual: '228', per: T('perMonth'), perAnual: T('plus.perYear'),
       notaAnual: P('pricing.plus.note'), impuestos: P('pricing.plus.taxes'), ahorro: T('savePercent'), ahorroAnual: T('plus.save'), anterior: T('previousPrice'),
       accion: { texto: P('pricing.plus.cta'), href: instalar('pricing_plus') },
-      items: [t.lista('portada.pricing.plus.items')[0], ...[1, 2, 12, 13, 14, 10, 11, 3].map((n) => T(`plus.feature${n}`))],
+      items: [t.lista('portada.pricing.plus.items')[0], ...[1, 2, 12, 13, 14, 10, 16, 11, 3].map((n) => T(`plus.feature${n}`))],
       prueba: P('pricing.plus.trial'),
     },
     franja,
@@ -194,7 +194,7 @@ ${tablaPrecios({
     grupos: [
       { titulo: C('coreFeatures'), filas: [fila('viewContacts', true), fila('createRecords', true), fila('logEmails', true), fila('smartDetection', true)] },
       { titulo: C('dataSearch'), filas: [{ texto: C('recordsPerSection'), valores: ['5', C('allRecords')] }, fila('realtimeSearch', false), fila('contactCompanyTabs', false), fila('relatedContacts', false)] },
-      { titulo: C('customization'), filas: ['financialInsights', 'customizeSections', 'groupByStage', 'emailParticipants', 'recentActivities', 'notificationOrganization', 'customQuoteLevels'].map((k) => fila(k, false)) },
+      { titulo: C('customization'), filas: ['financialInsights', 'customizeSections', 'groupByStage', 'emailParticipants', 'recentActivities', 'chatterNotes', 'notificationOrganization', 'customQuoteLevels'].map((k) => fila(k, false)) },
       { titulo: C('automation'), filas: [fila('autoLogging', false), fila('multiCompany', false)] },
     ],
     nota: { texto: C('teamNote'), enlace: { texto: T('team.ctaTeamPage'), href: ctx.enlace('team.html') } },

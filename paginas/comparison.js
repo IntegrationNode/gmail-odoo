@@ -83,7 +83,7 @@ export const jsonld = [
             "name": "Does this extension have features the official plugin doesn't?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The official plugin shows contacts, the first 5 opportunities, tasks and tickets, and logs emails. Our extension also brings quotations and confirmed sales orders, financial insights with outstanding and overdue amounts, messages in Odoo, related contacts by domain, multi-company support, real-time search with every record page by page, automatic logging of a thread's replies (private beta), and Odoo notifications organized inside Gmail. The one thing the official plugin has and we do not is IAP company enrichment."
+              "text": "Yes. The official plugin shows contacts, the first 5 opportunities, tasks and tickets, and logs emails. Our extension also brings quotations and confirmed sales orders, financial insights with outstanding and overdue amounts, messages in Odoo, internal notes with @mentions on any record, related contacts by domain, multi-company support, real-time search with every record page by page, automatic logging of a thread's replies (private beta), and Odoo notifications organized inside Gmail. The one thing the official plugin has and we do not is IAP company enrichment."
             }
           }
         ]
@@ -155,7 +155,7 @@ ${tablaComparativa({
       { titulo: T('setup'), filas: [fila('connection', si(T('connectionOurs')), T('connectionPlugin')), fila('apiKeyRow', T('apiKeyOurs'), T('apiKeyPlugin')), fila('store', T('storeOurs'), T('storePlugin')), fila('technology', T('chromeAPIs'), 'Apps Script')] },
       { titulo: T('userExperience'), filas: [fila('realtimeSearch', true, false), fila('pagination', true, false), fila('hideSections', true, false), fila('emailLogging', T('enhanced'), T('basic'))] },
       { titulo: T('odooData'), filas: [fila('contactsRow', true, true), fila('recordsRow', si(T('recordsOurs')), T('recordsPlugin')), ...['quotationsRow', 'financialRow', 'activitiesRow', 'relatedContactsRow', 'multiCompanyRow'].map((k) => fila(k, true, false)), fila('enrichmentRow', false, si(T('enrichmentPlugin')))] },
-      { titulo: T('automation'), filas: ['autoLogRow', 'notificationsRow', 'recordMenuRow'].map((k) => fila(k, true, false)) },
+      { titulo: T('automation'), filas: ['autoLogRow', 'notificationsRow', 'recordMenuRow', 'chatterNotesRow'].map((k) => fila(k, true, false)) },
       { titulo: T('compatibility'), filas: [{ texto: 'Odoo Online', valores: [true, true] }, { texto: 'Odoo.sh', valores: [true, true] }, fila('selfHosted', si(T('noCodeChanges')), T('requiresRepoMod')), fila('odooVersions', '14+', '14+')] },
     ],
   })}

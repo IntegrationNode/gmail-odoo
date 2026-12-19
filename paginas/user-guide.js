@@ -239,6 +239,7 @@ ${lecturaGuia({
                         <li><strong>${t("userGuide.features.plus.grouping")}</strong>: <span>${t("userGuide.features.plus.groupingDesc")}</span></li>
                         <li><strong>${t("userGuide.features.plus.emailParticipants")}</strong>: <span>${t("userGuide.features.plus.emailParticipantsDesc")}</span></li>
                         <li><strong>${t("userGuide.features.plus.recentActivities")}</strong>: <span>${t("userGuide.features.plus.recentActivitiesDesc")}</span></li>
+                        <li><strong>${t("userGuide.features.plus.chatterNotes")}</strong>: <span>${t("userGuide.features.plus.chatterNotesDesc")}</span></li>
                         <li><strong>${t("userGuide.features.plus.notifications")}</strong>: <span>${t("userGuide.features.plus.notificationsDesc")}</span></li>
                         <li><strong>${t("userGuide.features.plus.autolog")}</strong>: <span>${t("userGuide.features.plus.autologDesc")}</span></li>
                         <li><strong>${t("userGuide.features.plus.multiCompany")}</strong>: <span>${t("userGuide.features.plus.multiCompanyDesc")}</span></li>
@@ -335,6 +336,8 @@ ${lecturaGuia({
                     <p>${t("userGuide.recordMenu.intro")}</p>
                     <h3>${t("userGuide.recordMenu.copyLinkTitle")}</h3>
                     <p>${t("userGuide.recordMenu.copyLinkDesc")}</p>
+                    <h3>${t("userGuide.recordMenu.writeNoteTitle")} <span class="etiqueta">${t("userGuide.features.plusBadge")}</span></h3>
+                    <p>${t("userGuide.recordMenu.writeNoteDesc")}</p>
                     <h3>${t("userGuide.recordMenu.autoLogTitle")} <span class="etiqueta">${t("userGuide.features.plusBadge")}</span></h3>
                     <p>${t("userGuide.recordMenu.autoLogDesc")}</p>
                     <h3>${t("userGuide.recordMenu.closingTitle")}</h3>
