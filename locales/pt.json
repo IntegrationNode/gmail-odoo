@@ -1455,6 +1455,12 @@
       "install": "Instalar Extensão",
       "viewPricing": "Ver Preços"
     },
+    "v1050": {
+      "notes": "Notas internas no chatter, com menções @",
+      "notesDesc": "Escreva uma nota interna no chatter de uma oportunidade, tarefa, ticket, orçamento, pedido ou contato sem sair do Gmail: escolha “Escrever uma nota” no menu ⋮ do registro ou no cartão do contato. Só a sua equipe vê, o cliente não recebe nenhum e-mail e, ao digitar @, você avisa um colega como no Odoo.",
+      "newKey": "De volta ao Plus ao assinar de novo",
+      "newKeyDesc": "Se o seu Plus deixou de estar ativo e você assina de novo, a extensão agora pede a chave de licença nova que a Polar lhe dá (a antiga não vale mais), diz onde encontrá-la e lembra você uma vez se já pagou mas ainda não a colou."
+    },
     "v1040": {
       "fewerCalls": "Menos requisições ao Odoo ao abrir um e-mail",
       "fewerCallsDesc": "Abrir um e-mail agora faz menos requisições ao Odoo, então o painel trabalha menos a cada vez.",

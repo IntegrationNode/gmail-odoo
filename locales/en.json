@@ -1455,6 +1455,12 @@
       "install": "Install Extension",
       "viewPricing": "View Pricing"
     },
+    "v1050": {
+      "notes": "Internal notes in the chatter, with @mentions",
+      "notesDesc": "Write an internal note in the chatter of an opportunity, task, ticket, quotation, order or contact without leaving Gmail: choose “Write a note” in the record's ⋮ menu or on the contact card. Only your team sees it, the customer gets no email, and typing @ notifies a colleague just as in Odoo.",
+      "newKey": "Back on Plus after subscribing again",
+      "newKeyDesc": "If your Plus lapsed and you subscribe again, the extension now asks for the new license key Polar gives you (the old one no longer works), tells you where to find it, and reminds you once if you paid but haven't pasted it yet."
+    },
     "v1040": {
       "fewerCalls": "Fewer requests to Odoo when you open an email",
       "fewerCallsDesc": "Opening an email now makes fewer requests to Odoo, so the panel does less work each time.",

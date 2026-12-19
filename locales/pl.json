@@ -1455,6 +1455,12 @@
       "install": "Zainstaluj rozszerzenie",
       "viewPricing": "Zobacz cennik"
     },
+    "v1050": {
+      "notes": "Notatki wewnętrzne w czacie, ze wzmiankami @",
+      "notesDesc": "Napisz notatkę wewnętrzną w czacie szansy sprzedaży, zadania, zgłoszenia, oferty, zamówienia lub kontaktu bez wychodzenia z Gmaila: wybierz „Write a note” w menu ⋮ rekordu lub na karcie kontaktu. Widzi ją tylko Twój zespół, klient nie dostaje żadnego e-maila, a wpisanie @ powiadamia współpracownika tak jak w Odoo.",
+      "newKey": "Z powrotem w Plus po ponownej subskrypcji",
+      "newKeyDesc": "Jeśli Twój Plus wygasł i subskrybujesz ponownie, rozszerzenie prosi teraz o nowy klucz licencyjny, który daje Ci Polar (stary już nie działa), mówi, gdzie go znaleźć, i przypomina o tym raz, jeśli zapłaciłeś, ale jeszcze go nie wkleiłeś."
+    },
     "v1040": {
       "fewerCalls": "Mniej zapytań do Odoo przy otwieraniu e-maila",
       "fewerCallsDesc": "Otwarcie e-maila wysyła teraz mniej zapytań do Odoo, więc panel za każdym razem ma mniej pracy.",

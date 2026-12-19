@@ -1455,6 +1455,12 @@
       "install": "Extensie Installeren",
       "viewPricing": "Prijzen Bekijken"
     },
+    "v1050": {
+      "notes": "Interne notities in de chatter, met @-vermeldingen",
+      "notesDesc": "Schrijf een interne notitie in de chatter van een verkoopkans, taak, ticket, offerte, order of contact zonder Gmail te verlaten: kies ‘Notitie schrijven’ in het menu ⋮ van het record of op de contactkaart. Alleen uw team ziet hem, de klant krijgt geen e-mail en met @ laat u een collega het weten, net als in Odoo.",
+      "newKey": "Terug op Plus na een nieuw abonnement",
+      "newKeyDesc": "Is uw Plus verlopen en neemt u opnieuw een abonnement, dan vraagt de extensie nu om de nieuwe licentiesleutel die Polar u geeft (de oude werkt niet meer), zegt waar u hem vindt en herinnert u er één keer aan als u hebt betaald maar hem nog niet hebt geplakt."
+    },
     "v1040": {
       "fewerCalls": "Minder verzoeken aan Odoo als je een e-mail opent",
       "fewerCallsDesc": "Een e-mail openen doet nu minder verzoeken aan Odoo, dus het paneel heeft telkens minder werk.",

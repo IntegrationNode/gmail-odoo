@@ -1,5 +1,30 @@
 [
   {
+    "version": "1.0.5.0",
+    "fecha": "December 19, 2026",
+    "clave": "v1050",
+    "secciones": [
+      {
+        "tipo": "plusFeatures",
+        "cambios": [
+          {
+            "nombre": "notes",
+            "descripcion": "notesDesc"
+          }
+        ]
+      },
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "newKey",
+            "descripcion": "newKeyDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "version": "1.0.4.0",
     "fecha": "December 12, 2026",
     "clave": "v1040",

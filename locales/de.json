@@ -1455,6 +1455,12 @@
       "install": "Erweiterung installieren",
       "viewPricing": "Preise anzeigen"
     },
+    "v1050": {
+      "notes": "Interne Notizen im Chatter, mit @-Erwähnungen",
+      "notesDesc": "Schreiben Sie eine interne Notiz in den Chatter einer Verkaufschance, einer Aufgabe, eines Tickets, Angebots, Auftrags oder Kontakts, ohne Gmail zu verlassen: Wählen Sie „Notiz schreiben“ im Menü ⋮ des Datensatzes oder auf der Kontaktkarte. Nur Ihr Team sieht sie, der Kunde erhält keine E-Mail, und mit @ benachrichtigen Sie Kollegen wie in Odoo.",
+      "newKey": "Zurück zu Plus nach einem neuen Abonnement",
+      "newKeyDesc": "Ist Ihr Plus abgelaufen und Sie abonnieren erneut, fragt die Erweiterung jetzt nach dem neuen Lizenzschlüssel, den Polar Ihnen gibt (der alte gilt nicht mehr), sagt Ihnen, wo Sie ihn finden, und erinnert Sie einmal daran, wenn Sie bezahlt, ihn aber noch nicht eingefügt haben."
+    },
     "v1040": {
       "fewerCalls": "Weniger Anfragen an Odoo beim Öffnen einer E-Mail",
       "fewerCallsDesc": "Beim Öffnen einer E-Mail gehen jetzt weniger Anfragen an Odoo, das Panel hat also jedes Mal weniger zu tun.",
