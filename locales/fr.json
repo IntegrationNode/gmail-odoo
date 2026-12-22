@@ -1132,6 +1132,7 @@
       "posthog2": "Événements d'utilisation des fonctionnalités (ex: \"email enregistré\", \"enregistrement créé\")",
       "posthog3": "Rapports d'erreur pour le débogage, sans contenu d'e-mail (voir Rapports d'erreur ci-dessous)",
       "posthog4": "Un indicateur booléen précisant si votre utilisateur Odoo a accès à plus d'une société (utilisé pour savoir si les fonctionnalités multi-sociétés sont pertinentes). La liste des sociétés et leurs noms ne sont PAS envoyés.",
+      "posthog5": "Des données techniques sur votre Odoo, comme sa version et les fonctionnalités disponibles et actives, pour décider quelles fonctionnalités développer. Uniquement des nombres ou des oui/non : jamais de noms, de contenu ni de clés.",
       "posthogPolicy": "Politique de Confidentialité de PostHog:",
       "optOut": "Désactiver:",
       "optOutDesc": "Vous pouvez désactiver les statistiques d'utilisation à tout moment dans Paramètres > Général (« Partager des données d'utilisation anonymes »). Ce réglage couvre la plupart des statistiques d'utilisation ; les rapports d'erreur (décrits ci-dessous), quelques événements de service, comme un changement de plan, et les réponses que vous choisissez de donner aux questions de l'Extension, comme l'enquête, sont envoyés malgré tout.",
