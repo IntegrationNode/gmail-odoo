@@ -137,7 +137,6 @@
         otherText.setAttribute('aria-label', TEXT.otherAria);
         otherText.setAttribute('data-error', TEXT.errOther);
         poner('label[for="improve"] > span:first-child', TEXT.improve);
-        $('#improve').setAttribute('data-error', TEXT.errImprove);
         poner('label[for="odoo-version"] > span:first-child', TEXT.odooVersion);
         $('#odoo-version').setAttribute('placeholder', TEXT.odooPlaceholder);
         var usageLegend = $('#usage legend');
@@ -221,7 +220,9 @@
         if (reasons.indexOf(OTHER) !== -1) {
             body.append(ENTRY.reasons + '.other_option_response', $('#reason-other-text').value.trim());
         }
-        body.append(ENTRY.improve, $('#improve').value.trim());
+        // Opcional (spec 140): vacío o con solo espacios, no se manda, como los demás campos opcionales.
+        var improve = $('#improve').value.trim();
+        if (improve) body.append(ENTRY.improve, improve);
 
         var odooVersion = askOdooVersion ? $('#odoo-version').value.trim() : ctx.ov;
         if (odooVersion) body.append(ENTRY.odooVersion, odooVersion);
@@ -260,7 +261,7 @@
         });
     }
 
-    // interaccion.js ya validó (motivo, «Otro» si está marcado, «mejorar» sin solo espacios) y quitó data-estado.
+    // interaccion.js ya validó (motivo, y el texto de «Otro» si está marcado; «mejorar» es opcional) y quitó data-estado.
     form.addEventListener('formulario:valido', function (event) {
         event.preventDefault();
         if (form.getAttribute('data-estado') === 'enviando') return;

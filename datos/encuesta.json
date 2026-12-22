@@ -71,7 +71,6 @@
       "sending": "Sending…",
       "errReason": "Please choose at least one reason.",
       "errOther": "Please tell us the other reason.",
-      "errImprove": "Please tell us what we could improve.",
       "thanks": "Thanks — your answers were sent.",
       "netError": "Couldn't send. Check your connection and try again."
     },
@@ -108,7 +107,6 @@
       "sending": "Enviando…",
       "errReason": "Elige al menos un motivo.",
       "errOther": "Cuéntanos cuál es el otro motivo.",
-      "errImprove": "Cuéntanos qué podríamos mejorar.",
       "thanks": "Gracias, ya recibimos tus respuestas.",
       "netError": "No se pudo enviar. Revisa tu conexión y vuelve a intentarlo."
     },
@@ -145,7 +143,6 @@
       "sending": "Envoi…",
       "errReason": "Veuillez choisir au moins une raison.",
       "errOther": "Veuillez préciser l'autre raison.",
-      "errImprove": "Dites-nous ce que nous pourrions améliorer.",
       "thanks": "Merci, vos réponses ont bien été envoyées.",
       "netError": "Envoi impossible. Vérifiez votre connexion et réessayez."
     },
@@ -182,7 +179,6 @@
       "sending": "Wird gesendet…",
       "errReason": "Bitte wählen Sie mindestens einen Grund.",
       "errOther": "Bitte nennen Sie den anderen Grund.",
-      "errImprove": "Bitte sagen Sie uns, was wir verbessern könnten.",
       "thanks": "Danke – Ihre Antworten wurden gesendet.",
       "netError": "Senden fehlgeschlagen. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
     },
@@ -219,7 +215,6 @@
       "sending": "Invio in corso…",
       "errReason": "Scegli almeno un motivo.",
       "errOther": "Indica l'altro motivo.",
-      "errImprove": "Dicci cosa potremmo migliorare.",
       "thanks": "Grazie, le tue risposte sono state inviate.",
       "netError": "Invio non riuscito. Controlla la connessione e riprova."
     },
@@ -256,7 +251,6 @@
       "sending": "Bezig met versturen…",
       "errReason": "Kies ten minste één reden.",
       "errOther": "Vertel ons wat de andere reden is.",
-      "errImprove": "Vertel ons wat we kunnen verbeteren.",
       "thanks": "Bedankt, je antwoorden zijn verstuurd.",
       "netError": "Versturen mislukt. Controleer je verbinding en probeer het opnieuw."
     },
@@ -293,7 +287,6 @@
       "sending": "Enviando…",
       "errReason": "Escolha pelo menos um motivo.",
       "errOther": "Conte qual é o outro motivo.",
-      "errImprove": "Conte o que poderíamos melhorar.",
       "thanks": "Obrigado, suas respostas foram enviadas.",
       "netError": "Não foi possível enviar. Verifique sua conexão e tente novamente."
     }

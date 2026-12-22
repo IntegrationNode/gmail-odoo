@@ -109,6 +109,8 @@ const CASOS_ENCUESTA = [
   { nombre: 'encuesta-es-faltan-y-envia', hash: `#${CONTEXTO}&l=es`, locale: 'es-ES', vacio: true, motivos: ['Le faltan funciones que necesito'], mejorar: '   Más secciones   ' },
   { nombre: 'encuesta-l-de-navegador-es', hash: '#l=de', locale: 'es-ES', motivos: ['Sie verlangsamt Gmail'], mejorar: 'Schneller' },
   { nombre: 'encuesta-sin-fragmento', hash: '', locale: 'en-US', motivos: ['I was just trying it out'], mejorar: 'Nothing', version: '18.0 Community', uso: 'Less than a week' },
+  // Spec 140 de la extensión: «What could we improve?» es opcional; con solo espacios se envía sin su entry.
+  { nombre: 'encuesta-en-sin-texto', hash: `#${CONTEXTO}&l=en`, locale: 'en-US', motivos: ['It slows down Gmail'], mejorar: '   ' },
   { nombre: 'encuesta-formulario-caido', hash: `#${CONTEXTO}&l=en`, locale: 'en-US', caido: true, motivos: ['It slows down Gmail'], mejorar: 'Speed' },
 ];
 

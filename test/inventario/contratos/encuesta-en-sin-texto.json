@@ -1,0 +1,78 @@
+{
+  "inicio": {
+    "lang": "en",
+    "titulo": "Odoo Integration for Gmail — Uninstall",
+    "h1": "Sorry to see you go",
+    "errores": [],
+    "estado": [],
+    "preguntaVersion": false,
+    "preguntaUso": false
+  },
+  "final": {
+    "lang": "en",
+    "titulo": "Odoo Integration for Gmail — Uninstall",
+    "h1": "Sorry to see you go",
+    "errores": [],
+    "estado": [
+      "Thanks — your answers were sent."
+    ],
+    "preguntaVersion": false,
+    "preguntaUso": false
+  },
+  "form": [
+    [
+      "entry.1591633300=It slows down Gmail",
+      "entry.539732907=17.0",
+      "entry.856095737=1–4 weeks",
+      "entry.1696159737=1.0.3.0",
+      "entry.1470649061=plus",
+      "entry.1178820917=logged",
+      "entry.1135346881=2026-11-20",
+      "entry.1311209028=enterprise",
+      "entry.2071997415=odoo.com",
+      "entry.1629740373=en",
+      "entry.1003726422=12345678-1234-4123-8123-123456789abc",
+      "pageHistory=0,1",
+      "fvv=1"
+    ]
+  ],
+  "posthog": [
+    {
+      "event": "extension_uninstalled",
+      "id": "12345678-1234-4123-8123-123456789abc",
+      "properties": {
+        "source": "uninstall_page",
+        "is_unpacked": false,
+        "stage": "logged",
+        "extension_version": "1.0.3.0",
+        "plan": "plus",
+        "odoo_version": "17.0",
+        "odoo_edition": "enterprise",
+        "host_pattern": "odoo.com",
+        "days_since_install": 11,
+        "locale": "en"
+      }
+    },
+    {
+      "event": "uninstall_survey_submitted",
+      "id": "12345678-1234-4123-8123-123456789abc",
+      "properties": {
+        "source": "uninstall_page",
+        "is_unpacked": false,
+        "stage": "logged",
+        "extension_version": "1.0.3.0",
+        "plan": "plus",
+        "odoo_version": "17.0",
+        "odoo_edition": "enterprise",
+        "host_pattern": "odoo.com",
+        "days_since_install": 11,
+        "locale": "en",
+        "reasons": [
+          "slow"
+        ],
+        "asked_odoo_version": false,
+        "asked_usage_time": false
+      }
+    }
+  ]
+}
