@@ -1,5 +1,29 @@
 [
   {
+    "version": "1.0.6.0",
+    "fecha": "December 26, 2026",
+    "clave": "v1060",
+    "secciones": [
+      {
+        "tipo": "improvements",
+        "cambios": [
+          {
+            "nombre": "quietBrowsers",
+            "descripcion": "quietBrowsersDesc"
+          },
+          {
+            "nombre": "apiKeyAutofill",
+            "descripcion": "apiKeyAutofillDesc"
+          },
+          {
+            "nombre": "sameOdoo",
+            "descripcion": "sameOdooDesc"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "version": "1.0.5.0",
     "fecha": "December 19, 2026",
     "clave": "v1050",

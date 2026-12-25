@@ -1455,6 +1455,14 @@
       "install": "Erweiterung installieren",
       "viewPricing": "Preise anzeigen"
     },
+    "v1060": {
+      "quietBrowsers": "Ruhe in Browsern, in denen Sie Odoo nicht nutzen",
+      "quietBrowsersDesc": "Hat Chrome Ihre Verbindung in einen Browser übernommen, der keinen Zugriff auf Ihr Odoo hat, öffnet sich das Panel jetzt höchstens einmal am Tag von selbst. Sie können auch festlegen, dass Sie Odoo in diesem Browser nicht nutzen.",
+      "apiKeyAutofill": "Chrome füllt Ihren API-Schlüssel nicht mehr aus und speichert ihn nicht",
+      "apiKeyAutofillDesc": "Die Felder für den API-Schlüssel werden nicht mehr als Passwort behandelt: Chrome bietet nicht mehr an, den Schlüssel zu speichern, und füllt keinen alten ein.",
+      "sameOdoo": "Erneut mit demselben Odoo verbinden",
+      "sameOdooDesc": "Das Panel lädt jetzt direkt nach dem erneuten Verbinden, ohne dass Sie zum Posteingang zurückkehren müssen."
+    },
     "v1050": {
       "notes": "Interne Notizen im Chatter, mit @-Erwähnungen",
       "notesDesc": "Schreiben Sie eine interne Notiz in den Chatter einer Verkaufschance, einer Aufgabe, eines Tickets, Angebots, Auftrags oder Kontakts, ohne Gmail zu verlassen: Wählen Sie „Notiz schreiben“ im Menü ⋮ des Datensatzes oder auf der Kontaktkarte. Nur Ihr Team sieht sie, der Kunde erhält keine E-Mail, und mit @ benachrichtigen Sie Kollegen wie in Odoo.",

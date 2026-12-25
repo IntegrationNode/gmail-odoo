@@ -1455,6 +1455,14 @@
       "install": "Install Extension",
       "viewPricing": "View Pricing"
     },
+    "v1060": {
+      "quietBrowsers": "Browsers where you don't use Odoo stay quiet",
+      "quietBrowsersDesc": "If Chrome brought your connection to a browser that has no access to your Odoo, the panel now opens on its own at most once a day. You can also choose not to use Odoo in that browser.",
+      "apiKeyAutofill": "Chrome no longer fills in or saves your API key",
+      "apiKeyAutofillDesc": "The API key fields are no longer treated as a password, so Chrome won't offer to save your key or fill in an old one.",
+      "sameOdoo": "Reconnecting to the same Odoo",
+      "sameOdooDesc": "The panel now loads right after you reconnect, without going back to your inbox."
+    },
     "v1050": {
       "notes": "Internal notes in the chatter, with @mentions",
       "notesDesc": "Write an internal note in the chatter of an opportunity, task, ticket, quotation, order or contact without leaving Gmail: choose “Write a note” in the record's ⋮ menu or on the contact card. Only your team sees it, the customer gets no email, and typing @ notifies a colleague just as in Odoo.",

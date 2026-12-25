@@ -1455,6 +1455,14 @@
       "install": "Zainstaluj rozszerzenie",
       "viewPricing": "Zobacz cennik"
     },
+    "v1060": {
+      "quietBrowsers": "Spokój w przeglądarkach, w których nie używasz Odoo",
+      "quietBrowsersDesc": "Jeśli Chrome przeniósł Twoje połączenie do przeglądarki, która nie ma dostępu do Twojego Odoo, panel otwiera się teraz sam najwyżej raz dziennie. Możesz też wybrać, że nie używasz Odoo w tej przeglądarce.",
+      "apiKeyAutofill": "Chrome nie wypełnia już ani nie zapisuje Twojego klucza API",
+      "apiKeyAutofillDesc": "Pola klucza API nie są już traktowane jak hasło, więc Chrome nie proponuje zapisania klucza ani nie wstawia starego.",
+      "sameOdoo": "Ponowne połączenie z tym samym Odoo",
+      "sameOdooDesc": "Panel ładuje się teraz od razu po ponownym połączeniu, bez wracania do skrzynki odbiorczej."
+    },
     "v1050": {
       "notes": "Notatki wewnętrzne w czacie, ze wzmiankami @",
       "notesDesc": "Napisz notatkę wewnętrzną w czacie szansy sprzedaży, zadania, zgłoszenia, oferty, zamówienia lub kontaktu bez wychodzenia z Gmaila: wybierz „Write a note” w menu ⋮ rekordu lub na karcie kontaktu. Widzi ją tylko Twój zespół, klient nie dostaje żadnego e-maila, a wpisanie @ powiadamia współpracownika tak jak w Odoo.",

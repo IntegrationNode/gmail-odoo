@@ -1455,6 +1455,14 @@
       "install": "Instalar Extensión",
       "viewPricing": "Ver Precios"
     },
+    "v1060": {
+      "quietBrowsers": "Sin interrupciones en los navegadores donde no usas Odoo",
+      "quietBrowsersDesc": "Si Chrome llevó tu conexión a un navegador que no tiene acceso a tu Odoo, el panel ahora se abre solo como mucho una vez al día. También puedes elegir no usar Odoo en ese navegador.",
+      "apiKeyAutofill": "Chrome ya no rellena ni guarda tu clave API",
+      "apiKeyAutofillDesc": "Chrome ya no trata los campos de la clave API como una contraseña, así que no te ofrece guardarla ni rellena una antigua.",
+      "sameOdoo": "Volver a conectar el mismo Odoo",
+      "sameOdooDesc": "El panel ahora se carga en cuanto vuelves a conectar, sin tener que regresar a la bandeja de entrada."
+    },
     "v1050": {
       "notes": "Notas internas en el chatter, con menciones @",
       "notesDesc": "Escribe una nota interna en el chatter de una oportunidad, tarea, ticket, presupuesto, pedido o contacto sin salir de Gmail: elige «Escribir una nota» en el menú ⋮ del registro o en la tarjeta del contacto. Solo la ve tu equipo, el cliente no recibe ningún correo y, al escribir @, avisas a un compañero igual que en Odoo.",

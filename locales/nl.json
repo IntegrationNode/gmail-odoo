@@ -1455,6 +1455,14 @@
       "install": "Extensie Installeren",
       "viewPricing": "Prijzen Bekijken"
     },
+    "v1060": {
+      "quietBrowsers": "Rust in browsers waarin u Odoo niet gebruikt",
+      "quietBrowsersDesc": "Heeft Chrome uw verbinding meegenomen naar een browser die geen toegang tot uw Odoo heeft, dan gaat het paneel nu hooguit één keer per dag vanzelf open. U kunt er ook voor kiezen Odoo in die browser niet te gebruiken.",
+      "apiKeyAutofill": "Chrome vult uw API-sleutel niet meer in en slaat hem niet meer op",
+      "apiKeyAutofillDesc": "De velden voor de API-sleutel worden niet meer als wachtwoord behandeld: Chrome biedt niet meer aan de sleutel op te slaan en vult geen oude meer in.",
+      "sameOdoo": "Opnieuw verbinden met dezelfde Odoo",
+      "sameOdooDesc": "Het paneel laadt nu meteen nadat u opnieuw verbindt, zonder terug te gaan naar uw inbox."
+    },
     "v1050": {
       "notes": "Interne notities in de chatter, met @-vermeldingen",
       "notesDesc": "Schrijf een interne notitie in de chatter van een verkoopkans, taak, ticket, offerte, order of contact zonder Gmail te verlaten: kies ‘Notitie schrijven’ in het menu ⋮ van het record of op de contactkaart. Alleen uw team ziet hem, de klant krijgt geen e-mail en met @ laat u een collega het weten, net als in Odoo.",
