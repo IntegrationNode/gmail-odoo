@@ -1132,6 +1132,7 @@
       "posthog2": "Funktionsnutzungsereignisse (z.B. \"E-Mail protokolliert\", \"Datensatz erstellt\")",
       "posthog3": "Fehlerberichte zur Fehlerbehebung, ohne E-Mail-Inhalte (siehe Fehlerberichte weiter unten)",
       "posthog4": "Ein boolesches Flag, das angibt, ob Ihr Odoo-Benutzer Zugriff auf mehr als ein Unternehmen hat (wird verwendet, um zu wissen, ob Funktionen für mehrere Unternehmen relevant sind). Die Liste der Unternehmen und ihre Namen werden NICHT gesendet.",
+      "posthog5": "Technische Daten Ihres Odoo, etwa die Version und welche Funktionen verfügbar und aktiv sind, um zu entscheiden, welche Funktionen wir entwickeln. Nur Zahlen oder Ja/Nein: niemals Namen, Inhalte oder Schlüssel.",
       "posthogPolicy": "PostHog Datenschutzrichtlinie:",
       "optOut": "Deaktivieren:",
       "optOutDesc": "Sie können die Nutzungsanalyse jederzeit unter Einstellungen > Allgemein („Anonyme Nutzungsdaten teilen“) deaktivieren. Diese Einstellung betrifft die meisten Nutzungsstatistiken; Fehlerberichte (unten beschrieben), einige Dienstereignisse, etwa ein Planwechsel, und die Antworten, die Sie auf Fragen der Erweiterung geben möchten, etwa in der Umfrage, werden trotzdem gesendet.",

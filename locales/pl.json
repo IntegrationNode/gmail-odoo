@@ -1132,6 +1132,7 @@
       "posthog2": "Zdarzenia użycia funkcji (np. \"e-mail zalogowany\", \"rekord utworzony\")",
       "posthog3": "Raporty o błędach do debugowania, bez treści e-maili (zob. Raporty o błędach poniżej)",
       "posthog4": "Flaga logiczna wskazująca, czy Twój użytkownik Odoo ma dostęp do więcej niż jednej firmy (używana, aby wiedzieć, czy funkcje wielofirmowe są istotne). Lista firm i ich nazwy NIE są wysyłane.",
+      "posthog5": "Dane techniczne Twojego Odoo, takie jak wersja oraz dostępne i aktywne funkcje, aby zdecydować, jakie funkcje rozwijać. Tylko liczby lub tak/nie: nigdy nazwy, treści ani klucze.",
       "posthogPolicy": "Polityka prywatności PostHog:",
       "optOut": "Rezygnacja:",
       "optOutDesc": "Analitykę użycia możesz wyłączyć w dowolnym momencie w „Settings > General” („Share anonymous usage data”). To ustawienie obejmuje większość statystyk użycia; raporty o błędach (opisane poniżej), kilka zdarzeń usługowych, takich jak zmiana planu, oraz odpowiedzi, których zdecydujesz się udzielić na pytania Rozszerzenia, na przykład w ankiecie, są wysyłane mimo to.",

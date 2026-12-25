@@ -1132,6 +1132,7 @@
       "posthog2": "Eventos de uso de funciones (ej: \"email registrado\", \"registro creado\")",
       "posthog3": "Informes de error para depurar, sin contenido de correos (ver Informes de fallo, más abajo)",
       "posthog4": "Un flag booleano que indica si tu usuario de Odoo tiene acceso a más de una compañía (usado para saber si las funciones multi-compañía son relevantes). NO se envía la lista de compañías ni sus nombres.",
+      "posthog5": "Datos técnicos de tu Odoo, como su versión y qué funciones tiene disponibles y activas, para decidir qué funciones desarrollar. Solo números o sí/no: nunca nombres, contenido ni claves.",
       "posthogPolicy": "Política de Privacidad de PostHog:",
       "optOut": "Desactivar:",
       "optOutDesc": "Puedes desactivar la analítica de uso en cualquier momento en Configuración > General («Compartir datos de uso anónimos»). Ese ajuste cubre la mayoría de las estadísticas de uso; los informes de fallo (descritos más abajo), algunos eventos de servicio, como un cambio de plan, y las respuestas que eliges dar a las preguntas de la Extensión, como la encuesta, se envían igualmente.",

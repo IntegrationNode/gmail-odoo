@@ -12,7 +12,7 @@ export const prioridad = '0.3';
 export const frecuencia = 'yearly';
 export const ogTipo = 'article';
 export const jsonld = [];
-const ACTUALIZADA = 'December 18, 2026';
+const ACTUALIZADA = 'December 22, 2026';
 
 export function meta(t, ctx) {
   return metaDe(ctx, { ogTipo, jsonld }, {
@@ -123,6 +123,7 @@ ${lecturaArticulo({
                     <li>${t("privacyPage.thirdParty.posthog2")}</li>
                     <li>${t("privacyPage.thirdParty.posthog3")}</li>
                     <li>${t("privacyPage.thirdParty.posthog4")}</li>
+                    <li>${t("privacyPage.thirdParty.posthog5")}</li>
                 </ul>
                 <p><strong>${t("privacyPage.thirdParty.posthogPolicy")}</strong> <a href="https://posthog.com/privacy" target="_blank" rel="noopener">https://posthog.com/privacy</a></p>
                 <p><strong>${t("privacyPage.thirdParty.optOut")}</strong> <span>${t("privacyPage.thirdParty.optOutDesc")}</span></p>
