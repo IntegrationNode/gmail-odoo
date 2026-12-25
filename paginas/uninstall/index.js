@@ -2,7 +2,8 @@
 // extensión al desinstalarse, con el idioma y el contexto en el fragmento (#l=…&a=…). Una sola página en inglés; los
 // textos de los 7 idiomas (datos/encuesta.json, los de la spec 034 sin cambios) viajan dentro de la página y
 // uninstall/encuesta.js los aplica, valida con interaccion.js y envía al Google Form. Sin GA4 ni Ahrefs: la página
-// recibe el identificador anónimo del usuario.
+// recibe el identificador anónimo del usuario. Solo el motivo es obligatorio («What could we improve?» es opcional
+// desde la spec 140 de la extensión).
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { html, raw } from '@integrationnode/ui/html';
@@ -40,7 +41,8 @@ export function cuerpo(ctx) {
         error: E.errReason, opciones: datos.motivos.map((m) => ({ valor: m.valor, texto: E.reasons[m.clave] })),
         otro: { valor: datos.otro, texto: E.other, id: 'reason-other-text', nombre: 'reason-other', etiqueta: E.otherAria, error: E.errOther, maxlength: 500 },
       },
-      { tipo: 'area', id: 'improve', nombre: 'improve', etiqueta: E.improve, obligatorio: true, error: E.errImprove, maxlength: 2000 },
+      // Opcional desde la spec 140 de la extensión: sin asterisco, sin error y, si va vacío, no se envía.
+      { tipo: 'area', id: 'improve', nombre: 'improve', etiqueta: E.improve, maxlength: 2000 },
       // Solo se preguntan si no llegan de la extensión: encuesta.js los enseña (spec 034, FR-007).
       { tipo: 'texto', id: 'odoo-version', nombre: 'odoo-version', etiqueta: E.odooVersion, placeholder: E.odooPlaceholder, maxlength: 40, corto: true, oculto: true, autocompletar: 'off' },
       { tipo: 'pildoras', id: 'usage', nombre: 'usage', etiqueta: E.usage, opciones: datos.uso.map((valor, i) => ({ valor, texto: E.usageOptions[i] })), oculto: true },
