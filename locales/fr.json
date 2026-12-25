@@ -1462,7 +1462,9 @@
       "apiKeyAutofill": "Chrome ne remplit plus et n’enregistre plus votre clé API",
       "apiKeyAutofillDesc": "Les champs de la clé API ne sont plus traités comme un mot de passe : Chrome ne propose plus d’enregistrer votre clé et n’en remplit plus une ancienne.",
       "sameOdoo": "Se reconnecter au même Odoo",
-      "sameOdooDesc": "Le panneau se charge désormais juste après la reconnexion, sans repasser par la boîte de réception."
+      "sameOdooDesc": "Le panneau se charge désormais juste après la reconnexion, sans repasser par la boîte de réception.",
+      "reloadOpens": "Le panneau s’ouvre quand vous rechargez Gmail",
+      "reloadOpensDesc": "Si vous rechargez Gmail avec un e-mail ouvert, le panneau s’ouvre désormais à chaque fois lorsque l’ouverture automatique est activée. Avant, il restait parfois fermé."
     },
     "v1050": {
       "notes": "Notes internes dans le chatter, avec mentions @",

@@ -1462,7 +1462,9 @@
       "apiKeyAutofill": "O Chrome não preenche nem salva mais sua chave de API",
       "apiKeyAutofillDesc": "Os campos da chave de API não são mais tratados como senha: o Chrome não oferece mais salvar a chave nem preenche uma antiga.",
       "sameOdoo": "Conectar de novo ao mesmo Odoo",
-      "sameOdooDesc": "O painel agora carrega assim que você se conecta de novo, sem precisar voltar à caixa de entrada."
+      "sameOdooDesc": "O painel agora carrega assim que você se conecta de novo, sem precisar voltar à caixa de entrada.",
+      "reloadOpens": "O painel abre ao recarregar o Gmail",
+      "reloadOpensDesc": "Se você recarregar o Gmail com um e-mail aberto, o painel agora abre sempre que a abertura automática estiver ativada. Antes, às vezes ele ficava fechado."
     },
     "v1050": {
       "notes": "Notas internas no chatter, com menções @",

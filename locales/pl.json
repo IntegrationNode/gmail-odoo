@@ -1462,7 +1462,9 @@
       "apiKeyAutofill": "Chrome nie wypełnia już ani nie zapisuje Twojego klucza API",
       "apiKeyAutofillDesc": "Pola klucza API nie są już traktowane jak hasło, więc Chrome nie proponuje zapisania klucza ani nie wstawia starego.",
       "sameOdoo": "Ponowne połączenie z tym samym Odoo",
-      "sameOdooDesc": "Panel ładuje się teraz od razu po ponownym połączeniu, bez wracania do skrzynki odbiorczej."
+      "sameOdooDesc": "Panel ładuje się teraz od razu po ponownym połączeniu, bez wracania do skrzynki odbiorczej.",
+      "reloadOpens": "Panel otwiera się po ponownym załadowaniu Gmaila",
+      "reloadOpensDesc": "Jeśli ponownie załadujesz Gmaila z otwartym e-mailem, panel otwiera się teraz za każdym razem, gdy automatyczne otwieranie jest włączone. Wcześniej czasem pozostawał zamknięty."
     },
     "v1050": {
       "notes": "Notatki wewnętrzne w czacie, ze wzmiankami @",

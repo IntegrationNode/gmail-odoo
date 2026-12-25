@@ -1462,7 +1462,9 @@
       "apiKeyAutofill": "Chrome füllt Ihren API-Schlüssel nicht mehr aus und speichert ihn nicht",
       "apiKeyAutofillDesc": "Die Felder für den API-Schlüssel werden nicht mehr als Passwort behandelt: Chrome bietet nicht mehr an, den Schlüssel zu speichern, und füllt keinen alten ein.",
       "sameOdoo": "Erneut mit demselben Odoo verbinden",
-      "sameOdooDesc": "Das Panel lädt jetzt direkt nach dem erneuten Verbinden, ohne dass Sie zum Posteingang zurückkehren müssen."
+      "sameOdooDesc": "Das Panel lädt jetzt direkt nach dem erneuten Verbinden, ohne dass Sie zum Posteingang zurückkehren müssen.",
+      "reloadOpens": "Das Panel öffnet sich beim Neuladen von Gmail",
+      "reloadOpensDesc": "Wenn Sie Gmail mit einer geöffneten E-Mail neu laden, öffnet sich das Panel jetzt jedes Mal, sofern das automatische Öffnen aktiviert ist. Bisher blieb es manchmal geschlossen."
     },
     "v1050": {
       "notes": "Interne Notizen im Chatter, mit @-Erwähnungen",

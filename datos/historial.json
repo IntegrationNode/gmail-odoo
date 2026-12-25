@@ -20,6 +20,15 @@
             "descripcion": "sameOdooDesc"
           }
         ]
+      },
+      {
+        "tipo": "bugFixes",
+        "cambios": [
+          {
+            "nombre": "reloadOpens",
+            "descripcion": "reloadOpensDesc"
+          }
+        ]
       }
     ]
   },

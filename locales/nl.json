@@ -1462,7 +1462,9 @@
       "apiKeyAutofill": "Chrome vult uw API-sleutel niet meer in en slaat hem niet meer op",
       "apiKeyAutofillDesc": "De velden voor de API-sleutel worden niet meer als wachtwoord behandeld: Chrome biedt niet meer aan de sleutel op te slaan en vult geen oude meer in.",
       "sameOdoo": "Opnieuw verbinden met dezelfde Odoo",
-      "sameOdooDesc": "Het paneel laadt nu meteen nadat u opnieuw verbindt, zonder terug te gaan naar uw inbox."
+      "sameOdooDesc": "Het paneel laadt nu meteen nadat u opnieuw verbindt, zonder terug te gaan naar uw inbox.",
+      "reloadOpens": "Het paneel gaat open als u Gmail opnieuw laadt",
+      "reloadOpensDesc": "Laadt u Gmail opnieuw met een e-mail open, dan gaat het paneel nu altijd open als automatisch openen aanstaat. Voorheen bleef het soms dicht."
     },
     "v1050": {
       "notes": "Interne notities in de chatter, met @-vermeldingen",

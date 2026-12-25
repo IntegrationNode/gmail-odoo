@@ -1462,7 +1462,9 @@
       "apiKeyAutofill": "Chrome no longer fills in or saves your API key",
       "apiKeyAutofillDesc": "The API key fields are no longer treated as a password, so Chrome won't offer to save your key or fill in an old one.",
       "sameOdoo": "Reconnecting to the same Odoo",
-      "sameOdooDesc": "The panel now loads right after you reconnect, without going back to your inbox."
+      "sameOdooDesc": "The panel now loads right after you reconnect, without going back to your inbox.",
+      "reloadOpens": "The panel opens when you reload Gmail",
+      "reloadOpensDesc": "If you reload Gmail with an email open, the panel now opens every time automatic opening is on. Before, it sometimes stayed closed."
     },
     "v1050": {
       "notes": "Internal notes in the chatter, with @mentions",
