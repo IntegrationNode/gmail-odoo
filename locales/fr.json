@@ -1220,7 +1220,7 @@
       "portabilityDesc": "Les fiches que vous créez et les e-mails que vous enregistrez restent dans votre Odoo, et vous pouvez les exporter avec les outils propres à Odoo",
       "control": "Contrôle :",
       "controlDesc": "Vous pouvez arrêter l'Extension à tout moment en la supprimant. Si vous avez connecté Gmail, vous pouvez aussi révoquer son accès dans les autorisations de votre compte Google.",
-      "deletion3": "Nous demandant de supprimer vos données d'utilisation : si vous avez ou avez eu PLUS, écrivez à odoointegrations.team@gmail.com depuis l'adresse e-mail de votre licence et nous supprimerons les données d'utilisation des installations liées à votre licence. Si vous n'avez jamais eu PLUS, vos données d'utilisation ne sont liées ni à votre nom ni à votre adresse e-mail ; nous ne pouvons les rechercher que si vous nous donnez l'adresse de votre Odoo et qu'un rapport d'erreur la contient."
+      "deletion3": "Nous demandant de supprimer vos données d'utilisation : si vous avez ou avez eu PLUS, écrivez à support@integrationnode.com depuis l'adresse e-mail de votre licence et nous supprimerons les données d'utilisation des installations liées à votre licence. Si vous n'avez jamais eu PLUS, vos données d'utilisation ne sont liées ni à votre nom ni à votre adresse e-mail ; nous ne pouvons les rechercher que si vous nous donnez l'adresse de votre Odoo et qu'un rapport d'erreur la contient."
     },
     "retention": {
       "title": "Conservation des données",
@@ -1250,7 +1250,7 @@
       "retentionServices": "Services de conseil : nous supprimons votre message 12 mois après notre dernier échange, sauf si nous finissons par travailler ensemble ; dans ce cas, nous le conservons pendant notre collaboration.",
       "retentionTrash": "Les e-mails supprimés restent jusqu'à 30 jours dans la corbeille de Gmail avant de disparaître définitivement.",
       "legalBasis": "Base légale : pour la liste d'attente, votre consentement, que vous pouvez retirer à tout moment (voir ci-dessous) ; pour le formulaire de conseil, répondre à la demande que vous nous envoyez avant tout accord.",
-      "rights": "Vous pouvez à tout moment nous demander de consulter, corriger ou supprimer votre inscription, ou de vous retirer de la liste d'attente, en écrivant à odoointegrations.team@gmail.com."
+      "rights": "Vous pouvez à tout moment nous demander de consulter, corriger ou supprimer votre inscription, ou de vous retirer de la liste d'attente, en écrivant à support@integrationnode.com."
     },
     "children": {
       "title": "Confidentialité des enfants",

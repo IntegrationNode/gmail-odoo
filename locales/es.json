@@ -1220,7 +1220,7 @@
       "portabilityDesc": "Los registros que creas y los correos que registras se quedan en tu Odoo, y puedes exportarlos con las herramientas de Odoo",
       "control": "Control:",
       "controlDesc": "Puedes detener la Extensión en cualquier momento quitándola. Si conectaste Gmail, también puedes revocar su acceso en los permisos de tu cuenta de Google.",
-      "deletion3": "Pidiéndonos que borremos tus datos de uso: si tienes o tuviste PLUS, escribe a odoointegrations.team@gmail.com desde el correo de tu licencia y borramos los datos de uso de las instalaciones asociadas a tu licencia. Si nunca tuviste PLUS, tus datos de uso no están unidos a tu nombre ni a tu correo; solo podemos buscarlos si nos das la dirección de tu Odoo y algún informe de fallo la contiene."
+      "deletion3": "Pidiéndonos que borremos tus datos de uso: si tienes o tuviste PLUS, escribe a support@integrationnode.com desde el correo de tu licencia y borramos los datos de uso de las instalaciones asociadas a tu licencia. Si nunca tuviste PLUS, tus datos de uso no están unidos a tu nombre ni a tu correo; solo podemos buscarlos si nos das la dirección de tu Odoo y algún informe de fallo la contiene."
     },
     "retention": {
       "title": "Retención de Datos",
@@ -1250,7 +1250,7 @@
       "retentionServices": "Servicios de consultoría: borramos tu mensaje a los 12 meses de nuestro último intercambio, salvo que acabemos trabajando juntos; en ese caso lo guardamos mientras trabajemos juntos.",
       "retentionTrash": "Los correos borrados pasan hasta 30 días en la papelera de Gmail antes de desaparecer del todo.",
       "legalBasis": "Base legal: para la lista de espera, tu consentimiento, que puedes retirar en cualquier momento (ver abajo); para el formulario de consultoría, responder a la petición que nos envías antes de cualquier acuerdo.",
-      "rights": "Puedes pedirnos en cualquier momento ver, corregir o borrar tu entrada, o salir de la lista de espera, escribiendo a odoointegrations.team@gmail.com."
+      "rights": "Puedes pedirnos en cualquier momento ver, corregir o borrar tu entrada, o salir de la lista de espera, escribiendo a support@integrationnode.com."
     },
     "children": {
       "title": "Privacidad de Menores",

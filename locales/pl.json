@@ -1220,7 +1220,7 @@
       "portabilityDesc": "Rekordy, które tworzysz, i e-maile, które rejestrujesz, pozostają w Twoim Odoo i możesz je eksportować za pomocą własnych narzędzi Odoo",
       "control": "Kontrola:",
       "controlDesc": "Możesz w każdej chwili zatrzymać Rozszerzenie, usuwając je. Jeśli połączyłeś Gmaila, możesz też cofnąć jego dostęp w uprawnieniach swojego konta Google.",
-      "deletion3": "Poproszenie nas o usunięcie Twoich danych o użyciu: jeśli masz lub miałeś PLUS, napisz na adres odoointegrations.team@gmail.com z adresu e-mail przypisanego do licencji, a usuniemy dane o użyciu instalacji powiązanych z Twoją licencją. Jeśli nigdy nie miałeś PLUS, Twoje dane o użyciu nie są powiązane z Twoim imieniem i nazwiskiem ani z Twoim adresem e-mail; możemy ich szukać tylko wtedy, gdy podasz nam adres swojego Odoo, a któryś raport o błędzie go zawiera."
+      "deletion3": "Poproszenie nas o usunięcie Twoich danych o użyciu: jeśli masz lub miałeś PLUS, napisz na adres support@integrationnode.com z adresu e-mail przypisanego do licencji, a usuniemy dane o użyciu instalacji powiązanych z Twoją licencją. Jeśli nigdy nie miałeś PLUS, Twoje dane o użyciu nie są powiązane z Twoim imieniem i nazwiskiem ani z Twoim adresem e-mail; możemy ich szukać tylko wtedy, gdy podasz nam adres swojego Odoo, a któryś raport o błędzie go zawiera."
     },
     "retention": {
       "title": "Przechowywanie danych",
@@ -1250,7 +1250,7 @@
       "retentionServices": "Usługi doradcze: usuwamy Twoją wiadomość 12 miesięcy po naszej ostatniej wymianie, chyba że zaczniemy współpracować; wtedy przechowujemy ją przez czas współpracy.",
       "retentionTrash": "Usunięte e-maile pozostają w koszu Gmaila do 30 dni, zanim znikną na dobre.",
       "legalBasis": "Podstawa prawna: w przypadku listy oczekujących Twoja zgoda, którą możesz w każdej chwili wycofać (zobacz niżej); w przypadku formularza doradczego udzielenie odpowiedzi na zapytanie, które wysyłasz nam przed zawarciem jakiejkolwiek umowy.",
-      "rights": "W każdej chwili możesz poprosić nas o wgląd, poprawienie lub usunięcie Twojego wpisu albo o skreślenie Cię z listy oczekujących, pisząc na odoointegrations.team@gmail.com."
+      "rights": "W każdej chwili możesz poprosić nas o wgląd, poprawienie lub usunięcie Twojego wpisu albo o skreślenie Cię z listy oczekujących, pisząc na support@integrationnode.com."
     },
     "children": {
       "title": "Prywatność dzieci",

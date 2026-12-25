@@ -1220,7 +1220,7 @@
       "portabilityDesc": "Os registros que você cria e os e-mails que você registra permanecem no seu Odoo, e você pode exportá-los com as próprias ferramentas do Odoo",
       "control": "Controle:",
       "controlDesc": "Você pode interromper a Extensão a qualquer momento removendo-a. Se você conectou o Gmail, também pode revogar o acesso dela nas permissões da sua Conta do Google.",
-      "deletion3": "Pedindo que excluamos os seus dados de uso: se você tem ou teve o PLUS, escreva para odoointegrations.team@gmail.com a partir do e-mail da sua licença e excluiremos os dados de uso das instalações vinculadas à sua licença. Se você nunca teve o PLUS, os seus dados de uso não estão vinculados ao seu nome nem ao seu e-mail; só podemos procurá-los se você nos informar o endereço do seu Odoo e algum relatório de erros o contiver."
+      "deletion3": "Pedindo que excluamos os seus dados de uso: se você tem ou teve o PLUS, escreva para support@integrationnode.com a partir do e-mail da sua licença e excluiremos os dados de uso das instalações vinculadas à sua licença. Se você nunca teve o PLUS, os seus dados de uso não estão vinculados ao seu nome nem ao seu e-mail; só podemos procurá-los se você nos informar o endereço do seu Odoo e algum relatório de erros o contiver."
     },
     "retention": {
       "title": "Retenção de Dados",
@@ -1250,7 +1250,7 @@
       "retentionServices": "Serviços de consultoria: apagamos a sua mensagem 12 meses depois da nossa última troca, a menos que acabemos trabalhando juntos; nesse caso, a guardamos enquanto trabalharmos juntos.",
       "retentionTrash": "Os e-mails apagados ficam até 30 dias na lixeira do Gmail antes de desaparecerem de vez.",
       "legalBasis": "Base legal: para a lista de espera, o seu consentimento, que você pode retirar a qualquer momento (veja abaixo); para o formulário de consultoria, responder ao pedido que você nos envia antes de qualquer acordo.",
-      "rights": "Você pode nos pedir a qualquer momento para ver, corrigir ou apagar a sua inscrição, ou para sair da lista de espera, escrevendo para odoointegrations.team@gmail.com."
+      "rights": "Você pode nos pedir a qualquer momento para ver, corrigir ou apagar a sua inscrição, ou para sair da lista de espera, escrevendo para support@integrationnode.com."
     },
     "children": {
       "title": "Privacidade de Menores",

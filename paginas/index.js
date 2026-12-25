@@ -85,7 +85,7 @@ export const jsonld = [
         "@id": "https://integrationnode.com/gmail-odoo/#organization",
         "name": "IntegrationNode",
         "url": "https://integrationnode.com/gmail-odoo/",
-        "email": "odoointegrations.team@gmail.com",
+        "email": "support@integrationnode.com",
         "description": "Developer of productivity tools for Odoo ERP users"
       },
       {

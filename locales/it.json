@@ -1220,7 +1220,7 @@
       "portabilityDesc": "I record che crei e le email che registri restano nel tuo Odoo e puoi esportarli con gli strumenti di Odoo stesso",
       "control": "Controllo:",
       "controlDesc": "Puoi fermare l'Estensione in qualsiasi momento rimuovendola. Se hai collegato Gmail, puoi anche revocarne l'accesso nelle autorizzazioni del tuo Account Google.",
-      "deletion3": "Chiedendoci di cancellare i tuoi dati di utilizzo: se hai o hai avuto PLUS, scrivi a odoointegrations.team@gmail.com dall'email della tua licenza e cancelleremo i dati di utilizzo delle installazioni collegate alla tua licenza. Se non hai mai avuto PLUS, i tuoi dati di utilizzo non sono collegati al tuo nome né alla tua email; possiamo cercarli solo se ci fornisci l'indirizzo del tuo Odoo e una segnalazione di errore lo contiene."
+      "deletion3": "Chiedendoci di cancellare i tuoi dati di utilizzo: se hai o hai avuto PLUS, scrivi a support@integrationnode.com dall'email della tua licenza e cancelleremo i dati di utilizzo delle installazioni collegate alla tua licenza. Se non hai mai avuto PLUS, i tuoi dati di utilizzo non sono collegati al tuo nome né alla tua email; possiamo cercarli solo se ci fornisci l'indirizzo del tuo Odoo e una segnalazione di errore lo contiene."
     },
     "retention": {
       "title": "Conservazione Dati",
@@ -1250,7 +1250,7 @@
       "retentionServices": "Servizi di consulenza: cancelliamo il tuo messaggio 12 mesi dopo il nostro ultimo scambio, a meno che non finiamo per lavorare insieme; in quel caso lo conserviamo finché lavoriamo insieme.",
       "retentionTrash": "Le email cancellate restano fino a 30 giorni nel cestino di Gmail prima di sparire definitivamente.",
       "legalBasis": "Base giuridica: per la lista d'attesa, il tuo consenso, che puoi revocare in qualsiasi momento (vedi sotto); per il modulo di consulenza, rispondere alla richiesta che ci invii prima di qualsiasi accordo.",
-      "rights": "Puoi chiederci in qualsiasi momento di vedere, correggere o cancellare la tua iscrizione, o di toglierti dalla lista d'attesa, scrivendo a odoointegrations.team@gmail.com."
+      "rights": "Puoi chiederci in qualsiasi momento di vedere, correggere o cancellare la tua iscrizione, o di toglierti dalla lista d'attesa, scrivendo a support@integrationnode.com."
     },
     "children": {
       "title": "Privacy dei Minori",

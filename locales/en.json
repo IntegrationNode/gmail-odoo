@@ -1220,7 +1220,7 @@
       "portabilityDesc": "The records you create and the emails you log stay in your Odoo, and you can export them with Odoo's own tools",
       "control": "Control:",
       "controlDesc": "You can stop the Extension at any time by removing it. If you connected Gmail, you can also revoke its access in your Google Account permissions.",
-      "deletion3": "Asking us to delete your usage data: if you have or had PLUS, write to odoointegrations.team@gmail.com from your license email and we will delete the usage data of the installations linked to your license. If you never had PLUS, your usage data is not linked to your name or your email; we can only look for it if you give us your Odoo address and an error report contains it."
+      "deletion3": "Asking us to delete your usage data: if you have or had PLUS, write to support@integrationnode.com from your license email and we will delete the usage data of the installations linked to your license. If you never had PLUS, your usage data is not linked to your name or your email; we can only look for it if you give us your Odoo address and an error report contains it."
     },
     "retention": {
       "title": "Data Retention",
@@ -1250,7 +1250,7 @@
       "retentionServices": "Consulting services: we delete your message 12 months after our last exchange, unless we end up working together, in which case we keep it while we work together.",
       "retentionTrash": "Deleted emails stay in Gmail's trash for up to 30 days before they are gone for good.",
       "legalBasis": "Legal basis: for the waitlist, your consent, which you can withdraw at any time (see below); for the consulting form, answering the request you send us before any agreement.",
-      "rights": "You can ask us at any time to see, correct or delete your entry, or to take you off the waitlist, by writing to odoointegrations.team@gmail.com."
+      "rights": "You can ask us at any time to see, correct or delete your entry, or to take you off the waitlist, by writing to support@integrationnode.com."
     },
     "children": {
       "title": "Children's Privacy",

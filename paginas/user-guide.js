@@ -669,7 +669,7 @@ ${lecturaGuia({
                         <li><strong>${t("userGuide.troubleshooting.sidebarEmptyStep2")}</strong><span>${t("userGuide.troubleshooting.sidebarEmptyStep2Desc")}</span></li>
                         <li><strong>${t("userGuide.troubleshooting.sidebarEmptyStep3")}</strong><span>${t("userGuide.troubleshooting.sidebarEmptyStep3Desc")}</span></li>
                     </ol>
-                    <p><span>${t("userGuide.troubleshooting.sidebarEmptyOutro")}</span> <a href="mailto:odoointegrations.team@gmail.com">odoointegrations.team@gmail.com</a></p>
+                    <p><span>${t("userGuide.troubleshooting.sidebarEmptyOutro")}</span> <a href="mailto:support@integrationnode.com">support@integrationnode.com</a></p>
                     <h3>${t("userGuide.troubleshooting.sessionExpired")}</h3>
                     <p>${t("userGuide.troubleshooting.sessionExpiredDesc")}</p>
                     ${nota('info', html`<p>${t("userGuide.troubleshooting.sessionExpiredNote")}</p>`)}
@@ -711,7 +711,7 @@ ${lecturaGuia({
                     <h3>${t("userGuide.help.contactSupport")}</h3>
                     <p>${t("userGuide.help.contactDesc")}</p>
                     <ul>
-                        <li><strong>${t("userGuide.help.emailLabel")}</strong>: <a href="mailto:odoointegrations.team@gmail.com">odoointegrations.team@gmail.com</a></li>
+                        <li><strong>${t("userGuide.help.emailLabel")}</strong>: <a href="mailto:support@integrationnode.com">support@integrationnode.com</a></li>
                         <li>${t("userGuide.help.includeVersion")}</li>
                         <li>${t("userGuide.help.includeScreenshots")}</li>
                     </ul>

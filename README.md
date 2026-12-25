@@ -111,7 +111,7 @@ and the approved references, and push to `main`.
 ## 👤 Developer
 
 **OdooIntegrations Team**
-Email: odoointegrations.team@gmail.com
+Email: support@integrationnode.com
 
 ## 📜 License
 

@@ -1220,7 +1220,7 @@
       "portabilityDesc": "De records die u aanmaakt en de e-mails die u vastlegt blijven in uw Odoo, en u kunt ze exporteren met de eigen tools van Odoo",
       "control": "Controle:",
       "controlDesc": "U kunt de Extensie op elk moment stoppen door deze te verwijderen. Als u Gmail hebt verbonden, kunt u de toegang ook intrekken in de machtigingen van uw Google-account.",
-      "deletion3": "Ons te vragen uw gebruiksgegevens te verwijderen: als u PLUS hebt of hebt gehad, schrijf dan vanaf het e-mailadres van uw licentie naar odoointegrations.team@gmail.com en wij verwijderen de gebruiksgegevens van de installaties die aan uw licentie zijn gekoppeld. Als u nooit PLUS hebt gehad, zijn uw gebruiksgegevens niet gekoppeld aan uw naam of uw e-mailadres; wij kunnen ze alleen zoeken als u ons uw Odoo-adres geeft en een foutrapport dat adres bevat."
+      "deletion3": "Ons te vragen uw gebruiksgegevens te verwijderen: als u PLUS hebt of hebt gehad, schrijf dan vanaf het e-mailadres van uw licentie naar support@integrationnode.com en wij verwijderen de gebruiksgegevens van de installaties die aan uw licentie zijn gekoppeld. Als u nooit PLUS hebt gehad, zijn uw gebruiksgegevens niet gekoppeld aan uw naam of uw e-mailadres; wij kunnen ze alleen zoeken als u ons uw Odoo-adres geeft en een foutrapport dat adres bevat."
     },
     "retention": {
       "title": "Gegevensbewaring",
@@ -1250,7 +1250,7 @@
       "retentionServices": "Consultancydiensten: we verwijderen uw bericht 12 maanden na ons laatste contact, tenzij we uiteindelijk samenwerken; in dat geval bewaren we het zolang we samenwerken.",
       "retentionTrash": "Verwijderde e-mails blijven tot 30 dagen in de prullenbak van Gmail voordat ze definitief verdwijnen.",
       "legalBasis": "Rechtsgrond: voor de wachtlijst uw toestemming, die u op elk moment kunt intrekken (zie hieronder); voor het consultancyformulier het beantwoorden van het verzoek dat u ons stuurt vóór enige overeenkomst.",
-      "rights": "U kunt ons op elk moment vragen uw inschrijving in te zien, te corrigeren of te verwijderen, of u van de wachtlijst te halen, door te schrijven naar odoointegrations.team@gmail.com."
+      "rights": "U kunt ons op elk moment vragen uw inschrijving in te zien, te corrigeren of te verwijderen, of u van de wachtlijst te halen, door te schrijven naar support@integrationnode.com."
     },
     "children": {
       "title": "Privacy van Kinderen",

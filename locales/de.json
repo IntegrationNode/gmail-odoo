@@ -1220,7 +1220,7 @@
       "portabilityDesc": "Die Datensätze, die Sie erstellen, und die E-Mails, die Sie protokollieren, bleiben in Ihrem Odoo, und Sie können sie mit den eigenen Werkzeugen von Odoo exportieren",
       "control": "Kontrolle:",
       "controlDesc": "Sie können die Erweiterung jederzeit stoppen, indem Sie sie entfernen. Wenn Sie Gmail verbunden haben, können Sie außerdem ihren Zugriff in den Berechtigungen Ihres Google-Kontos widerrufen.",
-      "deletion3": "Uns bitten, Ihre Nutzungsdaten zu löschen: Wenn Sie PLUS haben oder hatten, schreiben Sie von der E-Mail-Adresse Ihrer Lizenz an odoointegrations.team@gmail.com, und wir löschen die Nutzungsdaten der mit Ihrer Lizenz verknüpften Installationen. Wenn Sie nie PLUS hatten, sind Ihre Nutzungsdaten nicht mit Ihrem Namen oder Ihrer E-Mail-Adresse verknüpft; wir können nur danach suchen, wenn Sie uns Ihre Odoo-Adresse nennen und ein Fehlerbericht sie enthält."
+      "deletion3": "Uns bitten, Ihre Nutzungsdaten zu löschen: Wenn Sie PLUS haben oder hatten, schreiben Sie von der E-Mail-Adresse Ihrer Lizenz an support@integrationnode.com, und wir löschen die Nutzungsdaten der mit Ihrer Lizenz verknüpften Installationen. Wenn Sie nie PLUS hatten, sind Ihre Nutzungsdaten nicht mit Ihrem Namen oder Ihrer E-Mail-Adresse verknüpft; wir können nur danach suchen, wenn Sie uns Ihre Odoo-Adresse nennen und ein Fehlerbericht sie enthält."
     },
     "retention": {
       "title": "Datenspeicherung",
@@ -1250,7 +1250,7 @@
       "retentionServices": "Beratungsleistungen: Wir löschen Ihre Nachricht 12 Monate nach unserem letzten Austausch, es sei denn, wir arbeiten am Ende zusammen; dann bewahren wir sie für die Dauer der Zusammenarbeit auf.",
       "retentionTrash": "Gelöschte E-Mails bleiben bis zu 30 Tage im Gmail-Papierkorb, bevor sie endgültig verschwinden.",
       "legalBasis": "Rechtsgrundlage: für die Warteliste Ihre Einwilligung, die Sie jederzeit widerrufen können (siehe unten); für das Beratungsformular die Beantwortung Ihrer Anfrage vor einer Vereinbarung.",
-      "rights": "Sie können uns jederzeit bitten, Ihren Eintrag einzusehen, zu berichtigen oder zu löschen oder Sie von der Warteliste zu nehmen, indem Sie an odoointegrations.team@gmail.com schreiben."
+      "rights": "Sie können uns jederzeit bitten, Ihren Eintrag einzusehen, zu berichtigen oder zu löschen oder Sie von der Warteliste zu nehmen, indem Sie an support@integrationnode.com schreiben."
     },
     "children": {
       "title": "Datenschutz für Kinder",
