@@ -12,7 +12,7 @@ export const prioridad = '0.3';
 export const frecuencia = 'yearly';
 export const ogTipo = 'article';
 export const jsonld = [];
-const ACTUALIZADA = 'December 22, 2026';
+const ACTUALIZADA = 'December 28, 2026';
 
 export function meta(t, ctx) {
   return metaDe(ctx, { ogTipo, jsonld }, {
