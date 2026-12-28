@@ -2085,7 +2085,7 @@
     "before": {
       "title": "Before You Begin",
       "req1": "You need an internal user account, not a portal one.",
-      "req2": "On Odoo Online, Odoo reserves access with an API key for the Custom plan.",
+      "req2": "On Odoo Online, Odoo only allows access with an API key on its Custom plan. This is Odoo's own rule, for any tool that connects with a key.",
       "req3": "The key gives the same access as your user, so treat it like a password.",
       "req4": "Create one key per tool. That way you can delete one without disconnecting the rest."
     },
@@ -2165,7 +2165,7 @@
     },
     "gmail": {
       "title": "Do You Want the Key to Use Odoo in Gmail?",
-      "p1": "With our extension, Odoo Integration for Gmail, you don't need a key to get started: it connects with your Odoo session. A key is optional and keeps it connected when that session expires. Only automatic logging, which is part of Plus and in private beta, requires one.",
+      "p1": "With our extension, Odoo Integration for Gmail, you don't need a key to get started: it connects with your Odoo session, and on Odoo Online that works on any plan. A key is optional and keeps it connected when that session expires. Only automatic logging, which is part of Plus and in private beta, requires one.",
       "p2": "If you already use the extension, paste your key in Settings → Connection. If the key expires, the extension goes back to your Odoo session, and automatic logging stops until you add a new one."
     },
     "troubleshooting": {
