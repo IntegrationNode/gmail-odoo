@@ -92,13 +92,13 @@
       "twitterDescription": "How to send emails from Odoo with your domain without creating inbox chaos."
     },
     "blogApiKeySetup": {
-      "title": "How to Create an API Key in Odoo (All Versions) | Odoo Integration for Gmail",
-      "description": "Step-by-step guide to creating API keys in Odoo 14 through 19. Learn the differences between versions and how to set up a persistent key for external integrations.",
+      "title": "Odoo API Key: How to Create One and How Long It Lasts",
+      "description": "Where to create an API key in Odoo 14 to 20, why the \"Persistent Key\" option may be missing, and what to do when your key expires.",
       "canonical": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html",
-      "ogTitle": "How to Create an API Key in Odoo (All Versions)",
-      "ogDescription": "Step-by-step guide to creating API keys in Odoo 14 through 19, with screenshots for every version.",
-      "twitterTitle": "How to Create an API Key in Odoo (All Versions)",
-      "twitterDescription": "Step-by-step guide to creating API keys in Odoo 14 through 19, with screenshots for every version."
+      "ogTitle": "Odoo API Key: How to Create One and How Long It Lasts",
+      "ogDescription": "Where to create an API key in Odoo 14 to 20, why the \"Persistent Key\" option may be missing, and what to do when your key expires.",
+      "twitterTitle": "Odoo API Key: How to Create One and How Long It Lasts",
+      "twitterDescription": "Where to create an API key in Odoo 14 to 20, why the \"Persistent Key\" option may be missing, and what to do when your key expires."
     },
     "blogManageContacts": {
       "title": "Managing Contacts in Odoo: The Practical Guide",
@@ -1986,9 +1986,9 @@
       "excerpt": "If you're an Odoo user, you've probably asked yourself: \"How can I send emails from Odoo and have the customer see it's from me (name@mycompany.com) and not a generic bot?\""
     },
     "article2": {
-      "title": "How to Create an API Key in Odoo (All Versions)",
+      "title": "How to Create an Odoo API Key and How Long It Lasts",
       "date": "March 2026",
-      "excerpt": "Step-by-step guide to creating API keys in Odoo 14 through 19. Learn the differences between versions, including the critical \"Persistent Key\" option in Odoo 18+."
+      "excerpt": "Where to create an API key in Odoo 14 to 20, which duration to choose, and what to do when your key expires."
     },
     "cta": {
       "title": "Try Odoo Integration for Gmail",
@@ -2058,42 +2058,85 @@
     }
   },
   "blogApiKeySetup": {
-    "title": "How to Create an API Key in Odoo (All Versions)",
-    "date": "March 21, 2026",
-    "intro": "API keys allow external tools to connect securely to your Odoo instance without using your password. Our Gmail extension doesn't need one to connect: it uses your Odoo session. A key is an optional backup for when that session expires, and automatic logging requires one. The process to create a key varies slightly depending on your Odoo version. This guide covers every version from Odoo 14 to 19 with step-by-step instructions.",
-    "section1": {
-      "title": "Before You Begin",
-      "p1": "Before creating an API key, make sure you meet these requirements:",
-      "req1": "You must be logged in to your Odoo instance",
-      "req2": "You need an internal user account (not a portal user)",
-      "req3": "You should know which Odoo version you are using",
-      "imgAlt": "Odoo profile menu showing My Profile option",
+    "title": "How to Create an Odoo API Key and How Long It Lasts",
+    "date": "Updated December 28, 2026",
+    "intro": "To create an API key in Odoo, open your user menu (top right), go to your preferences and open the security tab. In Odoo 18, 19 and 20 you choose when the key expires: administrators can create one that never does, and everyone else usually gets 3 months at most (1 month in Odoo 20). In Odoo 14 to 17, keys don't expire.",
+    "versions": {
+      "title": "Where to Find It in Your Version",
+      "p1": "Choose your version to go to its steps.",
+      "thVersion": "Version",
+      "thPath": "Path",
+      "thButton": "Button",
+      "thDefault": "Selected by default",
+      "thLongest": "Longest option",
+      "pathNew": "My Preferences → Security",
+      "pathOld": "My Profile or Preferences → Account Security",
+      "button20": "Create API Key",
+      "button19": "Add API Key",
+      "buttonOld": "New API Key",
+      "default20": "1 month",
+      "default1819": "1 day",
+      "defaultOld": "No choice to make",
+      "longest20": "1 month. Administrators: never expires",
+      "longest1819": "3 months. Administrators: never expires",
+      "longestOld": "Never expires",
       "tip": "To check your Odoo version, look at the bottom of the Settings page or ask your system administrator."
     },
-    "section2": {
-      "title": "Odoo 14-15",
-      "p1": "In Odoo 14 and 15, API keys are found under the \"Developer API Keys\" section in your user preferences.",
-      "path": "Navigate to: Profile icon (top right) → My Profile → Account Security tab",
-      "step1": "Click \"New API Key\"",
-      "step2": "Enter a name for your key (e.g., \"Gmail Extension\")",
-      "step3": "Click the confirmation button",
-      "step4": "Copy the generated key immediately — it cannot be retrieved later",
-      "warning": "Odoo 15 only: If you don't see the \"Developer API Keys\" section, you need to activate Developer Mode first. Go to Settings → Developer Tools → Activate the developer mode, then return to your profile.",
-      "note": "In these versions, API keys are permanent — they never expire.",
-      "imgAltSecurity": "Account Security tab showing Developer API Keys section in Odoo 15",
-      "imgAltDevMode": "How to activate Developer Mode in Odoo Settings",
-      "imgAltWizard": "API Key creation wizard asking for key name",
-      "imgAltResult": "Generated API key ready to copy"
+    "before": {
+      "title": "Before You Begin",
+      "req1": "You need an internal user account, not a portal one.",
+      "req2": "On Odoo Online, Odoo reserves access with an API key for the Custom plan.",
+      "req3": "The key gives the same access as your user, so treat it like a password.",
+      "req4": "Create one key per tool. That way you can delete one without disconnecting the rest."
     },
-    "section3": {
-      "title": "Odoo 16-17",
-      "p1": "Starting from Odoo 16, the API Keys section was renamed and no longer requires Developer Mode.",
-      "path": "Navigate to: Profile icon (top right) → My Profile → Account Security tab",
-      "step1": "Click \"New API Key\"",
-      "step2": "Enter a name for your key (e.g., \"Gmail Extension\")",
-      "step3": "Click the confirmation button",
-      "step4": "Copy the generated key immediately — it cannot be retrieved later",
-      "note": "API keys in Odoo 16-17 are permanent — they never expire.",
+    "v20": {
+      "p1": "Odoo 20 has a new form: you choose the duration under \"Expires\", and 1 month is already selected.",
+      "path": "Navigate to: Profile icon (top right) → My Preferences → Security tab",
+      "step1": "Click \"Create API Key\". Odoo may ask for your password first",
+      "step2": "Name the key after the tool that will use it (e.g., \"Reporting tool\")",
+      "step3": "Under \"Expires\", choose how long the key will last",
+      "step4": "Click \"Create Key\"",
+      "step5": "Copy the key right away: Odoo won't show it again",
+      "advice": "If you're an Odoo administrator, choose \"Never\". If you don't see that option, choose the longest duration available, usually 1 month, and set a reminder to create a new key before it expires.",
+      "scope": "If you see \"Scope\", keep \"RPC\" for tools that use the Odoo API. \"MCP\" is for connecting AI assistants. A key created for one doesn't work for the other.",
+      "readonly": "Some databases also show \"Create Read-only API Key\". Use it if the tool only needs to read data.",
+      "imgAltSecurity": "Security tab in Odoo 20, with the Create API Key button",
+      "imgAltUser": "What most users see in Odoo 20: 1 day or 1 month",
+      "imgAltAdmin": "What an administrator sees in Odoo 20: also 1 year and Never"
+    },
+    "v19": {
+      "p1": "These steps also apply to Odoo Online versions 19.1 to 19.4.",
+      "path": "Navigate to: Profile icon (top right) → My Preferences → Security tab",
+      "step1": "Click \"Add API Key\". Odoo may ask for your password first",
+      "step2": "Name the key after the tool that will use it (e.g., \"Reporting tool\")",
+      "step3": "Choose how long the key will last",
+      "step4": "Click \"Generate key\"",
+      "step5": "Copy the key right away: Odoo won't show it again",
+      "advice": "If you're an Odoo administrator, choose \"Persistent Key\". If you don't see that option, choose the longest duration available, usually 3 months, and set a reminder to create a new key before it expires. Don't leave the default: it's only 1 day.",
+      "imgAltSecurity": "Security tab showing API Keys in kanban view in Odoo 19",
+      "imgAltWizard": "Durations an administrator sees in Odoo 19, with Persistent Key",
+      "imgAltResult": "Generated API key in Odoo 19"
+    },
+    "v18": {
+      "p1": "Odoo 18 is the first version where keys expire.",
+      "path": "Navigate to: Profile icon (top right) → My Profile or Preferences → Account Security tab",
+      "step1": "Click \"New API Key\". Odoo may ask for your password first",
+      "step2": "Name the key after the tool that will use it (e.g., \"Reporting tool\")",
+      "step3": "Choose how long the key will last",
+      "step4": "Click \"Generate key\"",
+      "step5": "Copy the key right away: Odoo won't show it again",
+      "advice": "If you're an Odoo administrator, choose \"Persistent Key\". If you don't see that option, choose the longest duration available, usually 3 months, and set a reminder to create a new key before it expires. Don't leave the default: it's only 1 day.",
+      "imgAltSecurity": "Account Security tab showing API Keys with expiration date column in Odoo 18",
+      "imgAltWizard": "Durations an administrator sees in Odoo 18, with Persistent Key",
+      "imgAltResult": "Generated API key in Odoo 18"
+    },
+    "v1617": {
+      "p1": "Keys don't expire in these versions.",
+      "path": "Navigate to: Profile icon (top right) → My Profile or Preferences → Account Security tab",
+      "step1": "Click \"New API Key\". Odoo may ask for your password first",
+      "step2": "Name the key after the tool that will use it (e.g., \"Reporting tool\")",
+      "step3": "Click \"Generate key\"",
+      "step4": "Copy the key right away: Odoo won't show it again",
       "imgAltV16Security": "Account Security tab showing API Keys section in Odoo 16",
       "imgAltV16Wizard": "API Key creation wizard in Odoo 16",
       "imgAltV16Result": "Generated API key in Odoo 16",
@@ -2101,71 +2144,44 @@
       "imgAltV17Wizard": "API Key creation wizard in Odoo 17",
       "imgAltV17Result": "Generated API key in Odoo 17"
     },
-    "section4": {
-      "title": "Odoo 18",
-      "p1": "Odoo 18 introduces key expiration. When creating an API key, you must choose how long it will be valid.",
-      "path": "Navigate to: Profile icon (top right) → My Profile → Account Security tab",
-      "step1": "Click \"New API Key\"",
-      "step2": "Enter a name for your key (e.g., \"Gmail Extension\")",
-      "step3": "In the duration selector, choose \"Persistent Key\"",
-      "step4": "Click \"Generate key\"",
-      "step5": "Copy the generated key immediately — it cannot be retrieved later",
-      "warning": "If you don't select \"Persistent Key\", your API key will expire after the chosen duration. The extension then falls back to your Odoo session, and automatic logging stops until you add a new key in Settings → Connection.",
-      "imgAltSecurity": "Account Security tab showing API Keys with expiration date column in Odoo 18",
-      "imgAltWizard": "API Key creation wizard with duration selector in Odoo 18",
-      "imgAltResult": "Generated API key in Odoo 18"
+    "v1415": {
+      "p1": "Keys don't expire in these versions. The section is called \"Developer API Keys\".",
+      "path": "Navigate to: Profile icon (top right) → My Profile or Preferences → Account Security tab",
+      "warning": "Odoo 15 only: if you don't see \"Developer API Keys\", activate developer mode first. Go to Settings → Developer Tools → Activate the developer mode, then return to your profile.",
+      "step1": "Click \"New API Key\". Odoo may ask for your password first",
+      "step2": "Name the key after the tool that will use it (e.g., \"Reporting tool\")",
+      "step3": "Click \"Generate key\"",
+      "step4": "Copy the key right away: Odoo won't show it again"
     },
-    "section5": {
-      "title": "Odoo 19+",
-      "p1": "Odoo 19 redesigned the user preferences interface. The path and button names have changed, but the process is similar to Odoo 18.",
-      "path": "Navigate to: Profile icon (top right) → My Preferences → Security tab",
-      "step1": "Click \"Add API Key\"",
-      "step2": "Enter a name for your key (e.g., \"Gmail Extension\")",
-      "step3": "In the duration selector, choose \"Persistent Key\"",
-      "step4": "Click \"Generate key\"",
-      "step5": "Copy the generated key immediately — it cannot be retrieved later",
-      "warning": "Same as Odoo 18: always select \"Persistent Key\" to avoid expiration.",
-      "note": "In Odoo 19, existing API keys are displayed as cards (kanban view) instead of a list.",
-      "imgAltSecurity": "Security tab showing API Keys in kanban view in Odoo 19",
-      "imgAltWizard": "API Key creation wizard with duration selector in Odoo 19",
-      "imgAltResult": "Generated API key in Odoo 19"
+    "duration": {
+      "title": "How Long Does an Odoo API Key Last?",
+      "p1": "In Odoo 14 to 17, until you delete it. Since Odoo 18, until the date you chose when you created it.",
+      "expiredTitle": "What happens when it expires",
+      "expired": "Odoo rejects the key and the tool that uses it stops connecting. Odoo doesn't warn you beforehand, and you can't extend a key: create a new one and paste it into the tool.",
+      "longerTitle": "If you need it to last longer",
+      "longer": "Ask your Odoo administrator to raise the limit for your user group, which is 90 days by default. The setting is called \"API Keys maximum duration days\", and it only shows with developer mode on.",
+      "longerPath": "Your administrator will find it in: Settings → Users & Companies → Groups → the group",
+      "longerNote": "Don't use an administrator's key just because it lasts longer: whoever has it can do everything the administrator can."
     },
-    "section6": {
-      "title": "Quick Reference",
-      "thVersion": "Version",
-      "thPath": "Path",
-      "thButton": "Button",
-      "thDevMode": "Dev Mode",
-      "thExpiration": "Expiration",
-      "v14path": "My Profile → Account Security",
-      "v15path": "My Profile → Account Security",
-      "v1617path": "My Profile → Account Security",
-      "v18path": "My Profile → Account Security",
-      "v19path": "My Preferences → Security",
-      "v14button": "New API Key",
-      "v15button": "New API Key",
-      "v1617button": "New API Key",
-      "v18button": "New API Key",
-      "v19button": "Add API Key",
-      "no": "No",
-      "yes": "Yes",
-      "permanent": "Permanent",
-      "selectPersistent": "Must select \"Persistent\""
+    "gmail": {
+      "title": "Do You Want the Key to Use Odoo in Gmail?",
+      "p1": "With our extension, Odoo Integration for Gmail, you don't need a key to get started: it connects with your Odoo session. A key is optional and keeps it connected when that session expires. Only automatic logging, which is part of Plus and in private beta, requires one.",
+      "p2": "If you already use the extension, paste your key in Settings → Connection. If the key expires, the extension goes back to your Odoo session, and automatic logging stops until you add a new one."
     },
-    "section7": {
+    "troubleshooting": {
       "title": "Troubleshooting",
-      "issue1Title": "\"Odoo doesn't accept that API key\"",
-      "issue1Desc": "Double-check that you copied the entire key without extra spaces. If using Odoo 18+, make sure the key hasn't expired — create a new one with \"Persistent Key\" selected.",
-      "issue2Title": "\"Odoo no longer accepts your API key\"",
-      "issue2Desc": "This happens in Odoo 18+ when the key was created without selecting \"Persistent Key\". Create a new key and select \"Persistent Key\" as the duration.",
-      "issue3Title": "Can't find the API Key button",
-      "issue3Desc": "In Odoo 15, you need to activate Developer Mode first (Settings → Developer Tools → Activate). In Odoo 19+, the section moved to My Preferences → Security (not Account Security).",
-      "issue4Title": "\"Odoo is taking too long to respond\"",
-      "issue4Desc": "Verify that your Odoo address is correct and reachable (e.g. yourcompany.odoo.com). It may also be very busy or restarting: try again in a moment."
+      "missingTitle": "I don't see \"Persistent Key\" or \"Never\"",
+      "missing": "Odoo only shows them to administrators. Choose the longest duration you see, or ask your administrator to raise the limit for your group.",
+      "invalidTitle": "The tool says the key isn't valid",
+      "invalid": "Check that you copied the whole key, without spaces, and that the tool has the username of the person who created it. In Odoo 18 or later, check that it hasn't expired. In Odoo 20, check that it was created with the \"RPC\" scope, if yours shows that option.",
+      "stoppedTitle": "It worked and then stopped",
+      "stopped": "The key has probably expired. Look for it in the same tab where you created it: Odoo shows its expiration date there and deletes it after that date. If it's no longer listed, create a new one.",
+      "buttonTitle": "I can't find the button",
+      "button": "You can only create keys for your own user, from your own preferences. In Odoo 15, activate developer mode first. Since Odoo 19, the tab is called Security, not Account Security."
     },
     "cta": {
-      "title": "Ready to connect?",
-      "subtitle": "Install the extension and connect it with your Odoo session in seconds. To add your key, paste it in Settings → Connection → API Key (optional), or in Advanced options when you connect.",
+      "title": "Do you use Odoo and Gmail?",
+      "subtitle": "See the Odoo contact and their opportunities next to each email. Connect with your Odoo session, without an API key.",
       "button": "Get the Extension"
     }
   },
