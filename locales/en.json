@@ -2059,7 +2059,7 @@
   },
   "blogApiKeySetup": {
     "title": "How to Create an Odoo API Key and How Long It Lasts",
-    "date": "Updated December 28, 2026",
+    "date": "Updated December 30, 2026",
     "intro": "To create an API key in Odoo, open your user menu (top right), go to your preferences and open the security tab. In Odoo 18, 19 and 20 you choose when the key expires: administrators can create one that never does, and everyone else usually gets 3 months at most (1 month in Odoo 20). In Odoo 14 to 17, keys don't expire.",
     "versions": {
       "title": "Where to Find It in Your Version",
@@ -2069,11 +2069,16 @@
       "thButton": "Button",
       "thDefault": "Selected by default",
       "thLongest": "Longest option",
-      "pathNew": "My Preferences → Security",
-      "pathOld": "My Profile or Preferences → Account Security",
+      "path20": "My Preferences → Security",
+      "path19": "My Preferences → Security",
+      "path18": "My Profile or Preferences → Account Security",
+      "path1617": "My Profile or Preferences → Account Security",
+      "path1415": "My Profile or Preferences → Account Security",
       "button20": "Create API Key",
       "button19": "Add API Key",
-      "buttonOld": "New API Key",
+      "button18": "New API Key",
+      "button1617": "New API Key",
+      "button1415": "New API Key",
       "default20": "1 month",
       "default1819": "1 day",
       "defaultOld": "No choice to make",
@@ -2105,7 +2110,7 @@
       "imgAltAdmin": "What an administrator sees in Odoo 20: also 1 year and Never"
     },
     "v19": {
-      "p1": "These steps also apply to Odoo Online versions 19.1 to 19.4.",
+      "p1": "These steps also apply to Odoo Online versions 19.1 to 19.4. In 19.4 you may also see \"Select a scope\": keep \"RPC\" for tools that use the Odoo API.",
       "path": "Navigate to: Profile icon (top right) → My Preferences → Security tab",
       "step1": "Click \"Add API Key\". Odoo may ask for your password first",
       "step2": "Name the key after the tool that will use it (e.g., \"Reporting tool\")",
@@ -2159,23 +2164,23 @@
       "expiredTitle": "What happens when it expires",
       "expired": "Odoo rejects the key and the tool that uses it stops connecting. Odoo doesn't warn you beforehand, and you can't extend a key: create a new one and paste it into the tool.",
       "longerTitle": "If you need it to last longer",
-      "longer": "Ask your Odoo administrator to raise the limit for your user group, which is 90 days by default. The setting is called \"API Keys maximum duration days\", and it only shows with developer mode on.",
+      "longer": "Ask your Odoo administrator to raise the limit for your user group, which is 90 days by default. Raise it to 365 to be able to choose 1 year. The setting is called \"API Keys maximum duration days\", and it only shows with developer mode on.",
       "longerPath": "Your administrator will find it in: Settings → Users & Companies → Groups → the group",
       "longerNote": "Don't use an administrator's key just because it lasts longer: whoever has it can do everything the administrator can."
     },
     "gmail": {
       "title": "Do You Want the Key to Use Odoo in Gmail?",
-      "p1": "With our extension, Odoo Integration for Gmail, you don't need a key to get started: it connects with your Odoo session, and on Odoo Online that works on any plan. A key is optional and keeps it connected when that session expires. Only automatic logging, which is part of Plus and in private beta, requires one.",
-      "p2": "If you already use the extension, paste your key in Settings → Connection. If the key expires, the extension goes back to your Odoo session, and automatic logging stops until you add a new one."
+      "p1": "With our extension, Odoo Integration for Gmail, you don't need a key to get started: it connects with your Odoo session, and on Odoo Online that works on any plan. A key is optional and keeps it connected when that session expires. Only automatic logging, a paid feature in private beta, requires one.",
+      "p2": "If you already use the extension, paste your key in Settings → Connection. If the key expires, the extension keeps working as long as you're signed in to Odoo, and automatic logging stops until you add a new one."
     },
     "troubleshooting": {
       "title": "Troubleshooting",
       "missingTitle": "I don't see \"Persistent Key\" or \"Never\"",
       "missing": "Odoo only shows them to administrators. Choose the longest duration you see, or ask your administrator to raise the limit for your group.",
       "invalidTitle": "The tool says the key isn't valid",
-      "invalid": "Check that you copied the whole key, without spaces, and that the tool has the username of the person who created it. In Odoo 18 or later, check that it hasn't expired. In Odoo 20, check that it was created with the \"RPC\" scope, if yours shows that option.",
+      "invalid": "Check that you copied the whole key, without spaces, and that the tool has the username of the person who created it. In Odoo 18 or later, check that it hasn't expired. In Odoo 19.4 or 20, if Odoo asked you for a scope, check that you chose \"RPC\".",
       "stoppedTitle": "It worked and then stopped",
-      "stopped": "The key has probably expired. Look for it in the same tab where you created it: Odoo shows its expiration date there and deletes it after that date. If it's no longer listed, create a new one.",
+      "stopped": "In Odoo 18 or later, the key has probably expired. Look for it in the same tab where you created it: Odoo shows its expiration date there and deletes it after that date. If it's no longer listed, create a new one.",
       "buttonTitle": "I can't find the button",
       "button": "You can only create keys for your own user, from your own preferences. In Odoo 15, activate developer mode first. Since Odoo 19, the tab is called Security, not Account Security."
     },

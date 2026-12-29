@@ -92,13 +92,13 @@
       "twitterDescription": "Come inviare email da Odoo con il tuo dominio senza creare caos nella posta in arrivo."
     },
     "blogApiKeySetup": {
-      "title": "Come creare un API Key in Odoo (Tutte le versioni) | Integrazione Odoo per Gmail",
-      "description": "Guida passo passo per creare API keys in Odoo dalla versione 14 alla 19. Scopri le differenze tra le versioni e come configurare una chiave persistente per le integrazioni esterne.",
+      "title": "Chiave API (API key) di Odoo: come crearla e quanto dura",
+      "description": "Dove si crea la chiave API in Odoo dalla 14 alla 20, perché può mancare l'opzione \"Persistent Key\" e cosa fare quando la chiave scade.",
       "canonical": "https://integrationnode.com/gmail-odoo/it/blog/odoo-api-key-setup.html",
-      "ogTitle": "Come creare un API Key in Odoo (Tutte le versioni)",
-      "ogDescription": "Guida passo passo per creare API keys in Odoo dalla versione 14 alla 19, con screenshot per ogni versione.",
-      "twitterTitle": "Come creare un API Key in Odoo (Tutte le versioni)",
-      "twitterDescription": "Guida passo passo per creare API keys in Odoo dalla versione 14 alla 19, con screenshot per ogni versione."
+      "ogTitle": "Chiave API (API key) di Odoo: come crearla e quanto dura",
+      "ogDescription": "Dove si crea la chiave API in Odoo dalla 14 alla 20, perché può mancare l'opzione \"Persistent Key\" e cosa fare quando la chiave scade.",
+      "twitterTitle": "Chiave API (API key) di Odoo: come crearla e quanto dura",
+      "twitterDescription": "Dove si crea la chiave API in Odoo dalla 14 alla 20, perché può mancare l'opzione \"Persistent Key\" e cosa fare quando la chiave scade."
     },
     "blogManageContacts": {
       "title": "Gestire i contatti in Odoo: la guida pratica",
@@ -1986,9 +1986,9 @@
       "excerpt": "Se sei un utente Odoo, probabilmente ti sei chiesto: \"Come posso inviare email da Odoo e far vedere al cliente che sono io (nome@miaazienda.com) e non un bot generico?\""
     },
     "article2": {
-      "title": "Come creare un API Key in Odoo (Tutte le versioni)",
+      "title": "Come creare una chiave API (API key) in Odoo e quanto dura",
       "date": "Marzo 2026",
-      "excerpt": "Guida passo passo per creare API keys in Odoo dalla versione 14 alla 19. Scopri le differenze tra le versioni, inclusa l'opzione critica \"Persistent Key\" in Odoo 18+."
+      "excerpt": "Dove si crea la chiave API in Odoo dalla 14 alla 20, quale durata scegliere e cosa fare quando la chiave scade."
     },
     "cta": {
       "title": "Prova Integrazione Odoo per Gmail",
@@ -2058,115 +2058,136 @@
     }
   },
   "blogApiKeySetup": {
-    "title": "Come creare un API Key in Odoo (Tutte le versioni)",
-    "date": "21 Marzo 2026",
-    "intro": "Le chiavi API permettono a strumenti esterni di connettersi in modo sicuro alla tua istanza Odoo senza usare la password. La nostra estensione Gmail non ne ha bisogno per connettersi: usa la tua sessione di Odoo. Una chiave è una riserva facoltativa per quando la sessione scade, e la registrazione automatica la richiede. La creazione di una chiave varia leggermente in base alla versione di Odoo. Questa guida copre tutte le versioni, da Odoo 14 a 19, passo per passo.",
-    "section1": {
-      "title": "Prima di iniziare",
-      "p1": "Prima di creare un API key, assicurati di soddisfare questi requisiti:",
-      "req1": "Devi essere connesso alla tua istanza Odoo",
-      "req2": "Hai bisogno di un account utente interno (non un utente portale)",
-      "req3": "Devi sapere quale versione di Odoo stai utilizzando",
-      "imgAlt": "Menu profilo Odoo che mostra l'opzione My Profile",
-      "tip": "Per verificare la tua versione di Odoo, guarda in fondo alla pagina delle Impostazioni o chiedi al tuo amministratore di sistema."
-    },
-    "section2": {
-      "title": "Odoo 14-15",
-      "p1": "In Odoo 14 e 15, le API keys si trovano nella sezione \"Developer API Keys\" delle preferenze utente.",
-      "path": "Vai a: Icona profilo (in alto a destra) → My Profile → scheda Account Security",
-      "step1": "Clicca su \"New API Key\"",
-      "step2": "Inserisci un nome per la tua chiave (es: \"Gmail Extension\")",
-      "step3": "Clicca sul pulsante di conferma",
-      "step4": "Copia la chiave generata immediatamente — non potrà essere recuperata in seguito",
-      "warning": "Solo Odoo 15: Se non vedi la sezione \"Developer API Keys\", devi prima attivare Developer Mode. Vai in Settings → Developer Tools → Attiva la modalità sviluppatore, poi torna al tuo profilo.",
-      "note": "In queste versioni, le API keys sono permanenti — non scadono mai.",
-      "imgAltSecurity": "Scheda Account Security che mostra la sezione Developer API Keys in Odoo 15",
-      "imgAltDevMode": "Come attivare Developer Mode nelle impostazioni di Odoo",
-      "imgAltWizard": "Procedura guidata di creazione API Key che chiede il nome della chiave",
-      "imgAltResult": "API key generata pronta da copiare"
-    },
-    "section3": {
-      "title": "Odoo 16-17",
-      "p1": "A partire da Odoo 16, la sezione API Keys è stata rinominata e non richiede più Developer Mode.",
-      "path": "Vai a: Icona profilo (in alto a destra) → My Profile → scheda Account Security",
-      "step1": "Clicca su \"New API Key\"",
-      "step2": "Inserisci un nome per la tua chiave (es: \"Gmail Extension\")",
-      "step3": "Clicca sul pulsante di conferma",
-      "step4": "Copia la chiave generata immediatamente — non potrà essere recuperata in seguito",
-      "note": "Le API keys in Odoo 16-17 sono permanenti — non scadono mai.",
-      "imgAltV16Security": "Scheda Account Security che mostra la sezione API Keys in Odoo 16",
-      "imgAltV16Wizard": "Procedura guidata di creazione API Key in Odoo 16",
-      "imgAltV16Result": "API key generata in Odoo 16",
-      "imgAltV17Security": "Scheda Account Security che mostra la sezione API Keys in Odoo 17",
-      "imgAltV17Wizard": "Procedura guidata di creazione API Key in Odoo 17",
-      "imgAltV17Result": "API key generata in Odoo 17"
-    },
-    "section4": {
-      "title": "Odoo 18",
-      "p1": "Odoo 18 introduce la scadenza delle chiavi. Quando crei un API key, devi scegliere per quanto tempo sarà valido.",
-      "path": "Vai a: Icona profilo (in alto a destra) → My Profile → scheda Account Security",
-      "step1": "Clicca su \"New API Key\"",
-      "step2": "Inserisci un nome per la tua chiave (es: \"Gmail Extension\")",
-      "step3": "Nel selettore di durata, scegli \"Persistent Key\"",
-      "step4": "Clicca su \"Generate key\"",
-      "step5": "Copia la chiave generata immediatamente — non potrà essere recuperata in seguito",
-      "warning": "Se non selezioni \"Persistent Key\", la chiave API scadrà dopo la durata scelta. L'estensione passa allora alla tua sessione di Odoo, e la registrazione automatica si ferma finché non aggiungi una nuova chiave in Impostazioni → Connessione.",
-      "imgAltSecurity": "Scheda Account Security che mostra le API Keys con colonna data di scadenza in Odoo 18",
-      "imgAltWizard": "Procedura guidata di creazione API Key con selettore di durata in Odoo 18",
-      "imgAltResult": "API key generata in Odoo 18"
-    },
-    "section5": {
-      "title": "Odoo 19+",
-      "p1": "Odoo 19 ha ridisegnato l'interfaccia delle preferenze utente. Il percorso e i nomi dei pulsanti sono cambiati, ma il processo è simile a Odoo 18.",
-      "path": "Vai a: Icona profilo (in alto a destra) → My Preferences → scheda Security",
-      "step1": "Clicca su \"Add API Key\"",
-      "step2": "Inserisci un nome per la tua chiave (es: \"Gmail Extension\")",
-      "step3": "Nel selettore di durata, scegli \"Persistent Key\"",
-      "step4": "Clicca su \"Generate key\"",
-      "step5": "Copia la chiave generata immediatamente — non potrà essere recuperata in seguito",
-      "warning": "Come per Odoo 18: seleziona sempre \"Persistent Key\" per evitare la scadenza.",
-      "note": "In Odoo 19, le API keys esistenti vengono visualizzate come schede (vista kanban) invece che come lista.",
-      "imgAltSecurity": "Scheda Security che mostra le API Keys in vista kanban in Odoo 19",
-      "imgAltWizard": "Procedura guidata di creazione API Key con selettore di durata in Odoo 19",
-      "imgAltResult": "API key generata in Odoo 19"
-    },
-    "section6": {
-      "title": "Riferimento rapido",
+    "title": "Come creare una chiave API (API key) in Odoo e quanto dura",
+    "date": "Aggiornato il 30 dicembre 2026",
+    "intro": "Per creare una chiave API in Odoo, apri il tuo menu utente (in alto a destra), vai nelle tue preferenze e apri la scheda della sicurezza. In Odoo 18, 19 e 20 scegli tu quando scade la chiave: chi amministra Odoo può crearne una che non scade mai, gli altri di solito hanno al massimo 3 mesi (1 mese in Odoo 20). In Odoo dalla 14 alla 17 le chiavi non scadono.",
+    "versions": {
+      "title": "Dove si trova nella tua versione",
+      "p1": "Scegli la tua versione per andare ai suoi passaggi. Le immagini mostrano Odoo in inglese.",
       "thVersion": "Versione",
       "thPath": "Percorso",
       "thButton": "Pulsante",
-      "thDevMode": "Dev Mode",
-      "thExpiration": "Scadenza",
-      "v14path": "My Profile → Account Security",
-      "v15path": "My Profile → Account Security",
-      "v1617path": "My Profile → Account Security",
-      "v18path": "My Profile → Account Security",
-      "v19path": "My Preferences → Security",
-      "v14button": "New API Key",
-      "v15button": "New API Key",
-      "v1617button": "New API Key",
-      "v18button": "New API Key",
-      "v19button": "Add API Key",
-      "no": "No",
-      "yes": "Sì",
-      "permanent": "Permanente",
-      "selectPersistent": "Deve selezionare \"Persistent\""
+      "thDefault": "Durata già selezionata",
+      "thLongest": "La più lunga",
+      "path20": "Le mie preferenze → Sicurezza",
+      "path19": "Le mie preferenze → Sicurezza",
+      "path18": "Il mio profilo o Preferenze → Sicurezza account",
+      "path1617": "Il mio profilo o Preferenze → Sicurezza account",
+      "path1415": "Il mio profilo o Preferenze → Sicurezza account",
+      "button20": "Create API Key",
+      "button19": "Aggiungi chiave API",
+      "button18": "Nuova chiave API",
+      "button1617": "Nuova chiave API",
+      "button1415": "Nuova chiave API",
+      "default20": "1 mese",
+      "default1819": "1 giorno",
+      "defaultOld": "Nessuna scelta da fare",
+      "longest20": "1 mese. Amministratori: senza scadenza",
+      "longest1819": "3 mesi. Amministratori: senza scadenza",
+      "longestOld": "Non scade",
+      "tip": "Per sapere quale versione di Odoo hai, guarda in fondo alla pagina Impostazioni o chiedi a chi amministra il tuo Odoo."
     },
-    "section7": {
-      "title": "Risoluzione dei problemi",
-      "issue1Title": "«Odoo non accetta questa chiave API»",
-      "issue1Desc": "Verifica di aver copiato l'intera chiave senza spazi aggiuntivi. Se usi Odoo 18+, assicurati che la chiave non sia scaduta — creane una nuova con \"Persistent Key\" selezionato.",
-      "issue2Title": "«Odoo non accetta più la tua chiave API»",
-      "issue2Desc": "Questo succede in Odoo 18+ quando la chiave è stata creata senza selezionare \"Persistent Key\". Crea una nuova chiave e seleziona \"Persistent Key\" come durata.",
-      "issue3Title": "Non trovo il pulsante API Key",
-      "issue3Desc": "In Odoo 15, devi prima attivare Developer Mode (Settings → Developer Tools → Attiva). In Odoo 19+, la sezione è stata spostata in My Preferences → Security (non Account Security).",
-      "issue4Title": "«Odoo ci mette troppo a rispondere»",
-      "issue4Desc": "Verifica che l'indirizzo del tuo Odoo sia corretto e raggiungibile (es. tuaazienda.odoo.com). Potrebbe anche essere molto occupato o in riavvio: riprova tra un momento."
+    "before": {
+      "title": "Prima di iniziare",
+      "req1": "Ti serve un utente interno, non un utente del portale.",
+      "req2": "Su Odoo Online, Odoo permette l'accesso con chiave API solo nel suo piano Custom. È una regola di Odoo e vale per qualsiasi strumento che si collega con una chiave.",
+      "req3": "La chiave dà gli stessi permessi del tuo utente, quindi trattala come una password.",
+      "req4": "Crea una chiave per ogni strumento. Così puoi eliminarne una senza scollegare gli altri."
+    },
+    "v20": {
+      "p1": "Odoo 20 ha un nuovo modulo: la durata si sceglie in \"Expires\" e 1 mese è già selezionato. I nomi nuovi di questa versione possono comparire in inglese anche se usi Odoo in italiano.",
+      "path": "Vai a: Icona del profilo (in alto a destra) → Le mie preferenze → scheda Sicurezza",
+      "step1": "Clicca su \"Create API Key\". Odoo potrebbe chiederti prima la password",
+      "step2": "Dalle il nome dello strumento che la userà (per esempio \"Report\")",
+      "step3": "In \"Expires\", scegli quanto durerà la chiave",
+      "step4": "Clicca su \"Create Key\"",
+      "step5": "Copia subito la chiave: Odoo non la mostra una seconda volta",
+      "advice": "Se amministri Odoo, scegli \"Never\", che non scade. Se non vedi questa opzione, scegli la durata più lunga disponibile, di solito 1 mese (\"1 Month\"), e imposta un promemoria per creare una nuova chiave prima della scadenza.",
+      "scope": "Se vedi \"Ambito\", lascia \"RPC\" per gli strumenti che usano l'API di Odoo. \"MCP\" serve a collegare assistenti IA. Una chiave creata per uno non funziona per l'altro.",
+      "readonly": "In alcuni database compare anche \"Create Read-only API Key\". Usalo se lo strumento deve solo leggere dati.",
+      "imgAltSecurity": "Scheda Sicurezza in Odoo 20, con il pulsante Create API Key",
+      "imgAltUser": "Cosa vede la maggior parte degli utenti in Odoo 20: 1 giorno o 1 mese",
+      "imgAltAdmin": "Cosa vede chi amministra Odoo 20: anche 1 anno e Never"
+    },
+    "v19": {
+      "p1": "Questi passaggi valgono anche per le versioni di Odoo Online dalla 19.1 alla 19.4. Nella 19.4 potresti vedere anche \"Seleziona un ambito\": lascia \"RPC\" per gli strumenti che usano l'API di Odoo.",
+      "path": "Vai a: Icona del profilo (in alto a destra) → Le mie preferenze → scheda Sicurezza",
+      "step1": "Clicca su \"Aggiungi chiave API\". Odoo potrebbe chiederti prima la password",
+      "step2": "Dalle il nome dello strumento che la userà (per esempio \"Report\")",
+      "step3": "Scegli quanto durerà la chiave. Odoo mostra queste opzioni in inglese",
+      "step4": "Clicca su \"Genera chiave\"",
+      "step5": "Copia subito la chiave: Odoo non la mostra una seconda volta",
+      "advice": "Se amministri Odoo, scegli \"Persistent Key\", che non scade. Se non vedi questa opzione, scegli la durata più lunga disponibile, di solito 3 mesi (\"3 Months\"), e imposta un promemoria per creare una nuova chiave prima della scadenza. Non lasciare quella già selezionata: dura solo 1 giorno.",
+      "imgAltSecurity": "Scheda Sicurezza con le chiavi API in riquadri, in Odoo 19",
+      "imgAltWizard": "Durate che vede chi amministra Odoo 19, con Persistent Key",
+      "imgAltResult": "Chiave API generata in Odoo 19"
+    },
+    "v18": {
+      "p1": "Odoo 18 è la prima versione in cui le chiavi scadono.",
+      "path": "Vai a: Icona del profilo (in alto a destra) → Il mio profilo o Preferenze → scheda Sicurezza account",
+      "step1": "Clicca su \"Nuova chiave API\". Odoo potrebbe chiederti prima la password",
+      "step2": "Dalle il nome dello strumento che la userà (per esempio \"Report\")",
+      "step3": "Scegli quanto durerà la chiave. Odoo mostra queste opzioni in inglese",
+      "step4": "Clicca su \"Genera chiave\"",
+      "step5": "Copia subito la chiave: Odoo non la mostra una seconda volta",
+      "advice": "Se amministri Odoo, scegli \"Persistent Key\", che non scade. Se non vedi questa opzione, scegli la durata più lunga disponibile, di solito 3 mesi (\"3 Months\"), e imposta un promemoria per creare una nuova chiave prima della scadenza. Non lasciare quella già selezionata: dura solo 1 giorno.",
+      "imgAltSecurity": "Scheda Sicurezza account con la data di scadenza di ogni chiave, in Odoo 18",
+      "imgAltWizard": "Durate che vede chi amministra Odoo 18, con Persistent Key",
+      "imgAltResult": "Chiave API generata in Odoo 18"
+    },
+    "v1617": {
+      "p1": "In queste versioni le chiavi non scadono.",
+      "path": "Vai a: Icona del profilo (in alto a destra) → Il mio profilo o Preferenze → scheda Sicurezza account",
+      "step1": "Clicca su \"Nuova chiave API\". Odoo potrebbe chiederti prima la password",
+      "step2": "Dalle il nome dello strumento che la userà (per esempio \"Report\")",
+      "step3": "Clicca su \"Genera chiave\"",
+      "step4": "Copia subito la chiave: Odoo non la mostra una seconda volta",
+      "imgAltV16Security": "Scheda Sicurezza account con la sezione delle chiavi API, in Odoo 16",
+      "imgAltV16Wizard": "Finestra per creare la chiave API in Odoo 16",
+      "imgAltV16Result": "Chiave API generata in Odoo 16",
+      "imgAltV17Security": "Scheda Sicurezza account con la sezione delle chiavi API, in Odoo 17",
+      "imgAltV17Wizard": "Finestra per creare la chiave API in Odoo 17",
+      "imgAltV17Result": "Chiave API generata in Odoo 17"
+    },
+    "v1415": {
+      "p1": "In queste versioni le chiavi non scadono. La sezione si chiama \"Chiavi API sviluppatore\".",
+      "path": "Vai a: Icona del profilo (in alto a destra) → Il mio profilo o Preferenze → scheda Sicurezza account",
+      "warning": "Solo in Odoo 15: se non vedi \"Chiavi API sviluppatore\", attiva prima la modalità sviluppatore. Vai a Impostazioni → Strumenti di sviluppo → Attiva la modalità sviluppatore, poi torna al tuo profilo.",
+      "step1": "Clicca su \"Nuova chiave API\". Odoo potrebbe chiederti prima la password",
+      "step2": "Dalle il nome dello strumento che la userà (per esempio \"Report\")",
+      "step3": "Clicca su \"Genera chiave\"",
+      "step4": "Copia subito la chiave: Odoo non la mostra una seconda volta"
+    },
+    "duration": {
+      "title": "Quanto dura una chiave API di Odoo?",
+      "p1": "In Odoo dalla 14 alla 17, finché non la elimini. Da Odoo 18, fino alla data che hai scelto quando l'hai creata.",
+      "expiredTitle": "Cosa succede quando scade",
+      "expired": "Odoo rifiuta la chiave e lo strumento che la usa non si collega più. Odoo non avvisa prima e una chiave non si può prolungare: creane una nuova e incollala nello strumento.",
+      "longerTitle": "Se ti serve che duri di più",
+      "longer": "Chiedi a chi amministra il tuo Odoo di alzare il limite del tuo gruppo di utenti, che di base è di 90 giorni. Con 365 potrai scegliere 1 anno. L'impostazione si chiama \"Giorni massimi durata chiavi API\" e si vede solo con la modalità sviluppatore attiva.",
+      "longerPath": "Chi amministra la trova in: Impostazioni → Utenti e aziende → Gruppi → il gruppo",
+      "longerNote": "Non usare la chiave di un amministratore solo perché dura di più: chi ce l'ha può fare tutto quello che può fare l'amministratore."
+    },
+    "gmail": {
+      "title": "Vuoi la chiave per usare Odoo in Gmail?",
+      "p1": "Con la nostra estensione, Odoo Integration for Gmail, non ti serve una chiave per iniziare: si collega con la tua sessione di Odoo, e su Odoo Online funziona così con qualsiasi piano. La chiave è facoltativa e mantiene il collegamento quando quella sessione scade. La richiede solo la registrazione automatica, una funzione a pagamento in beta privata.",
+      "p2": "Se usi già l'estensione, incolla la chiave in Impostazioni → Connessione. Se la chiave scade, l'estensione continua a funzionare finché hai la sessione di Odoo aperta, e la registrazione automatica si ferma finché non ne aggiungi un'altra."
+    },
+    "troubleshooting": {
+      "title": "Problemi frequenti",
+      "missingTitle": "Non vedo né \"Persistent Key\" né \"Never\"",
+      "missing": "Odoo le mostra solo agli amministratori. Scegli la durata più lunga che vedi o chiedi al tuo amministratore di alzare il limite del tuo gruppo.",
+      "invalidTitle": "Lo strumento dice che la chiave non è valida",
+      "invalid": "Controlla di aver copiato tutta la chiave, senza spazi, e che lo strumento abbia il nome utente di chi l'ha creata. In Odoo 18 o successivo, controlla che non sia scaduta. In Odoo 19.4 o 20, se Odoo ti ha chiesto un ambito, controlla di aver scelto \"RPC\".",
+      "stoppedTitle": "Funzionava e poi ha smesso",
+      "stopped": "In Odoo 18 o successivo, probabilmente la chiave è scaduta. Cercala nella stessa scheda in cui l'hai creata: lì Odoo mostra la data di scadenza, e passata quella data la elimina. Se non è più nell'elenco, creane una nuova.",
+      "buttonTitle": "Non trovo il pulsante",
+      "button": "Puoi creare chiavi solo per il tuo utente, dalle tue preferenze. In Odoo 15, attiva prima la modalità sviluppatore. Da Odoo 19 la scheda si chiama Sicurezza e non Sicurezza account."
     },
     "cta": {
-      "title": "Pronto a connetterti?",
-      "subtitle": "Installa l'estensione e collegala con la tua sessione di Odoo in pochi secondi. Per aggiungere la chiave, incollala in Impostazioni → Connessione → Chiave API (opzionale), o in Opzioni avanzate quando ti connetti.",
-      "button": "Ottieni l'Estensione"
+      "title": "Usi Odoo e Gmail?",
+      "subtitle": "Vedi il contatto di Odoo e le sue opportunità accanto a ogni email. Si collega con la tua sessione di Odoo, senza chiave API.",
+      "button": "Ottieni l'estensione"
     }
   },
   "blogManageContacts": {

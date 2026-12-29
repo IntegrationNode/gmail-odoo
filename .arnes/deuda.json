@@ -233,5 +233,13 @@
       "uninstall/index.html"
     ],
     "motivo": "la etiqueta de «¿Qué podríamos mejorar?» (25 px de alto) es el título del campo: el objetivo es el área de texto de debajo, de más de 44 px; WCAG 2.2 AA 2.5.8 (24 px) se cumple (DesInicial, spec 123)"
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.ficha h3 a",
+    "rutas": [
+      "blog/odoo-api-key-setup.html"
+    ],
+    "motivo": "en móvil, los saltos de la tabla a cada versión de Odoo: enlace de texto solo en su línea; WCAG 2.2 AA 2.5.8 (24 px) lo admite por la excepción de espaciado (spec 157)"
   }
 ]

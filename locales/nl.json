@@ -92,13 +92,13 @@
       "twitterDescription": "Hoe u e-mails verzendt vanuit Odoo met uw domein zonder inbox-chaos te creëren."
     },
     "blogApiKeySetup": {
-      "title": "Een API-sleutel Aanmaken in Odoo (Alle Versies) | Odoo Integratie voor Gmail",
-      "description": "Stapsgewijze handleiding voor het aanmaken van API-sleutels in Odoo 14 tot en met 19. Leer de verschillen tussen versies en hoe u een persistente sleutel instelt voor externe integraties.",
+      "title": "Odoo API-sleutel (API key) aanmaken en hoe lang hij geldt",
+      "description": "Waar u in Odoo 14 tot en met 20 een API-sleutel aanmaakt, waarom \"Persistent Key\" kan ontbreken en wat u doet als de sleutel verloopt.",
       "canonical": "https://integrationnode.com/gmail-odoo/nl/blog/odoo-api-key-setup.html",
-      "ogTitle": "Een API-sleutel Aanmaken in Odoo (Alle Versies)",
-      "ogDescription": "Stapsgewijze handleiding voor het aanmaken van API-sleutels in Odoo 14 tot en met 19, met screenshots voor elke versie.",
-      "twitterTitle": "Een API-sleutel Aanmaken in Odoo (Alle Versies)",
-      "twitterDescription": "Stapsgewijze handleiding voor het aanmaken van API-sleutels in Odoo 14 tot en met 19, met screenshots voor elke versie."
+      "ogTitle": "Odoo API-sleutel (API key) aanmaken en hoe lang hij geldt",
+      "ogDescription": "Waar u in Odoo 14 tot en met 20 een API-sleutel aanmaakt, waarom \"Persistent Key\" kan ontbreken en wat u doet als de sleutel verloopt.",
+      "twitterTitle": "Odoo API-sleutel (API key) aanmaken en hoe lang hij geldt",
+      "twitterDescription": "Waar u in Odoo 14 tot en met 20 een API-sleutel aanmaakt, waarom \"Persistent Key\" kan ontbreken en wat u doet als de sleutel verloopt."
     },
     "blogManageContacts": {
       "title": "Contacten beheren in Odoo: de praktische gids",
@@ -1986,9 +1986,9 @@
       "excerpt": "Als u een Odoo-gebruiker bent, heeft u zich waarschijnlijk afgevraagd: \"Hoe kan ik e-mails versturen vanuit Odoo zodat de klant ziet dat het van mij komt (naam@mijnbedrijf.nl) en niet van een generieke bot?\""
     },
     "article2": {
-      "title": "Een API-sleutel Aanmaken in Odoo (Alle Versies)",
+      "title": "Een API-sleutel (API key) aanmaken in Odoo en hoe lang hij geldt",
       "date": "Maart 2026",
-      "excerpt": "Stapsgewijze handleiding voor het aanmaken van API-sleutels in Odoo 14 tot en met 19. Leer de verschillen tussen versies, inclusief de essentiële optie \"Persistent Key\" in Odoo 18+."
+      "excerpt": "Waar u in Odoo 14 tot en met 20 een API-sleutel aanmaakt, welke duur u kiest en wat u doet als de sleutel verloopt."
     },
     "cta": {
       "title": "Probeer Odoo Integratie voor Gmail",
@@ -2058,115 +2058,136 @@
     }
   },
   "blogApiKeySetup": {
-    "title": "Een API-sleutel Aanmaken in Odoo (Alle Versies)",
-    "date": "21 maart 2026",
-    "intro": "Met API-sleutels kunnen externe tools veilig verbinding maken met uw Odoo-instantie zonder uw wachtwoord te gebruiken. Onze Gmail-extensie heeft er geen nodig om verbinding te maken: ze gebruikt uw Odoo-sessie. Een sleutel is een optionele reserve voor als die sessie verloopt, en automatisch vastleggen vereist er een. Hoe u een sleutel aanmaakt, verschilt een beetje per Odoo-versie. Deze gids behandelt alle versies van Odoo 14 tot 19, stap voor stap.",
-    "section1": {
-      "title": "Voordat u Begint",
-      "p1": "Voordat u een API-sleutel aanmaakt, controleer of u aan deze vereisten voldoet:",
-      "req1": "U moet ingelogd zijn op uw Odoo-instantie",
-      "req2": "U heeft een intern gebruikersaccount nodig (geen portalgebruiker)",
-      "req3": "U moet weten welke Odoo-versie u gebruikt",
-      "imgAlt": "Odoo-profielmenu met de optie My Profile",
-      "tip": "Om uw Odoo-versie te controleren, kijk onderaan de pagina Instellingen of vraag het aan uw systeembeheerder."
-    },
-    "section2": {
-      "title": "Odoo 14-15",
-      "p1": "In Odoo 14 en 15 vindt u API-sleutels onder de sectie \"Developer API Keys\" in uw gebruikersvoorkeuren.",
-      "path": "Navigeer naar: Profielicoon (rechtsboven) → My Profile → tabblad Account Security",
-      "step1": "Klik op \"New API Key\"",
-      "step2": "Voer een naam in voor uw sleutel (bijv. \"Gmail Extension\")",
-      "step3": "Klik op de bevestigingsknop",
-      "step4": "Kopieer de gegenereerde sleutel onmiddellijk — deze kan later niet meer worden opgehaald",
-      "warning": "Alleen Odoo 15: Als u de sectie \"Developer API Keys\" niet ziet, moet u eerst Developer Mode activeren. Ga naar Settings → Developer Tools → Activate the developer mode en keer dan terug naar uw profiel.",
-      "note": "In deze versies zijn API-sleutels permanent — ze verlopen nooit.",
-      "imgAltSecurity": "Tabblad Account Security met de sectie Developer API Keys in Odoo 15",
-      "imgAltDevMode": "Hoe Developer Mode te activeren in Odoo Instellingen",
-      "imgAltWizard": "Wizard voor het aanmaken van een API-sleutel die om de sleutelnaam vraagt",
-      "imgAltResult": "Gegenereerde API-sleutel klaar om te kopiëren"
-    },
-    "section3": {
-      "title": "Odoo 16-17",
-      "p1": "Vanaf Odoo 16 is de sectie API Keys hernoemd en is Developer Mode niet meer vereist.",
-      "path": "Navigeer naar: Profielicoon (rechtsboven) → My Profile → tabblad Account Security",
-      "step1": "Klik op \"New API Key\"",
-      "step2": "Voer een naam in voor uw sleutel (bijv. \"Gmail Extension\")",
-      "step3": "Klik op de bevestigingsknop",
-      "step4": "Kopieer de gegenereerde sleutel onmiddellijk — deze kan later niet meer worden opgehaald",
-      "note": "API-sleutels in Odoo 16-17 zijn permanent — ze verlopen nooit.",
-      "imgAltV16Security": "Tabblad Account Security met de sectie API Keys in Odoo 16",
-      "imgAltV16Wizard": "Wizard voor het aanmaken van een API-sleutel in Odoo 16",
-      "imgAltV16Result": "Gegenereerde API-sleutel in Odoo 16",
-      "imgAltV17Security": "Tabblad Account Security met de sectie API Keys in Odoo 17",
-      "imgAltV17Wizard": "Wizard voor het aanmaken van een API-sleutel in Odoo 17",
-      "imgAltV17Result": "Gegenereerde API-sleutel in Odoo 17"
-    },
-    "section4": {
-      "title": "Odoo 18",
-      "p1": "Odoo 18 introduceert sleutelverloopdatum. Bij het aanmaken van een API-sleutel moet u kiezen hoe lang deze geldig is.",
-      "path": "Navigeer naar: Profielicoon (rechtsboven) → My Profile → tabblad Account Security",
-      "step1": "Klik op \"New API Key\"",
-      "step2": "Voer een naam in voor uw sleutel (bijv. \"Gmail Extension\")",
-      "step3": "Kies in de duurkiezer \"Persistent Key\"",
-      "step4": "Klik op \"Generate key\"",
-      "step5": "Kopieer de gegenereerde sleutel onmiddellijk — deze kan later niet meer worden opgehaald",
-      "warning": "Als u \"Persistent Key\" niet selecteert, verloopt uw API-sleutel na de gekozen duur. De extensie gebruikt dan uw Odoo-sessie, en automatisch vastleggen stopt tot u een nieuwe sleutel toevoegt bij Instellingen → Verbinding.",
-      "imgAltSecurity": "Tabblad Account Security met API-sleutels met verloopdatumkolom in Odoo 18",
-      "imgAltWizard": "Wizard voor het aanmaken van een API-sleutel met duurkiezer in Odoo 18",
-      "imgAltResult": "Gegenereerde API-sleutel in Odoo 18"
-    },
-    "section5": {
-      "title": "Odoo 19+",
-      "p1": "Odoo 19 heeft de interface voor gebruikersvoorkeuren opnieuw ontworpen. Het pad en de knopnamen zijn gewijzigd, maar het proces is vergelijkbaar met Odoo 18.",
-      "path": "Navigeer naar: Profielicoon (rechtsboven) → My Preferences → tabblad Security",
-      "step1": "Klik op \"Add API Key\"",
-      "step2": "Voer een naam in voor uw sleutel (bijv. \"Gmail Extension\")",
-      "step3": "Kies in de duurkiezer \"Persistent Key\"",
-      "step4": "Klik op \"Generate key\"",
-      "step5": "Kopieer de gegenereerde sleutel onmiddellijk — deze kan later niet meer worden opgehaald",
-      "warning": "Hetzelfde als Odoo 18: selecteer altijd \"Persistent Key\" om verloop te voorkomen.",
-      "note": "In Odoo 19 worden bestaande API-sleutels weergegeven als kaarten (kanbanweergave) in plaats van een lijst.",
-      "imgAltSecurity": "Tabblad Security met API-sleutels in kanbanweergave in Odoo 19",
-      "imgAltWizard": "Wizard voor het aanmaken van een API-sleutel met duurkiezer in Odoo 19",
-      "imgAltResult": "Gegenereerde API-sleutel in Odoo 19"
-    },
-    "section6": {
-      "title": "Snelle Referentie",
+    "title": "Een API-sleutel (API key) aanmaken in Odoo en hoe lang hij geldt",
+    "date": "Bijgewerkt op 30 december 2026",
+    "intro": "Om in Odoo een API-sleutel aan te maken, opent u uw gebruikersmenu (rechtsboven), gaat u naar uw voorkeuren en opent u het tabblad voor beveiliging. In Odoo 18, 19 en 20 kiest u wanneer de sleutel verloopt: beheerders kunnen er een maken die nooit verloopt, en alle anderen krijgen meestal hooguit 3 maanden (1 maand in Odoo 20). In Odoo 14 tot en met 17 verlopen sleutels niet.",
+    "versions": {
+      "title": "Waar u hem vindt in uw versie",
+      "p1": "Kies uw versie om naar de juiste stappen te gaan. De schermafbeeldingen tonen Odoo in het Engels.",
       "thVersion": "Versie",
       "thPath": "Pad",
       "thButton": "Knop",
-      "thDevMode": "Dev Mode",
-      "thExpiration": "Verloop",
-      "v14path": "My Profile → Account Security",
-      "v15path": "My Profile → Account Security",
-      "v1617path": "My Profile → Account Security",
-      "v18path": "My Profile → Account Security",
-      "v19path": "My Preferences → Security",
-      "v14button": "New API Key",
-      "v15button": "New API Key",
-      "v1617button": "New API Key",
-      "v18button": "New API Key",
-      "v19button": "Add API Key",
-      "no": "Nee",
-      "yes": "Ja",
-      "permanent": "Permanent",
-      "selectPersistent": "Moet \"Persistent\" selecteren"
+      "thDefault": "Vooraf gekozen",
+      "thLongest": "Langste duur",
+      "path20": "Mijn voorkeuren → Beveiliging",
+      "path19": "Mijn voorkeuren → Beveiliging",
+      "path18": "Mijn profiel of Voorkeuren → Accountbeveiliging",
+      "path1617": "Mijn profiel of Voorkeuren → Accountbeveiliging",
+      "path1415": "Mijn profiel of Voorkeuren → Accountveiligheid",
+      "button20": "Create API Key",
+      "button19": "API-sleutel toevoegen",
+      "button18": "Nieuwe API key",
+      "button1617": "Nieuwe API key",
+      "button1415": "Nieuwe API Key",
+      "default20": "1 maand",
+      "default1819": "1 dag",
+      "defaultOld": "Geen keuze",
+      "longest20": "1 maand. Beheerders: verloopt niet",
+      "longest1819": "3 maanden. Beheerders: verloopt niet",
+      "longestOld": "Verloopt niet",
+      "tip": "Uw Odoo-versie staat onderaan de pagina Instellingen. U kunt het ook aan uw beheerder vragen."
     },
-    "section7": {
-      "title": "Probleemoplossing",
-      "issue1Title": "\"Odoo accepteert die API-sleutel niet\"",
-      "issue1Desc": "Controleer of u de volledige sleutel heeft gekopieerd zonder extra spaties. Als u Odoo 18+ gebruikt, zorg ervoor dat de sleutel niet is verlopen — maak een nieuwe aan met \"Persistent Key\" geselecteerd.",
-      "issue2Title": "\"Odoo accepteert uw API-sleutel niet meer\"",
-      "issue2Desc": "Dit gebeurt in Odoo 18+ wanneer de sleutel is aangemaakt zonder \"Persistent Key\" te selecteren. Maak een nieuwe sleutel aan en selecteer \"Persistent Key\" als duur.",
-      "issue3Title": "Kan de API Key-knop niet vinden",
-      "issue3Desc": "In Odoo 15 moet u eerst Developer Mode activeren (Settings → Developer Tools → Activate). In Odoo 19+ is de sectie verplaatst naar My Preferences → Security (niet Account Security).",
-      "issue4Title": "\"Odoo doet er te lang over om te antwoorden\"",
-      "issue4Desc": "Controleer of het adres van uw Odoo klopt en bereikbaar is (bijv. uwbedrijf.odoo.com). Het kan ook erg druk zijn of opnieuw opstarten: probeer het zo nog eens."
+    "before": {
+      "title": "Voordat u begint",
+      "req1": "U hebt een interne gebruiker nodig, geen portaalgebruiker.",
+      "req2": "Op Odoo Online staat Odoo toegang met een API-sleutel alleen toe in het Custom-abonnement. Dat is een regel van Odoo zelf en geldt voor elke tool die met een sleutel verbindt.",
+      "req3": "De sleutel geeft dezelfde rechten als uw gebruiker. Ga er dus mee om als met een wachtwoord.",
+      "req4": "Maak voor elke tool een eigen sleutel. Zo kunt u er een verwijderen zonder de andere te verbreken."
+    },
+    "v20": {
+      "p1": "Odoo 20 heeft een nieuw formulier: u kiest de duur bij \"Expires\", en 1 maand staat al ingevuld. De nieuwe namen in deze versie kunnen in het Engels verschijnen, ook als u Odoo in het Nederlands gebruikt.",
+      "path": "Ga naar: Profielicoon (rechtsboven) → Mijn voorkeuren → tabblad Beveiliging",
+      "step1": "Klik op \"Create API Key\". Odoo kan eerst om uw wachtwoord vragen",
+      "step2": "Geef de sleutel de naam van de tool die hem gaat gebruiken (bijvoorbeeld \"Rapportagetool\")",
+      "step3": "Kies bij \"Expires\" hoe lang de sleutel geldig blijft",
+      "step4": "Klik op \"Create Key\"",
+      "step5": "Kopieer de sleutel meteen: Odoo toont hem maar één keer",
+      "advice": "Beheert u Odoo, kies dan \"Never\": die sleutel verloopt niet. Ziet u die optie niet, kies dan de langste duur die er staat, meestal 1 maand (\"1 Month\"), en zet een herinnering om op tijd een nieuwe sleutel aan te maken.",
+      "scope": "Ziet u \"Bereik\", laat dan \"RPC\" staan voor tools die de API van Odoo gebruiken. \"MCP\" is om AI-assistenten te verbinden. Een sleutel voor het ene werkt niet voor het andere.",
+      "readonly": "In sommige databases staat ook \"Create Read-only API Key\". Gebruik die als de tool alleen gegevens hoeft te lezen.",
+      "imgAltSecurity": "Tabblad Beveiliging in Odoo 20, met de knop Create API Key",
+      "imgAltUser": "Wat de meeste gebruikers in Odoo 20 zien: 1 dag of 1 maand",
+      "imgAltAdmin": "Wat een beheerder in Odoo 20 ziet: ook 1 jaar en Never"
+    },
+    "v19": {
+      "p1": "Deze stappen gelden ook voor de versies 19.1 tot en met 19.4 van Odoo Online. In 19.4 ziet u misschien ook \"Selecteer een scope\": laat \"RPC\" staan voor tools die de API van Odoo gebruiken.",
+      "path": "Ga naar: Profielicoon (rechtsboven) → Mijn voorkeuren → tabblad Beveiliging",
+      "step1": "Klik op \"API-sleutel toevoegen\". Odoo kan eerst om uw wachtwoord vragen",
+      "step2": "Geef de sleutel de naam van de tool die hem gaat gebruiken (bijvoorbeeld \"Rapportagetool\")",
+      "step3": "Kies hoe lang de sleutel geldig blijft. Odoo toont deze opties in het Engels",
+      "step4": "Klik op \"Genereer sleutel\"",
+      "step5": "Kopieer de sleutel meteen: Odoo toont hem maar één keer",
+      "advice": "Beheert u Odoo, kies dan \"Persistent Key\": die verloopt niet. Ziet u die optie niet, kies dan de langste duur die er staat, meestal 3 maanden (\"3 Months\"), en zet een herinnering om op tijd een nieuwe sleutel aan te maken. Laat de vooraf gekozen duur niet staan: die is maar 1 dag.",
+      "imgAltSecurity": "Tabblad Beveiliging met de API-sleutels als kaarten in Odoo 19",
+      "imgAltWizard": "De duur die een beheerder in Odoo 19 kan kiezen, met Persistent Key",
+      "imgAltResult": "Aangemaakte API-sleutel in Odoo 19"
+    },
+    "v18": {
+      "p1": "Odoo 18 is de eerste versie waarin sleutels verlopen.",
+      "path": "Ga naar: Profielicoon (rechtsboven) → Mijn profiel of Voorkeuren → tabblad Accountbeveiliging",
+      "step1": "Klik op \"Nieuwe API key\". Odoo kan eerst om uw wachtwoord vragen",
+      "step2": "Geef de sleutel de naam van de tool die hem gaat gebruiken (bijvoorbeeld \"Rapportagetool\")",
+      "step3": "Kies hoe lang de sleutel geldig blijft. Odoo toont deze opties in het Engels",
+      "step4": "Klik op \"Genereer sleutel\"",
+      "step5": "Kopieer de sleutel meteen: Odoo toont hem maar één keer",
+      "advice": "Beheert u Odoo, kies dan \"Persistent Key\": die verloopt niet. Ziet u die optie niet, kies dan de langste duur die er staat, meestal 3 maanden (\"3 Months\"), en zet een herinnering om op tijd een nieuwe sleutel aan te maken. Laat de vooraf gekozen duur niet staan: die is maar 1 dag.",
+      "imgAltSecurity": "Tabblad Accountbeveiliging met de vervaldatum van elke sleutel in Odoo 18",
+      "imgAltWizard": "De duur die een beheerder in Odoo 18 kan kiezen, met Persistent Key",
+      "imgAltResult": "Aangemaakte API-sleutel in Odoo 18"
+    },
+    "v1617": {
+      "p1": "In deze versies verlopen sleutels niet.",
+      "path": "Ga naar: Profielicoon (rechtsboven) → Mijn profiel of Voorkeuren → tabblad Accountbeveiliging (in Odoo 16 Accountveiligheid)",
+      "step1": "Klik op \"Nieuwe API key\". Odoo kan eerst om uw wachtwoord vragen",
+      "step2": "Geef de sleutel de naam van de tool die hem gaat gebruiken (bijvoorbeeld \"Rapportagetool\")",
+      "step3": "Klik op \"Genereer sleutel\"",
+      "step4": "Kopieer de sleutel meteen: Odoo toont hem maar één keer",
+      "imgAltV16Security": "Tabblad Accountveiligheid met het onderdeel API-sleutels in Odoo 16",
+      "imgAltV16Wizard": "Venster om de API-sleutel aan te maken in Odoo 16",
+      "imgAltV16Result": "Aangemaakte API-sleutel in Odoo 16",
+      "imgAltV17Security": "Tabblad Accountbeveiliging met het onderdeel API-sleutels in Odoo 17",
+      "imgAltV17Wizard": "Venster om de API-sleutel aan te maken in Odoo 17",
+      "imgAltV17Result": "Aangemaakte API-sleutel in Odoo 17"
+    },
+    "v1415": {
+      "p1": "In deze versies verlopen sleutels niet. Het onderdeel heet \"Ontwikkelaar API Keys\" (in Odoo 14 \"Ontwikkelaar API sleutels\").",
+      "path": "Ga naar: Profielicoon (rechtsboven) → Mijn profiel of Voorkeuren → tabblad Accountveiligheid",
+      "warning": "Alleen in Odoo 15: ziet u \"Ontwikkelaar API Keys\" niet, zet dan eerst de ontwikkelaarsmodus aan. Ga naar Instellingen → Ontwikkelaar tools → Activeer de ontwikkelaars mode en ga daarna terug naar uw profiel.",
+      "step1": "Klik op \"Nieuwe API Key\" (in Odoo 14 \"Nieuwe API sleutel\"). Odoo kan eerst om uw wachtwoord vragen",
+      "step2": "Geef de sleutel de naam van de tool die hem gaat gebruiken (bijvoorbeeld \"Rapportagetool\")",
+      "step3": "Klik op \"Genereer sleutel\"",
+      "step4": "Kopieer de sleutel meteen: Odoo toont hem maar één keer"
+    },
+    "duration": {
+      "title": "Hoe lang is een Odoo API-sleutel geldig?",
+      "p1": "In Odoo 14 tot en met 17 totdat u hem verwijdert. Sinds Odoo 18 tot de datum die u bij het aanmaken hebt gekozen.",
+      "expiredTitle": "Wat er gebeurt als hij verloopt",
+      "expired": "Odoo weigert de sleutel en de tool die hem gebruikt, maakt geen verbinding meer. Odoo waarschuwt niet vooraf en u kunt een sleutel niet verlengen: maak een nieuwe en plak die in de tool.",
+      "longerTitle": "Als hij langer moet gelden",
+      "longer": "Vraag uw Odoo-beheerder om de limiet van uw gebruikersgroep te verhogen. Die staat standaard op 90 dagen. Met 365 kunt u 1 jaar kiezen. De instelling heet \"API-sleutels maximale duur dagen\" en is alleen zichtbaar als de ontwikkelaarsmodus aan staat.",
+      "longerPath": "Uw beheerder vindt hem bij: Instellingen → Gebruikers & Bedrijven → Groepen → de groep",
+      "longerNote": "Gebruik niet de sleutel van een beheerder alleen omdat die langer geldt: wie hem heeft, kan alles wat de beheerder kan."
+    },
+    "gmail": {
+      "title": "Wilt u de sleutel om Odoo in Gmail te gebruiken?",
+      "p1": "Met onze extensie, Odoo Integration for Gmail, hebt u geen sleutel nodig om te beginnen: ze verbindt via uw Odoo-sessie, en op Odoo Online werkt dat met elk abonnement. Een sleutel is optioneel en houdt de verbinding in stand als die sessie verloopt. Alleen automatisch vastleggen, een betaalde functie in privébèta, vereist er een.",
+      "p2": "Gebruikt u de extensie al, plak uw sleutel dan bij Instellingen → Verbinding. Verloopt de sleutel, dan blijft de extensie werken zolang u bij Odoo bent aangemeld, en stopt automatisch vastleggen totdat u een nieuwe toevoegt."
+    },
+    "troubleshooting": {
+      "title": "Veelvoorkomende problemen",
+      "missingTitle": "Ik zie \"Persistent Key\" en \"Never\" niet",
+      "missing": "Odoo toont ze alleen aan beheerders. Kies de langste duur die u ziet of vraag uw beheerder om de limiet van uw groep te verhogen.",
+      "invalidTitle": "De tool zegt dat de sleutel ongeldig is",
+      "invalid": "Controleer of u de hele sleutel hebt gekopieerd, zonder spaties, en of de tool de gebruikersnaam heeft van degene die hem aanmaakte. Controleer in Odoo 18 of nieuwer of hij niet verlopen is. Vroeg Odoo 19.4 of 20 om een scope of bereik, controleer dan of u \"RPC\" hebt gekozen.",
+      "stoppedTitle": "Hij werkte en doet het niet meer",
+      "stopped": "In Odoo 18 of nieuwer is de sleutel waarschijnlijk verlopen. Zoek hem op het tabblad waar u hem hebt aangemaakt: Odoo toont daar de vervaldatum en verwijdert de sleutel als die voorbij is. Staat hij niet meer in de lijst, maak dan een nieuwe.",
+      "buttonTitle": "Ik kan de knop niet vinden",
+      "button": "U kunt alleen sleutels aanmaken voor uw eigen gebruiker, vanuit uw eigen voorkeuren. Zet in Odoo 15 eerst de ontwikkelaarsmodus aan. Sinds Odoo 19 heet het tabblad Beveiliging en niet meer Accountbeveiliging of Accountveiligheid."
     },
     "cta": {
-      "title": "Klaar om te verbinden?",
-      "subtitle": "Installeer de extensie en verbind haar binnen enkele seconden met uw Odoo-sessie. Om uw sleutel toe te voegen, plakt u hem bij Instellingen → Verbinding → API Key (optioneel), of bij Geavanceerde opties wanneer u verbindt.",
-      "button": "Extensie Downloaden"
+      "title": "Gebruikt u Odoo en Gmail?",
+      "subtitle": "Zie het Odoo-contact en de verkoopkansen naast elke e-mail. Verbinden gaat via uw Odoo-sessie, zonder API-sleutel.",
+      "button": "Extensie downloaden"
     }
   },
   "blogManageContacts": {

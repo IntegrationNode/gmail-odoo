@@ -44,7 +44,7 @@ export const jsonld = [
       }
     },
     "datePublished": "2026-03-21T00:00:00+00:00",
-    "dateModified": "2026-12-28T00:00:00+00:00",
+    "dateModified": "2026-12-30T00:00:00+00:00",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://integrationnode.com/gmail-odoo/blog/odoo-api-key-setup.html"
@@ -68,11 +68,11 @@ export function cuerpo(ctx) {
                 <h2>${t('versions.title')}</h2>
                 <p>${t('versions.p1')}</p>
                 ${tablaProsa({ cabeceras: ['thVersion', 'thPath', 'thButton', 'thDefault', 'thLongest'].map((c) => t(`versions.${c}`)), filas: [
-                  [salto('odoo-20', 'Odoo 20'), t('versions.pathNew'), t('versions.button20'), t('versions.default20'), t('versions.longest20')],
-                  [salto('odoo-19', 'Odoo 19'), t('versions.pathNew'), t('versions.button19'), t('versions.default1819'), t('versions.longest1819')],
-                  [salto('odoo-18', 'Odoo 18'), t('versions.pathOld'), t('versions.buttonOld'), t('versions.default1819'), t('versions.longest1819')],
-                  [salto('odoo-16-17', 'Odoo 16-17'), t('versions.pathOld'), t('versions.buttonOld'), t('versions.defaultOld'), t('versions.longestOld')],
-                  [salto('odoo-14-15', 'Odoo 14-15'), t('versions.pathOld'), t('versions.buttonOld'), t('versions.defaultOld'), t('versions.longestOld')],
+                  [salto('odoo-20', 'Odoo 20'), t('versions.path20'), t('versions.button20'), t('versions.default20'), t('versions.longest20')],
+                  [salto('odoo-19', 'Odoo 19'), t('versions.path19'), t('versions.button19'), t('versions.default1819'), t('versions.longest1819')],
+                  [salto('odoo-18', 'Odoo 18'), t('versions.path18'), t('versions.button18'), t('versions.default1819'), t('versions.longest1819')],
+                  [salto('odoo-16-17', 'Odoo 16-17'), t('versions.path1617'), t('versions.button1617'), t('versions.defaultOld'), t('versions.longestOld')],
+                  [salto('odoo-14-15', 'Odoo 14-15'), t('versions.path1415'), t('versions.button1415'), t('versions.defaultOld'), t('versions.longestOld')],
                 ] })}
                 ${nota('info', html`<p>${t('versions.tip')}</p>`)}
                 <h2>${t('before.title')}</h2>
