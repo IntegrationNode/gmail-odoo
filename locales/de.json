@@ -2067,7 +2067,7 @@
       "thVersion": "Version",
       "thPath": "Pfad",
       "thButton": "Schaltfläche",
-      "thDefault": "Vorausgewählt",
+      "thDefault": "Standard",
       "thLongest": "Längste Dauer",
       "path20": "Meine Präferenzen → Sicherheit",
       "path19": "Meine Präferenzen → Sicherheit",
@@ -2082,8 +2082,8 @@
       "default20": "1 Monat",
       "default1819": "1 Tag",
       "defaultOld": "Keine Auswahl",
-      "longest20": "1 Monat. Administratoren: unbegrenzt",
-      "longest1819": "3 Monate. Administratoren: unbegrenzt",
+      "longest20": "1 Monat. Admins: unbegrenzt",
+      "longest1819": "3 Monate. Admins: unbegrenzt",
       "longestOld": "Unbegrenzt",
       "tip": "Ihre Odoo-Version steht unten auf der Seite Einstellungen. Sie können auch Ihren Administrator fragen."
     },
@@ -2180,7 +2180,7 @@
       "invalidTitle": "Das Tool meldet, dass der Schlüssel ungültig ist",
       "invalid": "Prüfen Sie, ob Sie den ganzen Schlüssel ohne Leerzeichen kopiert haben und ob im Tool der Benutzername der Person steht, die ihn erstellt hat. Prüfen Sie ab Odoo 18, ob er abgelaufen ist. Falls Odoo 19.4 oder 20 Sie nach einem Bereich oder Umfang gefragt hat, prüfen Sie, ob Sie „RPC“ gewählt haben.",
       "stoppedTitle": "Er hat funktioniert und plötzlich nicht mehr",
-      "stopped": "Ab Odoo 18 ist der Schlüssel wahrscheinlich abgelaufen. Suchen Sie ihn im selben Reiter, in dem Sie ihn erstellt haben: Dort zeigt Odoo das Ablaufdatum an, und danach löscht Odoo den Schlüssel. Steht er nicht mehr in der Liste, erstellen Sie einen neuen.",
+      "stopped": "In Odoo 18 oder neuer ist der Schlüssel wahrscheinlich abgelaufen. Suchen Sie ihn im selben Reiter, in dem Sie ihn erstellt haben: Dort zeigt Odoo das Ablaufdatum an, und danach löscht Odoo den Schlüssel. Steht er nicht mehr in der Liste, erstellen Sie einen neuen.",
       "buttonTitle": "Ich finde die Schaltfläche nicht",
       "button": "Sie können Schlüssel nur für Ihren eigenen Benutzer erstellen, in Ihren eigenen Präferenzen. Aktivieren Sie in Odoo 15 zuerst den Entwicklermodus. Seit Odoo 19 heißt der Reiter Sicherheit und nicht mehr Kontosicherheit."
     },
