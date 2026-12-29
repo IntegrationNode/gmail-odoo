@@ -12,7 +12,7 @@ export const prioridad = '0.3';
 export const frecuencia = 'yearly';
 export const ogTipo = 'article';
 export const jsonld = [];
-const ACTUALIZADA = 'December 22, 2026';
+const ACTUALIZADA = 'December 30, 2026';
 
 export function meta(t, ctx) {
   return metaDe(ctx, { ogTipo, jsonld }, {
@@ -127,7 +127,7 @@ ${lecturaArticulo({
                 </ul>
                 <p><strong>${t("privacyPage.thirdParty.posthogPolicy")}</strong> <a href="https://posthog.com/privacy" target="_blank" rel="noopener">https://posthog.com/privacy</a></p>
                 <p><strong>${t("privacyPage.thirdParty.optOut")}</strong> <span>${t("privacyPage.thirdParty.optOutDesc")}</span></p>
-                <p><strong>${t("privacyPage.thirdParty.errorReports")}</strong> <span>${t("privacyPage.thirdParty.errorReportsDesc")}</span> <a href="mailto:odoointegrations.team@gmail.com">odoointegrations.team@gmail.com</a>.</p>
+                <p><strong>${t("privacyPage.thirdParty.errorReports")}</strong> <span>${t("privacyPage.thirdParty.errorReportsDesc")}</span> <a href="mailto:support@integrationnode.com">support@integrationnode.com</a>.</p>
             </section>
             <section>
                 <h2>${t("privacyPage.dataSharing.title")}</h2>
@@ -262,7 +262,7 @@ ${lecturaArticulo({
                 <h2>${t("privacyPage.contact.title")}</h2>
                 <p>${t("privacyPage.contact.desc")}</p>
                 <p><strong>${t("privacyPage.overview.developer")}</strong> OdooIntegrations Team<br>
-                <strong>Email:</strong> odoointegrations.team@gmail.com</p>
+                <strong>Email:</strong> support@integrationnode.com</p>
             </section>
             <section>
                 <h2>${t("privacyPage.legal.title")}</h2>

@@ -179,3 +179,16 @@ test('el texto de cada versión del historial es el de la página vieja, en los 
   }
   assert.deepEqual(distintas, []);
 });
+
+// Spec 157: lo que se lee en el artículo de la clave API y en su entrada del blog, en los 8 idiomas. Ni guiones largos ni
+// el nombre del plan de pago («Plus» con mayúscula: en francés «plus» es una palabra corriente).
+test('los textos del artículo de la clave API no llevan guiones largos ni nombran el plan de pago', () => {
+  const hojas = (o, p) => Object.entries(o).flatMap(([k, v]) => (typeof v === 'string' ? [[`${p}.${k}`, v]] : hojas(v, `${p}.${k}`)));
+  const malos = [];
+  for (const l of IDIOMAS) {
+    const d = JSON.parse(readFileSync(join(RAIZ, 'locales', `${l}.json`), 'utf8'));
+    const textos = [...hojas(d.blogApiKeySetup, 'blogApiKeySetup'), ...hojas(d.meta.blogApiKeySetup, 'meta.blogApiKeySetup'), ...hojas(d.blog.article2, 'blog.article2')];
+    for (const [clave, v] of textos) if (/[—–]|\b(?:Plus|PLUS)\b/.test(v)) malos.push(`${l}: ${clave}`);
+  }
+  assert.deepEqual(malos, []);
+});

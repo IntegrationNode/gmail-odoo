@@ -571,5 +571,11 @@
     }
   },
   "instalarNuevos": [],
-  "cambiosBuscados": {}
+  "cambiosBuscados": {
+    "titulo": "el artículo se reescribe: Odoo 20 y cuánto dura la clave (spec 157)",
+    "descripcion": "el artículo se reescribe: Odoo 20 y cuánto dura la clave (spec 157)",
+    "og": "el artículo se reescribe: Odoo 20 y cuánto dura la clave (spec 157)",
+    "twitter": "el artículo se reescribe: Odoo 20 y cuánto dura la clave (spec 157)",
+    "jsonld": "el artículo se reescribe: Odoo 20 y cuánto dura la clave (spec 157)"
+  }
 }
